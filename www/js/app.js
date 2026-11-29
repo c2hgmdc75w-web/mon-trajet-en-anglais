@@ -1102,9 +1102,9 @@ function buildScriptSegments(lesson){
       }
       // petit temps automatique quand le script n'indique pas de silence
       if(!next || next[0] !== 'w'){
-        // mot à mot (mot français seul → mot cible → mot français…) : 450 ms puis 800 ms
-        // (allongés le 29/11/2026, c'était trop rapide à l'écoute)
-        const gap = !next ? 600 : (kind === 'fw' && next[0] === 'z') ? 450 : (kind === 'z' && next[0] === 'z') ? 700 : (kind === 'z' && next[0] === 'fw') ? 800 : (kind === 'f' && next[0] === 'z') ? 150 : 350;
+        // mot à mot (mot français seul → mot cible → mot français…) : 750 ms puis 1,1 s
+        // (allongés le 29/11/2026 à la demande d'Alexis, c'était trop rapide à l'écoute)
+        const gap = !next ? 600 : (kind === 'fw' && next[0] === 'z') ? 750 : (kind === 'z' && next[0] === 'z') ? 700 : (kind === 'z' && next[0] === 'fw') ? 1100 : (kind === 'f' && next[0] === 'z') ? 150 : 350;
         out.push(W(gap, part.title, CTX, 'headphones', false, lastFr, kind === 'z' ? st[1] : '', ex));
       }
     });
@@ -1173,8 +1173,8 @@ function buildLessonSegments(mi, li){
       // traduction mot à mot (chaque mot français, un petit temps entre chacun), puis les
       // mêmes mots dans la langue apprise au même rythme, puis la règle en une ou deux phrases.
       // Temps entre le mot français et sa traduction, puis avant le mot suivant : allongés le
-      // 29/11/2026 (100 et 300 ms : trop rapide à l'écoute, demande d'Alexis).
-      const FR_TO_TGT = 450, GAP = 800, words = p.note.words || [];
+      // 29/11/2026 à la demande d'Alexis (100 et 300 ms, puis 450 et 800 ms : encore trop court).
+      const FR_TO_TGT = 750, GAP = 1100, words = p.note.words || [];
       segs.push(S('Traduction mot à mot.', 'fr', 1, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
       segs.push(W(350, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
       // Mot par mot, en alternance : le mot français puis tout de suite sa traduction
