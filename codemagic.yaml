@@ -15,7 +15,7 @@ workflows:
         BUNDLE_ID: "com.tonstudio.montrajet.anglais"
         APP_VERSION: "1.3.2"   # numéro de version App Store : à augmenter à chaque nouvelle version soumise
       node: latest
-      xcode: latest
+      xcode: "26.4"   # fixé : RevenueCat (achats) ne compile pas avec Xcode 27.2 (29/11/2026) ; à remonter avec une mise à jour de RevenueCat
       cocoapods: default
     scripts:
       - name: Install npm dependencies
