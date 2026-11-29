@@ -650,6 +650,20 @@ function frQuestions(text){
   });
 }
 const FR_VOICE = [
+  // Mot vietnamien dans une phrase française (un plat, un lieu : « un phở », « Đà Lạt ») : la
+  // voix française épelle les lettres qu'elle ne connaît pas (« phở » → « P H O »). On le dit
+  // à la française, comme un Français le prononce : signes du vietnamien retirés, accents
+  // français gardés (« Huế » → « Huê », « Tết » → « Têt », « Đà Lạt » → « Da Lat »),
+  // et « phở » → « feu ». Les mots entre « » restent à la voix native (ils n'arrivent pas ici).
+  [/\p{L}+/gu, w => {
+    if (/^[a-zàâäçéèêëîïôöùûüÿœæ]+$/i.test(w)) return w;
+    if (/^phở$/i.test(w)) return w[0] === 'P' ? 'Feu' : 'feu';
+    if (!/[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹáãíìĩóòõúũýỳ]/i.test(w)) return w;
+    return w.normalize('NFD').replace(/đ/g, 'd').replace(/Đ/g, 'D')
+      .replace(/[̛̣̆̉̃]/g, '')   // corne, brève, point, crochet, tilde
+      .replace(/(?<![eE])[̀́]/g, '')             // accents gardés seulement sur le e (é, è)
+      .normalize('NFC');
+  }],
   [/mots? à mots?/gi, 'mo ta mo'],
   // Deux-points suivis d'un mot (« Deuxième mot : il. ») : la voix enchaîne et fait la liaison
   // (« mo-t-il »). Un point marque un vrai temps et coupe la liaison.
