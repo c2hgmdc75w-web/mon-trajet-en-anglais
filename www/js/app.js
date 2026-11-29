@@ -664,6 +664,8 @@ const FR_VOICE = [
       .replace(/(?<![eE])[̀́]/g, '')             // accents gardés seulement sur le e (é, è)
       .normalize('NFC');
   }],
+  // « excellent » lu comme le verbe (« ils excellent » → « excelle ») : -ant se dit toujours an
+  [/\b(E|e)xcellent(s?)\b/g, (m, e, s) => `${e}xcellant${s}`],
   [/mots? à mots?/gi, 'mo ta mo'],
   // Deux-points suivis d'un mot (« Deuxième mot : il. ») : la voix enchaîne et fait la liaison
   // (« mo-t-il »). Un point marque un vrai temps et coupe la liaison.
