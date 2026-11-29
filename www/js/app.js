@@ -1100,7 +1100,9 @@ function buildScriptSegments(lesson){
       }
       // petit temps automatique quand le script n'indique pas de silence
       if(!next || next[0] !== 'w'){
-        const gap = !next ? 600 : (kind === 'fw' && next[0] === 'z') ? 100 : (kind === 'z' && next[0] === 'z') ? 700 : (kind === 'f' && next[0] === 'z') ? 150 : 350;
+        // mot à mot (mot français seul → mot cible → mot français…) : 450 ms puis 800 ms
+        // (allongés le 29/11/2026, c'était trop rapide à l'écoute)
+        const gap = !next ? 600 : (kind === 'fw' && next[0] === 'z') ? 450 : (kind === 'z' && next[0] === 'z') ? 700 : (kind === 'z' && next[0] === 'fw') ? 800 : (kind === 'f' && next[0] === 'z') ? 150 : 350;
         out.push(W(gap, part.title, CTX, 'headphones', false, lastFr, kind === 'z' ? st[1] : '', ex));
       }
     });
@@ -1168,7 +1170,9 @@ function buildLessonSegments(mi, li){
       // Leçon expliquée (essai : chinois, niveau 1) : après la phrase dite deux fois,
       // traduction mot à mot (chaque mot français, un petit temps entre chacun), puis les
       // mêmes mots dans la langue apprise au même rythme, puis la règle en une ou deux phrases.
-      const GAP = 300, words = p.note.words || [];
+      // Temps entre le mot français et sa traduction, puis avant le mot suivant : allongés le
+      // 29/11/2026 (100 et 300 ms : trop rapide à l'écoute, demande d'Alexis).
+      const FR_TO_TGT = 450, GAP = 800, words = p.note.words || [];
       segs.push(S('Traduction mot à mot.', 'fr', 1, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
       segs.push(W(350, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
       // Mot par mot, en alternance : le mot français puis tout de suite sa traduction
@@ -1177,7 +1181,7 @@ function buildLessonSegments(mi, li){
       words.forEach(w=>{
         const frw = frIsolated(w[0]); // voix française : mot dit seul (voir frIsolated)
         segs.push(S(frw, 'fr', 1, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
-        segs.push(W(100, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
+        segs.push(W(FR_TO_TGT, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
         segs.push(S(tgtIsolated(w[1]), 'tgt', 0.85, `Mot à mot ${L.inLang}`, TGT, 'speaker', false, p.fr, p.tgt, ex));
         segs.push(W(GAP, `Mot à mot ${L.inLang}`, TGT, 'speaker', false, p.fr, p.tgt, ex));
       });
