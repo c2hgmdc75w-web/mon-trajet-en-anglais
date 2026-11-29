@@ -81,6 +81,12 @@ workflows:
       - name: Install CocoaPods dependencies
         script: |
           cd ios/App && pod install
+          # Xcode 27 refuse une cible inférieure à iOS 15, y compris dans les modules
+          # (RevenueCat, Capacitor, voix) qui visent encore iOS 14 : on les remonte à 15.
+          PODS=Pods/Pods.xcodeproj/project.pbxproj
+          sed -i '' -E "s/IPHONEOS_DEPLOYMENT_TARGET = (1[0-4]|[0-9])(\.[0-9]+)?;/IPHONEOS_DEPLOYMENT_TARGET = 15.0;/g" "$PODS"
+          grep -o "IPHONEOS_DEPLOYMENT_TARGET = [0-9.]*;" "$PODS" | sort | uniq -c
+          if grep -qE "IPHONEOS_DEPLOYMENT_TARGET = (1[0-4]|[0-9])(\.[0-9]+)?;" "$PODS"; then echo "MODULES SOUS iOS 15"; exit 1; fi
       - name: Set up code signing settings on Xcode project
         script: |
           xcode-project use-profiles
