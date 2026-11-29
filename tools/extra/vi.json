@@ -1,257 +1,5 @@
 {
  "notes": {
-  "0-0-0": [
-   {
-    "words": [
-     [
-      "bienvenue",
-      "Chào mừng"
-     ],
-     [
-      "toi",
-      "bạn"
-     ],
-     [
-      "arriver",
-      "đến"
-     ],
-     [
-      "Hanoï",
-      "Hà Nội"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "Xin chào"
-     ],
-     [
-      "je",
-      "tôi"
-     ],
-     [
-      "venir",
-      "đến"
-     ],
-     [
-      "de",
-      "từ"
-     ],
-     [
-      "France",
-      "Pháp"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Tôi"
-     ],
-     [
-      "arriver",
-      "đến"
-     ],
-     [
-      "Hanoï",
-      "Hà Nội"
-     ],
-     [
-      "hier",
-      "hôm qua"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "ami",
-      "Bạn"
-     ],
-     [
-      "je",
-      "tôi"
-     ],
-     [
-      "arriver",
-      "đến"
-     ],
-     [
-      "demain",
-      "ngày mai"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "Chúng tôi"
-     ],
-     [
-      "habiter",
-      "ở"
-     ],
-     [
-      "rue",
-      "phố"
-     ],
-     [
-      "ancien",
-      "cổ"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Tôi"
-     ],
-     [
-      "parler",
-      "nói"
-     ],
-     [
-      "un",
-      "một"
-     ],
-     [
-      "peu",
-      "chút"
-     ],
-     [
-      "langue",
-      "tiếng"
-     ],
-     [
-      "Viêt",
-      "Việt"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "hier",
-      "Hôm qua"
-     ],
-     [
-      "je",
-      "tôi"
-     ],
-     [
-      "manger",
-      "ăn"
-     ],
-     [
-      "phở",
-      "phở"
-     ],
-     [
-      "demain",
-      "ngày mai"
-     ],
-     [
-      "je",
-      "tôi"
-     ],
-     [
-      "encore",
-      "lại"
-     ],
-     [
-      "manger",
-      "ăn"
-     ],
-     [
-      "phở",
-      "phở"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Tôi"
-     ],
-     [
-      "aller",
-      "đi"
-     ],
-     [
-      "marché",
-      "chợ"
-     ],
-     [
-      "chaque",
-      "mỗi"
-     ],
-     [
-      "matin",
-      "sáng"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "demain",
-      "Ngày mai"
-     ],
-     [
-      "nous",
-      "chúng tôi"
-     ],
-     [
-      "aller",
-      "đi"
-     ],
-     [
-      "lac",
-      "hồ"
-     ],
-     [
-      "Hoàn Kiếm",
-      "Hoàn Kiếm"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Tôi"
-     ],
-     [
-      "très",
-      "rất"
-     ],
-     [
-      "aimer",
-      "thích"
-     ],
-     [
-      "Hanoï",
-      "Hà Nội"
-     ]
-    ],
-    "note": ""
-   }
-  ],
   "0-0-1": [
    {
     "words": [
@@ -15654,5 +15402,1169 @@
    "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, les petits mots des questions : « gì, đâu, ai, mấy », quoi, où, qui, combien. Ils restent à la place de la réponse : « bạn uống gì ? », tu bois quoi ? Deuxièmement, aussi se dit « cũng » et tous « đều », placés devant le verbe : « tôi cũng vậy », moi aussi. Troisièmement, « muốn » veut dire vouloir, et « cần » avoir besoin : « tôi muốn mua hoa quả », je veux acheter des fruits. Quatrièmement, « nhé », en fin de phrase, propose ou adoucit : « Chúng ta đi uống bia nhé », on va boire une bière ? Enfin, les formules magiques : « xin chào, cảm ơn, xin lỗi, không sao », bonjour, merci, pardon, ce n'est pas grave. Tu as maintenant de quoi te débrouiller dans les situations de tous les jours.",
    "lit": "pas · quoi · [insistance]"
   }
+ },
+ "scripts": {
+  "0-0-0": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 1. Arrivée à Hanoï."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases."
+   ],
+   [
+    "f",
+    "Quand tu entends du vietnamien, répète à voix haute pendant le silence."
+   ],
+   [
+    "f",
+    "Quand je te demande de traduire, essaie de répondre en vietnamien avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+   ],
+   [
+    "sec",
+    "Venir, je"
+   ],
+   [
+    "f",
+    "Premier mot : venir."
+   ],
+   [
+    "z",
+    "đến"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "đến"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute bien : la voix monte, comme quand on pose une question en français."
+   ],
+   [
+    "z",
+    "đến"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deuxième mot : je."
+   ],
+   [
+    "z",
+    "tôi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "tôi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ici, la voix reste haute et bien droite."
+   ],
+   [
+    "f",
+    "Je viens."
+   ],
+   [
+    "z",
+    "Tôi đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Tôi đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "tôi"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "đến"
+   ],
+   [
+    "f",
+    "À toi. Venir."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "đến"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "tôi"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Je viens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Tôi đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Il, elle"
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "anh ấy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "anh ấy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot, cela veut dire : le grand frère, là. En vietnamien, on parle des gens comme d'une famille."
+   ],
+   [
+    "f",
+    "Il vient."
+   ],
+   [
+    "z",
+    "Anh ấy đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Anh ấy đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "fw",
+    "elle"
+   ],
+   [
+    "z",
+    "cô ấy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "cô ấy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle vient."
+   ],
+   [
+    "z",
+    "Cô ấy đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu remarques ? Je viens, il vient, elle vient : le verbe ne change pas. C'est toujours"
+   ],
+   [
+    "z",
+    "đến"
+   ],
+   [
+    "f",
+    "À toi. Il vient."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Anh ấy đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Cô ấy đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je viens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Tôi đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Nous, tu, vous"
+   ],
+   [
+    "f",
+    "Pour dire nous, on met un petit mot devant je."
+   ],
+   [
+    "z",
+    "chúng tôi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "chúng tôi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous venons."
+   ],
+   [
+    "z",
+    "Chúng tôi đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Chúng tôi đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Maintenant, tu. Mot à mot, cela veut dire : ami."
+   ],
+   [
+    "z",
+    "bạn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "bạn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la voix tombe net, comme un petit coup."
+   ],
+   [
+    "z",
+    "bạn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et pour vous, on met encore un petit mot devant."
+   ],
+   [
+    "z",
+    "các bạn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "các bạn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous venez."
+   ],
+   [
+    "z",
+    "Các bạn đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Các bạn đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et le verbe ne change toujours pas."
+   ],
+   [
+    "f",
+    "À toi. Nous."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "chúng tôi"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Nous venons."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Chúng tôi đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Cô ấy đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous venez."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Các bạn đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Poser une question"
+   ],
+   [
+    "f",
+    "Pour poser une question, on met un petit mot juste devant le verbe."
+   ],
+   [
+    "z",
+    "có"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "có"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et un autre petit mot à la fin de la phrase."
+   ],
+   [
+    "z",
+    "không"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "không"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous venez ?"
+   ],
+   [
+    "z",
+    "Các bạn có đến không?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Các bạn có đến không?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "các bạn"
+   ],
+   [
+    "fw",
+    "est-ce que"
+   ],
+   [
+    "z",
+    "có"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "đến"
+   ],
+   [
+    "fw",
+    "ou pas"
+   ],
+   [
+    "z",
+    "không"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : vous venez, ou pas ?"
+   ],
+   [
+    "f",
+    "À toi. Tu viens ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Bạn có đến không?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il vient ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Anh ấy có đến không?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle vient ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Cô ấy có đến không?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Aussi"
+   ],
+   [
+    "fw",
+    "aussi"
+   ],
+   [
+    "z",
+    "cũng"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "cũng"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la voix monte en se cassant."
+   ],
+   [
+    "z",
+    "cũng"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "z",
+    "Chúng tôi cũng đến."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Chúng tôi cũng đến."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "chúng tôi"
+   ],
+   [
+    "fw",
+    "aussi"
+   ],
+   [
+    "z",
+    "cũng"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "đến"
+   ],
+   [
+    "f",
+    "Aussi se place avant le verbe."
+   ],
+   [
+    "f",
+    "À toi. Il vient aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Anh ấy cũng đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous venez aussi ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Các bạn cũng có đến không?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je viens aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Tôi cũng đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Hanoï, nous voilà !"
+   ],
+   [
+    "fw",
+    "Hanoï"
+   ],
+   [
+    "z",
+    "Hà Nội"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "Hà Nội"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous voilà à Hanoï !"
+   ],
+   [
+    "z",
+    "Chúng tôi đến Hà Nội rồi!"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Chúng tôi đến Hà Nội rồi!"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "chúng tôi"
+   ],
+   [
+    "fw",
+    "arriver"
+   ],
+   [
+    "z",
+    "đến"
+   ],
+   [
+    "fw",
+    "Hanoï"
+   ],
+   [
+    "z",
+    "Hà Nội"
+   ],
+   [
+    "fw",
+    "petit mot de l'action accomplie"
+   ],
+   [
+    "z",
+    "rồi"
+   ],
+   [
+    "f",
+    "À la fin de la phrase, un petit mot dit que c'est fait. La voix descend doucement. Ce petit mot, c'est"
+   ],
+   [
+    "z",
+    "rồi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est arrivé !"
+   ],
+   [
+    "z",
+    "Anh ấy đến rồi!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Nous voilà à Hanoï !"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Chúng tôi đến Hà Nội rồi!"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Elle est arrivée !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Cô ấy đến rồi!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il est arrivé !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Anh ấy đến rồi!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Các bạn cũng có đến không?"
+   ],
+   [
+    "z",
+    "Chúng tôi cũng đến."
+   ],
+   [
+    "z",
+    "Anh ấy có đến không?"
+   ],
+   [
+    "z",
+    "Anh ấy đến rồi."
+   ],
+   [
+    "z",
+    "Chúng tôi đến Hà Nội rồi!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Các bạn cũng có đến không?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez aussi ?"
+   ],
+   [
+    "z",
+    "Chúng tôi cũng đến."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "z",
+    "Anh ấy có đến không?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient ?"
+   ],
+   [
+    "z",
+    "Anh ấy đến rồi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est arrivé."
+   ],
+   [
+    "z",
+    "Chúng tôi đến Hà Nội rồi!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous voilà à Hanoï !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en vietnamien."
+   ],
+   [
+    "f",
+    "Je viens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Tôi đến."
+   ],
+   [
+    "f",
+    "Elle vient ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Cô ấy có đến không?"
+   ],
+   [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Chúng tôi cũng đến."
+   ],
+   [
+    "f",
+    "Vous venez ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Các bạn có đến không?"
+   ],
+   [
+    "f",
+    "Il vient aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Anh ấy cũng đến."
+   ],
+   [
+    "f",
+    "Il est arrivé !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Anh ấy đến rồi!"
+   ],
+   [
+    "f",
+    "Nous voilà à Hanoï !"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Chúng tôi đến Hà Nội rồi!"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire une dizaine de phrases en vietnamien. Tu as fini la première leçon."
+   ],
+   [
+    "f",
+    "Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ]
+ },
+ "vocab": {
+  "0-0-0": [
+   {
+    "fr": "venir",
+    "tgt": "đến"
+   },
+   {
+    "fr": "je",
+    "tgt": "tôi"
+   },
+   {
+    "fr": "il",
+    "tgt": "anh ấy"
+   },
+   {
+    "fr": "elle",
+    "tgt": "cô ấy"
+   },
+   {
+    "fr": "nous",
+    "tgt": "chúng tôi"
+   },
+   {
+    "fr": "tu",
+    "tgt": "bạn"
+   }
+  ]
  }
 }

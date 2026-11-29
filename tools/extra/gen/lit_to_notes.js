@@ -78,7 +78,8 @@ function run(code) {
   const L = loadBuilt(code);
   const manual = MANUAL[code] || {};
   const items = [];
-  L[0].modules.forEach((m, b) => m.lessons.forEach((l, c) => l.phrases.forEach((p, i) => {
+  // une leçon scénarisée (nouvelle méthode) contient déjà son mot à mot : on la laisse
+  L[0].modules.forEach((m, b) => m.lessons.forEach((l, c) => !l.script && l.phrases.forEach((p, i) => {
     if (!p.lit) throw new Error(`${code} 0-${b}-${c}#${i} : pas de mot à mot`);
     const fr = p.lit.split(/\s*·\s*/).map(t => spokenFr(t, p.tgt));
     if (fr.some(f => !f)) throw new Error(`${code} 0-${b}-${c}#${i} : mot français vide (${p.lit})`);
