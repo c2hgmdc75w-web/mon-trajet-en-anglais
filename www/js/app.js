@@ -721,14 +721,38 @@ function frIsolated(word){
    se lisent « wa » et « e » dans une phrase, mais « ha » et « he » seules. */
 const TGT_ISOLATED = { ja: { 'は':'わ', 'へ':'え' } };
 function tgtIsolated(word){ const m = TGT_ISOLATED[currentLang]; return (m && m[word]) || word; }
+// Deux-points dans un texte français (« Premier mot : venir. », « Votre monnaie : onze
+// dirhams. ») : la voix enchaînait presque les deux parties. Le segment garde la liste des
+// parties (colonParts) et withColonPauses les dit séparément, avec 0,6 s entre elles
+// (demande d'Alexis, 29/11/2026). Vaut pour toutes les langues et toutes les leçons.
+const COLON_PAUSE = 600;
 function S(text, lang, rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra){
+  let colonParts = null;
+  if(lang === 'fr' && /\s:\s+(?=\S)/.test(text)){
+    colonParts = text.split(/\s+:\s+(?=\S)/).map((t, k, a)=> frVoice(k < a.length - 1 ? t.replace(/[,;]?\s*$/, '.') : t));
+  }
   if(lang === 'fr') text = frVoice(text);
+  // le texte complet reste dans text : un chemin qui ne découpe pas dit tout, comme avant
+  if(colonParts) return Object.assign(S(text, 'fr-raw', rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra), { lang: 'fr', colonParts });
+  if(lang === 'fr-raw') lang = 'fr';
   return Object.assign({
     type:'speak', text, lang, rate: rate||1, label,
     ringColor, ringIcon, pulse: !!pulse,
     frDisplay: frDisplay||'', enDisplay: enDisplay||'',
     estMs: estimateSpeechMs(text, lang, rate||1)
   }, extra||{});
+}
+function withColonPauses(segs){
+  const out = [];
+  (segs || []).forEach(seg=>{
+    if(!seg || !seg.colonParts){ out.push(seg); return; }
+    const { colonParts, ...base } = seg;
+    colonParts.forEach((t, k)=>{
+      if(k) out.push(Object.assign({}, base, { type:'wait', ms: COLON_PAUSE, text: undefined, estMs: undefined }));
+      out.push(Object.assign({}, base, { text: t, estMs: estimateSpeechMs(t, 'fr', base.rate || 1) }));
+    });
+  });
+  return out;
 }
 function W(ms, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra){
   return Object.assign({
@@ -1098,14 +1122,7 @@ function buildScriptSegments(lesson){
       } else {
         const shown = st[1];
         lastFr = shown.length <= 60 ? shown : '';
-        // « Premier mot : venir. » : un vrai temps après les deux-points, pour que le mot
-        // annoncé se détache (demande d'Alexis, 29/11/2026)
-        const cut = kind === 'f' ? shown.split(/\s+:\s+(?=\S)/) : [shown];
-        cut.forEach((t, k)=>{
-          if(k){ out.push(W(600, part.title, CTX, 'headphones', false, shown, '', ex)); }
-          const say = k < cut.length - 1 ? t.replace(/[,;]?$/, '.') : t;
-          out.push(S(kind === 'fw' ? frIsolated(say) : say, 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
-        });
+        out.push(S(kind === 'fw' ? frIsolated(shown) : shown, 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
       }
       // petit temps automatique quand le script n'indique pas de silence
       if(!next || next[0] !== 'w'){
@@ -1714,13 +1731,13 @@ function lessonExtras(mi, li){
   return out;
 }
 function programSegments(prog){
-  return withLevel(prog.lv, ()=>{
+  return withColonPauses(withLevel(prog.lv, ()=>{
     if(prog.type === 'lesson') return buildLessonSegments(prog.mi, prog.li);
     if(prog.type === 'series') return buildSeriesSegments(prog.mi, prog.li);
     if(prog.type === 'tip') return buildTipSegments(tipOf(MODULES[prog.mi].lessons[prog.li], prog.k), TIP_NUMBERS[tipKey(prog.mi, prog.li, prog.k)] || '');
     if(prog.type === 'eval'){ const info = EVAL_NUMBERS[prog.mi+'-'+prog.anchor]; return buildEvalSegments(prog.mi, prog.anchor, info.isFinal, info.isFinal ? 'Évaluation finale' : `Évaluation ${info.num}`); }
     return [];
-  });
+  }));
 }
 const CHAIN_MAX = 40; // ≈ 6 à 8 heures d'écoute sans toucher au téléphone
 function lessonChainAfter(prog){
@@ -1760,7 +1777,7 @@ function lessonChainAfter(prog){
   }
   // Le mot de la fin (fin des leçons gratuites / du parcours) est dit après la dernière évaluation ou série.
   const last = out.length ? out[out.length-1] : null;
-  if(last && last.prog.type !== 'lesson' && (!p || !unlockedAt(p))) last.segs = last.segs.concat(withLevel(pos.lv, ()=>byeSegments(pos.mi, pos.li)));
+  if(last && last.prog.type !== 'lesson' && (!p || !unlockedAt(p))) last.segs = last.segs.concat(withColonPauses(withLevel(pos.lv, ()=>byeSegments(pos.mi, pos.li))));
   return out;
 }
 function nativeItemFor(seg){
@@ -1815,7 +1832,7 @@ function programTitle(prog){
 }
 function switchToChainedProgram(pg){
   currentProgram = pg.prog;
-  segments = pg.segs;
+  segments = withColonPauses(pg.segs);
   if(pg.prog.lv !== undefined && pg.prog.lv !== currentLevel) setLevelQuiet(pg.prog.lv);
   currentModule = pg.prog.mi !== undefined ? pg.prog.mi : currentModule;
   if(pg.prog.type === 'lesson') currentLesson = pg.prog.li;
@@ -1963,7 +1980,7 @@ function startExtra(x){
 
 function startIntro(){
   currentProgram = {type:'intro'};
-  segments = buildIntroSegments();
+  segments = withColonPauses(buildIntroSegments());
 
   $('home').style.display = 'none';
   $('session').style.display = 'flex';
@@ -1985,7 +2002,7 @@ function startTip(mi, li, k){
   const tipNum = TIP_NUMBERS[tipKey(mi, li, k)] || '';
 
   currentProgram = {type:'tip', lv:currentLevel, mi, li, k, chained:true};
-  segments = buildTipSegments(tip, tipNum);
+  segments = withColonPauses(buildTipSegments(tip, tipNum));
 
   $('home').style.display = 'none';
   $('session').style.display = 'flex';
@@ -2004,7 +2021,7 @@ function startEval(mi, anchor, chained){
   const evalLabel = info.isFinal ? 'Évaluation finale' : `Évaluation ${info.num}`;
 
   currentProgram = {type:'eval', lv:currentLevel, mi, anchor, li:anchor, chained:true};
-  segments = buildEvalSegments(mi, anchor, info.isFinal, evalLabel);
+  segments = withColonPauses(buildEvalSegments(mi, anchor, info.isFinal, evalLabel));
 
   $('home').style.display = 'none';
   $('session').style.display = 'flex';
@@ -2021,7 +2038,7 @@ function startSeries(mi, li, chained){
   const lesson = MODULES[mi].lessons[li];
   if(!lesson || !lesson.series) return;
   currentProgram = {type:'series', lv:currentLevel, mi, li, chained:true};
-  segments = buildSeriesSegments(mi, li);
+  segments = withColonPauses(buildSeriesSegments(mi, li));
   $('home').style.display = 'none';
   $('session').style.display = 'flex';
   hideTipCard();
@@ -2034,7 +2051,7 @@ function startLesson(mi, li){
   if(voiceGuard()) return;
   currentModule = mi; currentLesson = li;
   currentProgram = {type:'lesson', lv:currentLevel, mi, li};
-  segments = buildLessonSegments(mi, li);
+  segments = withColonPauses(buildLessonSegments(mi, li));
 
   $('home').style.display = 'none';
   $('session').style.display = 'flex';
