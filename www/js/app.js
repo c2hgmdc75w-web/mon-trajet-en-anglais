@@ -1098,13 +1098,20 @@ function buildScriptSegments(lesson){
       } else {
         const shown = st[1];
         lastFr = shown.length <= 60 ? shown : '';
-        out.push(S(kind === 'fw' ? frIsolated(shown) : shown, 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
+        // « Premier mot : venir. » : un vrai temps après les deux-points, pour que le mot
+        // annoncé se détache (demande d'Alexis, 29/11/2026)
+        const cut = kind === 'f' ? shown.split(/\s+:\s+(?=\S)/) : [shown];
+        cut.forEach((t, k)=>{
+          if(k){ out.push(W(600, part.title, CTX, 'headphones', false, shown, '', ex)); }
+          const say = k < cut.length - 1 ? t.replace(/[,;]?$/, '.') : t;
+          out.push(S(kind === 'fw' ? frIsolated(say) : say, 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
+        });
       }
       // petit temps automatique quand le script n'indique pas de silence
       if(!next || next[0] !== 'w'){
         // mot à mot (mot français seul → mot cible → mot français…) : 750 ms puis 1,1 s
         // (allongés le 29/11/2026 à la demande d'Alexis, c'était trop rapide à l'écoute)
-        const gap = !next ? 600 : (kind === 'fw' && next[0] === 'z') ? 750 : (kind === 'z' && next[0] === 'z') ? 700 : (kind === 'z' && next[0] === 'fw') ? 1100 : (kind === 'f' && next[0] === 'z') ? 150 : 350;
+        const gap = !next ? 600 : (kind === 'fw' && next[0] === 'z') ? 750 : (kind === 'z' && next[0] === 'z') ? 700 : (kind === 'z' && next[0] === 'fw') ? 1100 : (kind === 'f' && next[0] === 'z') ? 550 : 350;  // français → langue : 550 ms (150 avant le 29/11/2026)
         out.push(W(gap, part.title, CTX, 'headphones', false, lastFr, kind === 'z' ? st[1] : '', ex));
       }
     });
@@ -1163,7 +1170,7 @@ function buildLessonSegments(mi, li){
     const repeatMs = Math.max(2200, (p.ro||p.tgt).length*80) + 3000;
     const ex = {idx:i, total: lesson.phrases.length};
     segs.push(S(p.fr, 'fr', 1, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex));
-    segs.push(W(300, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex));
+    segs.push(W(650, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex)); // 300 ms avant le 29/11/2026
     segs.push(S(p.tgt, 'tgt', 0.85, `Écoute ${L.inLang}`, TGT, 'speaker', false, p.fr, p.tgt, ex));
     segs.push(W(repeatMs, 'À toi de répéter', SPK, 'repeat', true, p.fr, p.tgt, ex));
     segs.push(S(p.tgt, 'tgt', 0.85, 'Encore une fois', TGT, 'speaker', false, p.fr, p.tgt, ex));
@@ -1230,7 +1237,7 @@ function buildLessonSegments(mi, li){
       const repeatMs = Math.max(2200, (p.ro||p.tgt).length*80) + 3000;
       const ex = {idx:i, total: lesson.phrases.length};
       segs.push(S(p.fr, 'fr', 1, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex));
-      segs.push(W(300, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex));
+      segs.push(W(650, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex)); // 300 ms avant le 29/11/2026
       segs.push(S(p.tgt, 'tgt', 0.85, `Écoute ${L.inLang}`, TGT, 'speaker', false, p.fr, p.tgt, ex));
       segs.push(W(repeatMs, 'À toi de répéter', SPK, 'repeat', true, p.fr, p.tgt, ex));
       segs.push(S(p.tgt, 'tgt', 0.85, 'Encore une fois', TGT, 'speaker', false, p.fr, p.tgt, ex));
