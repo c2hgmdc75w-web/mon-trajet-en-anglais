@@ -69,12 +69,18 @@ for (const [c, levels] of Object.entries(D)) {
   }));
 }
 // Groupes C à F (champ group de LANGS dans www/js/app.js) : dans le module 1 du niveau 1,
-// 4 synthèses de grammaire exactement, après les leçons 5, 10, 15 et 20.
+// 4 synthèses de grammaire exactement, après les leçons 5, 10, 15 et 20. Groupes A et B :
+// 5 points de grammaire par module du niveau 1.
 const APP = require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'www', 'js', 'app.js'), 'utf8');
 const GROUP = {}; for (const m of APP.matchAll(/\n  (\w+):\s+\{ name:'[^']*', group:'([A-F])'/g)) GROUP[m[1]] = m[2];
 for (const c of Object.keys(D)) {
   if (!GROUP[c]) { add(c, 'groupe', `${c} : pas de champ group dans LANGS`); continue; }
-  if (!'CDEF'.includes(GROUP[c])) continue;
+  if ('AB'.includes(GROUP[c])) {
+    // groupes A et B : 5 points de grammaire par module du niveau 1 (comme l'anglais)
+    D[c][0].modules.forEach((m, b) => { const k = m.lessons.filter(l => l.tip || l.tip2).length;
+      if (k !== 5) add(c, 'groupe', `groupe ${GROUP[c]} : module ${b + 1} avec ${k} points de grammaire (attendu : 5)`); });
+    continue;
+  }
   const where = D[c][0].modules[0].lessons.map((l, i) => l.tip || l.tip2 ? i : -1).filter(i => i >= 0).join(',');
   if (where !== '4,9,14,19') add(c, 'groupe', `groupe ${GROUP[c]} : module 1 avec des points de grammaire après les leçons ${where.split(',').map(i => +i + 1).join(',')} (attendu : 5,10,15,20)`);
 }

@@ -6,7 +6,7 @@ passage entre « » laissé à la voix française). Pour juger un changement, co
 
 Données (aucune dépendance) :
 - `node tools/audit/data_structure.js` — 22 langues : 3 niveaux × 3 modules × 20 leçons × 10 phrases, champs vides, écritures, transcriptions, mot à mot (`lit`), et mot à mot dit au niveau 1 (`note.words`) pour les 16 langues qui en ont un.
-- `node tools/audit/data_tips.js` — points de grammaire : exemple « FR — cible » pris dans la leçon, guillemets équilibrés, mots natifs (say) cohérents avec le texte ; champ `group` présent dans `LANGS` pour chaque langue, et pour les groupes C à F exactement 4 synthèses dans le module 1 (après les leçons 5, 10, 15 et 20).
+- `node tools/audit/data_tips.js` — points de grammaire : exemple « FR — cible » pris dans la leçon, guillemets équilibrés, mots natifs (say) cohérents avec le texte ; champ `group` présent dans `LANGS` pour chaque langue, pour les groupes C à F exactement 4 synthèses dans le module 1 (après les leçons 5, 10, 15 et 20), et pour les groupes A et B 5 points de grammaire par module du niveau 1.
 - `node tools/audit/data_voices.js` — passages entre « » : langue apprise non confiée à la voix native / français confié à la voix native (suspects à relire).
 - `node tools/audit/data_unquoted.js` — mots de la langue apprise restés HORS guillemets (donc lus par la voix française).
 
