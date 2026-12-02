@@ -695,7 +695,7 @@ const FR_VOICE = [
     }],
   // Inversions avec trait d'union : la voix s'arrête au trait d'union et ne fait pas la
   // liaison. a-t-il → a til, va-t-on → va ton ; dit-on → di ton, faut-il → fau til,
-  // sont-elles → son telles ; est-il → è til. (Formes en -ent, comme soient-elles, laissées telles quelles.)
+  // sont-elles → son telles ; est-il → è til ; vient-il → vien til.
   // Inversion avec tu, vous, nous (« Vas-tu à Paris ? ») : on enlève le trait d'union, et le
   // s ou x muet devant « tu » (vas-tu → va tu, habites-tu → habite tu, es-tu → è tu).
   [/\b(\p{L}+)-(tu|vous|nous)\b/giu, (m, v, p) => {
@@ -708,7 +708,10 @@ const FR_VOICE = [
   [/\b(\p{L}{2,})ent-(ils|elles)\b/giu, '$1e t$2'],
   [/\b(est)-(on|il|elle|ils|elles)\b/gi, (m, v, p) => (v[0] === 'E' ? 'È' : 'è') + ' t' + p],
   [/\b([\p{L}]+)-t-(on|il|elle|ils|elles)\b/giu, '$1 t$2'],
-  [/\b(\p{L}+)([td])-(on|il|elle|ils|elles)\b/giu, (m, w, td, p) => (td === 't' && /en$/i.test(w)) ? m : w + ' t' + p],
+  // vient-il → vien til, vient-elle → vien telle, prend-on → pren ton (29/11 → 02/12/2026 :
+  // « vient-il » était dit sans liaison). Une forme en -ent devant ils/elles est un pluriel,
+  // traité juste au-dessus ; devant il, elle, on, c'est un singulier (vient, tient, sent).
+  [/\b(\p{L}+)([td])-(on|il|elle|ils|elles)\b/giu, (m, w, td, p) => (td === 't' && /en$/i.test(w) && /s$/i.test(p)) ? m : w + ' t' + p],
 ];
 function frVoice(text){ text = frQuestions(text); for(const [re, rep] of FR_VOICE) text = text.replace(re, rep); return text; }
 function frIsolated(word){
