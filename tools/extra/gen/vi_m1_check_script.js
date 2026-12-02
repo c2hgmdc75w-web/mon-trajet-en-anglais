@@ -53,7 +53,7 @@ if (n >= 2) {
 }
 // français
 for (const f of steps.filter(s => s[0] === 'f')) {
-  if (/[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i.test(f[1])) err.push(`ligne ${f[2]} : mot vietnamien dans une ligne FR (il serait lu par la voix française)`);
+  if (/[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i.test(f[1])) /* â, ê, ô : aussi français */ err.push(`ligne ${f[2]} : mot vietnamien dans une ligne FR (il serait lu par la voix française)`);
   if (/[\[\]()\/=*_]/.test(f[1])) err.push(`ligne ${f[2]} : pas de crochets, parenthèses ou symboles dans le français (lu à voix haute)`);
   if (f[1].length > 190) err.push(`ligne ${f[2]} : phrase française trop longue (${f[1].length} caractères) : la couper en deux lignes`);
   if (/\b(jeu|elleu|mo ta mo|tu va|tu a)\b/.test(f[1])) err.push(`ligne ${f[2]} : écrire le français normalement (je, elle, mot à mot, tu vas) : l'appli corrige la prononciation toute seule`);

@@ -1086,20 +1086,17 @@
  },
  "vi": {
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Le phở ici est bon ? — Phở ở đây ngon <b>không</b>?",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, le verbe ne change jamais, et le moment se dit avec un mot de temps : « hôm qua tôi ăn phở », hier, j'ai mangé une soupe. Deuxièmement, le vietnamien a six tons, et la mélodie change le sens : « ma », « má » et « mà » sont trois mots différents. Troisièmement, être, entre deux noms, se dit « là » : « tôi là khách du lịch », je suis touriste. Quatrièmement, pour dire non, on met « không » devant le verbe : « tôi không hút thuốc », je ne fume pas. Enfin, pour poser une question, on ajoute « không » à la fin : « phở ở đây ngon không ? », la soupe est bonne, ici ?",
-   "lit": "phở · à · ici · bon · [question]",
+   "title": "Ce que tu sais déjà sur les phrases vietnamiennes",
+   "example": "Ma femme vient avec moi. — Vợ tôi đi với tôi.",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, le verbe ne change jamais. Je viens se dit « tôi đến ». Ils viennent se dit « họ đến ». Deuxièmement, pour poser une question, on met un petit mot devant le verbe, et un autre à la fin. Tu viens ? se dit « bạn có đến không ». Troisièmement, pour dire non, on met un petit mot juste devant le verbe. Il ne vient pas se dit « anh ấy không đến ». Quatrièmement, aussi se place avant le verbe. Elle y va aussi se dit « cô ấy cũng đi ». Enfin, le lieu où l'on va vient juste après le verbe, sans petit mot. Nous allons à Hanoï se dit « chúng tôi đi Hà Nội ». Et la voix compte : chaque mot a sa mélodie, qui monte, descend ou tombe net. Tout le reste, ce sont des mots à assembler.",
+   "lit": "épouse · je · aller · avec · moi",
    "say": {
-    "hôm qua tôi ăn phở": "hôm qua tôi ăn phở",
-    "ma": "ma",
-    "má": "má",
-    "mà": "mà",
-    "là": "là",
-    "tôi là khách du lịch": "tôi là khách du lịch",
-    "không": "không",
-    "tôi không hút thuốc": "tôi không hút thuốc",
-    "phở ở đây ngon không ?": "phở ở đây ngon không ?"
+    "tôi đến": "tôi đến",
+    "họ đến": "họ đến",
+    "bạn có đến không": "bạn có đến không",
+    "anh ấy không đến": "anh ấy không đến",
+    "cô ấy cũng đi": "cô ấy cũng đi",
+    "chúng tôi đi Hà Nội": "chúng tôi đi Hà Nội"
    }
   },
   "0-0-9": {
