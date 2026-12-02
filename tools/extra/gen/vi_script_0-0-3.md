@@ -72,7 +72,7 @@ Même modèle que la leçon 4 de chinois : **FR** = voix française, **VI** = vo
 - *(silence 2,5 s)*
 - **VI** — xe
 - *(silence 2,5 s)*
-- **FR** — Voici le bus. Écoute : c'est un mot venu du français.
+- **FR** — Voici le bus. C'est un mot venu du français, mais dit à la vietnamienne : il ne sonne pas comme en français. Écoute bien.
 - **VI** — xe buýt
 - *(silence 2,5 s)*
 - **VI** — xe buýt
