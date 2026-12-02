@@ -55,8 +55,8 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   await pg.evaluate(() => { const s = window.__seq; const n = nativeSeq.programs[0].segs.length; for (let k = 0; k <= n; k++) onNativeSeqProgress({ seq: s.seq, index: k }); }); s = await S();
   ok('6 fin du point de grammaire → marqué fait, leçon 4 enchaînée', s.prog.type === 'lesson' && s.prog.li === 3 && s.completed.some(k => /tip-0-2/.test(k)), JSON.stringify(s.prog));
   await pg.evaluate(() => closeSession());
-  // 7. évaluation seule
-  await pg.evaluate(() => startEval(0, 4)); await sleep(200); s = await S(); ok('7 évaluation démarre', s.prog.type === 'eval' && s.nseg === 126, `${s.nseg} segments`);
+  // 7. évaluation seule (128 segments : une consigne avec deux-points est dite en deux parties, 29/11/2026)
+  await pg.evaluate(() => startEval(0, 4)); await sleep(200); s = await S(); ok('7 évaluation démarre', s.prog.type === 'eval' && s.nseg === 128, `${s.nseg} segments`);
   { const ch = await pg.evaluate(() => nativeSeq.programs.slice(0, 3).map(p => p.prog.type[0] + p.prog.li)); ok('7 évaluation puis leçon suivante', JSON.stringify(ch) === '["e4","l5","t5"]', JSON.stringify(ch)); }
   await pg.evaluate(() => closeSession());
   // 8. retour pendant une leçon : arrêt net

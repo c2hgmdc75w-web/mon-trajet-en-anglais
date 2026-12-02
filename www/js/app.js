@@ -16,71 +16,75 @@
    L'abonnement « Toutes les langues » débloque tout (entitlement
    all_languages). L'anglais garde son produit historique (version_complete /
    mon_trajet_pro) pour que les acheteurs existants restent débloqués. */
+// group : groupe de langues selon l'éloignement du français à l'oral (décidé le 26/11/2026,
+// voir le document « Méthode par groupes de langues ») — A romanes, B accessibles,
+// C slaves, D verbe à la fin, E sémitiques, F à tons. Les groupes C à F ont 4 synthèses
+// de grammaire dans le module 1 (au lieu d'un point par leçon) : voir tools/audit/data_tips.js.
 const LANGS = {
-  de:   { name:'Allemand', inLang:'en allemand', learn:"l'allemand", flag:'🇩🇪', tts:'de-DE', cps:16,
+  de:   { name:'Allemand', group:'B', inLang:'en allemand', learn:"l'allemand", flag:'🇩🇪', tts:'de-DE', cps:16,
           voice:{ exact:'de-de', prefix:'de', label:'Allemand', settings:'Allemand', sample:"Hallo! Ich bin es, die dir die Sätze auf Deutsch vorliest." },
           product:'mt_lang_de', entitlement:'lang_de' },
-  en:   { name:'Anglais', inLang:'en anglais', learn:"l'anglais", flag:'🇬🇧', tts:'en-US', cps:16,
+  en:   { name:'Anglais', group:'B', inLang:'en anglais', learn:"l'anglais", flag:'🇬🇧', tts:'en-US', cps:16,
           voice:{ exact:'en-us', prefix:'en', label:'Anglais', settings:'Anglais, puis les voix « États-Unis »', sample:"Hello! I'll be the one reading the English sentences to you." },
           product:'version_complete', entitlement:'mon_trajet_pro' },
-  ar:   { name:'Arabe', inLang:'en arabe', learn:"l'arabe littéraire", flag:'🌙', tts:'ar-SA', cps:11, rtl:true,
+  ar:   { name:'Arabe', group:'E', inLang:'en arabe', learn:"l'arabe littéraire", flag:'🌙', tts:'ar-SA', cps:11, rtl:true,
           voice:{ exact:'ar-sa', prefix:'ar', label:'Arabe', settings:'Arabe', sample:"مَرْحَبًا! أَنَا مَنْ سَيَقْرَأُ لَكَ الجُمَلَ بِالعَرَبِيَّةِ." },
           product:'mt_lang_ar', entitlement:'lang_ar' },
-  es:   { name:'Espagnol', inLang:'en espagnol', learn:"l'espagnol", flag:'🇪🇸', tts:'es-ES', cps:16,
+  es:   { name:'Espagnol', group:'A', inLang:'en espagnol', learn:"l'espagnol", flag:'🇪🇸', tts:'es-ES', cps:16,
           voice:{ exact:'es-es', prefix:'es', label:'Espagnol', settings:'Espagnol, puis les voix « Espagne »', sample:"¡Hola! Soy yo quien te leerá las frases en español." },
           product:'mt_lang_es', entitlement:'lang_es' },
-  it:   { name:'Italien', inLang:'en italien', learn:"l'italien", flag:'🇮🇹', tts:'it-IT', cps:16,
+  it:   { name:'Italien', group:'A', inLang:'en italien', learn:"l'italien", flag:'🇮🇹', tts:'it-IT', cps:16,
           voice:{ exact:'it-it', prefix:'it', label:'Italien', settings:'Italien', sample:"Ciao! Sono io che ti leggerò le frasi in italiano." },
           product:'mt_lang_it', entitlement:'lang_it' },
-  ja:   { name:'Japonais', inLang:'en japonais', learn:'le japonais', flag:'🇯🇵', tts:'ja-JP', cps:7,
+  ja:   { name:'Japonais', group:'D', inLang:'en japonais', learn:'le japonais', flag:'🇯🇵', tts:'ja-JP', cps:7,
           voice:{ exact:'ja-jp', prefix:'ja', label:'Japonais', settings:'Japonais', sample:"こんにちは。日本語の文を読むのは私です。" },
           product:'mt_lang_ja', entitlement:'lang_ja' },
-  ptbr: { name:'Portugais (Brésil)', inLang:'en portugais', learn:'le portugais du Brésil', flag:'🇧🇷', tts:'pt-BR', cps:16,
+  ptbr: { name:'Portugais (Brésil)', group:'A', inLang:'en portugais', learn:'le portugais du Brésil', flag:'🇧🇷', tts:'pt-BR', cps:16,
           voice:{ exact:'pt-br', prefix:'pt', label:'Portugais (Brésil)', settings:'Portugais, puis les voix « Brésil »', sample:"Olá! Sou eu que vou ler as frases em português para você." },
           product:'mt_lang_ptbr', entitlement:'lang_ptbr' },
-  ptpt: { name:'Portugais (Portugal)', inLang:'en portugais', learn:'le portugais du Portugal', flag:'🇵🇹', tts:'pt-PT', cps:16,
+  ptpt: { name:'Portugais (Portugal)', group:'A', inLang:'en portugais', learn:'le portugais du Portugal', flag:'🇵🇹', tts:'pt-PT', cps:16,
           voice:{ exact:'pt-pt', prefix:'pt', label:'Portugais (Portugal)', settings:'Portugais, puis les voix « Portugal »', sample:"Olá! Sou eu que vou ler as frases em português para ti." },
           product:'mt_lang_ptpt', entitlement:'lang_ptpt' },
-  zh:   { name:'Chinois', inLang:'en chinois', learn:'le chinois mandarin', flag:'🇨🇳', tts:'zh-CN', cps:6,
+  zh:   { name:'Chinois', group:'F', inLang:'en chinois', learn:'le chinois mandarin', flag:'🇨🇳', tts:'zh-CN', cps:6,
           voice:{ exact:'zh-cn', prefix:'zh-cn', label:'Chinois', settings:'Chinois, puis les voix « Chine continentale »', sample:"你好！我来给你读中文句子。" },
           product:'mt_lang_zh', entitlement:'lang_zh' },
-  he:   { name:'Hébreu', inLang:'en hébreu', learn:"l'hébreu", flag:'🇮🇱', tts:'he-IL', cps:13, rtl:true,
+  he:   { name:'Hébreu', group:'E', inLang:'en hébreu', learn:"l'hébreu", flag:'🇮🇱', tts:'he-IL', cps:13, rtl:true,
           voice:{ exact:'he-il', prefix:'he', label:'Hébreu', settings:'Hébreu', sample:"שלום! אני אקרא לך את המשפטים בעברית." },
           product:'mt_lang_he', entitlement:'lang_he' },
-  hi:   { name:'Hindi', inLang:'en hindi', learn:'le hindi', flag:'🇮🇳', tts:'hi-IN', cps:12,
+  hi:   { name:'Hindi', group:'D', inLang:'en hindi', learn:'le hindi', flag:'🇮🇳', tts:'hi-IN', cps:12,
           voice:{ exact:'hi-in', prefix:'hi', label:'Hindi', settings:'Hindi', sample:"नमस्ते! मैं आपको हिंदी के वाक्य पढ़कर सुनाऊँगी।" },
           product:'mt_lang_hi', entitlement:'lang_hi' },
-  th:   { name:'Thaï', inLang:'en thaï', learn:'le thaï', flag:'🇹🇭', tts:'th-TH', cps:9,
+  th:   { name:'Thaï', group:'F', inLang:'en thaï', learn:'le thaï', flag:'🇹🇭', tts:'th-TH', cps:9,
           voice:{ exact:'th-th', prefix:'th', label:'Thaï', settings:'Thaï', sample:"สวัสดีค่ะ ฉันจะอ่านประโยคภาษาไทยให้คุณฟังค่ะ" },
           product:'mt_lang_th', entitlement:'lang_th' },
-  bn:   { name:'Bengali', inLang:'en bengali', learn:'le bengali', flag:'🇧🇩', tts:'bn-IN', cps:12,
+  bn:   { name:'Bengali', group:'D', inLang:'en bengali', learn:'le bengali', flag:'🇧🇩', tts:'bn-IN', cps:12,
           voice:{ exact:'bn-in', prefix:'bn', label:'Bengali', settings:'Bengali', sample:"হ্যালো! আমি আপনাকে বাংলা বাক্যগুলো পড়ে শোনাব।" },
           product:'mt_lang_bn', entitlement:'lang_bn' },
-  ru:   { name:'Russe', inLang:'en russe', learn:'le russe', flag:'🇷🇺', tts:'ru-RU', cps:14,
+  ru:   { name:'Russe', group:'C', inLang:'en russe', learn:'le russe', flag:'🇷🇺', tts:'ru-RU', cps:14,
           voice:{ exact:'ru-ru', prefix:'ru', label:'Russe', settings:'Russe', sample:"Здравствуйте! Я буду читать вам фразы по-русски." },
           product:'mt_lang_ru', entitlement:'lang_ru' },
-  id:   { name:'Indonésien', inLang:'en indonésien', learn:'l\'indonésien', flag:'🇮🇩', tts:'id-ID', cps:15,
+  id:   { name:'Indonésien', group:'B', inLang:'en indonésien', learn:'l\'indonésien', flag:'🇮🇩', tts:'id-ID', cps:15,
           voice:{ exact:'id-id', prefix:'id', label:'Indonésien', settings:'Indonésien', sample:"Halo! Saya akan membacakan kalimat-kalimat dalam bahasa Indonesia untuk Anda." },
           product:'mt_lang_id', entitlement:'lang_id' },
-  vi:   { name:'Vietnamien', inLang:'en vietnamien', learn:'le vietnamien', flag:'🇻🇳', tts:'vi-VN', cps:12,
+  vi:   { name:'Vietnamien', group:'F', inLang:'en vietnamien', learn:'le vietnamien', flag:'🇻🇳', tts:'vi-VN', cps:12,
           voice:{ exact:'vi-vn', prefix:'vi', label:'Vietnamien', settings:'Vietnamien', sample:"Xin chào! Tôi sẽ đọc cho bạn các câu tiếng Việt." },
           product:'mt_lang_vi', entitlement:'lang_vi' },
-  tr:   { name:'Turc', inLang:'en turc', learn:'le turc', flag:'🇹🇷', tts:'tr-TR', cps:14,
+  tr:   { name:'Turc', group:'D', inLang:'en turc', learn:'le turc', flag:'🇹🇷', tts:'tr-TR', cps:14,
           voice:{ exact:'tr-tr', prefix:'tr', label:'Turc', settings:'Turc', sample:"Merhaba! Size Türkçe cümleleri ben okuyacağım." },
           product:'mt_lang_tr', entitlement:'lang_tr' },
-  yue:  { name:'Cantonais', inLang:'en cantonais', learn:'le cantonais', flag:'🇭🇰', tts:'zh-HK', cps:6,
+  yue:  { name:'Cantonais', group:'F', inLang:'en cantonais', learn:'le cantonais', flag:'🇭🇰', tts:'zh-HK', cps:6,
           voice:{ exact:'zh-hk', prefix:'zh-hk', label:'Cantonais', settings:'Chinois, puis les voix « Hong Kong »', sample:"你好！我會讀廣東話句子俾你聽。" },
           product:'mt_lang_yue', entitlement:'lang_yue' },
-  ta:   { name:'Tamoul', inLang:'en tamoul', learn:'le tamoul', flag:'🇮🇳', tts:'ta-IN', cps:12,
+  ta:   { name:'Tamoul', group:'D', inLang:'en tamoul', learn:'le tamoul', flag:'🇮🇳', tts:'ta-IN', cps:12,
           voice:{ exact:'ta-in', prefix:'ta', label:'Tamoul', settings:'Tamoul', sample:"வணக்கம்! நான் உங்களுக்குத் தமிழ் வாக்கியங்களைப் படித்துக் காட்டுவேன்." },
           product:'mt_lang_ta', entitlement:'lang_ta' },
-  ko:   { name:'Coréen', inLang:'en coréen', learn:'le coréen', flag:'🇰🇷', tts:'ko-KR', cps:8,
+  ko:   { name:'Coréen', group:'D', inLang:'en coréen', learn:'le coréen', flag:'🇰🇷', tts:'ko-KR', cps:8,
           voice:{ exact:'ko-kr', prefix:'ko', label:'Coréen', settings:'Coréen', sample:"안녕하세요! 제가 한국어 문장을 읽어 드릴게요." },
           product:'mt_lang_ko', entitlement:'lang_ko' },
-  fa:   { name:'Persan', inLang:'en persan', learn:'le persan', flag:'🇮🇷', tts:'fa-IR', cps:12, rtl:true,
+  fa:   { name:'Persan', group:'D', inLang:'en persan', learn:'le persan', flag:'🇮🇷', tts:'fa-IR', cps:12, rtl:true,
           voice:{ exact:'fa-ir', prefix:'fa', label:'Persan', settings:'Persan', sample:"سلام! من جمله‌های فارسی را برایتان می‌خوانم." },
           product:'mt_lang_fa', entitlement:'lang_fa' },
-  pl:   { name:'Polonais', inLang:'en polonais', learn:'le polonais', flag:'🇵🇱', tts:'pl-PL', cps:14,
+  pl:   { name:'Polonais', group:'C', inLang:'en polonais', learn:'le polonais', flag:'🇵🇱', tts:'pl-PL', cps:14,
           voice:{ exact:'pl-pl', prefix:'pl', label:'Polonais', settings:'Polonais', sample:"Dzień dobry! Będę czytać ci zdania po polsku." },
           product:'mt_lang_pl', entitlement:'lang_pl' },
 };
@@ -646,6 +650,22 @@ function frQuestions(text){
   });
 }
 const FR_VOICE = [
+  // Mot vietnamien dans une phrase française (un plat, un lieu : « un phở », « Đà Lạt ») : la
+  // voix française épelle les lettres qu'elle ne connaît pas (« phở » → « P H O »). On le dit
+  // à la française, comme un Français le prononce : signes du vietnamien retirés, accents
+  // français gardés (« Huế » → « Huê », « Tết » → « Têt », « Đà Lạt » → « Da Lat »),
+  // et « phở » → « feu ». Les mots entre « » restent à la voix native (ils n'arrivent pas ici).
+  [/\p{L}+/gu, w => {
+    if (/^[a-zàâäçéèêëîïôöùûüÿœæ]+$/i.test(w)) return w;
+    if (/^phở$/i.test(w)) return w[0] === 'P' ? 'Feu' : 'feu';
+    if (!/[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹáãíìĩóòõúũýỳ]/i.test(w)) return w;
+    return w.normalize('NFD').replace(/đ/g, 'd').replace(/Đ/g, 'D')
+      .replace(/[̛̣̆̉̃]/g, '')   // corne, brève, point, crochet, tilde
+      .replace(/(?<![eE])[̀́]/g, '')             // accents gardés seulement sur le e (é, è)
+      .normalize('NFC');
+  }],
+  // « excellent » lu comme le verbe (« ils excellent » → « excelle ») : -ant se dit toujours an
+  [/\b(E|e)xcellent(s?)\b/g, (m, e, s) => `${e}xcellant${s}`],
   [/mots? à mots?/gi, 'mo ta mo'],
   // Deux-points suivis d'un mot (« Deuxième mot : il. ») : la voix enchaîne et fait la liaison
   // (« mo-t-il »). Un point marque un vrai temps et coupe la liaison.
@@ -675,7 +695,7 @@ const FR_VOICE = [
     }],
   // Inversions avec trait d'union : la voix s'arrête au trait d'union et ne fait pas la
   // liaison. a-t-il → a til, va-t-on → va ton ; dit-on → di ton, faut-il → fau til,
-  // sont-elles → son telles ; est-il → è til. (Formes en -ent, comme soient-elles, laissées telles quelles.)
+  // sont-elles → son telles ; est-il → è til ; vient-il → vien til.
   // Inversion avec tu, vous, nous (« Vas-tu à Paris ? ») : on enlève le trait d'union, et le
   // s ou x muet devant « tu » (vas-tu → va tu, habites-tu → habite tu, es-tu → è tu).
   [/\b(\p{L}+)-(tu|vous|nous)\b/giu, (m, v, p) => {
@@ -688,7 +708,10 @@ const FR_VOICE = [
   [/\b(\p{L}{2,})ent-(ils|elles)\b/giu, '$1e t$2'],
   [/\b(est)-(on|il|elle|ils|elles)\b/gi, (m, v, p) => (v[0] === 'E' ? 'È' : 'è') + ' t' + p],
   [/\b([\p{L}]+)-t-(on|il|elle|ils|elles)\b/giu, '$1 t$2'],
-  [/\b(\p{L}+)([td])-(on|il|elle|ils|elles)\b/giu, (m, w, td, p) => (td === 't' && /en$/i.test(w)) ? m : w + ' t' + p],
+  // vient-il → vien til, vient-elle → vien telle, prend-on → pren ton (29/11 → 02/12/2026 :
+  // « vient-il » était dit sans liaison). Une forme en -ent devant ils/elles est un pluriel,
+  // traité juste au-dessus ; devant il, elle, on, c'est un singulier (vient, tient, sent).
+  [/\b(\p{L}+)([td])-(on|il|elle|ils|elles)\b/giu, (m, w, td, p) => (td === 't' && /en$/i.test(w) && /s$/i.test(p)) ? m : w + ' t' + p],
 ];
 function frVoice(text){ text = frQuestions(text); for(const [re, rep] of FR_VOICE) text = text.replace(re, rep); return text; }
 function frIsolated(word){
@@ -701,14 +724,38 @@ function frIsolated(word){
    se lisent « wa » et « e » dans une phrase, mais « ha » et « he » seules. */
 const TGT_ISOLATED = { ja: { 'は':'わ', 'へ':'え' } };
 function tgtIsolated(word){ const m = TGT_ISOLATED[currentLang]; return (m && m[word]) || word; }
+// Deux-points dans un texte français (« Premier mot : venir. », « Votre monnaie : onze
+// dirhams. ») : la voix enchaînait presque les deux parties. Le segment garde la liste des
+// parties (colonParts) et withColonPauses les dit séparément, avec 0,6 s entre elles
+// (demande d'Alexis, 29/11/2026). Vaut pour toutes les langues et toutes les leçons.
+const COLON_PAUSE = 600;
 function S(text, lang, rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra){
+  let colonParts = null;
+  if(lang === 'fr' && /\s:\s+(?=\S)/.test(text)){
+    colonParts = text.split(/\s+:\s+(?=\S)/).map((t, k, a)=> frVoice(k < a.length - 1 ? t.replace(/[,;]?\s*$/, '.') : t));
+  }
   if(lang === 'fr') text = frVoice(text);
+  // le texte complet reste dans text : un chemin qui ne découpe pas dit tout, comme avant
+  if(colonParts) return Object.assign(S(text, 'fr-raw', rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra), { lang: 'fr', colonParts });
+  if(lang === 'fr-raw') lang = 'fr';
   return Object.assign({
     type:'speak', text, lang, rate: rate||1, label,
     ringColor, ringIcon, pulse: !!pulse,
     frDisplay: frDisplay||'', enDisplay: enDisplay||'',
     estMs: estimateSpeechMs(text, lang, rate||1)
   }, extra||{});
+}
+function withColonPauses(segs){
+  const out = [];
+  (segs || []).forEach(seg=>{
+    if(!seg || !seg.colonParts){ out.push(seg); return; }
+    const { colonParts, ...base } = seg;
+    colonParts.forEach((t, k)=>{
+      if(k) out.push(Object.assign({}, base, { type:'wait', ms: COLON_PAUSE, text: undefined, estMs: undefined }));
+      out.push(Object.assign({}, base, { text: t, estMs: estimateSpeechMs(t, 'fr', base.rate || 1) }));
+    });
+  });
+  return out;
 }
 function W(ms, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra){
   return Object.assign({
@@ -1082,7 +1129,9 @@ function buildScriptSegments(lesson){
       }
       // petit temps automatique quand le script n'indique pas de silence
       if(!next || next[0] !== 'w'){
-        const gap = !next ? 600 : (kind === 'fw' && next[0] === 'z') ? 100 : (kind === 'z' && next[0] === 'z') ? 700 : (kind === 'f' && next[0] === 'z') ? 150 : 350;
+        // mot à mot (mot français seul → mot cible → mot français…) : 750 ms puis 1,1 s
+        // (allongés le 29/11/2026 à la demande d'Alexis, c'était trop rapide à l'écoute)
+        const gap = !next ? 600 : (kind === 'fw' && next[0] === 'z') ? 750 : (kind === 'z' && next[0] === 'z') ? 700 : (kind === 'z' && next[0] === 'fw') ? 1100 : (kind === 'f' && next[0] === 'z') ? 550 : 350;  // français → langue : 550 ms (150 avant le 29/11/2026)
         out.push(W(gap, part.title, CTX, 'headphones', false, lastFr, kind === 'z' ? st[1] : '', ex));
       }
     });
@@ -1141,7 +1190,7 @@ function buildLessonSegments(mi, li){
     const repeatMs = Math.max(2200, (p.ro||p.tgt).length*80) + 3000;
     const ex = {idx:i, total: lesson.phrases.length};
     segs.push(S(p.fr, 'fr', 1, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex));
-    segs.push(W(300, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex));
+    segs.push(W(650, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex)); // 300 ms avant le 29/11/2026
     segs.push(S(p.tgt, 'tgt', 0.85, `Écoute ${L.inLang}`, TGT, 'speaker', false, p.fr, p.tgt, ex));
     segs.push(W(repeatMs, 'À toi de répéter', SPK, 'repeat', true, p.fr, p.tgt, ex));
     segs.push(S(p.tgt, 'tgt', 0.85, 'Encore une fois', TGT, 'speaker', false, p.fr, p.tgt, ex));
@@ -1150,7 +1199,9 @@ function buildLessonSegments(mi, li){
       // Leçon expliquée (essai : chinois, niveau 1) : après la phrase dite deux fois,
       // traduction mot à mot (chaque mot français, un petit temps entre chacun), puis les
       // mêmes mots dans la langue apprise au même rythme, puis la règle en une ou deux phrases.
-      const GAP = 300, words = p.note.words || [];
+      // Temps entre le mot français et sa traduction, puis avant le mot suivant : allongés le
+      // 29/11/2026 à la demande d'Alexis (100 et 300 ms, puis 450 et 800 ms : encore trop court).
+      const FR_TO_TGT = 750, GAP = 1100, words = p.note.words || [];
       segs.push(S('Traduction mot à mot.', 'fr', 1, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
       segs.push(W(350, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
       // Mot par mot, en alternance : le mot français puis tout de suite sa traduction
@@ -1159,13 +1210,17 @@ function buildLessonSegments(mi, li){
       words.forEach(w=>{
         const frw = frIsolated(w[0]); // voix française : mot dit seul (voir frIsolated)
         segs.push(S(frw, 'fr', 1, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
-        segs.push(W(100, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
+        segs.push(W(FR_TO_TGT, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
         segs.push(S(tgtIsolated(w[1]), 'tgt', 0.85, `Mot à mot ${L.inLang}`, TGT, 'speaker', false, p.fr, p.tgt, ex));
         segs.push(W(GAP, `Mot à mot ${L.inLang}`, TGT, 'speaker', false, p.fr, p.tgt, ex));
       });
-      segs.push(W(350, 'Explication', CTX, 'headphones', false, p.fr, p.tgt, ex));
-      segs.push(...noteSpeech(p, ex));
-      segs.push(W(900, 'Explication', CTX, 'headphones', false, p.fr, p.tgt, ex));
+      // Explication facultative : l'indonésien, le polonais, le turc et le vietnamien n'ont
+      // pour l'instant que le mot à mot (tiré de leur ancien mot à mot affiché).
+      if(p.note.text){
+        segs.push(W(350, 'Explication', CTX, 'headphones', false, p.fr, p.tgt, ex));
+        segs.push(...noteSpeech(p, ex));
+        segs.push(W(900, 'Explication', CTX, 'headphones', false, p.fr, p.tgt, ex));
+      } else segs.push(W(700, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
     }
   });
 
@@ -1202,7 +1257,7 @@ function buildLessonSegments(mi, li){
       const repeatMs = Math.max(2200, (p.ro||p.tgt).length*80) + 3000;
       const ex = {idx:i, total: lesson.phrases.length};
       segs.push(S(p.fr, 'fr', 1, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex));
-      segs.push(W(300, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex));
+      segs.push(W(650, 'Écoute en français', CTX, 'headphones', false, p.fr, '', ex)); // 300 ms avant le 29/11/2026
       segs.push(S(p.tgt, 'tgt', 0.85, `Écoute ${L.inLang}`, TGT, 'speaker', false, p.fr, p.tgt, ex));
       segs.push(W(repeatMs, 'À toi de répéter', SPK, 'repeat', true, p.fr, p.tgt, ex));
       segs.push(S(p.tgt, 'tgt', 0.85, 'Encore une fois', TGT, 'speaker', false, p.fr, p.tgt, ex));
@@ -1679,13 +1734,13 @@ function lessonExtras(mi, li){
   return out;
 }
 function programSegments(prog){
-  return withLevel(prog.lv, ()=>{
+  return withColonPauses(withLevel(prog.lv, ()=>{
     if(prog.type === 'lesson') return buildLessonSegments(prog.mi, prog.li);
     if(prog.type === 'series') return buildSeriesSegments(prog.mi, prog.li);
     if(prog.type === 'tip') return buildTipSegments(tipOf(MODULES[prog.mi].lessons[prog.li], prog.k), TIP_NUMBERS[tipKey(prog.mi, prog.li, prog.k)] || '');
     if(prog.type === 'eval'){ const info = EVAL_NUMBERS[prog.mi+'-'+prog.anchor]; return buildEvalSegments(prog.mi, prog.anchor, info.isFinal, info.isFinal ? 'Évaluation finale' : `Évaluation ${info.num}`); }
     return [];
-  });
+  }));
 }
 const CHAIN_MAX = 40; // ≈ 6 à 8 heures d'écoute sans toucher au téléphone
 function lessonChainAfter(prog){
@@ -1725,7 +1780,7 @@ function lessonChainAfter(prog){
   }
   // Le mot de la fin (fin des leçons gratuites / du parcours) est dit après la dernière évaluation ou série.
   const last = out.length ? out[out.length-1] : null;
-  if(last && last.prog.type !== 'lesson' && (!p || !unlockedAt(p))) last.segs = last.segs.concat(withLevel(pos.lv, ()=>byeSegments(pos.mi, pos.li)));
+  if(last && last.prog.type !== 'lesson' && (!p || !unlockedAt(p))) last.segs = last.segs.concat(withColonPauses(withLevel(pos.lv, ()=>byeSegments(pos.mi, pos.li))));
   return out;
 }
 function nativeItemFor(seg){
@@ -1780,7 +1835,7 @@ function programTitle(prog){
 }
 function switchToChainedProgram(pg){
   currentProgram = pg.prog;
-  segments = pg.segs;
+  segments = withColonPauses(pg.segs);
   if(pg.prog.lv !== undefined && pg.prog.lv !== currentLevel) setLevelQuiet(pg.prog.lv);
   currentModule = pg.prog.mi !== undefined ? pg.prog.mi : currentModule;
   if(pg.prog.type === 'lesson') currentLesson = pg.prog.li;
@@ -1928,7 +1983,7 @@ function startExtra(x){
 
 function startIntro(){
   currentProgram = {type:'intro'};
-  segments = buildIntroSegments();
+  segments = withColonPauses(buildIntroSegments());
 
   $('home').style.display = 'none';
   $('session').style.display = 'flex';
@@ -1950,7 +2005,7 @@ function startTip(mi, li, k){
   const tipNum = TIP_NUMBERS[tipKey(mi, li, k)] || '';
 
   currentProgram = {type:'tip', lv:currentLevel, mi, li, k, chained:true};
-  segments = buildTipSegments(tip, tipNum);
+  segments = withColonPauses(buildTipSegments(tip, tipNum));
 
   $('home').style.display = 'none';
   $('session').style.display = 'flex';
@@ -1969,7 +2024,7 @@ function startEval(mi, anchor, chained){
   const evalLabel = info.isFinal ? 'Évaluation finale' : `Évaluation ${info.num}`;
 
   currentProgram = {type:'eval', lv:currentLevel, mi, anchor, li:anchor, chained:true};
-  segments = buildEvalSegments(mi, anchor, info.isFinal, evalLabel);
+  segments = withColonPauses(buildEvalSegments(mi, anchor, info.isFinal, evalLabel));
 
   $('home').style.display = 'none';
   $('session').style.display = 'flex';
@@ -1986,7 +2041,7 @@ function startSeries(mi, li, chained){
   const lesson = MODULES[mi].lessons[li];
   if(!lesson || !lesson.series) return;
   currentProgram = {type:'series', lv:currentLevel, mi, li, chained:true};
-  segments = buildSeriesSegments(mi, li);
+  segments = withColonPauses(buildSeriesSegments(mi, li));
   $('home').style.display = 'none';
   $('session').style.display = 'flex';
   hideTipCard();
@@ -1999,7 +2054,7 @@ function startLesson(mi, li){
   if(voiceGuard()) return;
   currentModule = mi; currentLesson = li;
   currentProgram = {type:'lesson', lv:currentLevel, mi, li};
-  segments = buildLessonSegments(mi, li);
+  segments = withColonPauses(buildLessonSegments(mi, li));
 
   $('home').style.display = 'none';
   $('session').style.display = 'flex';

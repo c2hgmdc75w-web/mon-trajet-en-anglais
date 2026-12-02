@@ -5,6 +5,7 @@
 //   - **FR** — phrase.              → ["f", "phrase."]      phrase dite par la voix française
 //   - **FR** — mot                  → ["fw", "mot"]         mot dit seul (sans ponctuation finale)
 //   - **中文** — 汉字  *(pinyin)*    → ["z", "汉字", "pinyin"]
+//   - **VI** — Tôi đến.             → ["z", "Tôi đến."]           vietnamien (langue sans transcription)
 //   - *(silence 2,5 s)*             → ["w", 2500]
 // Une partie dont le titre commence par « Test » est jouée dans le désordre (groupes FR / silence / réponse).
 // Le français est enregistré en orthographe normale : les graphies « pour l'oreille » du script
@@ -20,6 +21,7 @@ for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
   if ((m = line.match(/^##\s+(?:\d+\.\s*)?(.+?)\s+—\s+≈?.*$/))) steps.push(['sec', m[1].replace(/\s*\(dans l'appli.*?\)/, '').trim()]);
   else if ((m = line.match(/^- \*\*FR\*\* — (.+)$/))) { const t = norm(m[1].trim()); steps.push([(/[.!?:…,]/.test(t) || t.split(/\s+/).length > 6) ? 'f' : 'fw', t]); }
   else if ((m = line.match(/^- \*\*中文\*\* — (.+?)\s+\*\((.+)\)\*\s*$/))) steps.push(['z', m[1].trim(), m[2].trim()]);
+  else if ((m = line.match(/^- \*\*VI\*\* — (.+?)\s*$/))) steps.push(['z', m[1].trim()]);   // vietnamien : pas de transcription
   else if ((m = line.match(/^- \*\(silence ([\d,\.]+) s\)\*/))) steps.push(['w', Math.round(parseFloat(m[1].replace(',', '.')) * 1000)]);
   else if (/^- /.test(line)) throw new Error('ligne non comprise : ' + line);
 }
@@ -27,5 +29,5 @@ const f = path.join(__dirname, '..', code + '.json'); const e = JSON.parse(fs.re
 (e.scripts = e.scripts || {})[id] = steps;
 fs.writeFileSync(f, JSON.stringify(e, null, 1) + '\n');
 const n = k => steps.filter(s => s[0] === k).length;
-console.log(`${id} : ${steps.length} étapes (${n('sec')} parties, ${n('f')} phrases FR, ${n('fw')} mots FR, ${n('z')} chinois, ${n('w')} silences)`);
+console.log(`${id} : ${steps.length} étapes (${n('sec')} parties, ${n('f')} phrases FR, ${n('fw')} mots FR, ${n('z')} langue apprise, ${n('w')} silences)`);
 console.log(steps.filter(s => s[0] === 'fw').map(s => s[1]).join(' | '));
