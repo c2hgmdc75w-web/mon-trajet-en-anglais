@@ -130,7 +130,10 @@ function run(code) {
     }
   }
   const left = items.filter(it => !it.words);
-  const orphan = Object.keys(manual).filter(k => !items.some(it => `${it.id}#${it.i}` === k));
+  // une découpe à la main pour une leçon devenue scénarisée ne sert plus : on la signale sans bloquer
+  const scripted = new Set(); L[0].modules.forEach((m, b) => m.lessons.forEach((l, c) => { if (l.script) scripted.add(`0-${b}-${c}`); }));
+  Object.keys(manual).filter(k => scripted.has(k.split('#')[0])).forEach(k => console.log(`${code} : ${k} est dans une leçon scénarisée, découpe à la main inutile (à retirer de lit_words_manual.json)`));
+  const orphan = Object.keys(manual).filter(k => !scripted.has(k.split('#')[0]) && !items.some(it => `${it.id}#${it.i}` === k));
   if (orphan.length) throw new Error(`${code} : lit_words_manual.json contient des clés inconnues : ${orphan.join(', ')}`);
   if (left.length) {
     console.log(`${code} : ${left.length} phrase(s) à découper à la main dans lit_words_manual.json :`);

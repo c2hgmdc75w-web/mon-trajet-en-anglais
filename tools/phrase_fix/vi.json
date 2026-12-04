@@ -263,5 +263,270 @@
   "fr": "Mon ami prend aussi le bus.",
   "tgt": "Bạn tôi cũng đi xe buýt.",
   "lit": "ami · je · aussi · aller · bus"
+ },
+ "0-0-5": {
+  "title": "Du thé ou du café ?"
+ },
+ "0-0-5#0": {
+  "fr": "Je veux du thé.",
+  "tgt": "Tôi muốn uống trà.",
+  "lit": "je · vouloir · boire · thé"
+ },
+ "0-0-5#1": {
+  "fr": "Tu veux de l'eau ?",
+  "tgt": "Bạn có muốn uống nước không?",
+  "lit": "tu · est-ce que · vouloir · boire · eau · ou pas"
+ },
+ "0-0-5#2": {
+  "fr": "Oui, merci.",
+  "tgt": "Có, cảm ơn.",
+  "lit": "oui · merci"
+ },
+ "0-0-5#3": {
+  "fr": "Je bois du thé.",
+  "tgt": "Tôi uống trà.",
+  "lit": "je · boire · thé"
+ },
+ "0-0-5#4": {
+  "fr": "Elle ne boit pas de café.",
+  "tgt": "Cô ấy không uống cà phê.",
+  "lit": "elle · ne pas · boire · café"
+ },
+ "0-0-5#5": {
+  "fr": "Vous buvez du thé ?",
+  "tgt": "Các bạn có uống trà không?",
+  "lit": "vous · est-ce que · boire · thé · ou pas"
+ },
+ "0-0-5#6": {
+  "fr": "Je ne veux pas d'eau, merci.",
+  "tgt": "Tôi không muốn uống nước, cảm ơn.",
+  "lit": "je · ne pas · vouloir · boire · eau · merci"
+ },
+ "0-0-5#7": {
+  "fr": "Mon ami veut un café.",
+  "tgt": "Bạn tôi muốn uống cà phê.",
+  "lit": "ami · je · vouloir · boire · café"
+ },
+ "0-0-5#8": {
+  "fr": "Nous buvons aussi du café.",
+  "tgt": "Chúng tôi cũng uống cà phê.",
+  "lit": "nous · aussi · boire · café"
+ },
+ "0-0-5#9": {
+  "fr": "Ma femme veut du thé.",
+  "tgt": "Vợ tôi muốn uống trà.",
+  "lit": "épouse · je · vouloir · boire · thé"
+ },
+ "0-0-6": {
+  "title": "C'est bon, c'est cher"
+ },
+ "0-0-6#0": {
+  "fr": "Le thé est très bon.",
+  "tgt": "Trà rất ngon.",
+  "lit": "thé · très · bon"
+ },
+ "0-0-6#1": {
+  "fr": "Le café est cher.",
+  "tgt": "Cà phê rất đắt.",
+  "lit": "café · très · cher"
+ },
+ "0-0-6#2": {
+  "fr": "L'hôtel est très bien.",
+  "tgt": "Khách sạn rất tốt.",
+  "lit": "hôtel · très · bien"
+ },
+ "0-0-6#3": {
+  "fr": "Hanoï est très grand.",
+  "tgt": "Hà Nội rất lớn.",
+  "lit": "Hanoï · très · grand"
+ },
+ "0-0-6#4": {
+  "fr": "Je suis fatigué.",
+  "tgt": "Tôi rất mệt.",
+  "lit": "je · très · fatigué"
+ },
+ "0-0-6#5": {
+  "fr": "Tu es fatigué ?",
+  "tgt": "Bạn có mệt không?",
+  "lit": "tu · est-ce que · fatigué · ou pas"
+ },
+ "0-0-6#6": {
+  "fr": "Le taxi n'est pas cher.",
+  "tgt": "Tắc xi không đắt.",
+  "lit": "taxi · ne pas · cher"
+ },
+ "0-0-6#7": {
+  "fr": "Je ne suis pas fatigué.",
+  "tgt": "Tôi không mệt.",
+  "lit": "je · ne pas · fatigué"
+ },
+ "0-0-6#8": {
+  "fr": "Le bus, c'est bien ?",
+  "tgt": "Xe buýt có tốt không?",
+  "lit": "bus · est-ce que · bien · ou pas"
+ },
+ "0-0-6#9": {
+  "fr": "L'hôtel n'est pas grand.",
+  "tgt": "Khách sạn không lớn.",
+  "lit": "hôtel · ne pas · grand"
+ },
+ "0-0-7": {
+  "title": "Acheter du thé"
+ },
+ "0-0-7#0": {
+  "fr": "Vous vendez du thé ?",
+  "tgt": "Chị có bán trà không?",
+  "lit": "madame · est-ce que · vendre · thé · ou pas"
+ },
+ "0-0-7#1": {
+  "fr": "Je veux acheter du thé.",
+  "tgt": "Tôi muốn mua trà.",
+  "lit": "je · vouloir · acheter · thé"
+ },
+ "0-0-7#2": {
+  "fr": "C'est combien ?",
+  "tgt": "Bao nhiêu tiền?",
+  "lit": "combien d'argent"
+ },
+ "0-0-7#3": {
+  "fr": "Dix mille.",
+  "tgt": "Mười nghìn.",
+  "lit": "dix · mille"
+ },
+ "0-0-7#4": {
+  "fr": "Le thé, c'est combien ?",
+  "tgt": "Trà bao nhiêu tiền?",
+  "lit": "thé · combien d'argent"
+ },
+ "0-0-7#5": {
+  "fr": "Je veux acheter du café.",
+  "tgt": "Tôi muốn mua cà phê.",
+  "lit": "je · vouloir · acheter · café"
+ },
+ "0-0-7#6": {
+  "fr": "Il ne vend pas d'eau.",
+  "tgt": "Anh ấy không bán nước.",
+  "lit": "il · ne pas · vendre · eau"
+ },
+ "0-0-7#7": {
+  "fr": "Je veux aller à Hanoï.",
+  "tgt": "Tôi muốn đi Hà Nội.",
+  "lit": "je · vouloir · aller · Hanoï"
+ },
+ "0-0-7#8": {
+  "fr": "Tu veux boire du thé ?",
+  "tgt": "Bạn có muốn uống trà không?",
+  "lit": "tu · est-ce que · vouloir · boire · thé · ou pas"
+ },
+ "0-0-7#9": {
+  "fr": "Dix mille, ce n'est pas cher.",
+  "tgt": "Mười nghìn không đắt.",
+  "lit": "dix · mille · ne pas · cher"
+ },
+ "0-0-8": {
+  "title": "Compter les verres"
+ },
+ "0-0-8#0": {
+  "fr": "Je voudrais un verre de thé.",
+  "tgt": "Tôi muốn một cốc trà.",
+  "lit": "je · vouloir · un · verre · thé"
+ },
+ "0-0-8#1": {
+  "fr": "Deux cafés.",
+  "tgt": "Hai cốc cà phê.",
+  "lit": "deux · verre · café"
+ },
+ "0-0-8#2": {
+  "fr": "Trois verres d'eau.",
+  "tgt": "Ba cốc nước.",
+  "lit": "trois · verre · eau"
+ },
+ "0-0-8#3": {
+  "fr": "Trente mille.",
+  "tgt": "Ba mươi nghìn.",
+  "lit": "trois · dizaine · mille"
+ },
+ "0-0-8#4": {
+  "fr": "Cinq mille.",
+  "tgt": "Năm nghìn.",
+  "lit": "cinq · mille"
+ },
+ "0-0-8#5": {
+  "fr": "Un thé, c'est combien ?",
+  "tgt": "Một cốc trà bao nhiêu tiền?",
+  "lit": "un · verre · thé · combien d'argent"
+ },
+ "0-0-8#6": {
+  "fr": "Je veux deux verres de thé.",
+  "tgt": "Tôi muốn hai cốc trà.",
+  "lit": "je · vouloir · deux · verre · thé"
+ },
+ "0-0-8#7": {
+  "fr": "Quarante mille, c'est très cher.",
+  "tgt": "Bốn mươi nghìn rất đắt.",
+  "lit": "quatre · dizaine · mille · très · cher"
+ },
+ "0-0-8#8": {
+  "fr": "Nous voulons trois cafés.",
+  "tgt": "Chúng tôi muốn ba cốc cà phê.",
+  "lit": "nous · vouloir · trois · verre · café"
+ },
+ "0-0-8#9": {
+  "fr": "Vingt mille.",
+  "tgt": "Hai mươi nghìn.",
+  "lit": "deux · dizaine · mille"
+ },
+ "0-0-9": {
+  "title": "Chez la marchande de thé"
+ },
+ "0-0-9#0": {
+  "fr": "Un thé glacé, s'il vous plaît.",
+  "tgt": "Cho tôi trà đá.",
+  "lit": "donner · je · thé · glace"
+ },
+ "0-0-9#1": {
+  "fr": "C'est un peu cher.",
+  "tgt": "Hơi đắt.",
+  "lit": "un peu · cher"
+ },
+ "0-0-9#2": {
+  "fr": "Madame, s'il vous plaît, c'est combien ?",
+  "tgt": "Chị ơi, bao nhiêu tiền?",
+  "lit": "madame · ohé · combien d'argent"
+ },
+ "0-0-9#3": {
+  "fr": "Deux thés glacés, s'il vous plaît.",
+  "tgt": "Cho tôi hai cốc trà đá.",
+  "lit": "donner · je · deux · verre · thé · glace"
+ },
+ "0-0-9#4": {
+  "fr": "Je suis un peu fatigué.",
+  "tgt": "Tôi hơi mệt.",
+  "lit": "je · un peu · fatigué"
+ },
+ "0-0-9#5": {
+  "fr": "Merci, madame.",
+  "tgt": "Cảm ơn chị ạ.",
+  "lit": "merci · madame · petit mot de politesse"
+ },
+ "0-0-9#6": {
+  "fr": "Au revoir.",
+  "tgt": "Tạm biệt.",
+  "lit": "au revoir"
+ },
+ "0-0-9#7": {
+  "fr": "Le thé glacé est très bon.",
+  "tgt": "Trà đá rất ngon.",
+  "lit": "thé · glace · très · bon"
+ },
+ "0-0-9#8": {
+  "fr": "De l'eau, s'il vous plaît.",
+  "tgt": "Cho tôi nước.",
+  "lit": "donner · je · eau"
+ },
+ "0-0-9#9": {
+  "fr": "Le thé glacé n'est pas cher.",
+  "tgt": "Trà đá không đắt.",
+  "lit": "thé · glace · ne pas · cher"
  }
 }
