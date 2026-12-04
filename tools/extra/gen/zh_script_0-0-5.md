@@ -45,37 +45,48 @@ Durée totale estimée : **≈ 15 min**.
 - *(silence 3,5 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 05 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — Un peu d'écoute. Voici deux mots nouveaux : le thé, puis boire.
-- **中文** — 茶  *(chá)*
-- *(silence 2,0 s)*
-- **中文** — 喝  *(hē)*
-- *(silence 2,0 s)*
-- **FR** — Pour le thé, la voix monte. Pour boire, elle reste haute et plate.
-- **中文** — 茶  *(chá)*
-- *(silence 2,0 s)*
-- **中文** — 喝  *(hē)*
-- *(silence 2,0 s)*
-- **FR** — À toi. Écoute, et dis si la voix monte ou si elle reste haute.
-- **中文** — 喝  *(hē)*
-- *(silence 2,5 s)*
-- **FR** — Celle-là reste haute et plate. C'est boire.
-- **中文** — 茶  *(chá)*
-- *(silence 2,5 s)*
-- **FR** — Celle-là monte. C'est le thé.
-- **中文** — 来  *(lái)*
-- *(silence 2,5 s)*
-- **FR** — Elle monte. C'est venir, que tu connais.
-- **中文** — 他  *(tā)*
-- *(silence 2,5 s)*
-- **FR** — Haute et plate. C'est il.
-- **中文** — 茶  *(chá)*
-- *(silence 2,5 s)*
-- **FR** — Elle monte. Le thé.
-- **中文** — 喝  *(hē)*
-- *(silence 2,5 s)*
-- **FR** — Haute et plate. Boire.
+- **FR** — On entraîne ton oreille. En chinois, il y a quatre tons, plus un ton léger. Écoute-les sur un même petit son.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
+- *(silence 1,5 s)*
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
+- *(silence 1,5 s)*
+- **FR** — Troisième ton : la voix descend, grave, puis remonte un peu.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste haute, monte, descend puis remonte, ou tombe d'un coup.
+- **中文** — 鱼  *(yú)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 大  *(dà)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 十  *(shí)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 去  *(qù)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 书  *(shū)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 想  *(xiǎng)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte. Troisième ton.
+- **中文** — 买  *(mǎi)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte. Troisième ton.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Vouloir, le thé — ≈ 1 min 45 s
 

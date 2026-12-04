@@ -37,36 +37,51 @@ Même modèle que la leçon 3 de chinois : **FR** = voix française, **VI** = vo
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 30 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — On entraîne ton oreille. Écoute deux mots que tu connais.
-- **FR** — Le premier, c'est je. La voix reste haute et droite.
-- **VI** — tôi
-- *(silence 2,0 s)*
-- **VI** — tôi
-- *(silence 2,0 s)*
-- **FR** — Le second, c'est tu. La voix tombe net, comme un petit coup.
-- **VI** — bạn
-- *(silence 2,0 s)*
-- **VI** — bạn
-- *(silence 2,0 s)*
-- **FR** — À toi d'écouter. La voix reste droite, ou elle tombe ?
-- **VI** — bạn
-- *(silence 2,5 s)*
-- **FR** — Elle tombe. C'est tu.
-- **VI** — tôi
-- *(silence 2,5 s)*
-- **FR** — Elle reste droite. C'est je.
-- **VI** — đi
-- *(silence 2,5 s)*
-- **FR** — Elle reste droite. C'est aller.
-- **VI** — Nội
-- *(silence 2,5 s)*
-- **FR** — Elle tombe. C'est la fin de Hanoï.
-- **VI** — tôi
-- *(silence 2,5 s)*
-- **FR** — Elle reste droite. C'est je.
-- **FR** — Très bien. Tu entends déjà la différence.
+- **FR** — On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son.
+- **FR** — La voix reste haute et droite.
+- **VI** — ma
+- *(silence 1,5 s)*
+- **FR** — La voix monte.
+- **VI** — má
+- *(silence 1,5 s)*
+- **FR** — La voix descend doucement, grave.
+- **VI** — mà
+- *(silence 1,5 s)*
+- **FR** — La voix descend, puis remonte.
+- **VI** — mả
+- *(silence 1,5 s)*
+- **FR** — La voix monte en se cassant.
+- **VI** — mã
+- *(silence 1,5 s)*
+- **FR** — La voix tombe net, comme un petit coup.
+- **VI** — mạ
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net.
+- **VI** — xe
+- *(silence 3,0 s)*
+- **FR** — Elle reste droite.
+- **VI** — nhà
+- *(silence 3,0 s)*
+- **FR** — Elle descend doucement.
+- **VI** — cô
+- *(silence 3,0 s)*
+- **FR** — Elle reste droite.
+- **VI** — bảy
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte.
+- **VI** — có
+- *(silence 3,0 s)*
+- **FR** — Elle monte.
+- **VI** — sữa
+- *(silence 3,0 s)*
+- **FR** — Elle monte en se cassant.
+- **VI** — chị
+- *(silence 3,0 s)*
+- **FR** — Elle tombe net.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Habiter — ≈ 2 min 20 s
 

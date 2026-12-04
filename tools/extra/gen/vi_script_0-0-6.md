@@ -37,33 +37,51 @@ Même modèle que la leçon 7 de chinois : **FR** = voix française, **VI** = vo
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 30 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — On entraîne ton oreille. Écoute deux mots du jour.
-- **FR** — Le premier, c'est cher. La voix monte.
-- **VI** — đắt
-- *(silence 2,0 s)*
-- **VI** — đắt
-- *(silence 2,0 s)*
-- **FR** — Le second, c'est bon, quand on mange ou qu'on boit. La voix reste haute et droite.
-- **VI** — ngon
-- *(silence 2,0 s)*
-- **VI** — ngon
-- *(silence 2,0 s)*
-- **FR** — À toi d'écouter. La voix monte, ou elle reste droite ?
-- **VI** — ngon
-- *(silence 2,5 s)*
-- **FR** — Elle reste droite. C'est bon.
-- **VI** — đắt
-- *(silence 2,5 s)*
-- **FR** — Elle monte. C'est cher.
-- **VI** — rất
-- *(silence 2,5 s)*
-- **FR** — Elle monte. C'est très, un mot du jour.
-- **VI** — tôi
-- *(silence 2,5 s)*
-- **FR** — Elle reste droite. C'est je.
-- **FR** — Très bien.
+- **FR** — On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son.
+- **FR** — La voix reste haute et droite.
+- **VI** — ma
+- *(silence 1,5 s)*
+- **FR** — La voix monte.
+- **VI** — má
+- *(silence 1,5 s)*
+- **FR** — La voix descend doucement, grave.
+- **VI** — mà
+- *(silence 1,5 s)*
+- **FR** — La voix descend, puis remonte.
+- **VI** — mả
+- *(silence 1,5 s)*
+- **FR** — La voix monte en se cassant.
+- **VI** — mã
+- *(silence 1,5 s)*
+- **FR** — La voix tombe net, comme un petit coup.
+- **VI** — mạ
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net.
+- **VI** — ngõ
+- *(silence 3,0 s)*
+- **FR** — Elle monte en se cassant.
+- **VI** — nhỏ
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte.
+- **VI** — chợ
+- *(silence 3,0 s)*
+- **FR** — Elle tombe net.
+- **VI** — khách
+- *(silence 3,0 s)*
+- **FR** — Elle monte.
+- **VI** — mười
+- *(silence 3,0 s)*
+- **FR** — Elle descend doucement.
+- **VI** — bảy
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte.
+- **VI** — cô
+- *(silence 3,0 s)*
+- **FR** — Elle reste droite.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Bon, très — ≈ 2 min
 

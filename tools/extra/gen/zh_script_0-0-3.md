@@ -41,42 +41,48 @@
 - *(silence 3,0 s)*
 - **FR** — Très bien. Tu les as toutes retrouvées.
 
-## 3. Oreille — ≈ 1 min 30 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — Maintenant, on entraîne ton oreille. Deux mots nouveaux, que tu vas apprendre dans un instant.
-- **FR** — Dans le premier, la voix reste haute et bien plate.
-- **中文** — 车  *(chē)*
-- *(silence 2,0 s)*
-- **FR** — Dans le second, la voix descend d'un coup.
-- **中文** — 坐  *(zuò)*
-- *(silence 2,0 s)*
-- **FR** — À toi d'écouter. Reste haut, ou descend ?
-- **中文** — 坐  *(zuò)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là descend.
-- **中文** — 车  *(chē)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là reste haut.
-- **中文** — 车  *(chē)*
-- *(silence 2,5 s)*
-- **FR** — Il reste haut.
-- **FR** — Deux autres mots. Dans le premier, la voix monte. C'est venir.
-- **中文** — 来  *(lái)*
-- *(silence 2,0 s)*
-- **FR** — Dans le second, elle descend. C'est un mot nouveau.
-- **中文** — 不  *(bù)*
-- *(silence 2,0 s)*
-- **FR** — À toi. Monte, ou descend ?
-- **中文** — 不  *(bù)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là descend.
-- **中文** — 来  *(lái)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là monte. C'est venir.
-- **中文** — 不  *(bù)*
-- *(silence 2,5 s)*
-- **FR** — Il descend.
-- **FR** — Très bien.
+- **FR** — On entraîne ton oreille. En chinois, il y a quatre tons, plus un ton léger. Écoute-les sur un même petit son.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
+- *(silence 1,5 s)*
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
+- *(silence 1,5 s)*
+- **FR** — Troisième ton : la voix descend, grave, puis remonte un peu.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste haute, monte, descend puis remonte, ou tombe d'un coup.
+- **中文** — 他  *(tā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 九  *(jiǔ)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte. Troisième ton.
+- **中文** — 家  *(jiā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 我  *(wǒ)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte. Troisième ton.
+- **中文** — 天  *(tiān)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 卖  *(mài)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 房  *(fáng)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Prendre un taxi — ≈ 2 min 20 s
 

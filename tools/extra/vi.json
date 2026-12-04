@@ -14505,135 +14505,175 @@
    ],
    [
     "f",
-    "Maintenant, on entraîne ton oreille. Écoute deux mots que tu connais."
+    "On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son."
    ],
    [
     "f",
-    "Le premier, c'est venir. La voix monte."
+    "La voix reste haute et droite."
    ],
    [
     "z",
-    "đến"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "đến"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Le second, c'est le petit mot de l'action accomplie. La voix descend doucement, grave."
-   ],
-   [
-    "z",
-    "rồi"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "rồi"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Les deux, l'un après l'autre."
-   ],
-   [
-    "z",
-    "đến"
+    "ma"
    ],
    [
     "w",
     1500
    ],
    [
-    "z",
-    "rồi"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
     "f",
-    "À toi d'écouter. Est-ce que la voix monte, ou est-ce qu'elle descend ?"
+    "La voix monte."
    ],
    [
     "z",
-    "rồi"
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend. C'est le petit mot de l'action accomplie."
+    "La voix descend doucement, grave."
    ],
    [
     "z",
-    "đến"
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là monte. C'est venir."
+    "La voix descend, puis remonte."
    ],
    [
     "z",
-    "đến"
+    "mả"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Il monte encore. C'est venir."
+    "La voix monte en se cassant."
    ],
    [
     "z",
-    "rồi"
+    "mã"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Il descend. C'est le petit mot de l'action accomplie."
+    "La voix tombe net, comme un petit coup."
    ],
    [
     "z",
-    "Hà Nội"
+    "mạ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Hanoï. Sur la première syllabe, la voix descend doucement, comme dans le petit mot de l'action accomplie."
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
    ],
    [
     "f",
-    "Très bien. Ton oreille s'habitue déjà."
+    "Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net."
+   ],
+   [
+    "z",
+    "ngon"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste droite."
+   ],
+   [
+    "z",
+    "cũng"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte en se cassant."
+   ],
+   [
+    "z",
+    "một"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe net."
+   ],
+   [
+    "z",
+    "biển"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte."
+   ],
+   [
+    "z",
+    "nhà"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend doucement."
+   ],
+   [
+    "z",
+    "chợ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe net."
+   ],
+   [
+    "z",
+    "khách"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
    ],
    [
     "sec",
@@ -15663,115 +15703,175 @@
    ],
    [
     "f",
-    "On entraîne ton oreille. Écoute deux mots que tu connais."
+    "On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son."
    ],
    [
     "f",
-    "Le premier, c'est je. La voix reste haute et droite."
+    "La voix reste haute et droite."
    ],
    [
     "z",
-    "tôi"
+    "ma"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "tôi"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Le second, c'est tu. La voix tombe net, comme un petit coup."
+    "La voix monte."
    ],
    [
     "z",
-    "bạn"
+    "má"
    ],
    [
     "w",
-    2000
+    1500
+   ],
+   [
+    "f",
+    "La voix descend doucement, grave."
    ],
    [
     "z",
-    "bạn"
+    "mà"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "À toi d'écouter. La voix reste droite, ou elle tombe ?"
+    "La voix descend, puis remonte."
    ],
    [
     "z",
-    "bạn"
+    "mả"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle tombe. C'est tu."
+    "La voix monte en se cassant."
    ],
    [
     "z",
-    "tôi"
+    "mã"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle reste droite. C'est je."
+    "La voix tombe net, comme un petit coup."
    ],
    [
     "z",
-    "đi"
+    "mạ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle reste droite. C'est aller."
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net."
    ],
    [
     "z",
-    "Nội"
+    "xe"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Elle tombe. C'est la fin de Hanoï."
+    "Elle reste droite."
    ],
    [
     "z",
-    "tôi"
+    "nhà"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Elle reste droite. C'est je."
+    "Elle descend doucement."
+   ],
+   [
+    "z",
+    "cô"
+   ],
+   [
+    "w",
+    3000
    ],
    [
     "f",
-    "Très bien. Tu entends déjà la différence."
+    "Elle reste droite."
+   ],
+   [
+    "z",
+    "bảy"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte."
+   ],
+   [
+    "z",
+    "có"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte."
+   ],
+   [
+    "z",
+    "sữa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte en se cassant."
+   ],
+   [
+    "z",
+    "chị"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe net."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
    ],
    [
     "sec",
@@ -16761,103 +16861,175 @@
    ],
    [
     "f",
-    "On entraîne ton oreille. Écoute deux mots que tu connais."
+    "On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son."
    ],
    [
     "f",
-    "Le premier, c'est à, ou dans. La voix descend, puis remonte."
+    "La voix reste haute et droite."
    ],
    [
     "z",
-    "ở"
+    "ma"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "ở"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Le second, c'est venir. La voix monte tout de suite."
+    "La voix monte."
    ],
    [
     "z",
-    "đến"
+    "má"
    ],
    [
     "w",
-    2000
+    1500
+   ],
+   [
+    "f",
+    "La voix descend doucement, grave."
    ],
    [
     "z",
-    "đến"
+    "mà"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "À toi d'écouter. La voix monte tout de suite, ou elle descend d'abord ?"
+    "La voix descend, puis remonte."
    ],
    [
     "z",
-    "ở"
+    "mả"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle descend d'abord, puis remonte. C'est à."
+    "La voix monte en se cassant."
    ],
    [
     "z",
-    "đến"
+    "mã"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle monte tout de suite. C'est venir."
+    "La voix tombe net, comme un petit coup."
    ],
    [
     "z",
-    "sống"
+    "mạ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle monte tout de suite. C'est vivre."
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net."
    ],
    [
     "z",
-    "ở"
+    "hỏi"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Elle descend d'abord. C'est à."
+    "Elle descend, puis remonte."
+   ],
+   [
+    "z",
+    "đi"
+   ],
+   [
+    "w",
+    3000
    ],
    [
     "f",
-    "Très bien. Ce ton qui descend puis remonte, tu vas l'entendre souvent."
+    "Elle reste droite."
+   ],
+   [
+    "z",
+    "khách"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte."
+   ],
+   [
+    "z",
+    "đã"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte en se cassant."
+   ],
+   [
+    "z",
+    "ba"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste droite."
+   ],
+   [
+    "z",
+    "họ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe net."
+   ],
+   [
+    "z",
+    "là"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend doucement."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
    ],
    [
     "sec",
@@ -17803,103 +17975,175 @@
    ],
    [
     "f",
-    "On entraîne ton oreille. Deux tons qui descendent, mais pas de la même façon."
+    "On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son."
    ],
    [
     "f",
-    "Le premier tombe net, comme un petit coup. C'est le ton de tu."
+    "La voix reste haute et droite."
    ],
    [
     "z",
-    "bạn"
+    "ma"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "bạn"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Le second descend doucement, grave, sans s'arrêter. C'est le ton de Hà, dans Hanoï."
+    "La voix monte."
    ],
    [
     "z",
-    "Hà"
+    "má"
    ],
    [
     "w",
-    2000
+    1500
+   ],
+   [
+    "f",
+    "La voix descend doucement, grave."
    ],
    [
     "z",
-    "Hà"
+    "mà"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "À toi d'écouter. La voix tombe net, ou elle descend doucement ?"
+    "La voix descend, puis remonte."
    ],
    [
     "z",
-    "rồi"
+    "mả"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle descend doucement. C'est le petit mot de l'action accomplie."
+    "La voix monte en se cassant."
    ],
    [
     "z",
-    "họ"
+    "mã"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle tombe net. C'est ils."
+    "La voix tombe net, comme un petit coup."
    ],
    [
     "z",
-    "từ"
+    "mạ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle descend doucement. C'est depuis."
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net."
    ],
    [
     "z",
-    "bạn"
+    "có"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Elle tombe net. C'est tu."
+    "Elle monte."
+   ],
+   [
+    "z",
+    "xa"
+   ],
+   [
+    "w",
+    3000
    ],
    [
     "f",
-    "Très bien. Tu vas retrouver ces deux tons dans les mots du jour."
+    "Elle reste droite."
+   ],
+   [
+    "z",
+    "đợi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe net."
+   ],
+   [
+    "z",
+    "những"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte en se cassant."
+   ],
+   [
+    "z",
+    "cốc"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte."
+   ],
+   [
+    "z",
+    "cửa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte."
+   ],
+   [
+    "z",
+    "tiền"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend doucement."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
    ],
    [
     "sec",
@@ -18965,103 +19209,175 @@
    ],
    [
     "f",
-    "On entraîne ton oreille. Deux mots du jour, avec deux tons différents."
+    "On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son."
    ],
    [
     "f",
-    "Le premier, c'est le thé. La voix descend doucement, grave."
+    "La voix reste haute et droite."
    ],
    [
     "z",
-    "trà"
+    "ma"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "trà"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Le second, c'est vouloir. La voix monte."
+    "La voix monte."
    ],
    [
     "z",
-    "muốn"
+    "má"
    ],
    [
     "w",
-    2000
+    1500
+   ],
+   [
+    "f",
+    "La voix descend doucement, grave."
    ],
    [
     "z",
-    "muốn"
+    "mà"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "À toi d'écouter. La voix monte, ou elle descend ?"
+    "La voix descend, puis remonte."
    ],
    [
     "z",
-    "muốn"
+    "mả"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle monte. C'est vouloir."
+    "La voix monte en se cassant."
    ],
    [
     "z",
-    "trà"
+    "mã"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle descend. C'est le thé."
+    "La voix tombe net, comme un petit coup."
    ],
    [
     "z",
-    "đến"
+    "mạ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle monte. C'est venir."
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net."
    ],
    [
     "z",
-    "rồi"
+    "mẹ"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Elle descend. C'est le petit mot de l'action accomplie."
+    "Elle tombe net."
+   ],
+   [
+    "z",
+    "phòng"
+   ],
+   [
+    "w",
+    3000
    ],
    [
     "f",
-    "Très bien."
+    "Elle descend doucement."
+   ],
+   [
+    "z",
+    "ở"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte."
+   ],
+   [
+    "z",
+    "bà"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend doucement."
+   ],
+   [
+    "z",
+    "ngon"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste droite."
+   ],
+   [
+    "z",
+    "có"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte."
+   ],
+   [
+    "z",
+    "nữa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte en se cassant."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
    ],
    [
     "sec",
@@ -20027,103 +20343,175 @@
    ],
    [
     "f",
-    "On entraîne ton oreille. Écoute deux mots du jour."
+    "On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son."
    ],
    [
     "f",
-    "Le premier, c'est cher. La voix monte."
+    "La voix reste haute et droite."
    ],
    [
     "z",
-    "đắt"
+    "ma"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "đắt"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Le second, c'est bon, quand on mange ou qu'on boit. La voix reste haute et droite."
+    "La voix monte."
    ],
    [
     "z",
-    "ngon"
+    "má"
    ],
    [
     "w",
-    2000
+    1500
+   ],
+   [
+    "f",
+    "La voix descend doucement, grave."
    ],
    [
     "z",
-    "ngon"
+    "mà"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "À toi d'écouter. La voix monte, ou elle reste droite ?"
+    "La voix descend, puis remonte."
    ],
    [
     "z",
-    "ngon"
+    "mả"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle reste droite. C'est bon."
+    "La voix monte en se cassant."
    ],
    [
     "z",
-    "đắt"
+    "mã"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle monte. C'est cher."
+    "La voix tombe net, comme un petit coup."
    ],
    [
     "z",
-    "rất"
+    "mạ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle monte. C'est très, un mot du jour."
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net."
    ],
    [
     "z",
-    "tôi"
+    "ngõ"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Elle reste droite. C'est je."
+    "Elle monte en se cassant."
+   ],
+   [
+    "z",
+    "nhỏ"
+   ],
+   [
+    "w",
+    3000
    ],
    [
     "f",
-    "Très bien."
+    "Elle descend, puis remonte."
+   ],
+   [
+    "z",
+    "chợ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe net."
+   ],
+   [
+    "z",
+    "khách"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte."
+   ],
+   [
+    "z",
+    "mười"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend doucement."
+   ],
+   [
+    "z",
+    "bảy"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte."
+   ],
+   [
+    "z",
+    "cô"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste droite."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
    ],
    [
     "sec",
@@ -21125,31 +21513,135 @@
    ],
    [
     "f",
-    "On entraîne ton oreille. Deux mots du jour, presque pareils : seul le ton change."
+    "On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son."
    ],
    [
     "f",
-    "Le premier, c'est acheter. La voix reste haute et droite."
+    "La voix reste haute et droite."
    ],
    [
     "z",
-    "mua"
+    "ma"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "mua"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Le second, c'est vendre. La voix monte."
+    "La voix monte."
+   ],
+   [
+    "z",
+    "má"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La voix descend doucement, grave."
+   ],
+   [
+    "z",
+    "mà"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La voix descend, puis remonte."
+   ],
+   [
+    "z",
+    "mả"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La voix monte en se cassant."
+   ],
+   [
+    "z",
+    "mã"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La voix tombe net, comme un petit coup."
+   ],
+   [
+    "z",
+    "mạ"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net."
+   ],
+   [
+    "z",
+    "vợ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe net."
+   ],
+   [
+    "z",
+    "cửa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte."
+   ],
+   [
+    "z",
+    "hai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste droite."
+   ],
+   [
+    "z",
+    "hỏi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte."
    ],
    [
     "z",
@@ -21157,67 +21649,39 @@
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "bán"
-   ],
-   [
-    "w",
-    2000
+    3000
    ],
    [
     "f",
-    "À toi d'écouter. Acheter, ou vendre ?"
+    "Elle monte."
    ],
    [
     "z",
-    "bán"
+    "rồi"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "La voix monte. C'est vendre."
+    "Elle descend doucement."
    ],
    [
     "z",
-    "mua"
+    "ngõ"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "La voix reste droite. C'est acheter."
-   ],
-   [
-    "z",
-    "mua"
-   ],
-   [
-    "w",
-    2500
+    "Elle monte en se cassant."
    ],
    [
     "f",
-    "Encore acheter."
-   ],
-   [
-    "z",
-    "bán"
-   ],
-   [
-    "w",
-    2500
-   ],
-   [
-    "f",
-    "Vendre. En vietnamien, un ton peut faire la différence entre acheter et vendre."
+    "Très bien. Ton oreille s'affine à chaque leçon."
    ],
    [
     "sec",
@@ -22139,107 +22603,175 @@
    ],
    [
     "f",
-    "On entraîne ton oreille avec deux chiffres du jour."
+    "On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son."
    ],
    [
     "f",
-    "Trois. La voix reste haute et droite."
+    "La voix reste haute et droite."
    ],
    [
     "z",
-    "ba"
+    "ma"
    ],
    [
     "w",
-    2000
+    1500
+   ],
+   [
+    "f",
+    "La voix monte."
    ],
    [
     "z",
-    "ba"
+    "má"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Quatre. La voix monte."
+    "La voix descend doucement, grave."
    ],
    [
     "z",
-    "bốn"
+    "mà"
    ],
    [
     "w",
-    2000
+    1500
+   ],
+   [
+    "f",
+    "La voix descend, puis remonte."
    ],
    [
     "z",
-    "bốn"
+    "mả"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "À toi d'écouter. Trois, ou quatre ?"
+    "La voix monte en se cassant."
    ],
    [
     "z",
-    "bốn"
+    "mã"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "La voix monte. C'est quatre."
+    "La voix tombe net, comme un petit coup."
    ],
    [
     "z",
-    "ba"
+    "mạ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "La voix reste droite. C'est trois."
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
    ],
    [
     "f",
-    "Maintenant, un, qui tombe net, contre dix, qui descend doucement."
+    "Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net."
    ],
    [
     "z",
-    "một"
+    "hơi"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il tombe net. C'est un."
+    "Elle reste droite."
    ],
    [
     "z",
-    "mười"
+    "lá"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il descend doucement. C'est dix."
+    "Elle monte."
+   ],
+   [
+    "z",
+    "rồi"
+   ],
+   [
+    "w",
+    3000
    ],
    [
     "f",
-    "Très bien. Avec les chiffres, le ton est très important."
+    "Elle descend doucement."
+   ],
+   [
+    "z",
+    "sẽ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte en se cassant."
+   ],
+   [
+    "z",
+    "ca"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste droite."
+   ],
+   [
+    "z",
+    "đẹp"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe net."
+   ],
+   [
+    "z",
+    "mỡ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte en se cassant."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
    ],
    [
     "sec",
@@ -23233,131 +23765,175 @@
    ],
    [
     "f",
-    "Révision des tons, avec quatre mots que tu connais."
+    "On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son."
    ],
    [
     "f",
-    "Le thé : la voix descend doucement."
+    "La voix reste haute et droite."
    ],
    [
     "z",
-    "trà"
+    "ma"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Bon : la voix reste droite."
+    "La voix monte."
    ],
    [
     "z",
-    "ngon"
+    "má"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Cher : la voix monte."
+    "La voix descend doucement, grave."
    ],
    [
     "z",
-    "đắt"
+    "mà"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Fatigué : la voix tombe net."
+    "La voix descend, puis remonte."
    ],
    [
     "z",
-    "mệt"
+    "mả"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "À toi d'écouter. Dis le sens en français."
+    "La voix monte en se cassant."
    ],
    [
     "z",
-    "đắt"
+    "mã"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Cher."
+    "La voix tombe net, comme un petit coup."
    ],
    [
     "z",
-    "trà"
+    "mạ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Le thé."
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net."
    ],
    [
     "z",
-    "mệt"
+    "là"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Fatigué."
+    "Elle descend doucement."
    ],
    [
     "z",
-    "ngon"
+    "bảy"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Bon."
-   ],
-   [
-    "f",
-    "Et un ton nouveau aujourd'hui : la voix descend, puis remonte, comme une petite question."
+    "Elle descend, puis remonte."
    ],
    [
     "z",
-    "hơi"
+    "cho"
    ],
    [
     "w",
-    2500
-   ],
-   [
-    "z",
-    "hơi"
-   ],
-   [
-    "w",
-    2500
+    3000
    ],
    [
     "f",
-    "C'est un peu. Tu le connais déjà dans à, quand on dit où l'on est."
+    "Elle reste droite."
+   ],
+   [
+    "z",
+    "cá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte."
+   ],
+   [
+    "z",
+    "chị"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe net."
+   ],
+   [
+    "z",
+    "đã"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte en se cassant."
+   ],
+   [
+    "z",
+    "bạn"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe net."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
    ],
    [
     "sec",

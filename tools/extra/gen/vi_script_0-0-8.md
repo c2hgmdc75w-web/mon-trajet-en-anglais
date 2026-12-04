@@ -37,34 +37,51 @@ Même modèle que la leçon 9 de chinois : **FR** = voix française, **VI** = vo
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 30 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — On entraîne ton oreille avec deux chiffres du jour.
-- **FR** — Trois. La voix reste haute et droite.
-- **VI** — ba
-- *(silence 2,0 s)*
-- **VI** — ba
-- *(silence 2,0 s)*
-- **FR** — Quatre. La voix monte.
-- **VI** — bốn
-- *(silence 2,0 s)*
-- **VI** — bốn
-- *(silence 2,0 s)*
-- **FR** — À toi d'écouter. Trois, ou quatre ?
-- **VI** — bốn
-- *(silence 2,5 s)*
-- **FR** — La voix monte. C'est quatre.
-- **VI** — ba
-- *(silence 2,5 s)*
-- **FR** — La voix reste droite. C'est trois.
-- **FR** — Maintenant, un, qui tombe net, contre dix, qui descend doucement.
-- **VI** — một
-- *(silence 2,5 s)*
-- **FR** — Il tombe net. C'est un.
-- **VI** — mười
-- *(silence 2,5 s)*
-- **FR** — Il descend doucement. C'est dix.
-- **FR** — Très bien. Avec les chiffres, le ton est très important.
+- **FR** — On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son.
+- **FR** — La voix reste haute et droite.
+- **VI** — ma
+- *(silence 1,5 s)*
+- **FR** — La voix monte.
+- **VI** — má
+- *(silence 1,5 s)*
+- **FR** — La voix descend doucement, grave.
+- **VI** — mà
+- *(silence 1,5 s)*
+- **FR** — La voix descend, puis remonte.
+- **VI** — mả
+- *(silence 1,5 s)*
+- **FR** — La voix monte en se cassant.
+- **VI** — mã
+- *(silence 1,5 s)*
+- **FR** — La voix tombe net, comme un petit coup.
+- **VI** — mạ
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net.
+- **VI** — hơi
+- *(silence 3,0 s)*
+- **FR** — Elle reste droite.
+- **VI** — lá
+- *(silence 3,0 s)*
+- **FR** — Elle monte.
+- **VI** — rồi
+- *(silence 3,0 s)*
+- **FR** — Elle descend doucement.
+- **VI** — sẽ
+- *(silence 3,0 s)*
+- **FR** — Elle monte en se cassant.
+- **VI** — ca
+- *(silence 3,0 s)*
+- **FR** — Elle reste droite.
+- **VI** — đẹp
+- *(silence 3,0 s)*
+- **FR** — Elle tombe net.
+- **VI** — mỡ
+- *(silence 3,0 s)*
+- **FR** — Elle monte en se cassant.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Un, deux, trois — ≈ 2 min
 

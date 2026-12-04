@@ -41,41 +41,51 @@ Même modèle que la leçon 2 de chinois (`zh_script_0-0-1.md`) : **FR** = voix 
 - *(silence 3,0 s)*
 - **FR** — Très bien. Tu n'as rien oublié.
 
-## 3. Oreille — ≈ 1 min 30 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — Maintenant, on entraîne ton oreille. Écoute deux mots que tu connais.
-- **FR** — Le premier, c'est venir. La voix monte.
-- **VI** — đến
-- *(silence 2,0 s)*
-- **VI** — đến
-- *(silence 2,0 s)*
-- **FR** — Le second, c'est le petit mot de l'action accomplie. La voix descend doucement, grave.
-- **VI** — rồi
-- *(silence 2,0 s)*
-- **VI** — rồi
-- *(silence 2,0 s)*
-- **FR** — Les deux, l'un après l'autre.
-- **VI** — đến
+- **FR** — On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son.
+- **FR** — La voix reste haute et droite.
+- **VI** — ma
 - *(silence 1,5 s)*
-- **VI** — rồi
-- *(silence 2,0 s)*
-- **FR** — À toi d'écouter. Est-ce que la voix monte, ou est-ce qu'elle descend ?
-- **VI** — rồi
-- *(silence 2,5 s)*
-- **FR** — Celui-là descend. C'est le petit mot de l'action accomplie.
-- **VI** — đến
-- *(silence 2,5 s)*
-- **FR** — Celui-là monte. C'est venir.
-- **VI** — đến
-- *(silence 2,5 s)*
-- **FR** — Il monte encore. C'est venir.
-- **VI** — rồi
-- *(silence 2,5 s)*
-- **FR** — Il descend. C'est le petit mot de l'action accomplie.
-- **VI** — Hà Nội
-- *(silence 2,5 s)*
-- **FR** — Hanoï. Sur la première syllabe, la voix descend doucement, comme dans le petit mot de l'action accomplie.
-- **FR** — Très bien. Ton oreille s'habitue déjà.
+- **FR** — La voix monte.
+- **VI** — má
+- *(silence 1,5 s)*
+- **FR** — La voix descend doucement, grave.
+- **VI** — mà
+- *(silence 1,5 s)*
+- **FR** — La voix descend, puis remonte.
+- **VI** — mả
+- *(silence 1,5 s)*
+- **FR** — La voix monte en se cassant.
+- **VI** — mã
+- *(silence 1,5 s)*
+- **FR** — La voix tombe net, comme un petit coup.
+- **VI** — mạ
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net.
+- **VI** — ngon
+- *(silence 3,0 s)*
+- **FR** — Elle reste droite.
+- **VI** — cũng
+- *(silence 3,0 s)*
+- **FR** — Elle monte en se cassant.
+- **VI** — một
+- *(silence 3,0 s)*
+- **FR** — Elle tombe net.
+- **VI** — biển
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte.
+- **VI** — nhà
+- *(silence 3,0 s)*
+- **FR** — Elle descend doucement.
+- **VI** — chợ
+- *(silence 3,0 s)*
+- **FR** — Elle tombe net.
+- **VI** — khách
+- *(silence 3,0 s)*
+- **FR** — Elle monte.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Bonjour — ≈ 1 min 20 s
 

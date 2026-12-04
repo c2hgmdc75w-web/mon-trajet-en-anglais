@@ -35,38 +35,49 @@ Même modèle que la leçon 10 de chinois : **FR** = voix française, **VI** = v
 
 ## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — Révision des tons, avec quatre mots que tu connais.
-- **FR** — Le thé : la voix descend doucement.
-- **VI** — trà
-- *(silence 2,0 s)*
-- **FR** — Bon : la voix reste droite.
-- **VI** — ngon
-- *(silence 2,0 s)*
-- **FR** — Cher : la voix monte.
-- **VI** — đắt
-- *(silence 2,0 s)*
-- **FR** — Fatigué : la voix tombe net.
-- **VI** — mệt
-- *(silence 2,0 s)*
-- **FR** — À toi d'écouter. Dis le sens en français.
-- **VI** — đắt
-- *(silence 2,5 s)*
-- **FR** — Cher.
-- **VI** — trà
-- *(silence 2,5 s)*
-- **FR** — Le thé.
-- **VI** — mệt
-- *(silence 2,5 s)*
-- **FR** — Fatigué.
-- **VI** — ngon
-- *(silence 2,5 s)*
-- **FR** — Bon.
-- **FR** — Et un ton nouveau aujourd'hui : la voix descend, puis remonte, comme une petite question.
-- **VI** — hơi
-- *(silence 2,5 s)*
-- **VI** — hơi
-- *(silence 2,5 s)*
-- **FR** — C'est un peu. Tu le connais déjà dans à, quand on dit où l'on est.
+- **FR** — On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son.
+- **FR** — La voix reste haute et droite.
+- **VI** — ma
+- *(silence 1,5 s)*
+- **FR** — La voix monte.
+- **VI** — má
+- *(silence 1,5 s)*
+- **FR** — La voix descend doucement, grave.
+- **VI** — mà
+- *(silence 1,5 s)*
+- **FR** — La voix descend, puis remonte.
+- **VI** — mả
+- *(silence 1,5 s)*
+- **FR** — La voix monte en se cassant.
+- **VI** — mã
+- *(silence 1,5 s)*
+- **FR** — La voix tombe net, comme un petit coup.
+- **VI** — mạ
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net.
+- **VI** — là
+- *(silence 3,0 s)*
+- **FR** — Elle descend doucement.
+- **VI** — bảy
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte.
+- **VI** — cho
+- *(silence 3,0 s)*
+- **FR** — Elle reste droite.
+- **VI** — cá
+- *(silence 3,0 s)*
+- **FR** — Elle monte.
+- **VI** — chị
+- *(silence 3,0 s)*
+- **FR** — Elle tombe net.
+- **VI** — đã
+- *(silence 3,0 s)*
+- **FR** — Elle monte en se cassant.
+- **VI** — bạn
+- *(silence 3,0 s)*
+- **FR** — Elle tombe net.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Donne-moi — ≈ 2 min
 

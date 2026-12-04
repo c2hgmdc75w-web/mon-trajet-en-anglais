@@ -35,39 +35,48 @@
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 10 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — Écoute deux mots qui ont la même voyelle. Seule la mélodie change.
-- **FR** — Boire. La voix reste haute et plate.
-- **中文** — 喝  *(hē)*
-- *(silence 2,0 s)*
-- **FR** — Affamé. C'est un mot nouveau. La voix descend.
-- **中文** — 饿  *(è)*
-- *(silence 2,0 s)*
-- **FR** — Encore une fois, les deux.
-- **中文** — 喝  *(hē)*
+- **FR** — On entraîne ton oreille. En chinois, il y a quatre tons, plus un ton léger. Écoute-les sur un même petit son.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
 - *(silence 1,5 s)*
-- **中文** — 饿  *(è)*
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
 - *(silence 1,5 s)*
-- **FR** — Maintenant, devine. Boire, ou affamé ?
-- **中文** — 饿  *(è)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là descend. C'est affamé.
-- **中文** — 喝  *(hē)*
-- *(silence 2,5 s)*
-- **FR** — Haut et plat. C'est boire.
-- **中文** — 喝  *(hē)*
-- *(silence 2,5 s)*
-- **FR** — Encore haut et plat. C'est boire.
-- **中文** — 饿  *(è)*
-- *(silence 2,5 s)*
-- **FR** — La voix descend. C'est affamé.
-- **中文** — 喝  *(hē)*
-- *(silence 2,5 s)*
-- **FR** — Il reste en haut. C'est boire.
-- **中文** — 饿  *(è)*
-- *(silence 2,5 s)*
-- **FR** — Il descend. C'est affamé. Bravo.
+- **FR** — Troisième ton : la voix descend, grave, puis remonte un peu.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste haute, monte, descend puis remonte, ou tombe d'un coup.
+- **中文** — 房  *(fáng)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 七  *(qī)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 六  *(liù)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 人  *(rén)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 要  *(yào)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 你  *(nǐ)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte. Troisième ton.
+- **中文** — 九  *(jiǔ)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte. Troisième ton.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Affamé — ≈ 1 min 30 s
 

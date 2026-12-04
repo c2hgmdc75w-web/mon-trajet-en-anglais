@@ -41,32 +41,51 @@ Même modèle que la leçon 8 de chinois : **FR** = voix française, **VI** = vo
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 30 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — On entraîne ton oreille. Deux mots du jour, presque pareils : seul le ton change.
-- **FR** — Le premier, c'est acheter. La voix reste haute et droite.
-- **VI** — mua
-- *(silence 2,0 s)*
-- **VI** — mua
-- *(silence 2,0 s)*
-- **FR** — Le second, c'est vendre. La voix monte.
+- **FR** — On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son.
+- **FR** — La voix reste haute et droite.
+- **VI** — ma
+- *(silence 1,5 s)*
+- **FR** — La voix monte.
+- **VI** — má
+- *(silence 1,5 s)*
+- **FR** — La voix descend doucement, grave.
+- **VI** — mà
+- *(silence 1,5 s)*
+- **FR** — La voix descend, puis remonte.
+- **VI** — mả
+- *(silence 1,5 s)*
+- **FR** — La voix monte en se cassant.
+- **VI** — mã
+- *(silence 1,5 s)*
+- **FR** — La voix tombe net, comme un petit coup.
+- **VI** — mạ
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net.
+- **VI** — vợ
+- *(silence 3,0 s)*
+- **FR** — Elle tombe net.
+- **VI** — cửa
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte.
+- **VI** — hai
+- *(silence 3,0 s)*
+- **FR** — Elle reste droite.
+- **VI** — hỏi
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte.
 - **VI** — bán
-- *(silence 2,0 s)*
-- **VI** — bán
-- *(silence 2,0 s)*
-- **FR** — À toi d'écouter. Acheter, ou vendre ?
-- **VI** — bán
-- *(silence 2,5 s)*
-- **FR** — La voix monte. C'est vendre.
-- **VI** — mua
-- *(silence 2,5 s)*
-- **FR** — La voix reste droite. C'est acheter.
-- **VI** — mua
-- *(silence 2,5 s)*
-- **FR** — Encore acheter.
-- **VI** — bán
-- *(silence 2,5 s)*
-- **FR** — Vendre. En vietnamien, un ton peut faire la différence entre acheter et vendre.
+- *(silence 3,0 s)*
+- **FR** — Elle monte.
+- **VI** — rồi
+- *(silence 3,0 s)*
+- **FR** — Elle descend doucement.
+- **VI** — ngõ
+- *(silence 3,0 s)*
+- **FR** — Elle monte en se cassant.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Acheter — ≈ 1 min 50 s
 

@@ -41,40 +41,48 @@
 - *(silence 3,0 s)*
 - **FR** — Très bien. Tout revient tout seul.
 
-## 3. Oreille — ≈ 1 min 30 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — Maintenant, on entraîne ton oreille. Écoute deux mots que tu connais.
-- **FR** — Le premier, c'est je. La voix est grave. Elle descend tout en bas, puis elle remonte un peu.
-- **中文** — 我  *(wǒ)*
-- *(silence 2,0 s)*
-- **中文** — 我  *(wǒ)*
-- *(silence 2,0 s)*
-- **FR** — Le second, c'est il. La voix reste haute et bien plate.
-- **中文** — 他  *(tā)*
-- *(silence 2,0 s)*
-- **FR** — Les deux, l'un après l'autre.
-- **中文** — 我  *(wǒ)*
+- **FR** — On entraîne ton oreille. En chinois, il y a quatre tons, plus un ton léger. Écoute-les sur un même petit son.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
 - *(silence 1,5 s)*
-- **中文** — 他  *(tā)*
-- *(silence 2,0 s)*
-- **FR** — À toi d'écouter. Est-ce que la voix est grave, ou haute ?
-- **中文** — 你  *(nǐ)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là est grave. C'est tu.
-- **中文** — 他  *(tā)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là est haut. C'est il.
-- **中文** — 我  *(wǒ)*
-- *(silence 2,5 s)*
-- **FR** — Il est grave. C'est je.
-- **FR** — Un mot nouveau, maintenant. Grave, ou haut ?
-- **中文** — 等  *(děng)*
-- *(silence 2,5 s)*
-- **FR** — Il est grave lui aussi. Il veut dire attendre.
-- **中文** — 他  *(tā)*
-- *(silence 2,5 s)*
-- **FR** — Il est haut. C'est il.
-- **FR** — Très bien.
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
+- *(silence 1,5 s)*
+- **FR** — Troisième ton : la voix descend, grave, puis remonte un peu.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste haute, monte, descend puis remonte, ou tombe d'un coup.
+- **中文** — 买  *(mǎi)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte. Troisième ton.
+- **中文** — 房  *(fáng)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 四  *(sì)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 人  *(rén)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 六  *(liù)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 走  *(zǒu)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte. Troisième ton.
+- **中文** — 吃  *(chī)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Ma femme — ≈ 1 min 50 s
 

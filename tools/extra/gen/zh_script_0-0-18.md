@@ -36,27 +36,48 @@
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 30 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — Un peu d'écoute, avec deux mots nouveaux. Le premier : chaud. La voix descend d'un coup.
-- **中文** — 热  *(rè)*
-- *(silence 2,5 s)*
-- **FR** — Le deuxième : froid. La voix est grave, elle descend puis remonte.
-- **中文** — 冷  *(lěng)*
-- *(silence 2,5 s)*
-- **FR** — Maintenant, devine. Chaud, ou froid ?
-- **中文** — 冷  *(lěng)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là est grave. C'est froid.
-- **中文** — 热  *(rè)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là descend. C'est chaud.
-- **中文** — 冷  *(lěng)*
-- *(silence 2,5 s)*
-- **FR** — Grave, puis ça remonte. Froid.
-- **中文** — 热  *(rè)*
-- *(silence 2,5 s)*
-- **FR** — Ça descend. Chaud.
+- **FR** — On entraîne ton oreille. En chinois, il y a quatre tons, plus un ton léger. Écoute-les sur un même petit son.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
+- *(silence 1,5 s)*
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
+- *(silence 1,5 s)*
+- **FR** — Troisième ton : la voix descend, grave, puis remonte un peu.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste haute, monte, descend puis remonte, ou tombe d'un coup.
+- **中文** — 是  *(shì)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 走  *(zǒu)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte. Troisième ton.
+- **中文** — 茶  *(chá)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 饭  *(fàn)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 我  *(wǒ)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte. Troisième ton.
+- **中文** — 八  *(bā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 谁  *(shéi)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Chaud, froid — ≈ 1 min 40 s
 
