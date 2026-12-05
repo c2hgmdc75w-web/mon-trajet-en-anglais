@@ -1113,19 +1113,46 @@ function buildScriptSegments(lesson){
     }
     const ex = {idx: pi, total};
     let lastFr = '';
+    // Demandes d'Alexis (05/12/2026), pour toutes les leçons scénarisées (chinois, vietnamien…) :
+    // - « On mélange » et le test : la réponse dans la langue est dite deux fois, avec un temps
+    //   pour répéter après chacune ;
+    // - « Petite conversation » : deux personnages, deux voix (l'une plus aiguë, l'autre plus grave).
+    const repeatPart = /^(on mélange|test)/i.test(part.title);
+    const convPart = /^petite conversation/i.test(part.title);
+    const speakers = new Map();
+    const repMs = t => Math.max(2500, Math.min(6000, Math.round(estimateSpeechMs(tgtIsolated(t), 'tgt', 0.85) * 1.3 + 900)));
     steps.forEach((st, i)=>{
       const next = steps[i+1], kind = st[0];
+      if(kind === 'z' && repeatPart && (i > 0 && steps[i-1][0] === 'w') && steps[i-2] && steps[i-2][0] === 'f'){
+        // FR → silence (l'élève essaie) → réponse, temps pour répéter, réponse, temps pour répéter
+        const say = ()=> S(tgtIsolated(st[1]), 'tgt', 0.85, part.title, TGT, 'speaker', false, lastFr, st[1], ex);
+        out.push(say());
+        out.push(W(repMs(st[1]), `${part.title} — à toi`, SPK, 'repeat', true, lastFr, st[1], ex));
+        out.push(say());
+        if(!next || next[0] !== 'w') out.push(W(repMs(st[1]), `${part.title} — à toi`, SPK, 'repeat', true, lastFr, st[1], ex));
+        return;
+      }
       if(kind === 'w'){
         const mine = st[1] >= 2000;
         out.push(W(st[1], mine ? `${part.title} — à toi` : part.title, mine ? SPK : CTX, mine ? 'repeat' : 'headphones', mine, lastFr, '', ex));
         return;
       }
       if(kind === 'z'){
-        out.push(S(tgtIsolated(st[1]), 'tgt', 0.85, part.title, TGT, 'speaker', false, lastFr, st[1], ex));
+        const seg = S(tgtIsolated(st[1]), 'tgt', 0.85, part.title, TGT, 'speaker', false, lastFr, st[1], ex);
+        if(convPart){
+          // chaque réplique garde sa voix aux deux écoutes : 1re réplique aiguë, 2e grave, etc.
+          if(!speakers.has(st[1])) speakers.set(st[1], speakers.size % 2);
+          seg.pitch = speakers.get(st[1]) === 0 ? 1.2 : 0.8;
+        }
+        out.push(seg);
       } else {
         const shown = st[1];
         lastFr = shown.length <= 60 ? shown : '';
         out.push(S(kind === 'fw' ? frIsolated(shown) : shown, 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
+        if(convPart && i === steps.findIndex(x=> x[0] === 'f')){
+          out.push(W(350, part.title, CTX, 'headphones', false, shown, '', ex));
+          out.push(S('Deux personnes parlent. La première a une voix plus aiguë, la seconde une voix plus grave.', 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
+        }
       }
       // petit temps automatique quand le script n'indique pas de silence
       if(!next || next[0] !== 'w'){
@@ -1639,6 +1666,7 @@ function speakSeg(seg, token){
       if(!tts){ resolve(); return; }
       await loadNativeVoices();
       const opts = { text: seg.text, lang, rate: seg.rate || 1, category: 'ambient' };
+      if(seg.pitch) opts.pitch = seg.pitch;
       const vi = nativeVoiceIdx[seg.lang === 'fr' ? 'fr' : 'tgt'];
       if(typeof vi === 'number' && vi >= 0) opts.voice = vi;
       try{
@@ -1655,6 +1683,7 @@ function speakSeg(seg, token){
       const v = pickVoice(seg.lang);
       if(v) u.voice = v;
       u.rate = seg.rate || 1;
+      if(seg.pitch) u.pitch = seg.pitch;
       u.onend = ()=>resolve();
       u.onerror = ()=>resolve();
       speechSynthesis.speak(u);
@@ -1786,6 +1815,7 @@ function lessonChainAfter(prog){
 function nativeItemFor(seg){
   if(seg.type !== 'speak') return { k:'w', ms: seg.ms };
   const it = { k:'s', text: seg.text, lang: seg.lang === 'fr' ? 'fr-FR' : L.tts, rate: seg.rate || 1 };
+  if(seg.pitch) it.pitch = seg.pitch;   // voix plus aiguë ou plus grave (personnages d'une conversation)
   const vi = nativeVoiceIdx[seg.lang === 'fr' ? 'fr' : 'tgt'];
   it.voice = (typeof vi === 'number' && vi >= 0) ? vi : -1;
   return it;

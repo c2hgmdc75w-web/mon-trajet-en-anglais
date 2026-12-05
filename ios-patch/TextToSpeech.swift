@@ -535,11 +535,12 @@ final class MTRenderJob {
 
     // MARK: - Séquence native (leçon entière jouée sans le JavaScript)
 
-    private func makeUtterance(_ text: String, _ lang: String, _ rate: Float, _ voice: Int) -> AVSpeechUtterance {
+    private func makeUtterance(_ text: String, _ lang: String, _ rate: Float, _ voice: Int, _ pitch: Float = 1.0) -> AVSpeechUtterance {
         let utterance = AVSpeechUtterance(string: text)
         utterance.voice = AVSpeechSynthesisVoice(language: lang)
         utterance.rate = adjustRate(rate)
-        utterance.pitchMultiplier = 1.0
+        // hauteur de la voix : 1.0 normale ; 0.5 à 2.0 permis par iOS (personnages d'une conversation)
+        utterance.pitchMultiplier = min(max(pitch, 0.5), 2.0)
         utterance.volume = 1.0
         if voice >= 0 {
             let allVoices = AVSpeechSynthesisVoice.speechVoices()
@@ -605,11 +606,12 @@ final class MTRenderJob {
             let lang = (it["lang"] as? String) ?? "fr-FR"
             let rate = Float(TextToSpeech.num(it["rate"]) ?? 1.0)
             let voice = Int(TextToSpeech.num(it["voice"]) ?? -1)
+            let pitch = Float(TextToSpeech.num(it["pitch"]) ?? 1.0)
             if text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || (voice < 0 && !isLanguageSupported(lang)) {
                 seqAdvance(id, idx)
                 return
             }
-            let u = makeUtterance(text, lang, rate, voice)
+            let u = makeUtterance(text, lang, rate, voice, pitch)
             stopPlayback()
             onDone = { [weak self] in self?.seqAdvance(id, idx) }
             generation += 1
