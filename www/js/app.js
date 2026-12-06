@@ -610,22 +610,29 @@ function frQuestionSentence(q){
     const inv = frqInvert(subj, neg, cl, verb, mid);
     return fin((/^que$/i.test(w) && /^[aeiouyhéèêâ]/i.test(inv) ? "qu'" : w + ' ') + inv);
   }
+  // « est-ce » en fin de question est mal dit par la voix (« combien est-ce ») : jamais de
+  // « … est-ce ? » (demande d'Alexis, 06/12/2026). « c'est combien » → « ça coûte combien »,
+  // « c'est qui » → « qui c'est », « c'est où » → « où est-ce que c'est ».
+  const whC = (w, mid) => w === 'combien' ? 'ça coûte combien' : w === 'quoi' ? "qu'est-ce que c'est" : w === 'qui' ? 'qui c\'est' : w + " est-ce que c'est";
   m = q.match(/^c'est\s+(?:(.+?)\s+)?(où|quand|comment|combien|pourquoi|quoi|qui)$/i);
   if(m){
     const w = m[2].toLowerCase(), mid = m[1] || '';
-    // « c'est par où » → « par où est-ce » ; « c'est à qui » → « à qui est-ce »
-    if(/^(par|de|à|pour|avec|chez|dans|sur|vers|en|depuis)$/i.test(mid)) return fin(mid.toLowerCase() + ' ' + w + ' est-ce');
-    return fin(w === 'quoi' ? "qu'est-ce que c'est" + (mid ? ' ' + mid : '') : w + ' est-ce' + (mid ? ' ' + mid : ''));
+    // « c'est par où » → « par où est-ce que c'est » ; « c'est à qui » → « à qui c'est »
+    if(/^(par|de|à|pour|avec|chez|dans|sur|vers|en|depuis)$/i.test(mid)) return fin(mid.toLowerCase() + ' ' + whC(w));
+    return fin(whC(w) + (mid ? ' ' + mid : ''));
   }
   m = q.match(/^c'est\s+(quoi|qui|où|combien|comment|quand),\s+(.+)$/i);
-  if(m){ const w = m[1].toLowerCase(); return fin((w === 'quoi' ? "qu'est-ce que c'est" : w + ' est-ce') + ', ' + m[2]); }
+  if(m){ const w = m[1].toLowerCase();
+    // « C'est combien, ce fruit ? » → « Combien coûte ce fruit ? »
+    if(w === 'combien') return fin('combien coûte ' + m[2]);
+    return fin(whC(w) + ', ' + m[2]); }
   m = q.match(/^(.+?)\s+(est|sont)\s+où$/i);
   if(m && !/,/.test(m[1]) && !/^(tu|vous|il|elle|on|ils|elles|nous|je)$/i.test(m[1])) return fin('où ' + m[2] + ' ' + m[1].charAt(0).toLowerCase() + m[1].slice(1));
   // un mot interrogatif ailleurs dans la phrase (« Tu as quel âge ? ») : on l'entend déjà comme une question
   if(/(^|[\s'])(quel|quelle|quels|quelles|où|combien|comment|pourquoi|quand|quoi|lequel|laquelle)(?=[\s,]|$)/i.test(q)) return null;
   // 2. « C'est… » → « Est-ce… »
-  m = q.match(/^c'est\s+(.+)$/i); if(m) return fin('est-ce ' + m[1]);
-  m = q.match(/^ce n'est\s+(.+)$/i); if(m) return fin("n'est-ce " + m[1]);
+  m = q.match(/^c'est\s+(.+)$/i); if(m) return fin("est-ce que c'est " + m[1]);
+  m = q.match(/^ce n'est\s+(.+)$/i); if(m) return fin("est-ce que ce n'est " + m[1]);
   // 3. sujet pronom : inversion
   m = q.match(new RegExp(subjRe + "(.*)$", 'i'));
   // « on » : l'inversion change le ton (« Dîne-t-on ? ») ; « Est-ce qu'on dîne ? » reste naturel
@@ -664,6 +671,9 @@ const FR_VOICE = [
       .replace(/(?<![eE])[̀́]/g, '')             // accents gardés seulement sur le e (é, è)
       .normalize('NFC');
   }],
+  // « est-ce » sans « que » derrière est mal dit (« combien est-ce ») : tournure parlée à la place
+  [/\b(C|c)ombien est-ce\b(?!\s*qu)/g, (m, c) => `${c}ombien ça coûte`],
+  [/\b(qui|Qui|comment|Comment|où|Où|quand|Quand) est-ce\b(?!\s*qu)/g, (m, w) => `${w} c'est`],
   // « excellent » lu comme le verbe (« ils excellent » → « excelle ») : -ant se dit toujours an
   [/\b(E|e)xcellent(s?)\b/g, (m, e, s) => `${e}xcellant${s}`],
   [/mots? à mots?/gi, 'mo ta mo'],
