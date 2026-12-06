@@ -39,39 +39,47 @@
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min
+## 3. Oreille — ≈ 1 min 20 s
 
-- **FR** — Écoute deux mots. Les deux descendent. C'est le premier son qui change.
-- **FR** — Ceci. Tu le connais.
-- **中文** — 这  *(zhè)*
-- *(silence 2,0 s)*
-- **FR** — Cela. C'est un son nouveau.
-- **中文** — 那  *(nà)*
-- *(silence 2,0 s)*
-- **FR** — Encore une fois, les deux.
-- **中文** — 这  *(zhè)*
+- **FR** — On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
 - *(silence 1,5 s)*
-- **中文** — 那  *(nà)*
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
 - *(silence 1,5 s)*
-- **FR** — Maintenant, devine. Ceci, ou cela ?
-- **中文** — 那  *(nà)*
-- *(silence 2,5 s)*
-- **FR** — C'est cela, ce qui est loin de toi.
-- **中文** — 这  *(zhè)*
-- *(silence 2,5 s)*
-- **FR** — C'est ceci, ce qui est près de toi.
-- **中文** — 这  *(zhè)*
-- *(silence 2,5 s)*
-- **FR** — Encore ceci.
-- **中文** — 那  *(nà)*
-- *(silence 2,5 s)*
-- **FR** — C'est cela.
-- **中文** — 那个  *(nàge)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là. Tu vas l'apprendre tout de suite.
-- **中文** — 这个  *(zhège)*
-- *(silence 2,5 s)*
-- **FR** — Celui-ci. Bravo.
+- **FR** — Troisième ton : la voix descend, grave, puis remonte à peine.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi : pour chaque mot, dis ce que fait la voix.
+- **中文** — 鱼  *(yú)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 喝  *(hē)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 茶  *(chá)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 去  *(qù)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 五  *(wǔ)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 不  *(bù)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 买  *(mǎi)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **FR** — Très bien.
 
 ## 4. Celui-ci, celui-là — ≈ 2 min 40 s
 

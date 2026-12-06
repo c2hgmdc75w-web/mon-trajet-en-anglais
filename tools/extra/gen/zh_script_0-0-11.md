@@ -38,36 +38,47 @@
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 05 s
+## 3. Oreille — ≈ 1 min 20 s
 
-- **FR** — Écoute deux façons de dire tu et vous à une seule personne.
-- **FR** — Tu. Tu le connais.
-- **中文** — 你  *(nǐ)*
-- *(silence 2,5 s)*
-- **FR** — Vous, le vous de politesse. Écoute la fin du mot : on entend un petit n.
-- **中文** — 您  *(nín)*
-- *(silence 2,5 s)*
-- **FR** — Encore une fois. Tu, puis vous.
-- **中文** — 你  *(nǐ)*
-- *(silence 2,0 s)*
-- **中文** — 您  *(nín)*
-- *(silence 2,0 s)*
-- **FR** — Maintenant, écoute, et dis si tu entends tu ou vous.
-- **中文** — 您  *(nín)*
-- *(silence 2,5 s)*
-- **FR** — On entend le petit n à la fin. C'est vous.
-- **中文** — 你  *(nǐ)*
-- *(silence 2,5 s)*
-- **FR** — Pas de n à la fin. C'est tu.
-- **中文** — 您  *(nín)*
-- *(silence 2,5 s)*
-- **FR** — Avec le petit n. C'est vous.
-- **中文** — 您好。  *(Nín hǎo.)*
-- *(silence 2,5 s)*
-- **FR** — C'est le bonjour poli, avec vous.
-- **中文** — 你好。  *(Nǐ hǎo.)*
-- *(silence 2,5 s)*
-- **FR** — C'est le bonjour de tous les jours, avec tu.
+- **FR** — On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
+- *(silence 1,5 s)*
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
+- *(silence 1,5 s)*
+- **FR** — Troisième ton : la voix descend, grave, puis remonte à peine.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi : pour chaque mot, dis ce que fait la voix.
+- **中文** — 学  *(xué)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 小  *(xiǎo)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 八  *(bā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 饭  *(fàn)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 家  *(jiā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 我  *(wǒ)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 天  *(tiān)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **FR** — Très bien.
 
 ## 4. La Cité interdite — ≈ 1 min 10 s
 

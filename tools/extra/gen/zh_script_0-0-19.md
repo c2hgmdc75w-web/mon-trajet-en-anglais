@@ -44,40 +44,47 @@
 - *(silence 3,0 s)*
 - **FR** — Très bien. Tu n'as rien oublié.
 
-## 3. Oreille — ≈ 1 min 40 s
+## 3. Oreille — ≈ 1 min 20 s
 
-- **FR** — Un peu d'écoute. On révise les quatre mélodies du chinois, avec quatre mots que tu connais.
-- **FR** — Boire. La voix reste haute et plate.
-- **中文** — 喝  *(hē)*
-- *(silence 2,0 s)*
-- **FR** — Le thé. La voix monte.
-- **中文** — 茶  *(chá)*
-- *(silence 2,0 s)*
-- **FR** — Acheter. La voix est grave.
-- **中文** — 买  *(mǎi)*
-- *(silence 2,0 s)*
-- **FR** — Vendre. La voix descend.
-- **中文** — 卖  *(mài)*
-- *(silence 2,0 s)*
-- **FR** — Maintenant, devine. Haut, qui monte, grave, ou qui descend ?
-- **中文** — 茶  *(chá)*
-- *(silence 2,5 s)*
-- **FR** — Ça monte. C'est le thé.
-- **中文** — 卖  *(mài)*
-- *(silence 2,5 s)*
-- **FR** — Ça descend. C'est vendre.
-- **中文** — 喝  *(hē)*
-- *(silence 2,5 s)*
-- **FR** — Haut et plat. C'est boire.
-- **中文** — 买  *(mǎi)*
-- *(silence 2,5 s)*
-- **FR** — Grave. C'est acheter.
-- **中文** — 学  *(xué)*
-- *(silence 2,5 s)*
-- **FR** — Ça monte, comme le thé. C'est un mot nouveau : apprendre.
-- **中文** — 说  *(shuō)*
-- *(silence 2,5 s)*
-- **FR** — Haut et plat, comme boire. Encore un mot nouveau : parler.
+- **FR** — On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
+- *(silence 1,5 s)*
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
+- *(silence 1,5 s)*
+- **FR** — Troisième ton : la voix descend, grave, puis remonte à peine.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi : pour chaque mot, dis ce que fait la voix.
+- **中文** — 门  *(mén)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 不  *(bù)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 八  *(bā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 很  *(hěn)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 家  *(jiā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 六  *(liù)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 好  *(hǎo)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **FR** — Très bien.
 
 ## 4. Apprendre, le chinois — ≈ 2 min 30 s
 

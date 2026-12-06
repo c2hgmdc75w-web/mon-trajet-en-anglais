@@ -573,6 +573,7 @@ function estimateSpeechMs(text, lang, rate){
    1. Liaisons non faites : « mot à mot » → « mo ta mo ».
    2. Mot dit seul (mot à mot) finissant par « e » : le son est coupé → on écrit « eu »
       (je → jeu, ce → ceux, être → êtreu, parce que → parce queu). Pas pour é, ue, ée.
+      Même chose pour « je » cité comme un mot dans une phrase (« Avec je, on dit… »).
    Pour ajouter une règle : l'ajouter dans FR_VOICE (texte courant) ou frIsolated (mot seul). */
 // Questions : la voix française ne fait pas entendre l'intonation d'une question. On les
 // dit donc sous une forme qui s'entend sans intonation : inversion (« Tu vas à Paris ? »
@@ -610,22 +611,29 @@ function frQuestionSentence(q){
     const inv = frqInvert(subj, neg, cl, verb, mid);
     return fin((/^que$/i.test(w) && /^[aeiouyhéèêâ]/i.test(inv) ? "qu'" : w + ' ') + inv);
   }
+  // « est-ce » en fin de question est mal dit par la voix (« combien est-ce ») : jamais de
+  // « … est-ce ? » (demande d'Alexis, 06/12/2026). « c'est combien » → « ça coûte combien »,
+  // « c'est qui » → « qui c'est », « c'est où » → « où est-ce que c'est ».
+  const whC = (w, mid) => w === 'combien' ? 'ça coûte combien' : w === 'quoi' ? "qu'est-ce que c'est" : w === 'qui' ? 'qui c\'est' : w + " est-ce que c'est";
   m = q.match(/^c'est\s+(?:(.+?)\s+)?(où|quand|comment|combien|pourquoi|quoi|qui)$/i);
   if(m){
     const w = m[2].toLowerCase(), mid = m[1] || '';
-    // « c'est par où » → « par où est-ce » ; « c'est à qui » → « à qui est-ce »
-    if(/^(par|de|à|pour|avec|chez|dans|sur|vers|en|depuis)$/i.test(mid)) return fin(mid.toLowerCase() + ' ' + w + ' est-ce');
-    return fin(w === 'quoi' ? "qu'est-ce que c'est" + (mid ? ' ' + mid : '') : w + ' est-ce' + (mid ? ' ' + mid : ''));
+    // « c'est par où » → « par où est-ce que c'est » ; « c'est à qui » → « à qui c'est »
+    if(/^(par|de|à|pour|avec|chez|dans|sur|vers|en|depuis)$/i.test(mid)) return fin(mid.toLowerCase() + ' ' + whC(w));
+    return fin(whC(w) + (mid ? ' ' + mid : ''));
   }
   m = q.match(/^c'est\s+(quoi|qui|où|combien|comment|quand),\s+(.+)$/i);
-  if(m){ const w = m[1].toLowerCase(); return fin((w === 'quoi' ? "qu'est-ce que c'est" : w + ' est-ce') + ', ' + m[2]); }
+  if(m){ const w = m[1].toLowerCase();
+    // « C'est combien, ce fruit ? » → « Combien coûte ce fruit ? »
+    if(w === 'combien') return fin('combien coûte ' + m[2]);
+    return fin(whC(w) + ', ' + m[2]); }
   m = q.match(/^(.+?)\s+(est|sont)\s+où$/i);
   if(m && !/,/.test(m[1]) && !/^(tu|vous|il|elle|on|ils|elles|nous|je)$/i.test(m[1])) return fin('où ' + m[2] + ' ' + m[1].charAt(0).toLowerCase() + m[1].slice(1));
   // un mot interrogatif ailleurs dans la phrase (« Tu as quel âge ? ») : on l'entend déjà comme une question
   if(/(^|[\s'])(quel|quelle|quels|quelles|où|combien|comment|pourquoi|quand|quoi|lequel|laquelle)(?=[\s,]|$)/i.test(q)) return null;
   // 2. « C'est… » → « Est-ce… »
-  m = q.match(/^c'est\s+(.+)$/i); if(m) return fin('est-ce ' + m[1]);
-  m = q.match(/^ce n'est\s+(.+)$/i); if(m) return fin("n'est-ce " + m[1]);
+  m = q.match(/^c'est\s+(.+)$/i); if(m) return fin("est-ce que c'est " + m[1]);
+  m = q.match(/^ce n'est\s+(.+)$/i); if(m) return fin("est-ce que ce n'est " + m[1]);
   // 3. sujet pronom : inversion
   m = q.match(new RegExp(subjRe + "(.*)$", 'i'));
   // « on » : l'inversion change le ton (« Dîne-t-on ? ») ; « Est-ce qu'on dîne ? » reste naturel
@@ -664,6 +672,9 @@ const FR_VOICE = [
       .replace(/(?<![eE])[̀́]/g, '')             // accents gardés seulement sur le e (é, è)
       .normalize('NFC');
   }],
+  // « est-ce » sans « que » derrière est mal dit (« combien est-ce ») : tournure parlée à la place
+  [/\b(C|c)ombien est-ce\b(?!\s*qu)/g, (m, c) => `${c}ombien ça coûte`],
+  [/\b(qui|Qui|comment|Comment|où|Où|quand|Quand) est-ce\b(?!\s*qu)/g, (m, w) => `${w} c'est`],
   // « excellent » lu comme le verbe (« ils excellent » → « excelle ») : -ant se dit toujours an
   [/\b(E|e)xcellent(s?)\b/g, (m, e, s) => `${e}xcellant${s}`],
   [/mots? à mots?/gi, 'mo ta mo'],
@@ -711,7 +722,14 @@ const FR_VOICE = [
   // vient-il → vien til, vient-elle → vien telle, prend-on → pren ton (29/11 → 02/12/2026 :
   // « vient-il » était dit sans liaison). Une forme en -ent devant ils/elles est un pluriel,
   // traité juste au-dessus ; devant il, elle, on, c'est un singulier (vient, tient, sent).
-  [/\b(\p{L}+)([td])-(on|il|elle|ils|elles)\b/giu, (m, w, td, p) => (td === 't' && /en$/i.test(w) && /s$/i.test(p)) ? m : w + ' t' + p],
+  [/\b(\p{L}+)([td])-(on|il|elle|ils|elles)\b/giu, (m, w, td, p) => (td === 't' && /en$/i.test(w) && /s$/i.test(p)) ? m : w + ' t' + p],  // « je » cité comme un mot (mot à mot, points de grammaire : « āmi », je, « āpni »… ;
+  // « Avec je, on dit… » ; « Je se dit… ») : la voix le coupait en « j' », inaudible.
+  // On le fait dire « jeu » (demande d'Alexis, 06/12/2026). Seulement quand « je » ne peut
+  // pas être le sujet d'un verbe : suivi d'une ponctuation, de « se », « n'est », « est »,
+  // ou précédé de « avec », « pour », « sujet », « pronom », « le ». Jamais entre « » ni
+  // dans « puis-je ».
+  [/(?<![\p{L}'’-])(?<!«\s*)([Jj])e(?=\s*(?:[,.;:!?)»]|$)|\s+(?:se|s'|n'est|n'a|est)\b)/gu, '$1eu'],
+  [/(?<=(?<![\p{L}])(?:[Aa]vec|[Pp]our|sujet|pronom|[Ll]e)\s+)([Jj])e(?![\p{L}'’])/gu, '$1eu'],
 ];
 function frVoice(text){ text = frQuestions(text); for(const [re, rep] of FR_VOICE) text = text.replace(re, rep); return text; }
 function frIsolated(word){
@@ -1113,19 +1131,46 @@ function buildScriptSegments(lesson){
     }
     const ex = {idx: pi, total};
     let lastFr = '';
+    // Demandes d'Alexis (05/12/2026), pour toutes les leçons scénarisées (chinois, vietnamien…) :
+    // - « On mélange » et le test : la réponse dans la langue est dite deux fois, avec un temps
+    //   pour répéter après chacune ;
+    // - « Petite conversation » : deux personnages, deux voix (l'une plus aiguë, l'autre plus grave).
+    const repeatPart = /^(on mélange|test)/i.test(part.title);
+    const convPart = /^petite conversation/i.test(part.title);
+    const speakers = new Map();
+    const repMs = t => Math.max(2500, Math.min(6000, Math.round(estimateSpeechMs(tgtIsolated(t), 'tgt', 0.85) * 1.3 + 900)));
     steps.forEach((st, i)=>{
       const next = steps[i+1], kind = st[0];
+      if(kind === 'z' && repeatPart && (i > 0 && steps[i-1][0] === 'w') && steps[i-2] && steps[i-2][0] === 'f'){
+        // FR → silence (l'élève essaie) → réponse, temps pour répéter, réponse, temps pour répéter
+        const say = ()=> S(tgtIsolated(st[1]), 'tgt', 0.85, part.title, TGT, 'speaker', false, lastFr, st[1], ex);
+        out.push(say());
+        out.push(W(repMs(st[1]), `${part.title} — à toi`, SPK, 'repeat', true, lastFr, st[1], ex));
+        out.push(say());
+        if(!next || next[0] !== 'w') out.push(W(repMs(st[1]), `${part.title} — à toi`, SPK, 'repeat', true, lastFr, st[1], ex));
+        return;
+      }
       if(kind === 'w'){
         const mine = st[1] >= 2000;
         out.push(W(st[1], mine ? `${part.title} — à toi` : part.title, mine ? SPK : CTX, mine ? 'repeat' : 'headphones', mine, lastFr, '', ex));
         return;
       }
       if(kind === 'z'){
-        out.push(S(tgtIsolated(st[1]), 'tgt', 0.85, part.title, TGT, 'speaker', false, lastFr, st[1], ex));
+        const seg = S(tgtIsolated(st[1]), 'tgt', 0.85, part.title, TGT, 'speaker', false, lastFr, st[1], ex);
+        if(convPart){
+          // chaque réplique garde sa voix aux deux écoutes : 1re réplique aiguë, 2e grave, etc.
+          if(!speakers.has(st[1])) speakers.set(st[1], speakers.size % 2);
+          seg.pitch = speakers.get(st[1]) === 0 ? 1.2 : 0.8;
+        }
+        out.push(seg);
       } else {
         const shown = st[1];
         lastFr = shown.length <= 60 ? shown : '';
         out.push(S(kind === 'fw' ? frIsolated(shown) : shown, 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
+        if(convPart && i === steps.findIndex(x=> x[0] === 'f')){
+          out.push(W(350, part.title, CTX, 'headphones', false, shown, '', ex));
+          out.push(S('Deux personnes parlent. La première a une voix plus aiguë, la seconde une voix plus grave.', 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
+        }
       }
       // petit temps automatique quand le script n'indique pas de silence
       if(!next || next[0] !== 'w'){
@@ -1639,6 +1684,7 @@ function speakSeg(seg, token){
       if(!tts){ resolve(); return; }
       await loadNativeVoices();
       const opts = { text: seg.text, lang, rate: seg.rate || 1, category: 'ambient' };
+      if(seg.pitch) opts.pitch = seg.pitch;
       const vi = nativeVoiceIdx[seg.lang === 'fr' ? 'fr' : 'tgt'];
       if(typeof vi === 'number' && vi >= 0) opts.voice = vi;
       try{
@@ -1655,6 +1701,7 @@ function speakSeg(seg, token){
       const v = pickVoice(seg.lang);
       if(v) u.voice = v;
       u.rate = seg.rate || 1;
+      if(seg.pitch) u.pitch = seg.pitch;
       u.onend = ()=>resolve();
       u.onerror = ()=>resolve();
       speechSynthesis.speak(u);
@@ -1786,6 +1833,7 @@ function lessonChainAfter(prog){
 function nativeItemFor(seg){
   if(seg.type !== 'speak') return { k:'w', ms: seg.ms };
   const it = { k:'s', text: seg.text, lang: seg.lang === 'fr' ? 'fr-FR' : L.tts, rate: seg.rate || 1 };
+  if(seg.pitch) it.pitch = seg.pitch;   // voix plus aiguë ou plus grave (personnages d'une conversation)
   const vi = nativeVoiceIdx[seg.lang === 'fr' ? 'fr' : 'tgt'];
   it.voice = (typeof vi === 'number' && vi >= 0) ? vi : -1;
   return it;

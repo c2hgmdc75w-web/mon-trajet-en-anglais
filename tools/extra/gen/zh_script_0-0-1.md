@@ -41,44 +41,48 @@
 - *(silence 3,0 s)*
 - **FR** — Très bien. Tu n'as rien oublié.
 
-## 3. Oreille — ≈ 1 min 30 s
+## 3. Oreille — ≈ 1 min 40 s
 
-- **FR** — Maintenant, on entraîne ton oreille. Écoute deux mots.
-- **FR** — Le premier, tu le connais. C'est venir. La voix monte.
-- **中文** — 来  *(lái)*
-- *(silence 2,0 s)*
-- **中文** — 来  *(lái)*
-- *(silence 2,0 s)*
-- **FR** — Le second est nouveau. C'est aller. La voix descend d'un coup, comme un ordre.
-- **中文** — 去  *(qù)*
-- *(silence 2,0 s)*
-- **中文** — 去  *(qù)*
-- *(silence 2,0 s)*
-- **FR** — Les deux, l'un après l'autre.
-- **中文** — 来  *(lái)*
+- **FR** — On entraîne ton oreille. En chinois, il y a quatre tons, plus un ton léger. Écoute-les sur un même petit son.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
 - *(silence 1,5 s)*
-- **中文** — 去  *(qù)*
-- *(silence 2,0 s)*
-- **FR** — À toi d'écouter. Est-ce que la voix monte, ou est-ce qu'elle descend ?
-- **中文** — 去  *(qù)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là descend. C'est aller.
-- **中文** — 来  *(lái)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là monte. C'est venir.
-- **中文** — 来  *(lái)*
-- *(silence 2,5 s)*
-- **FR** — Il monte encore. C'est venir.
-- **中文** — 去  *(qù)*
-- *(silence 2,5 s)*
-- **FR** — Il descend. C'est aller.
-- **中文** — 去  *(qù)*
-- *(silence 2,5 s)*
-- **FR** — Il descend. C'est aller.
-- **中文** — 来  *(lái)*
-- *(silence 2,5 s)*
-- **FR** — Il monte. C'est venir.
-- **FR** — Très bien. Ton oreille s'habitue déjà.
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
+- *(silence 1,5 s)*
+- **FR** — Troisième ton : la voix descend, grave, puis remonte à peine. C'est léger : écoute bien.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
+- **FR** — Dis seulement si la voix reste haute, monte, descend puis remonte à peine, ou tombe d'un coup.
+- **中文** — 十  *(shí)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 七  *(qī)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 五  *(wǔ)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 钱  *(qián)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 想  *(xiǎng)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 路  *(lù)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 四  *(sì)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
 
 ## 4. Bonjour — ≈ 1 min 20 s
 

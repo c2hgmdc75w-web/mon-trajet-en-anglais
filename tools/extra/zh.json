@@ -12472,159 +12472,175 @@
    ],
    [
     "f",
-    "Maintenant, on entraîne ton oreille. Écoute deux mots."
+    "On entraîne ton oreille. En chinois, il y a quatre tons, plus un ton léger. Écoute-les sur un même petit son."
    ],
    [
     "f",
-    "Le premier, tu le connais. C'est venir. La voix monte."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "来",
-    "lái"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "来",
-    "lái"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Le second est nouveau. C'est aller. La voix descend d'un coup, comme un ordre."
-   ],
-   [
-    "z",
-    "去",
-    "qù"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "去",
-    "qù"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Les deux, l'un après l'autre."
-   ],
-   [
-    "z",
-    "来",
-    "lái"
+    "妈",
+    "mā"
    ],
    [
     "w",
     1500
    ],
    [
-    "z",
-    "去",
-    "qù"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
     "f",
-    "À toi d'écouter. Est-ce que la voix monte, ou est-ce qu'elle descend ?"
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "去",
-    "qù"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend. C'est aller."
+    "Troisième ton : la voix descend, grave, puis remonte à peine. C'est léger : écoute bien."
    ],
    [
     "z",
-    "来",
-    "lái"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là monte. C'est venir."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "来",
-    "lái"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Il monte encore. C'est venir."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "去",
-    "qù"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Il descend. C'est aller."
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si la voix reste haute, monte, descend puis remonte à peine, ou tombe d'un coup."
    ],
    [
     "z",
-    "去",
-    "qù"
+    "十",
+    "shí"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il descend. C'est aller."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "来",
-    "lái"
+    "七",
+    "qī"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il monte. C'est venir."
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "五",
+    "wǔ"
+   ],
+   [
+    "w",
+    3000
    ],
    [
     "f",
-    "Très bien. Ton oreille s'habitue déjà."
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "钱",
+    "qián"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "想",
+    "xiǎng"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "路",
+    "lù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "四",
+    "sì"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
    ],
    [
     "sec",
@@ -13813,133 +13829,167 @@
    ],
    [
     "f",
-    "Maintenant, on entraîne ton oreille. Écoute deux mots."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Le premier, tu le connais. C'est il. La voix reste haute et bien plate."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "他",
-    "tā"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "他",
-    "tā"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Le second est nouveau. C'est habiter. La voix descend d'un coup."
-   ],
-   [
-    "z",
-    "住",
-    "zhù"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "住",
-    "zhù"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Les deux, l'un après l'autre."
-   ],
-   [
-    "z",
-    "他",
-    "tā"
+    "妈",
+    "mā"
    ],
    [
     "w",
     1500
    ],
    [
-    "z",
-    "住",
-    "zhù"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
     "f",
-    "À toi d'écouter. Est-ce que la voix reste haute, ou est-ce qu'elle descend ?"
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "住",
-    "zhù"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend. C'est habiter."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "他",
-    "tā"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là reste haut. C'est il."
-   ],
-   [
-    "f",
-    "Encore un mot nouveau. Reste haut, ou descend ?"
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "在",
-    "zài"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Il descend lui aussi. Tu vas l'apprendre tout de suite."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "他",
-    "tā"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Il reste haut. C'est il."
+    "À toi : pour chaque mot, dis ce que fait la voix."
+   ],
+   [
+    "z",
+    "吃",
+    "chī"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "学",
+    "xué"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "小",
+    "xiǎo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "人",
+    "rén"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "要",
+    "yào"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "八",
+    "bā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "十",
+    "shí"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
    ],
    [
     "f",
@@ -15324,145 +15374,167 @@
    ],
    [
     "f",
-    "Maintenant, on entraîne ton oreille. Deux mots nouveaux, que tu vas apprendre dans un instant."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Dans le premier, la voix reste haute et bien plate."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "车",
-    "chē"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Dans le second, la voix descend d'un coup."
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "坐",
-    "zuò"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "À toi d'écouter. Reste haut, ou descend ?"
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "坐",
-    "zuò"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "车",
-    "chē"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là reste haut."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "车",
-    "chē"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Il reste haut."
-   ],
-   [
-    "f",
-    "Deux autres mots. Dans le premier, la voix monte. C'est venir."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "来",
-    "lái"
+    "他",
+    "tā"
    ],
    [
     "w",
-    2000
+    3000
    ],
    [
     "f",
-    "Dans le second, elle descend. C'est un mot nouveau."
+    "Elle reste haute et droite. Premier ton."
    ],
    [
     "z",
-    "不",
-    "bù"
+    "九",
+    "jiǔ"
    ],
    [
     "w",
-    2000
+    3000
    ],
    [
     "f",
-    "À toi. Monte, ou descend ?"
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "z",
-    "不",
-    "bù"
+    "家",
+    "jiā"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Celui-là descend."
+    "Elle reste haute et droite. Premier ton."
    ],
    [
     "z",
-    "来",
-    "lái"
+    "我",
+    "wǒ"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Celui-là monte. C'est venir."
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "z",
-    "不",
-    "bù"
+    "天",
+    "tiān"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il descend."
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "卖",
+    "mài"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "房",
+    "fáng"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
    ],
    [
     "f",
@@ -16758,137 +16830,167 @@
    ],
    [
     "f",
-    "Maintenant, on entraîne ton oreille. Écoute deux mots que tu connais."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Le premier, c'est je. La voix est grave. Elle descend tout en bas, puis elle remonte un peu."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "我",
-    "wǒ"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "我",
-    "wǒ"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Le second, c'est il. La voix reste haute et bien plate."
-   ],
-   [
-    "z",
-    "他",
-    "tā"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Les deux, l'un après l'autre."
-   ],
-   [
-    "z",
-    "我",
-    "wǒ"
+    "妈",
+    "mā"
    ],
    [
     "w",
     1500
    ],
    [
-    "z",
-    "他",
-    "tā"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
     "f",
-    "À toi d'écouter. Est-ce que la voix est grave, ou haute ?"
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "你",
-    "nǐ"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là est grave. C'est tu."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "他",
-    "tā"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là est haut. C'est il."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "我",
-    "wǒ"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Il est grave. C'est je."
-   ],
-   [
-    "f",
-    "Un mot nouveau, maintenant. Grave, ou haut ?"
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "等",
-    "děng"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Il est grave lui aussi. Il veut dire attendre."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "他",
-    "tā"
+    "买",
+    "mǎi"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il est haut. C'est il."
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "房",
+    "fáng"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "四",
+    "sì"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "人",
+    "rén"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "六",
+    "liù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "走",
+    "zǒu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "吃",
+    "chī"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
    ],
    [
     "f",
@@ -18161,129 +18263,171 @@
    ],
    [
     "f",
-    "Un peu d'écoute. Voici deux mots nouveaux : le thé, puis boire."
-   ],
-   [
-    "z",
-    "茶",
-    "chá"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "喝",
-    "hē"
-   ],
-   [
-    "w",
-    2000
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Pour le thé, la voix monte. Pour boire, elle reste haute et plate."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "茶",
-    "chá"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "喝",
-    "hē"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "À toi. Écoute, et dis si la voix monte ou si elle reste haute."
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "喝",
-    "hē"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celle-là reste haute et plate. C'est boire."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "茶",
-    "chá"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celle-là monte. C'est le thé."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "来",
-    "lái"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle monte. C'est venir, que tu connais."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "他",
-    "tā"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Haute et plate. C'est il."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "茶",
-    "chá"
+    "鱼",
+    "yú"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Elle monte. Le thé."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "喝",
-    "hē"
+    "大",
+    "dà"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Haute et plate. Boire."
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "十",
+    "shí"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "去",
+    "qù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "书",
+    "shū"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "想",
+    "xiǎng"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "买",
+    "mǎi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -19670,7 +19814,154 @@
    ],
    [
     "f",
-    "Un peu d'écoute. Voici deux mots : bien, puis grand."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
+   ],
+   [
+    "f",
+    "Premier ton : la voix reste haute et droite."
+   ],
+   [
+    "z",
+    "妈",
+    "mā"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxième ton : la voix monte."
+   ],
+   [
+    "z",
+    "麻",
+    "má"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
+   ],
+   [
+    "z",
+    "马",
+    "mǎ"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Quatrième ton : la voix tombe d'un coup."
+   ],
+   [
+    "z",
+    "骂",
+    "mà"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Et le ton léger : court, sans effort."
+   ],
+   [
+    "z",
+    "吗",
+    "ma"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis ce que fait la voix."
+   ],
+   [
+    "z",
+    "不",
+    "bù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "房",
+    "fáng"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "卖",
+    "mài"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "他",
+    "tā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "小",
+    "xiǎo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "鱼",
+    "yú"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
@@ -19679,107 +19970,15 @@
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "大",
-    "dà"
-   ],
-   [
-    "w",
-    2000
+    3000
    ],
    [
     "f",
-    "Pour bien, la voix est grave : elle descend, puis remonte un peu. Pour grand, elle tombe d'un coup."
-   ],
-   [
-    "z",
-    "好",
-    "hǎo"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "大",
-    "dà"
-   ],
-   [
-    "w",
-    2000
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "f",
-    "À toi. Écoute, et dis si la voix est grave ou si elle tombe."
-   ],
-   [
-    "z",
-    "大",
-    "dà"
-   ],
-   [
-    "w",
-    2500
-   ],
-   [
-    "f",
-    "Celle-là tombe. C'est grand."
-   ],
-   [
-    "z",
-    "好",
-    "hǎo"
-   ],
-   [
-    "w",
-    2500
-   ],
-   [
-    "f",
-    "Celle-là est grave. C'est bien."
-   ],
-   [
-    "z",
-    "我",
-    "wǒ"
-   ],
-   [
-    "w",
-    2500
-   ],
-   [
-    "f",
-    "Grave. C'est je, que tu connais."
-   ],
-   [
-    "z",
-    "去",
-    "qù"
-   ],
-   [
-    "w",
-    2500
-   ],
-   [
-    "f",
-    "Elle tombe. C'est aller."
-   ],
-   [
-    "z",
-    "好",
-    "hǎo"
-   ],
-   [
-    "w",
-    2500
-   ],
-   [
-    "f",
-    "Grave. Bien."
+    "Très bien."
    ],
    [
     "sec",
@@ -21213,116 +21412,171 @@
    ],
    [
     "f",
-    "Un peu d'écoute. Voici deux mots nouveaux : acheter, puis vendre."
-   ],
-   [
-    "z",
-    "买",
-    "mǎi"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "卖",
-    "mài"
-   ],
-   [
-    "w",
-    2000
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Ce sont les mêmes sons. Pour acheter, la voix est grave. Pour vendre, elle tombe d'un coup."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "买",
-    "mǎi"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "卖",
-    "mài"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "À toi. Écoute, et dis si on achète ou si on vend."
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "卖",
-    "mài"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celle-là tombe. C'est vendre."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "买",
-    "mǎi"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celle-là est grave. C'est acheter."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "买",
-    "mǎi"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Grave. Acheter."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "卖",
-    "mài"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Elle tombe. Vendre."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "卖",
-    "mài"
+    "他",
+    "tā"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Elle tombe encore. Vendre."
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "走",
+    "zǒu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "八",
+    "bā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "来",
+    "lái"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "天",
+    "tiān"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "五",
+    "wǔ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "不",
+    "bù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -22727,16 +22981,128 @@
    ],
    [
     "f",
-    "Un peu d'écoute. Voici deux chiffres : trois, puis quatre."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
+   ],
+   [
+    "f",
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "三",
-    "sān"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2000
+    1500
+   ],
+   [
+    "f",
+    "Deuxième ton : la voix monte."
+   ],
+   [
+    "z",
+    "麻",
+    "má"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
+   ],
+   [
+    "z",
+    "马",
+    "mǎ"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Quatrième ton : la voix tombe d'un coup."
+   ],
+   [
+    "z",
+    "骂",
+    "mà"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Et le ton léger : court, sans effort."
+   ],
+   [
+    "z",
+    "吗",
+    "ma"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis ce que fait la voix."
+   ],
+   [
+    "z",
+    "看",
+    "kàn"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "家",
+    "jiā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "很",
+    "hěn"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "喝",
+    "hē"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
    ],
    [
     "z",
@@ -22745,123 +23111,41 @@
    ],
    [
     "w",
-    2000
+    3000
    ],
    [
     "f",
-    "Pour trois, la voix reste haute et plate. Pour quatre, elle descend."
-   ],
-   [
-    "f",
-    "À toi. Trois ou quatre ?"
+    "Elle tombe d'un coup. Quatrième ton."
    ],
    [
     "z",
-    "四",
-    "sì"
+    "白",
+    "bái"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Celui-là descend. C'est quatre."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "三",
-    "sān"
+    "好",
+    "hǎo"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Celui-là reste haut et plat. C'est trois."
-   ],
-   [
-    "z",
-    "四",
-    "sì"
-   ],
-   [
-    "w",
-    2500
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "f",
-    "Il descend. Quatre."
-   ],
-   [
-    "f",
-    "Maintenant, un, puis dix."
-   ],
-   [
-    "z",
-    "一",
-    "yī"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "z",
-    "十",
-    "shí"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Pour un, la voix reste haute et plate. Pour dix, elle monte."
-   ],
-   [
-    "f",
-    "À toi. Un ou dix ?"
-   ],
-   [
-    "z",
-    "十",
-    "shí"
-   ],
-   [
-    "w",
-    2500
-   ],
-   [
-    "f",
-    "Celui-là monte. C'est dix."
-   ],
-   [
-    "z",
-    "一",
-    "yī"
-   ],
-   [
-    "w",
-    2500
-   ],
-   [
-    "f",
-    "Celui-là reste haut. C'est un."
-   ],
-   [
-    "z",
-    "十",
-    "shí"
-   ],
-   [
-    "w",
-    2500
-   ],
-   [
-    "f",
-    "Il monte. Dix."
+    "Très bien."
    ],
    [
     "sec",
@@ -24269,128 +24553,171 @@
    ],
    [
     "f",
-    "On révise les quatre mélodies du chinois, avec quatre mots que tu connais."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Le thé. La voix monte."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "茶",
-    "chá"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Boire. La voix reste haute et plate."
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "喝",
-    "hē"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Acheter. La voix est grave. Elle descend, puis elle remonte."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "买",
-    "mǎi"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Vendre. La voix descend d'un coup."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "卖",
-    "mài"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Maintenant, écoute, et dis en français quel mot tu entends."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "卖",
-    "mài"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend. C'est vendre."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "茶",
-    "chá"
+    "六",
+    "liù"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Celui-là monte. C'est le thé."
+    "Elle tombe d'un coup. Quatrième ton."
    ],
    [
     "z",
-    "买",
-    "mǎi"
+    "人",
+    "rén"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Celui-là est grave. C'est acheter."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "喝",
-    "hē"
+    "走",
+    "zǒu"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Celui-là reste haut et plat. C'est boire."
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "z",
-    "卖",
-    "mài"
+    "吃",
+    "chī"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il descend. C'est vendre."
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "十",
+    "shí"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "去",
+    "qù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "五",
+    "wǔ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -25726,124 +26053,171 @@
    ],
    [
     "f",
-    "Écoute deux mots qui se ressemblent beaucoup. Seule la mélodie change."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Dix. La voix monte."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "十",
-    "shí"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Être. La voix descend."
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "是",
-    "shì"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Encore une fois. Dix, puis être."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "十",
-    "shí"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "是",
-    "shì"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Maintenant, écoute, et dis en français quel mot tu entends."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "是",
-    "shì"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend. C'est être."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "十",
-    "shí"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là monte. C'est dix."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "十",
-    "shí"
+    "来",
+    "lái"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il monte encore. C'est dix."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "是",
-    "shì"
+    "五",
+    "wǔ"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il descend. C'est être."
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "z",
-    "是",
-    "shì"
+    "谁",
+    "shéi"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il descend. C'est être."
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "卖",
+    "mài"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "飞",
+    "fēi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "四",
+    "sì"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "小",
+    "xiǎo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -27190,124 +27564,171 @@
    ],
    [
     "f",
-    "Écoute deux façons de dire tu et vous à une seule personne."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Tu. Tu le connais."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "你",
-    "nǐ"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Vous, le vous de politesse. Écoute la fin du mot : on entend un petit n."
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "您",
-    "nín"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Encore une fois. Tu, puis vous."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "你",
-    "nǐ"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "您",
-    "nín"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Maintenant, écoute, et dis si tu entends tu ou vous."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "您",
-    "nín"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "On entend le petit n à la fin. C'est vous."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "你",
-    "nǐ"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Pas de n à la fin. C'est tu."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "您",
-    "nín"
+    "学",
+    "xué"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Avec le petit n. C'est vous."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "您好。",
-    "Nín hǎo."
+    "小",
+    "xiǎo"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "C'est le bonjour poli, avec vous."
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "z",
-    "你好。",
-    "Nǐ hǎo."
+    "八",
+    "bā"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "C'est le bonjour de tous les jours, avec tu."
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "饭",
+    "fàn"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "家",
+    "jiā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "我",
+    "wǒ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "天",
+    "tiān"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -28638,137 +29059,171 @@
    ],
    [
     "f",
-    "Écoute deux mots qui se ressemblent. Le premier est nouveau."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Avoir. La voix est grave."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "有",
-    "yǒu"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Vouloir. Tu le connais. La voix descend."
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "要",
-    "yào"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Encore une fois. Avoir, puis vouloir."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "有",
-    "yǒu"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2000
-   ],
-   [
-    "z",
-    "要",
-    "yào"
-   ],
-   [
-    "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Maintenant, écoute, et dis en français quel mot tu entends."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "要",
-    "yào"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend. C'est vouloir."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "有",
-    "yǒu"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là est grave. C'est avoir."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "有",
-    "yǒu"
+    "天",
+    "tiān"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Grave, encore. C'est avoir."
+    "Elle reste haute et droite. Premier ton."
    ],
    [
     "z",
-    "要",
-    "yào"
+    "我",
+    "wǒ"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il descend. C'est vouloir."
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "z",
-    "我有",
-    "wǒ yǒu"
+    "看",
+    "kàn"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "C'est grave à la fin. J'ai."
+    "Elle tombe d'un coup. Quatrième ton."
    ],
    [
     "z",
-    "我要",
-    "wǒ yào"
+    "七",
+    "qī"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Ça descend à la fin. Je veux."
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "不",
+    "bù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "学",
+    "xué"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "路",
+    "lù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -30037,51 +30492,16 @@
    ],
    [
     "f",
-    "Écoute deux mots qui ont la même voyelle. Seule la mélodie change."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Boire. La voix reste haute et plate."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "喝",
-    "hē"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Affamé. C'est un mot nouveau. La voix descend."
-   ],
-   [
-    "z",
-    "饿",
-    "è"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Encore une fois, les deux."
-   ],
-   [
-    "z",
-    "喝",
-    "hē"
-   ],
-   [
-    "w",
-    1500
-   ],
-   [
-    "z",
-    "饿",
-    "è"
+    "妈",
+    "mā"
    ],
    [
     "w",
@@ -30089,85 +30509,154 @@
    ],
    [
     "f",
-    "Maintenant, devine. Boire, ou affamé ?"
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "饿",
-    "è"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend. C'est affamé."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "喝",
-    "hē"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Haut et plat. C'est boire."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "喝",
-    "hē"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Encore haut et plat. C'est boire."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "饿",
-    "è"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "La voix descend. C'est affamé."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "喝",
-    "hē"
+    "房",
+    "fáng"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il reste en haut. C'est boire."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "饿",
-    "è"
+    "七",
+    "qī"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il descend. C'est affamé. Bravo."
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "六",
+    "liù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "人",
+    "rén"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "要",
+    "yào"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "你",
+    "nǐ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "九",
+    "jiǔ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -31579,51 +32068,16 @@
    ],
    [
     "f",
-    "Écoute deux mots qui se ressemblent. Le premier, tu le connais."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Dix. La voix monte."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "十",
-    "shí"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Manger. C'est un mot nouveau. La voix reste haute et plate, et le début claque un peu plus."
-   ],
-   [
-    "z",
-    "吃",
-    "chī"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Encore une fois, les deux."
-   ],
-   [
-    "z",
-    "十",
-    "shí"
-   ],
-   [
-    "w",
-    1500
-   ],
-   [
-    "z",
-    "吃",
-    "chī"
+    "妈",
+    "mā"
    ],
    [
     "w",
@@ -31631,7 +32085,59 @@
    ],
    [
     "f",
-    "Maintenant, devine. Dix, ou manger ?"
+    "Deuxième ton : la voix monte."
+   ],
+   [
+    "z",
+    "麻",
+    "má"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
+   ],
+   [
+    "z",
+    "马",
+    "mǎ"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Quatrième ton : la voix tombe d'un coup."
+   ],
+   [
+    "z",
+    "骂",
+    "mà"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Et le ton léger : court, sans effort."
+   ],
+   [
+    "z",
+    "吗",
+    "ma"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
@@ -31640,11 +32146,11 @@
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Haut et plat. C'est manger."
+    "Elle reste haute et droite. Premier ton."
    ],
    [
     "z",
@@ -31653,63 +32159,80 @@
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Celui-là monte. C'est dix."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "十",
-    "shí"
+    "我",
+    "wǒ"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il monte encore. C'est dix."
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "z",
-    "吃",
-    "chī"
+    "门",
+    "mén"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il reste en haut. C'est manger."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "吃",
-    "chī"
+    "八",
+    "bā"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Haut et plat. C'est manger."
+    "Elle reste haute et droite. Premier ton."
    ],
    [
     "z",
-    "十",
-    "shí"
+    "谁",
+    "shéi"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "La voix monte. C'est dix. Bravo."
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "路",
+    "lù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -33135,128 +33658,171 @@
    ],
    [
     "f",
-    "Écoute deux mots qui commencent pareil. Le premier, tu le connais."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Il. La voix reste haute et plate."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "他",
-    "tā"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Trop. C'est un mot nouveau. La voix descend."
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "太",
-    "tài"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Tu as déjà entendu ce son, au début du mot épouse."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "太太",
-    "tàitai"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Maintenant, devine. Il, ou trop ?"
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "太",
-    "tài"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend. C'est trop."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "他",
-    "tā"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Haut et plat. C'est il."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "他",
-    "tā"
+    "买",
+    "mǎi"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il reste en haut. C'est il."
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "z",
-    "太",
-    "tài"
+    "天",
+    "tiān"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "La voix descend. C'est trop."
+    "Elle reste haute et droite. Premier ton."
    ],
    [
     "z",
-    "太",
-    "tài"
+    "很",
+    "hěn"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Il descend encore. C'est trop."
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "z",
-    "他",
-    "tā"
+    "八",
+    "bā"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Haut et plat. C'est il. Bravo."
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "是",
+    "shì"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "鱼",
+    "yú"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "车",
+    "chē"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -34716,51 +35282,16 @@
    ],
    [
     "f",
-    "Écoute deux mots. Les deux descendent. C'est le premier son qui change."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Ceci. Tu le connais."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "这",
-    "zhè"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Cela. C'est un son nouveau."
-   ],
-   [
-    "z",
-    "那",
-    "nà"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Encore une fois, les deux."
-   ],
-   [
-    "z",
-    "这",
-    "zhè"
-   ],
-   [
-    "w",
-    1500
-   ],
-   [
-    "z",
-    "那",
-    "nà"
+    "妈",
+    "mā"
    ],
    [
     "w",
@@ -34768,85 +35299,154 @@
    ],
    [
     "f",
-    "Maintenant, devine. Ceci, ou cela ?"
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "那",
-    "nà"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "C'est cela, ce qui est loin de toi."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "这",
-    "zhè"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "C'est ceci, ce qui est près de toi."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "这",
-    "zhè"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Encore ceci."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "那",
-    "nà"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "C'est cela."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "那个",
-    "nàge"
+    "鱼",
+    "yú"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Celui-là. Tu vas l'apprendre tout de suite."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "这个",
-    "zhège"
+    "喝",
+    "hē"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Celui-ci. Bravo."
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "茶",
+    "chá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "去",
+    "qù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "五",
+    "wǔ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "不",
+    "bù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "买",
+    "mǎi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -36293,98 +36893,171 @@
    ],
    [
     "f",
-    "Un peu d'écoute. Voici un mot nouveau : chercher. La voix est grave, elle descend puis remonte."
-   ],
-   [
-    "z",
-    "找",
-    "zhǎo"
-   ],
-   [
-    "w",
-    2500
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Et un mot que tu connais : s'asseoir. La voix descend d'un coup."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "坐",
-    "zuò"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Maintenant, devine. Chercher, ou s'asseoir ?"
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "坐",
-    "zuò"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend. C'est s'asseoir."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "找",
-    "zhǎo"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Grave, puis ça remonte. C'est chercher."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "坐",
-    "zuò"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Ça descend. S'asseoir."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "我坐地铁。",
-    "Wǒ zuò dìtiě."
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "S'asseoir. Je prends le métro."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "我找地铁。",
-    "Wǒ zhǎo dìtiě."
+    "想",
+    "xiǎng"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Chercher. Je cherche le métro."
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "学",
+    "xué"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "买",
+    "mǎi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "房",
+    "fáng"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "六",
+    "liù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "他",
+    "tā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "是",
+    "shì"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -37663,85 +38336,171 @@
    ],
    [
     "f",
-    "Un peu d'écoute, avec deux mots nouveaux. Le premier : chaud. La voix descend d'un coup."
-   ],
-   [
-    "z",
-    "热",
-    "rè"
-   ],
-   [
-    "w",
-    2500
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Le deuxième : froid. La voix est grave, elle descend puis remonte."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "冷",
-    "lěng"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Maintenant, devine. Chaud, ou froid ?"
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "冷",
-    "lěng"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là est grave. C'est froid."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "热",
-    "rè"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Celui-là descend. C'est chaud."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "冷",
-    "lěng"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Grave, puis ça remonte. Froid."
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "热",
-    "rè"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Ça descend. Chaud."
+    "À toi : pour chaque mot, dis ce que fait la voix."
+   ],
+   [
+    "z",
+    "是",
+    "shì"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "走",
+    "zǒu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "茶",
+    "chá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "z",
+    "饭",
+    "fàn"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "我",
+    "wǒ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "z",
+    "八",
+    "bā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "谁",
+    "shéi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte. Deuxième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",
@@ -39080,141 +39839,171 @@
    ],
    [
     "f",
-    "Un peu d'écoute. On révise les quatre mélodies du chinois, avec quatre mots que tu connais."
+    "On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger."
    ],
    [
     "f",
-    "Boire. La voix reste haute et plate."
+    "Premier ton : la voix reste haute et droite."
    ],
    [
     "z",
-    "喝",
-    "hē"
+    "妈",
+    "mā"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Le thé. La voix monte."
+    "Deuxième ton : la voix monte."
    ],
    [
     "z",
-    "茶",
-    "chá"
+    "麻",
+    "má"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Acheter. La voix est grave."
+    "Troisième ton : la voix descend, grave, puis remonte à peine."
    ],
    [
     "z",
-    "买",
-    "mǎi"
+    "马",
+    "mǎ"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Vendre. La voix descend."
+    "Quatrième ton : la voix tombe d'un coup."
    ],
    [
     "z",
-    "卖",
-    "mài"
+    "骂",
+    "mà"
    ],
    [
     "w",
-    2000
+    1500
    ],
    [
     "f",
-    "Maintenant, devine. Haut, qui monte, grave, ou qui descend ?"
+    "Et le ton léger : court, sans effort."
    ],
    [
     "z",
-    "茶",
-    "chá"
+    "吗",
+    "ma"
    ],
    [
     "w",
-    2500
+    1500
    ],
    [
     "f",
-    "Ça monte. C'est le thé."
+    "À toi : pour chaque mot, dis ce que fait la voix."
    ],
    [
     "z",
-    "卖",
-    "mài"
+    "门",
+    "mén"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Ça descend. C'est vendre."
+    "Elle monte. Deuxième ton."
    ],
    [
     "z",
-    "喝",
-    "hē"
+    "不",
+    "bù"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Haut et plat. C'est boire."
+    "Elle tombe d'un coup. Quatrième ton."
    ],
    [
     "z",
-    "买",
-    "mǎi"
+    "八",
+    "bā"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Grave. C'est acheter."
+    "Elle reste haute et droite. Premier ton."
    ],
    [
     "z",
-    "学",
-    "xué"
+    "很",
+    "hěn"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Ça monte, comme le thé. C'est un mot nouveau : apprendre."
+    "Elle descend, puis remonte à peine. Troisième ton."
    ],
    [
     "z",
-    "说",
-    "shuō"
+    "家",
+    "jiā"
    ],
    [
     "w",
-    2500
+    3000
    ],
    [
     "f",
-    "Haut et plat, comme boire. Encore un mot nouveau : parler."
+    "Elle reste haute et droite. Premier ton."
+   ],
+   [
+    "z",
+    "六",
+    "liù"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle tombe d'un coup. Quatrième ton."
+   ],
+   [
+    "z",
+    "好",
+    "hǎo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend, puis remonte à peine. Troisième ton."
+   ],
+   [
+    "f",
+    "Très bien."
    ],
    [
     "sec",

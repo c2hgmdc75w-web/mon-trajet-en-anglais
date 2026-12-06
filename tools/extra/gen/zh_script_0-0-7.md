@@ -44,34 +44,47 @@ Durée totale estimée : **≈ 15 min**.
 - **中文** — 我要茶。  *(Wǒ yào chá.)*
 - *(silence 3,0 s)*
 
-## 3. Oreille — ≈ 0 min 55 s
+## 3. Oreille — ≈ 1 min 20 s
 
-- **FR** — Un peu d'écoute. Voici deux mots nouveaux : acheter, puis vendre.
-- **中文** — 买  *(mǎi)*
-- *(silence 2,0 s)*
-- **中文** — 卖  *(mài)*
-- *(silence 2,0 s)*
-- **FR** — Ce sont les mêmes sons. Pour acheter, la voix est grave. Pour vendre, elle tombe d'un coup.
-- **中文** — 买  *(mǎi)*
-- *(silence 2,0 s)*
-- **中文** — 卖  *(mài)*
-- *(silence 2,0 s)*
-- **FR** — À toi. Écoute, et dis si on achète ou si on vend.
-- **中文** — 卖  *(mài)*
-- *(silence 2,5 s)*
-- **FR** — Celle-là tombe. C'est vendre.
-- **中文** — 买  *(mǎi)*
-- *(silence 2,5 s)*
-- **FR** — Celle-là est grave. C'est acheter.
-- **中文** — 买  *(mǎi)*
-- *(silence 2,5 s)*
-- **FR** — Grave. Acheter.
-- **中文** — 卖  *(mài)*
-- *(silence 2,5 s)*
-- **FR** — Elle tombe. Vendre.
-- **中文** — 卖  *(mài)*
-- *(silence 2,5 s)*
-- **FR** — Elle tombe encore. Vendre.
+- **FR** — On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
+- *(silence 1,5 s)*
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
+- *(silence 1,5 s)*
+- **FR** — Troisième ton : la voix descend, grave, puis remonte à peine.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi : pour chaque mot, dis ce que fait la voix.
+- **中文** — 他  *(tā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 走  *(zǒu)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 八  *(bā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 来  *(lái)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 天  *(tiān)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 五  *(wǔ)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 不  *(bù)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **FR** — Très bien.
 
 ## 4. Acheter, vendre — ≈ 2 min 10 s
 

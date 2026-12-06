@@ -9,12 +9,12 @@ if (!fs.existsSync(file)) { console.log('fichier absent : ' + file); process.exi
 const err = [], warn = [];
 const sylOf = t => t.normalize('NFC').toLowerCase().replace(/[.,!?;:…«»"]/g, ' ').split(/[\s-]+/).filter(Boolean);
 const hanOf = t => sylOf(t).join(' ');  // forme normalisée d'une ligne vietnamienne
-const steps = []; let lineNo = 0;
+const steps = []; let lineNo = 0, curSec = '';
 for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
   lineNo++; let m;
-  if ((m = line.match(/^##\s+(?:\d+\.\s*)?(.+?)\s+—\s+≈?.*$/))) steps.push(['sec', m[1].trim(), lineNo]);
+  if ((m = line.match(/^##\s+(?:\d+\.\s*)?(.+?)\s+—\s+≈?.*$/))) { curSec = m[1].trim(); steps.push(['sec', curSec, lineNo]); }
   else if ((m = line.match(/^- \*\*FR\*\* — (.+)$/))) steps.push(['f', m[1].trim(), lineNo]);
-  else if ((m = line.match(/^- \*\*VI\*\* — (.+?)\s*$/))) steps.push(['z', m[1].trim(), lineNo, '']);
+  else if ((m = line.match(/^- \*\*VI\*\* — (.+?)\s*$/))) steps.push(['z', m[1].trim(), lineNo, '', curSec]);
   else if ((m = line.match(/^- \*\(silence ([\d,\.]+) s\)\*\s*$/))) steps.push(['w', Math.round(parseFloat(m[1].replace(',', '.')) * 1000), lineNo]);
   else if (/^- /.test(line)) err.push(`ligne ${lineNo} : format non reconnu → ${line.slice(0, 70)}`);
   else if (/^## /.test(line)) err.push(`ligne ${lineNo} : titre de partie sans durée (« ## 3. Titre — ≈ 1 min 30 s »)`);
@@ -26,7 +26,18 @@ for (const re of need) { const i = secs.findIndex((t, k) => k > pos && re.test(t
 // vocabulaire autorisé
 const known = new Set(); plan.filter(x => x.n <= n).forEach(x => x.elements.forEach(e => sylOf(e[1]).forEach(c => known.add(c))));
 const zs = steps.filter(s => s[0] === 'z');
+// Partie Oreille (oreille_tons.js) : tous les mots sont permis, le but est le ton.
+// On vérifie qu'elle présente tous les tons puis fait deviner au moins 5 mots, avec assez de tons différents.
+const EAR = { toneOf: z => { const d = z[1].normalize('NFD'); return /\u0323/.test(d) ? 'nặng' : /\u0303/.test(d) ? 'ngã' : /\u0309/.test(d) ? 'hỏi' : /\u0301/.test(d) ? 'sắc' : /\u0300/.test(d) ? 'huyền' : 'ngang'; }, all: 6, min: 5 };
+if (n >= 2) {
+  const ez = zs.filter(z => /^Oreille/i.test(z[4]));
+  const shown = ez.slice(0, EAR.all), guess = ez.slice(EAR.all);
+  if (new Set(shown.map(EAR.toneOf)).size < EAR.all) err.push(`Oreille : présenter d'abord les ${EAR.all} tons, un par un`);
+  if (guess.length < 5 || guess.length > 10) err.push(`Oreille : 5 à 10 mots à deviner (trouvé ${guess.length})`);
+  if (new Set(guess.map(EAR.toneOf)).size < EAR.min) err.push(`Oreille : au moins ${EAR.min} tons différents dans les mots à deviner`);
+}
 for (const z of zs) {
+  if (/^Oreille/i.test(z[4])) continue;
   const bad = sylOf(z[1]).filter(c => !known.has(c));
   if (bad.length) err.push(`ligne ${z[2]} : « ${z[1]} » contient des mots pas encore appris (${[...new Set(bad)].join(' ')})`);
   if (!hanOf(z[1])) err.push(`ligne ${z[2]} : ligne VI vide`);

@@ -44,40 +44,47 @@ Durée totale estimée : **≈ 15 min**.
 - **中文** — 咖啡很贵。  *(Kāfēi hěn guì.)*
 - *(silence 3,0 s)*
 
-## 3. Oreille — ≈ 1 min 10 s
+## 3. Oreille — ≈ 1 min 20 s
 
-- **FR** — Un peu d'écoute. Voici deux chiffres : trois, puis quatre.
-- **中文** — 三  *(sān)*
-- *(silence 2,0 s)*
+- **FR** — On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
+- *(silence 1,5 s)*
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
+- *(silence 1,5 s)*
+- **FR** — Troisième ton : la voix descend, grave, puis remonte à peine.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi : pour chaque mot, dis ce que fait la voix.
+- **中文** — 看  *(kàn)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 家  *(jiā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 很  *(hěn)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 喝  *(hē)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
 - **中文** — 四  *(sì)*
-- *(silence 2,0 s)*
-- **FR** — Pour trois, la voix reste haute et plate. Pour quatre, elle descend.
-- **FR** — À toi. Trois ou quatre ?
-- **中文** — 四  *(sì)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là descend. C'est quatre.
-- **中文** — 三  *(sān)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là reste haut et plat. C'est trois.
-- **中文** — 四  *(sì)*
-- *(silence 2,5 s)*
-- **FR** — Il descend. Quatre.
-- **FR** — Maintenant, un, puis dix.
-- **中文** — 一  *(yī)*
-- *(silence 2,0 s)*
-- **中文** — 十  *(shí)*
-- *(silence 2,0 s)*
-- **FR** — Pour un, la voix reste haute et plate. Pour dix, elle monte.
-- **FR** — À toi. Un ou dix ?
-- **中文** — 十  *(shí)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là monte. C'est dix.
-- **中文** — 一  *(yī)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là reste haut. C'est un.
-- **中文** — 十  *(shí)*
-- *(silence 2,5 s)*
-- **FR** — Il monte. Dix.
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 白  *(bái)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 好  *(hǎo)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **FR** — Très bien.
 
 ## 4. Trois, quatre, cinq — ≈ 1 min 20 s
 

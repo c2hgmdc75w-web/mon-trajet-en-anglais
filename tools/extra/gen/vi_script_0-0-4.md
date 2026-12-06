@@ -37,33 +37,50 @@ Même modèle que la leçon 5 de chinois : **FR** = voix française, **VI** = vo
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 30 s
+## 3. Oreille — ≈ 1 min 20 s
 
-- **FR** — On entraîne ton oreille. Deux tons qui descendent, mais pas de la même façon.
-- **FR** — Le premier tombe net, comme un petit coup. C'est le ton de tu.
-- **VI** — bạn
-- *(silence 2,0 s)*
-- **VI** — bạn
-- *(silence 2,0 s)*
-- **FR** — Le second descend doucement, grave, sans s'arrêter. C'est le ton de Hà, dans Hanoï.
-- **VI** — Hà
-- *(silence 2,0 s)*
-- **VI** — Hà
-- *(silence 2,0 s)*
-- **FR** — À toi d'écouter. La voix tombe net, ou elle descend doucement ?
-- **VI** — rồi
-- *(silence 2,5 s)*
-- **FR** — Elle descend doucement. C'est le petit mot de l'action accomplie.
-- **VI** — họ
-- *(silence 2,5 s)*
-- **FR** — Elle tombe net. C'est ils.
-- **VI** — từ
-- *(silence 2,5 s)*
-- **FR** — Elle descend doucement. C'est depuis.
-- **VI** — bạn
-- *(silence 2,5 s)*
-- **FR** — Elle tombe net. C'est tu.
-- **FR** — Très bien. Tu vas retrouver ces deux tons dans les mots du jour.
+- **FR** — On entraîne ton oreille. Pour rappel, les six tons du vietnamien.
+- **FR** — La voix reste haute et droite.
+- **VI** — ma
+- *(silence 1,5 s)*
+- **FR** — La voix monte.
+- **VI** — má
+- *(silence 1,5 s)*
+- **FR** — La voix descend doucement, grave.
+- **VI** — mà
+- *(silence 1,5 s)*
+- **FR** — La voix descend bas, puis remonte à peine.
+- **VI** — mả
+- *(silence 1,5 s)*
+- **FR** — La voix monte en se cassant.
+- **VI** — mã
+- *(silence 1,5 s)*
+- **FR** — La voix tombe net, comme un petit coup.
+- **VI** — mạ
+- *(silence 1,5 s)*
+- **FR** — À toi : pour chaque mot, dis ce que fait la voix.
+- **VI** — có
+- *(silence 3,0 s)*
+- **FR** — Elle monte.
+- **VI** — xa
+- *(silence 3,0 s)*
+- **FR** — Elle reste droite.
+- **VI** — đợi
+- *(silence 3,0 s)*
+- **FR** — Elle tombe net.
+- **VI** — những
+- *(silence 3,0 s)*
+- **FR** — Elle monte en se cassant.
+- **VI** — cốc
+- *(silence 3,0 s)*
+- **FR** — Elle monte.
+- **VI** — cửa
+- *(silence 3,0 s)*
+- **FR** — Elle descend bas, puis remonte à peine.
+- **VI** — tiền
+- *(silence 3,0 s)*
+- **FR** — Elle descend doucement.
+- **FR** — Très bien.
 
 ## 4. Ma femme, mon mari — ≈ 2 min
 

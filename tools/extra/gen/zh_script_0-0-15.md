@@ -35,37 +35,47 @@
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 10 s
+## 3. Oreille — ≈ 1 min 20 s
 
-- **FR** — Écoute deux mots qui commencent pareil. Le premier, tu le connais.
-- **FR** — Il. La voix reste haute et plate.
-- **中文** — 他  *(tā)*
-- *(silence 2,0 s)*
-- **FR** — Trop. C'est un mot nouveau. La voix descend.
-- **中文** — 太  *(tài)*
-- *(silence 2,0 s)*
-- **FR** — Tu as déjà entendu ce son, au début du mot épouse.
-- **中文** — 太太  *(tàitai)*
-- *(silence 2,5 s)*
-- **FR** — Maintenant, devine. Il, ou trop ?
-- **中文** — 太  *(tài)*
-- *(silence 2,5 s)*
-- **FR** — Celui-là descend. C'est trop.
-- **中文** — 他  *(tā)*
-- *(silence 2,5 s)*
-- **FR** — Haut et plat. C'est il.
-- **中文** — 他  *(tā)*
-- *(silence 2,5 s)*
-- **FR** — Il reste en haut. C'est il.
-- **中文** — 太  *(tài)*
-- *(silence 2,5 s)*
-- **FR** — La voix descend. C'est trop.
-- **中文** — 太  *(tài)*
-- *(silence 2,5 s)*
-- **FR** — Il descend encore. C'est trop.
-- **中文** — 他  *(tā)*
-- *(silence 2,5 s)*
-- **FR** — Haut et plat. C'est il. Bravo.
+- **FR** — On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger.
+- **FR** — Premier ton : la voix reste haute et droite.
+- **中文** — 妈  *(mā)*
+- *(silence 1,5 s)*
+- **FR** — Deuxième ton : la voix monte.
+- **中文** — 麻  *(má)*
+- *(silence 1,5 s)*
+- **FR** — Troisième ton : la voix descend, grave, puis remonte à peine.
+- **中文** — 马  *(mǎ)*
+- *(silence 1,5 s)*
+- **FR** — Quatrième ton : la voix tombe d'un coup.
+- **中文** — 骂  *(mà)*
+- *(silence 1,5 s)*
+- **FR** — Et le ton léger : court, sans effort.
+- **中文** — 吗  *(ma)*
+- *(silence 1,5 s)*
+- **FR** — À toi : pour chaque mot, dis ce que fait la voix.
+- **中文** — 买  *(mǎi)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 天  *(tiān)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 很  *(hěn)*
+- *(silence 3,0 s)*
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
+- **中文** — 八  *(bā)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **中文** — 是  *(shì)*
+- *(silence 3,0 s)*
+- **FR** — Elle tombe d'un coup. Quatrième ton.
+- **中文** — 鱼  *(yú)*
+- *(silence 3,0 s)*
+- **FR** — Elle monte. Deuxième ton.
+- **中文** — 车  *(chē)*
+- *(silence 3,0 s)*
+- **FR** — Elle reste haute et droite. Premier ton.
+- **FR** — Très bien.
 
 ## 4. Trop — ≈ 1 min 40 s
 
