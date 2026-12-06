@@ -573,6 +573,7 @@ function estimateSpeechMs(text, lang, rate){
    1. Liaisons non faites : « mot à mot » → « mo ta mo ».
    2. Mot dit seul (mot à mot) finissant par « e » : le son est coupé → on écrit « eu »
       (je → jeu, ce → ceux, être → êtreu, parce que → parce queu). Pas pour é, ue, ée.
+      Même chose pour « je » cité comme un mot dans une phrase (« Avec je, on dit… »).
    Pour ajouter une règle : l'ajouter dans FR_VOICE (texte courant) ou frIsolated (mot seul). */
 // Questions : la voix française ne fait pas entendre l'intonation d'une question. On les
 // dit donc sous une forme qui s'entend sans intonation : inversion (« Tu vas à Paris ? »
@@ -721,7 +722,14 @@ const FR_VOICE = [
   // vient-il → vien til, vient-elle → vien telle, prend-on → pren ton (29/11 → 02/12/2026 :
   // « vient-il » était dit sans liaison). Une forme en -ent devant ils/elles est un pluriel,
   // traité juste au-dessus ; devant il, elle, on, c'est un singulier (vient, tient, sent).
-  [/\b(\p{L}+)([td])-(on|il|elle|ils|elles)\b/giu, (m, w, td, p) => (td === 't' && /en$/i.test(w) && /s$/i.test(p)) ? m : w + ' t' + p],
+  [/\b(\p{L}+)([td])-(on|il|elle|ils|elles)\b/giu, (m, w, td, p) => (td === 't' && /en$/i.test(w) && /s$/i.test(p)) ? m : w + ' t' + p],  // « je » cité comme un mot (mot à mot, points de grammaire : « āmi », je, « āpni »… ;
+  // « Avec je, on dit… » ; « Je se dit… ») : la voix le coupait en « j' », inaudible.
+  // On le fait dire « jeu » (demande d'Alexis, 06/12/2026). Seulement quand « je » ne peut
+  // pas être le sujet d'un verbe : suivi d'une ponctuation, de « se », « n'est », « est »,
+  // ou précédé de « avec », « pour », « sujet », « pronom », « le ». Jamais entre « » ni
+  // dans « puis-je ».
+  [/(?<![\p{L}'’-])(?<!«\s*)([Jj])e(?=\s*(?:[,.;:!?)»]|$)|\s+(?:se|s'|n'est|n'a|est)\b)/gu, '$1eu'],
+  [/(?<=(?<![\p{L}])(?:[Aa]vec|[Pp]our|sujet|pronom|[Ll]e)\s+)([Jj])e(?![\p{L}'’])/gu, '$1eu'],
 ];
 function frVoice(text){ text = frQuestions(text); for(const [re, rep] of FR_VOICE) text = text.replace(re, rep); return text; }
 function frIsolated(word){
