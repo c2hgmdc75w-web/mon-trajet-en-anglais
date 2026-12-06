@@ -33,7 +33,7 @@ const LANG = {
       ngang: ['ba', 'đi', 'tôi', 'cô', 'xa', 'ăn', 'ngon', 'hai', 'cho', 'xe', 'anh', 'em', 'mua', 'trên', 'nhau', 'ca'],
       sac: ['đến', 'có', 'bán', 'cá', 'lá', 'muốn', 'đắt', 'cốc', 'khách', 'tốt', 'nước', 'bốn', 'sống', 'ấy'],
       huyen: ['trà', 'rồi', 'nhà', 'gà', 'bà', 'mười', 'là', 'người', 'chồng', 'tiền', 'từ', 'phòng'],
-      hoi: ['ở', 'hỏi', 'bảy', 'phở', 'nhỏ', 'hơi', 'của', 'cửa', 'mở', 'ổn', 'biển'],
+      hoi: ['ở', 'hỏi', 'bảy', 'phở', 'nhỏ', 'bảo', 'của', 'cửa', 'mở', 'ổn', 'biển'],
       nga: ['cũng', 'sữa', 'mỡ', 'vẫn', 'nữa', 'đã', 'mũ', 'nghĩ', 'những', 'sẽ', 'ngõ'],
       nang: ['bạn', 'mệt', 'vợ', 'đợi', 'họ', 'một', 'chị', 'mẹ', 'đẹp', 'chợ', 'nặng'],
     },

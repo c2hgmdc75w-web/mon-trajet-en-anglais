@@ -59,9 +59,9 @@ Même modèle que la leçon 9 de chinois : **FR** = voix française, **VI** = vo
 - **VI** — mạ
 - *(silence 1,5 s)*
 - **FR** — À toi : pour chaque mot, dis ce que fait la voix.
-- **VI** — hơi
+- **VI** — bảo
 - *(silence 3,0 s)*
-- **FR** — Elle reste droite.
+- **FR** — Elle descend bas, puis remonte à peine.
 - **VI** — lá
 - *(silence 3,0 s)*
 - **FR** — Elle monte.
