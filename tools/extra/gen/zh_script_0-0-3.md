@@ -41,16 +41,16 @@
 - *(silence 3,0 s)*
 - **FR** — Très bien. Tu les as toutes retrouvées.
 
-## 3. Oreille — ≈ 1 min 40 s
+## 3. Oreille — ≈ 1 min 20 s
 
-- **FR** — On entraîne ton oreille. En chinois, il y a quatre tons, plus un ton léger. Écoute-les sur un même petit son.
+- **FR** — On entraîne ton oreille. Pour rappel, les quatre tons du chinois, et le ton léger.
 - **FR** — Premier ton : la voix reste haute et droite.
 - **中文** — 妈  *(mā)*
 - *(silence 1,5 s)*
 - **FR** — Deuxième ton : la voix monte.
 - **中文** — 麻  *(má)*
 - *(silence 1,5 s)*
-- **FR** — Troisième ton : la voix descend, grave, puis remonte un peu.
+- **FR** — Troisième ton : la voix descend, grave, puis remonte à peine.
 - **中文** — 马  *(mǎ)*
 - *(silence 1,5 s)*
 - **FR** — Quatrième ton : la voix tombe d'un coup.
@@ -59,20 +59,19 @@
 - **FR** — Et le ton léger : court, sans effort.
 - **中文** — 吗  *(ma)*
 - *(silence 1,5 s)*
-- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
-- **FR** — Dis seulement si la voix reste haute, monte, descend puis remonte, ou tombe d'un coup.
+- **FR** — À toi : pour chaque mot, dis ce que fait la voix.
 - **中文** — 他  *(tā)*
 - *(silence 3,0 s)*
 - **FR** — Elle reste haute et droite. Premier ton.
 - **中文** — 九  *(jiǔ)*
 - *(silence 3,0 s)*
-- **FR** — Elle descend, puis remonte. Troisième ton.
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
 - **中文** — 家  *(jiā)*
 - *(silence 3,0 s)*
 - **FR** — Elle reste haute et droite. Premier ton.
 - **中文** — 我  *(wǒ)*
 - *(silence 3,0 s)*
-- **FR** — Elle descend, puis remonte. Troisième ton.
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
 - **中文** — 天  *(tiān)*
 - *(silence 3,0 s)*
 - **FR** — Elle reste haute et droite. Premier ton.
@@ -82,7 +81,7 @@
 - **中文** — 房  *(fáng)*
 - *(silence 3,0 s)*
 - **FR** — Elle monte. Deuxième ton.
-- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
+- **FR** — Très bien.
 
 ## 4. Prendre un taxi — ≈ 2 min 20 s
 

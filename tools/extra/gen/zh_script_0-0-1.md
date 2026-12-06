@@ -50,7 +50,7 @@
 - **FR** — Deuxième ton : la voix monte.
 - **中文** — 麻  *(má)*
 - *(silence 1,5 s)*
-- **FR** — Troisième ton : la voix descend, grave, puis remonte un peu.
+- **FR** — Troisième ton : la voix descend, grave, puis remonte à peine. C'est léger : écoute bien.
 - **中文** — 马  *(mǎ)*
 - *(silence 1,5 s)*
 - **FR** — Quatrième ton : la voix tombe d'un coup.
@@ -60,7 +60,7 @@
 - **中文** — 吗  *(ma)*
 - *(silence 1,5 s)*
 - **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
-- **FR** — Dis seulement si la voix reste haute, monte, descend puis remonte, ou tombe d'un coup.
+- **FR** — Dis seulement si la voix reste haute, monte, descend puis remonte à peine, ou tombe d'un coup.
 - **中文** — 十  *(shí)*
 - *(silence 3,0 s)*
 - **FR** — Elle monte. Deuxième ton.
@@ -69,13 +69,13 @@
 - **FR** — Elle reste haute et droite. Premier ton.
 - **中文** — 五  *(wǔ)*
 - *(silence 3,0 s)*
-- **FR** — Elle descend, puis remonte. Troisième ton.
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
 - **中文** — 钱  *(qián)*
 - *(silence 3,0 s)*
 - **FR** — Elle monte. Deuxième ton.
 - **中文** — 想  *(xiǎng)*
 - *(silence 3,0 s)*
-- **FR** — Elle descend, puis remonte. Troisième ton.
+- **FR** — Elle descend, puis remonte à peine. Troisième ton.
 - **中文** — 路  *(lù)*
 - *(silence 3,0 s)*
 - **FR** — Elle tombe d'un coup. Quatrième ton.

@@ -41,9 +41,9 @@ Même modèle que la leçon 8 de chinois : **FR** = voix française, **VI** = vo
 - *(silence 3,0 s)*
 - **FR** — Très bien.
 
-## 3. Oreille — ≈ 1 min 40 s
+## 3. Oreille — ≈ 1 min 20 s
 
-- **FR** — On entraîne ton oreille. En vietnamien, il y a six tons. Écoute-les sur un même petit son.
+- **FR** — On entraîne ton oreille. Pour rappel, les six tons du vietnamien.
 - **FR** — La voix reste haute et droite.
 - **VI** — ma
 - *(silence 1,5 s)*
@@ -53,7 +53,7 @@ Même modèle que la leçon 8 de chinois : **FR** = voix française, **VI** = vo
 - **FR** — La voix descend doucement, grave.
 - **VI** — mà
 - *(silence 1,5 s)*
-- **FR** — La voix descend, puis remonte.
+- **FR** — La voix descend bas, puis remonte à peine.
 - **VI** — mả
 - *(silence 1,5 s)*
 - **FR** — La voix monte en se cassant.
@@ -62,20 +62,19 @@ Même modèle que la leçon 8 de chinois : **FR** = voix française, **VI** = vo
 - **FR** — La voix tombe net, comme un petit coup.
 - **VI** — mạ
 - *(silence 1,5 s)*
-- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
-- **FR** — Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net.
+- **FR** — À toi : pour chaque mot, dis ce que fait la voix.
 - **VI** — vợ
 - *(silence 3,0 s)*
 - **FR** — Elle tombe net.
 - **VI** — cửa
 - *(silence 3,0 s)*
-- **FR** — Elle descend, puis remonte.
+- **FR** — Elle descend bas, puis remonte à peine.
 - **VI** — hai
 - *(silence 3,0 s)*
 - **FR** — Elle reste droite.
 - **VI** — hỏi
 - *(silence 3,0 s)*
-- **FR** — Elle descend, puis remonte.
+- **FR** — Elle descend bas, puis remonte à peine.
 - **VI** — bán
 - *(silence 3,0 s)*
 - **FR** — Elle monte.
@@ -85,7 +84,7 @@ Même modèle que la leçon 8 de chinois : **FR** = voix française, **VI** = vo
 - **VI** — ngõ
 - *(silence 3,0 s)*
 - **FR** — Elle monte en se cassant.
-- **FR** — Très bien. Ton oreille s'affine à chaque leçon.
+- **FR** — Très bien.
 
 ## 4. Acheter — ≈ 1 min 50 s
 

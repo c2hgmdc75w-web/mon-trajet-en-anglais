@@ -53,7 +53,7 @@ Même modèle que la leçon 2 de chinois (`zh_script_0-0-1.md`) : **FR** = voix 
 - **FR** — La voix descend doucement, grave.
 - **VI** — mà
 - *(silence 1,5 s)*
-- **FR** — La voix descend, puis remonte.
+- **FR** — La voix descend bas, puis remonte à peine. C'est léger : écoute bien.
 - **VI** — mả
 - *(silence 1,5 s)*
 - **FR** — La voix monte en se cassant.
@@ -63,7 +63,7 @@ Même modèle que la leçon 2 de chinois (`zh_script_0-0-1.md`) : **FR** = voix 
 - **VI** — mạ
 - *(silence 1,5 s)*
 - **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
-- **FR** — Dis seulement si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net.
+- **FR** — Dis seulement si la voix reste droite, monte, descend doucement, descend bas puis remonte à peine, se casse, ou tombe net.
 - **VI** — ngon
 - *(silence 3,0 s)*
 - **FR** — Elle reste droite.
@@ -75,7 +75,7 @@ Même modèle que la leçon 2 de chinois (`zh_script_0-0-1.md`) : **FR** = voix 
 - **FR** — Elle tombe net.
 - **VI** — biển
 - *(silence 3,0 s)*
-- **FR** — Elle descend, puis remonte.
+- **FR** — Elle descend bas, puis remonte à peine.
 - **VI** — nhà
 - *(silence 3,0 s)*
 - **FR** — Elle descend doucement.

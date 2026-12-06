@@ -14,18 +14,18 @@ const fs = require('fs'), path = require('path');
 
 const LANG = {
   vi: {
-    label: 'VI', name: 'le vietnamien', count: 'six tons', minTones: 5,
+    label: 'VI', name: 'le vietnamien', recall: 'Pour rappel, les six tons du vietnamien.', count: 'six tons', minTones: 5,
     line: (w) => `- **VI** — ${w.w}`,
     // ordre de présentation et description dite par la voix française
     tones: [
       { id: 'ngang', show: 'ma', intro: 'La voix reste haute et droite.', answer: 'Elle reste droite.' },
       { id: 'sac', show: 'má', intro: 'La voix monte.', answer: 'Elle monte.' },
       { id: 'huyen', show: 'mà', intro: 'La voix descend doucement, grave.', answer: 'Elle descend doucement.' },
-      { id: 'hoi', show: 'mả', intro: 'La voix descend, puis remonte.', answer: 'Elle descend, puis remonte.' },
+      { id: 'hoi', show: 'mả', intro: 'La voix descend bas, puis remonte à peine. C\'est léger : écoute bien.', short: 'La voix descend bas, puis remonte à peine.', answer: 'Elle descend bas, puis remonte à peine.' },
       { id: 'nga', show: 'mã', intro: 'La voix monte en se cassant.', answer: 'Elle monte en se cassant.' },
       { id: 'nang', show: 'mạ', intro: 'La voix tombe net, comme un petit coup.', answer: 'Elle tombe net.' },
     ],
-    choices: "si la voix reste droite, monte, descend doucement, descend puis remonte, se casse, ou tombe net",
+    choices: "si la voix reste droite, monte, descend doucement, descend bas puis remonte à peine, se casse, ou tombe net",
     toneOf: (w) => { const d = w.normalize('NFD');
       if (/̣/.test(d)) return 'nang'; if (/̃/.test(d)) return 'nga'; if (/̉/.test(d)) return 'hoi';
       if (/́/.test(d)) return 'sac'; if (/̀/.test(d)) return 'huyen'; return 'ngang'; },
@@ -39,16 +39,16 @@ const LANG = {
     },
   },
   zh: {
-    label: '中文', name: 'le chinois', count: 'quatre tons, plus un ton léger', minTones: 4,
+    label: '中文', name: 'le chinois', recall: 'Pour rappel, les quatre tons du chinois, et le ton léger.', count: 'quatre tons, plus un ton léger', minTones: 4,
     line: (w) => `- **中文** — ${w.w}  *(${w.py})*`,
     tones: [
       { id: '1', show: ['妈', 'mā'], intro: 'Premier ton : la voix reste haute et droite.', answer: 'Elle reste haute et droite. Premier ton.' },
       { id: '2', show: ['麻', 'má'], intro: 'Deuxième ton : la voix monte.', answer: 'Elle monte. Deuxième ton.' },
-      { id: '3', show: ['马', 'mǎ'], intro: 'Troisième ton : la voix descend, grave, puis remonte un peu.', answer: 'Elle descend, puis remonte. Troisième ton.' },
+      { id: '3', show: ['马', 'mǎ'], intro: 'Troisième ton : la voix descend, grave, puis remonte à peine. C\'est léger : écoute bien.', short: 'Troisième ton : la voix descend, grave, puis remonte à peine.', answer: 'Elle descend, puis remonte à peine. Troisième ton.' },
       { id: '4', show: ['骂', 'mà'], intro: "Quatrième ton : la voix tombe d'un coup.", answer: "Elle tombe d'un coup. Quatrième ton." },
       { id: '0', show: ['吗', 'ma'], intro: 'Et le ton léger : court, sans effort.', answer: 'Elle est légère.' },
     ],
-    choices: "si la voix reste haute, monte, descend puis remonte, ou tombe d'un coup",
+    choices: "si la voix reste haute, monte, descend puis remonte à peine, ou tombe d'un coup",
     toneOf: (py) => /[āēīōūǖ]/.test(py) ? '1' : /[áéíóúǘ]/.test(py) ? '2' : /[ǎěǐǒǔǚ]/.test(py) ? '3' : /[àèìòùǜ]/.test(py) ? '4' : '0',
     pool: {
       '1': [['他', 'tā'], ['喝', 'hē'], ['书', 'shū'], ['天', 'tiān'], ['三', 'sān'], ['飞', 'fēi'], ['车', 'chē'], ['开', 'kāi'], ['家', 'jiā'], ['吃', 'chī'], ['八', 'bā'], ['七', 'qī']],
@@ -81,20 +81,25 @@ function words(code, n) {
   return out;
 }
 
+// Leçon 2 (première fois) : présentation complète. Leçons suivantes : rappel bref
+// (demande d'Alexis, 06/12/2026) — « Pour rappel, les six tons » puis chaque ton en une phrase.
 function section(code, n) {
-  const C = LANG[code], L = [];
-  L.push('## 3. Oreille — ≈ 1 min 40 s', '');
-  L.push(`- **FR** — On entraîne ton oreille. En ${C.name.replace(/^le /, '')}, il y a ${C.count}. Écoute-les sur un même petit son.`);
+  const C = LANG[code], L = [], first = n === 2;
+  L.push(first ? '## 3. Oreille — ≈ 1 min 40 s' : '## 3. Oreille — ≈ 1 min 20 s', '');
+  if (first) L.push(`- **FR** — On entraîne ton oreille. En ${C.name.replace(/^le /, '')}, il y a ${C.count}. Écoute-les sur un même petit son.`);
+  else L.push(`- **FR** — On entraîne ton oreille. ${C.recall}`);
   for (const t of C.tones) {
-    L.push(`- **FR** — ${t.intro}`);
+    L.push(`- **FR** — ${first ? t.intro : (t.short || t.intro)}`);
     L.push(C.line(code === 'zh' ? { w: t.show[0], py: t.show[1] } : { w: t.show }));
     L.push('- *(silence 1,5 s)*');
   }
-  L.push(`- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.`);
-  L.push(`- **FR** — Dis seulement ${C.choices}.`);
+  if (first) {
+    L.push(`- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.`);
+    L.push(`- **FR** — Dis seulement ${C.choices}.`);
+  } else L.push(`- **FR** — À toi : pour chaque mot, dis ce que fait la voix.`);
   const ws = words(code, n), ans = Object.fromEntries(C.tones.map(t => [t.id, t.answer]));
   for (const w of ws) { L.push(C.line(w)); L.push('- *(silence 3,0 s)*'); L.push(`- **FR** — ${ans[w.tone]}`); }
-  L.push('- **FR** — Très bien. Ton oreille s\'affine à chaque leçon.', '');
+  L.push(first ? '- **FR** — Très bien. Ton oreille s\'affine à chaque leçon.' : '- **FR** — Très bien.', '');
   return { text: L.join('\n'), ws };
 }
 
