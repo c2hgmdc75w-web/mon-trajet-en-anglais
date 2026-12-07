@@ -793,5 +793,270 @@
   "fr": "Mon ami veut manger épicé.",
   "tgt": "Bạn tôi muốn ăn cay.",
   "lit": "ami · je · vouloir · manger · épicé"
+ },
+ "0-0-15": {
+  "title": "Trop épicé !"
+ },
+ "0-0-15#0": {
+  "fr": "Merci, je ne bois pas d'alcool.",
+  "tgt": "Cảm ơn, tôi không uống rượu.",
+  "lit": "merci · je · ne pas · boire · alcool"
+ },
+ "0-0-15#1": {
+  "fr": "Le thé n'est pas trop sucré.",
+  "tgt": "Trà không ngọt lắm.",
+  "lit": "thé · ne pas · sucré · beaucoup"
+ },
+ "0-0-15#2": {
+  "fr": "Je ne suis pas pressé.",
+  "tgt": "Tôi không vội.",
+  "lit": "je · ne pas · pressé"
+ },
+ "0-0-15#3": {
+  "fr": "C'est trop cher !",
+  "tgt": "Đắt quá!",
+  "lit": "cher · trop"
+ },
+ "0-0-15#4": {
+  "fr": "Une bière, s'il vous plaît.",
+  "tgt": "Cho tôi một cốc bia.",
+  "lit": "donner · je · un · verre · bière"
+ },
+ "0-0-15#5": {
+  "fr": "C'est trop épicé !",
+  "tgt": "Cay quá!",
+  "lit": "épicé · trop"
+ },
+ "0-0-15#6": {
+  "fr": "Tu bois de l'alcool ?",
+  "tgt": "Bạn có uống rượu không?",
+  "lit": "tu · est-ce que · boire · alcool · ou pas"
+ },
+ "0-0-15#7": {
+  "fr": "La bière n'est pas trop chère.",
+  "tgt": "Bia không đắt lắm.",
+  "lit": "bière · ne pas · cher · beaucoup"
+ },
+ "0-0-15#8": {
+  "fr": "Le café est très sucré.",
+  "tgt": "Cà phê rất ngọt.",
+  "lit": "café · très · sucré"
+ },
+ "0-0-15#9": {
+  "fr": "Nous voulons deux bières.",
+  "tgt": "Chúng tôi muốn hai cốc bia.",
+  "lit": "nous · vouloir · deux · verre · bière"
+ },
+ "0-0-16": {
+  "title": "Celui-ci ou celui-là ?"
+ },
+ "0-0-16#0": {
+  "fr": "C'est combien, ça ?",
+  "tgt": "Cái này bao nhiêu tiền?",
+  "lit": "chose · ce · combien d'argent"
+ },
+ "0-0-16#1": {
+  "fr": "Et celui-là ?",
+  "tgt": "Còn cái kia?",
+  "lit": "et · chose · là-bas"
+ },
+ "0-0-16#2": {
+  "fr": "Je vais prendre celui-ci.",
+  "tgt": "Tôi muốn cái này.",
+  "lit": "je · vouloir · chose · ce"
+ },
+ "0-0-16#3": {
+  "fr": "Qu'est-ce que c'est ?",
+  "tgt": "Đây là cái gì?",
+  "lit": "ceci · être · chose · quoi"
+ },
+ "0-0-16#4": {
+  "fr": "C'est une mangue.",
+  "tgt": "Đây là xoài.",
+  "lit": "ceci · être · mangue"
+ },
+ "0-0-16#5": {
+  "fr": "Non, pas celui-là.",
+  "tgt": "Không phải cái kia.",
+  "lit": "ne pas · juste · chose · là-bas"
+ },
+ "0-0-16#6": {
+  "fr": "C'est quel fruit ?",
+  "tgt": "Đây là hoa quả gì?",
+  "lit": "ceci · être · fruit · quoi"
+ },
+ "0-0-16#7": {
+  "fr": "Celui-là est très cher.",
+  "tgt": "Cái kia rất đắt.",
+  "lit": "chose · là-bas · très · cher"
+ },
+ "0-0-16#8": {
+  "fr": "Tu veux manger quoi ?",
+  "tgt": "Bạn muốn ăn gì?",
+  "lit": "tu · vouloir · manger · quoi"
+ },
+ "0-0-16#9": {
+  "fr": "Je veux acheter des mangues.",
+  "tgt": "Tôi muốn mua xoài.",
+  "lit": "je · vouloir · acheter · mangue"
+ },
+ "0-0-17": {
+  "title": "Chercher un appartement"
+ },
+ "0-0-17#0": {
+  "fr": "Nous cherchons un logement.",
+  "tgt": "Chúng tôi tìm nhà.",
+  "lit": "nous · chercher · logement"
+ },
+ "0-0-17#1": {
+  "fr": "Ça te plaît, cette maison ?",
+  "tgt": "Bạn có thích cái nhà này không?",
+  "lit": "tu · est-ce que · aimer · chose · maison · ce · ou pas"
+ },
+ "0-0-17#2": {
+  "fr": "Oui, elle me plaît beaucoup.",
+  "tgt": "Tôi rất thích.",
+  "lit": "je · très · aimer"
+ },
+ "0-0-17#3": {
+  "fr": "Voici ma chambre.",
+  "tgt": "Đây là phòng của tôi.",
+  "lit": "ceci · être · chambre · de · moi"
+ },
+ "0-0-17#4": {
+  "fr": "La chambre est petite.",
+  "tgt": "Phòng rất nhỏ.",
+  "lit": "chambre · très · petit"
+ },
+ "0-0-17#5": {
+  "fr": "Elle n'aime pas le café.",
+  "tgt": "Cô ấy không thích cà phê.",
+  "lit": "elle · ne pas · aimer · café"
+ },
+ "0-0-17#6": {
+  "fr": "Cette chambre est confortable.",
+  "tgt": "Phòng này rất thoải mái.",
+  "lit": "chambre · ce · très · confortable"
+ },
+ "0-0-17#7": {
+  "fr": "J'aime beaucoup Hanoï.",
+  "tgt": "Tôi rất thích Hà Nội.",
+  "lit": "je · très · aimer · Hanoï"
+ },
+ "0-0-17#8": {
+  "fr": "Tu cherches quoi ?",
+  "tgt": "Bạn tìm gì?",
+  "lit": "tu · chercher · quoi"
+ },
+ "0-0-17#9": {
+  "fr": "Notre maison n'est pas grande.",
+  "tgt": "Nhà của chúng tôi không lớn.",
+  "lit": "maison · de · nous · ne pas · grand"
+ },
+ "0-0-18": {
+  "title": "Le temps qu’il fait"
+ },
+ "0-0-18#0": {
+  "fr": "Aujourd'hui, il fait très chaud.",
+  "tgt": "Hôm nay trời rất nóng.",
+  "lit": "aujourd'hui · ciel · très · chaud"
+ },
+ "0-0-18#1": {
+  "fr": "Demain, il fera froid.",
+  "tgt": "Ngày mai trời lạnh.",
+  "lit": "demain · ciel · froid"
+ },
+ "0-0-18#2": {
+  "fr": "Il fait beau ?",
+  "tgt": "Trời có đẹp không?",
+  "lit": "ciel · est-ce que · beau · ou pas"
+ },
+ "0-0-18#3": {
+  "fr": "Mon ami vient ce soir.",
+  "tgt": "Tối nay bạn tôi đến.",
+  "lit": "ce soir · ami · je · venir"
+ },
+ "0-0-18#4": {
+  "fr": "Demain, nous allons au lac de l'Épée.",
+  "tgt": "Ngày mai chúng tôi đi hồ Hoàn Kiếm.",
+  "lit": "demain · nous · aller · lac de l'Épée"
+ },
+ "0-0-18#5": {
+  "fr": "Il ne fait pas froid aujourd'hui.",
+  "tgt": "Hôm nay trời không lạnh.",
+  "lit": "aujourd'hui · ciel · ne pas · froid"
+ },
+ "0-0-18#6": {
+  "fr": "Tu viens demain ?",
+  "tgt": "Ngày mai bạn có đến không?",
+  "lit": "demain · tu · est-ce que · venir · ou pas"
+ },
+ "0-0-18#7": {
+  "fr": "L'eau est très chaude.",
+  "tgt": "Nước rất nóng.",
+  "lit": "eau · très · chaud"
+ },
+ "0-0-18#8": {
+  "fr": "Ce soir, nous mangeons un phở.",
+  "tgt": "Tối nay chúng tôi ăn phở.",
+  "lit": "ce soir · nous · manger · phở"
+ },
+ "0-0-18#9": {
+  "fr": "Il fait très beau aujourd'hui.",
+  "tgt": "Hôm nay trời rất đẹp.",
+  "lit": "aujourd'hui · ciel · très · beau"
+ },
+ "0-0-19": {
+  "title": "Je parle un peu vietnamien"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu vietnamien.",
+  "tgt": "Tôi biết nói một chút tiếng Việt.",
+  "lit": "je · savoir · parler · un peu · vietnamien"
+ },
+ "0-0-19#1": {
+  "fr": "Tu parles vietnamien ?",
+  "tgt": "Bạn có biết nói tiếng Việt không?",
+  "lit": "tu · est-ce que · savoir · parler · vietnamien · ou pas"
+ },
+ "0-0-19#2": {
+  "fr": "J'apprends le vietnamien.",
+  "tgt": "Tôi học tiếng Việt.",
+  "lit": "je · apprendre · vietnamien"
+ },
+ "0-0-19#3": {
+  "fr": "Il ne parle pas vietnamien.",
+  "tgt": "Anh ấy không biết nói tiếng Việt.",
+  "lit": "il · ne pas · savoir · parler · vietnamien"
+ },
+ "0-0-19#4": {
+  "fr": "J'aime beaucoup le vietnamien.",
+  "tgt": "Tôi rất thích tiếng Việt.",
+  "lit": "je · très · aimer · vietnamien"
+ },
+ "0-0-19#5": {
+  "fr": "Ma femme apprend aussi le vietnamien.",
+  "tgt": "Vợ tôi cũng học tiếng Việt.",
+  "lit": "épouse · je · aussi · apprendre · vietnamien"
+ },
+ "0-0-19#6": {
+  "fr": "Nous apprenons le vietnamien ensemble.",
+  "tgt": "Chúng tôi học tiếng Việt cùng nhau.",
+  "lit": "nous · apprendre · vietnamien · ensemble"
+ },
+ "0-0-19#7": {
+  "fr": "Vous parlez vietnamien ?",
+  "tgt": "Các bạn có biết nói tiếng Việt không?",
+  "lit": "vous · est-ce que · savoir · parler · vietnamien · ou pas"
+ },
+ "0-0-19#8": {
+  "fr": "Un petit peu.",
+  "tgt": "Một chút.",
+  "lit": "un peu"
+ },
+ "0-0-19#9": {
+  "fr": "Demain, je vais au Vietnam.",
+  "tgt": "Ngày mai tôi đi Việt Nam.",
+  "lit": "demain · je · aller · Vietnam"
  }
 }

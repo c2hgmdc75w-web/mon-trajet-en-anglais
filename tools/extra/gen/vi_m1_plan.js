@@ -166,7 +166,7 @@ module.exports = [
 
  { n: 18, title: 'Chercher un appartement',
    ear: "Chercher (tìm, grave) contre aimer (thích, qui monte).",
-   elements: [['chercher', 'tìm'], ['la maison, le logement', 'nhà', 'le même mot que dans les toilettes'], ['aimer, plaire', 'thích'], ['la chambre', 'phòng'], ['petit', 'nhỏ'], ['de, à qui', 'của', 'pour insister sur à qui c\'est'], ['confortable', 'thoải mái']],
+   elements: [['chercher', 'tìm'], ['la maison, le logement', 'nhà', 'le même mot que dans les toilettes'], ['aimer, plaire', 'thích'], ['la chambre', 'phòng'], ['petit', 'nhỏ'], ['grand', 'lớn'], ['de, à qui', 'của', 'pour insister sur à qui c\'est'], ['confortable', 'thoải mái']],
    phrases: [['Nous cherchons un logement.', 'Chúng tôi tìm nhà.', 'nous|Chúng tôi · chercher|tìm · logement|nhà'], ['Ça te plaît, cette maison ?', 'Bạn có thích cái nhà này không?', 'tu|Bạn · est-ce que|có · aimer|thích · chose|cái · maison|nhà · ce|này · ou pas|không'],
      ['Oui, elle me plaît beaucoup.', 'Tôi rất thích.', 'je|Tôi · très|rất · aimer|thích'], ['Voici ma chambre.', 'Đây là phòng của tôi.', 'ceci|Đây · être|là · chambre|phòng · de|của · moi|tôi'],
      ['La chambre est petite.', 'Phòng rất nhỏ.', 'chambre|Phòng · très|rất · petit|nhỏ'], ["Elle n'aime pas le café.", 'Cô ấy không thích cà phê.', 'elle|Cô ấy · ne pas|không · aimer|thích · café|cà phê'],
