@@ -1,1327 +1,5 @@
 {
  "notes": {
-  "0-0-0": [
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "le matin",
-      "朝早"
-     ],
-     [
-      "sept",
-      "七"
-     ],
-     [
-      "heure",
-      "點"
-     ],
-     [
-      "se lever",
-      "起身"
-     ]
-    ],
-    "note": "En cantonais, le verbe ne se conjugue jamais. Je, tu ou elle, se lever se dit toujours « hei2 san1 ».",
-    "say": {
-     "hei2 san1": "起身"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "hier",
-      "琴日"
-     ],
-     [
-      "huit",
-      "八"
-     ],
-     [
-      "heure",
-      "點"
-     ],
-     [
-      "se lever",
-      "起身"
-     ]
-    ],
-    "note": "Pour le passé, le verbe reste exactement le même. C'est le mot hier qui situe l'action. Hier se dit « kam4 jat6 ».",
-    "say": {
-     "kam4 jat6": "琴日"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "demain",
-      "聽日"
-     ],
-     [
-      "six",
-      "六"
-     ],
-     [
-      "heure",
-      "點"
-     ],
-     [
-      "se lever",
-      "起身"
-     ]
-    ],
-    "note": "Pour le futur non plus, rien ne change dans le verbe. On place le moment juste après le sujet. Demain se dit « ting1 jat6 ».",
-    "say": {
-     "ting1 jat6": "聽日"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "colocataire",
-      "室友"
-     ],
-     [
-      "très",
-      "好"
-     ],
-     [
-      "tard",
-      "晏"
-     ],
-     [
-      "se lever",
-      "起身"
-     ]
-    ],
-    "note": "Pour dire ma colocataire, on dit simplement moi colocataire, sans petit mot. Colocataire se dit « sat1 jau5 ».",
-    "say": {
-     "sat1 jau5": "室友"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "boire",
-      "飲"
-     ],
-     [
-      "tasse",
-      "杯"
-     ],
-     [
-      "chaud",
-      "熱"
-     ],
-     [
-      "thé au lait",
-      "奶茶"
-     ]
-    ],
-    "note": "Le verbe boire est le même pour tout le monde. Boire se dit « jam2 ».",
-    "say": {
-     "jam2": "飲"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "佢"
-     ],
-     [
-      "boire",
-      "飲"
-     ],
-     [
-      "café",
-      "咖啡"
-     ]
-    ],
-    "note": "Il et elle se disent exactement pareil en cantonais. Pour les deux, on dit « keoi5 ».",
-    "say": {
-     "keoi5": "佢"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "我哋"
-     ],
-     [
-      "le matin",
-      "朝早"
-     ],
-     [
-      "se doucher",
-      "沖涼"
-     ]
-    ],
-    "note": "Pour former nous, on ajoute un petit mot après je. Nous se dit « ngo5 dei6 ».",
-    "say": {
-     "ngo5 dei6": "我哋"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "tous les jours",
-      "日日"
-     ],
-     [
-      "prendre",
-      "搭"
-     ],
-     [
-      "métro",
-      "地鐵"
-     ],
-     [
-      "aller au travail",
-      "返工"
-     ]
-    ],
-    "note": "Pour dire tous les jours, on répète simplement le mot jour. Cela donne « jat6 jat6 ».",
-    "say": {
-     "jat6 jat6": "日日"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "佢"
-     ],
-     [
-      "hier",
-      "琴日"
-     ],
-     [
-      "prendre",
-      "搭"
-     ],
-     [
-      "minibus",
-      "小巴"
-     ],
-     [
-      "aller au travail",
-      "返工"
-     ]
-    ],
-    "note": "Aller travailler se dit en un seul mot, littéralement retourner au travail. On dit « faan1 gung1 ».",
-    "say": {
-     "faan1 gung1": "返工"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "le soir",
-      "夜晚"
-     ],
-     [
-      "rentrer",
-      "返"
-     ],
-     [
-      "maison",
-      "屋企"
-     ],
-     [
-      "dormir",
-      "瞓覺"
-     ]
-    ],
-    "note": "Plusieurs verbes se suivent sans aucun mot pour les relier. Rentrer à la maison se dit « faan1 uk1 kei2 ».",
-    "say": {
-     "faan1 uk1 kei2": "返屋企"
-    }
-   }
-  ],
-  "0-0-1": [
-   {
-    "words": [
-     [
-      "tôt",
-      "早"
-     ],
-     [
-      "matin",
-      "晨"
-     ]
-    ],
-    "note": "Le matin, on se salue en disant littéralement tôt matin. Bonjour se dit « zou2 san4 ».",
-    "say": {
-     "zou2 san4": "早晨"
-    }
-   },
-   {
-    "words": [
-     [
-      "un",
-      "一"
-     ],
-     [
-      "tasse",
-      "杯"
-     ],
-     [
-      "froid",
-      "凍"
-     ],
-     [
-      "thé au lait",
-      "奶茶"
-     ],
-     [
-      "s'il vous plaît",
-      "唔該"
-     ]
-    ],
-    "note": "Pour demander poliment, on ajoute une formule à la fin. S'il vous plaît se dit « m4 goi1 ».",
-    "say": {
-     "m4 goi1": "唔該"
-    }
-   },
-   {
-    "words": [
-     [
-      "un",
-      "一"
-     ],
-     [
-      "portion",
-      "份"
-     ],
-     [
-      "beurre",
-      "奶油"
-     ],
-     [
-      "toast",
-      "多"
-     ]
-    ],
-    "note": "Le mot toast est emprunté à l'anglais. Au cha chaan teng, on l'abrège souvent en « do1 ».",
-    "say": {
-     "do1": "多"
-    }
-   },
-   {
-    "words": [
-     [
-      "toast",
-      "多士"
-     ],
-     [
-      "très",
-      "好"
-     ],
-     [
-      "bon à manger",
-      "好食"
-     ]
-    ],
-    "note": "Pour dire qu'un plat est bon, on dit bon à manger. Délicieux se dit « hou2 sik6 ».",
-    "say": {
-     "hou2 sik6": "好食"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "呢"
-     ],
-     [
-      "tasse",
-      "杯"
-     ],
-     [
-      "thé au lait",
-      "奶茶"
-     ],
-     [
-      "très",
-      "好"
-     ],
-     [
-      "parfumé",
-      "香"
-     ]
-    ],
-    "note": "Pour dire ce ou cette, on dit « ni1 ». Il est suivi du mot de comptage, ici tasse.",
-    "say": {
-     "ni1": "呢"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "acheter",
-      "買"
-     ],
-     [
-      "pain",
-      "麵包"
-     ],
-     [
-      "il",
-      "佢"
-     ],
-     [
-      "vendre",
-      "賣"
-     ],
-     [
-      "pain",
-      "麵包"
-     ]
-    ],
-    "note": "Acheter et vendre ne diffèrent que par le ton. Acheter remonte un peu, vendre reste bas. Vendre se dit « maai6 ».",
-    "say": {
-     "maai6": "賣"
-    }
-   },
-   {
-    "words": [
-     [
-      "cha chaan teng",
-      "茶餐廳"
-     ],
-     [
-      "patron",
-      "老闆"
-     ],
-     [
-      "très",
-      "好"
-     ],
-     [
-      "occupé",
-      "忙"
-     ]
-    ],
-    "note": "Le cha chaan teng, c'est le café populaire de Hong Kong. Son nom veut dire restaurant à thé. On dit « caa4 caan1 teng1 ».",
-    "say": {
-     "caa4 caan1 teng1": "茶餐廳"
-    }
-   },
-   {
-    "words": [
-     [
-      "le matin",
-      "朝早"
-     ],
-     [
-      "très",
-      "好"
-     ],
-     [
-      "beaucoup",
-      "多"
-     ],
-     [
-      "personne",
-      "人"
-     ]
-    ],
-    "note": "Pour dire il y a beaucoup de monde, on dit très beaucoup personnes. Cela donne « hou2 do1 jan4 ».",
-    "say": {
-     "hou2 do1 jan4": "好多人"
-    }
-   },
-   {
-    "words": [
-     [
-      "un",
-      "一"
-     ],
-     [
-      "petit mot de comptage",
-      "個"
-     ],
-     [
-      "ananas",
-      "菠蘿"
-     ],
-     [
-      "pain",
-      "包"
-     ],
-     [
-      "s'il vous plaît",
-      "唔該"
-     ]
-    ],
-    "note": "Le pain à l'ananas ne contient pas d'ananas. C'est sa croûte dorée qui lui donne ce nom. On dit « bo1 lo4 baau1 ».",
-    "say": {
-     "bo1 lo4 baau1": "菠蘿包"
-    }
-   },
-   {
-    "words": [
-     [
-      "peu",
-      "少"
-     ],
-     [
-      "sucré",
-      "甜"
-     ],
-     [
-      "s'il vous plaît",
-      "唔該"
-     ]
-    ],
-    "note": "Pour commander moins sucré, on dit simplement peu sucré. Peu se dit « siu2 ».",
-    "say": {
-     "siu2": "少"
-    }
-   }
-  ],
-  "0-0-2": [
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "tu",
-      "你"
-     ],
-     [
-      "en haut",
-      "樓上"
-     ],
-     [
-      "voisin",
-      "鄰居"
-     ]
-    ],
-    "note": "Être, entre deux noms, se dit « hai6 ». Il ne change jamais de forme.",
-    "say": {
-     "hai6": "係"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "France",
-      "法國"
-     ],
-     [
-      "personne",
-      "人"
-     ],
-     [
-      "habiter",
-      "住"
-     ],
-     [
-      "dix",
-      "十"
-     ],
-     [
-      "étage",
-      "樓"
-     ]
-    ],
-    "note": "Pour dire sa nationalité, on dit le pays suivi du mot personne. Français se dit donc « faat3 gwok3 jan4 ».",
-    "say": {
-     "faat3 gwok3 jan4": "法國人"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "佢"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "je",
-      "我"
-     ],
-     [
-      "petit mot de comptage",
-      "個"
-     ],
-     [
-      "fille",
-      "女"
-     ]
-    ],
-    "note": "Pour dire ma fille, on glisse souvent un mot de comptage entre moi et fille. Ma fille se dit « ngo5 go3 neoi2 ».",
-    "say": {
-     "ngo5 go3 neoi2": "我個女"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "français",
-      "法文"
-     ],
-     [
-      "professeur",
-      "老師"
-     ]
-    ],
-    "note": "Professeur se dit « lou5 si1 ». On le place juste après la matière enseignée.",
-    "say": {
-     "lou5 si1": "老師"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "mari",
-      "老公"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "cuisinier",
-      "廚師"
-     ]
-    ],
-    "note": "Pour parler de son mari, on dit familièrement « lou5 gung1 ». Devant, on met simplement moi, sans petit mot.",
-    "say": {
-     "lou5 gung1": "老公"
-    }
-   },
-   {
-    "words": [
-     [
-      "il",
-      "佢"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "je",
-      "我"
-     ],
-     [
-      "collègue",
-      "同事"
-     ]
-    ],
-    "note": "Collègue se dit « tung4 si6 ». Littéralement, ce sont ceux qui font la même chose.",
-    "say": {
-     "tung4 si6": "同事"
-    }
-   },
-   {
-    "words": [
-     [
-      "Wong",
-      "黃"
-     ],
-     [
-      "monsieur",
-      "生"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "gardien",
-      "看更"
-     ]
-    ],
-    "note": "Monsieur se place après le nom de famille. Monsieur Wong se dit en abrégé « wong4 saang1 ».",
-    "say": {
-     "wong4 saang1": "黃生"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "我哋"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "nouveau",
-      "新"
-     ],
-     [
-      "locataire",
-      "租客"
-     ]
-    ],
-    "note": "L'adjectif se place devant le nom, comme dans nouveau locataire. Nouveau se dit « san1 ».",
-    "say": {
-     "san1": "新"
-    }
-   },
-   {
-    "words": [
-     [
-      "Chan",
-      "陳"
-     ],
-     [
-      "madame",
-      "太"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "propriétaire",
-      "業主"
-     ]
-    ],
-    "note": "Pour une dame mariée, on ajoute un petit mot après son nom de famille. Madame Chan se dit « can4 taai2 ».",
-    "say": {
-     "can4 taai2": "陳太"
-    }
-   },
-   {
-    "words": [
-     [
-      "très",
-      "好"
-     ],
-     [
-      "content",
-      "高興"
-     ],
-     [
-      "connaître",
-      "認識"
-     ],
-     [
-      "tu",
-      "你"
-     ]
-    ],
-    "note": "Pour dire enchanté, on dit très content de te connaître. Content se dit « gou1 hing3 ».",
-    "say": {
-     "gou1 hing3": "高興"
-    }
-   }
-  ],
-  "0-0-3": [
-   {
-    "words": [
-     [
-      "nous",
-      "我哋"
-     ],
-     [
-      "habiter",
-      "住"
-     ],
-     [
-      "à",
-      "喺"
-     ],
-     [
-      "Mong Kok",
-      "旺角"
-     ]
-    ],
-    "note": "Après habiter, on met un petit mot qui veut dire à. Ce petit mot, c'est « hai2 ».",
-    "say": {
-     "hai2": "喺"
-    }
-   },
-   {
-    "words": [
-     [
-      "il",
-      "佢"
-     ],
-     [
-      "à",
-      "喺"
-     ],
-     [
-      "Tsim Sha Tsui",
-      "尖沙咀"
-     ],
-     [
-      "aller au travail",
-      "返工"
-     ]
-    ],
-    "note": "Le lieu se dit avant le verbe, jamais après. On dit il, à Tsim Sha Tsui, travaille. Travailler se dit « faan1 gung1 ».",
-    "say": {
-     "faan1 gung1": "返工"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "你哋"
-     ],
-     [
-      "très",
-      "好"
-     ],
-     [
-      "bonne personne",
-      "好人"
-     ]
-    ],
-    "note": "Pour vous au pluriel, on ajoute le même petit mot que pour nous. Vous se dit « nei5 dei6 ».",
-    "say": {
-     "nei5 dei6": "你哋"
-    }
-   },
-   {
-    "words": [
-     [
-      "ils",
-      "佢哋"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "je",
-      "我"
-     ],
-     [
-      "papa",
-      "爸爸"
-     ],
-     [
-      "maman",
-      "媽媽"
-     ]
-    ],
-    "note": "Ils et elles se disent pareil, avec le petit mot du pluriel. On dit « keoi5 dei6 ».",
-    "say": {
-     "keoi5 dei6": "佢哋"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "ce soir",
-      "今晚"
-     ],
-     [
-      "frapper",
-      "打"
-     ],
-     [
-      "téléphone",
-      "電話"
-     ],
-     [
-      "à",
-      "俾"
-     ],
-     [
-      "tu",
-      "你"
-     ]
-    ],
-    "note": "Téléphoner se dit littéralement frapper le téléphone. On dit « daa2 din6 waa2 ».",
-    "say": {
-     "daa2 din6 waa2": "打電話"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "佢"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "je",
-      "我"
-     ],
-     [
-      "petite sœur",
-      "細妹"
-     ]
-    ],
-    "note": "En cantonais, on distingue toujours la petite et la grande sœur. Petite sœur se dit « sai3 mui2 ».",
-    "say": {
-     "sai3 mui2": "細妹"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "我哋"
-     ],
-     [
-      "le soir",
-      "夜晚"
-     ],
-     [
-      "à",
-      "喺"
-     ],
-     [
-      "maison",
-      "屋企"
-     ],
-     [
-      "ensemble",
-      "一齊"
-     ],
-     [
-      "manger",
-      "食"
-     ],
-     [
-      "riz",
-      "飯"
-     ]
-    ],
-    "note": "Pour dire dîner ou déjeuner, on dit simplement manger du riz. Prendre un repas se dit « sik6 faan6 ».",
-    "say": {
-     "sik6 faan6": "食飯"
-    }
-   },
-   {
-    "words": [
-     [
-      "ils",
-      "佢哋"
-     ],
-     [
-      "avoir",
-      "有"
-     ],
-     [
-      "deux",
-      "兩"
-     ],
-     [
-      "petit mot de comptage",
-      "個"
-     ],
-     [
-      "enfant",
-      "細路"
-     ]
-    ],
-    "note": "Devant un mot de comptage, deux ne se dit pas comme quand on compte. On dit « loeng5 ».",
-    "say": {
-     "loeng5": "兩"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "et",
-      "同"
-     ],
-     [
-      "je",
-      "我"
-     ],
-     [
-      "petit frère",
-      "細佬"
-     ],
-     [
-      "ensemble",
-      "一齊"
-     ],
-     [
-      "habiter",
-      "住"
-     ]
-    ],
-    "note": "Pour dire et entre deux personnes, on utilise « tung4 ». Ensemble se met juste avant le verbe.",
-    "say": {
-     "tung4": "同"
-    }
-   },
-   {
-    "words": [
-     [
-      "il",
-      "佢"
-     ],
-     [
-      "tous les jours",
-      "日日"
-     ],
-     [
-      "aider",
-      "幫"
-     ],
-     [
-      "elle",
-      "佢"
-     ]
-    ],
-    "note": "Aider se dit « bong1 ». Le même mot sert pour il et pour la, avant et après le verbe.",
-    "say": {
-     "bong1": "幫"
-    }
-   }
-  ],
-  "0-0-4": [
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "manger",
-      "食"
-     ],
-     [
-      "bœuf",
-      "牛肉"
-     ]
-    ],
-    "note": "Pour dire ne pas, on place un petit mot juste avant le verbe. Ce petit mot, c'est « m4 ».",
-    "say": {
-     "m4": "唔"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "佢"
-     ],
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "boire",
-      "飲"
-     ],
-     [
-      "café",
-      "咖啡"
-     ]
-    ],
-    "note": "Café vient de l'anglais et se dit « gaa3 fe1 ». Pour ne pas boire, on met simplement ne pas devant boire.",
-    "say": {
-     "gaa3 fe1": "咖啡"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "呢"
-     ],
-     [
-      "tasse",
-      "杯"
-     ],
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "je",
-      "我"
-     ],
-     [
-      "petit mot du possessif",
-      "嘅"
-     ],
-     [
-      "thé au lait",
-      "奶茶"
-     ]
-    ],
-    "note": "Ce n'est pas se dit « m4 hai6 ». On retrouve le petit mot de négation devant être.",
-    "say": {
-     "m4 hai6": "唔係"
-    }
-   },
-   {
-    "words": [
-     [
-      "poulet",
-      "雞"
-     ],
-     [
-      "riz",
-      "飯"
-     ],
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "cher",
-      "貴"
-     ]
-    ],
-    "note": "Avec un adjectif, la négation se place juste devant. Pas cher se dit « m4 gwai3 ».",
-    "say": {
-     "m4 gwai3": "唔貴"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "vouloir",
-      "要"
-     ],
-     [
-      "glace",
-      "冰"
-     ]
-    ],
-    "note": "Quand on commande, vouloir se dit « jiu3 ». Les glaçons, c'est simplement la glace.",
-    "say": {
-     "jiu3": "要"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "我"
-     ],
-     [
-      "aujourd'hui",
-      "今日"
-     ],
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "aller au travail",
-      "返工"
-     ]
-    ],
-    "note": "Le moment se place juste après le sujet. Aujourd'hui se dit « gam1 jat6 ».",
-    "say": {
-     "gam1 jat6": "今日"
-    }
-   },
-   {
-    "words": [
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "bon",
-      "好"
-     ],
-     [
-      "sens",
-      "意思"
-     ],
-     [
-      "je",
-      "我"
-     ],
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "être",
-      "係"
-     ],
-     [
-      "très",
-      "好"
-     ],
-     [
-      "comprendre",
-      "明"
-     ]
-    ],
-    "note": "Pour s'excuser poliment, on dit littéralement pas bon sens. Désolé se dit « m4 hou2 ji3 si3 ».",
-    "say": {
-     "m4 hou2 ji3 si3": "唔好意思"
-    }
-   },
-   {
-    "words": [
-     [
-      "les",
-      "啲"
-     ],
-     [
-      "soupe",
-      "湯"
-     ],
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "chaud",
-      "熱"
-     ]
-    ],
-    "note": "Devant un nom, ce petit mot veut dire les, quand on ne compte pas. On dit « di1 ».",
-    "say": {
-     "di1": "啲"
-    }
-   },
-   {
-    "words": [
-     [
-      "il",
-      "佢"
-     ],
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "manger",
-      "食"
-     ],
-     [
-      "piquant",
-      "辣"
-     ]
-    ],
-    "note": "Manger épicé se dit simplement manger piquant. Piquant se dit « laat6 ».",
-    "say": {
-     "laat6": "辣"
-    }
-   },
-   {
-    "words": [
-     [
-      "ne pas",
-      "唔"
-     ],
-     [
-      "loin",
-      "遠"
-     ],
-     [
-      "justement",
-      "就"
-     ],
-     [
-      "se trouver",
-      "喺"
-     ],
-     [
-      "à côté",
-      "隔籬"
-     ]
-    ],
-    "note": "Pour dire à côté, on utilise un mot très courant. Il se dit « gaak3 lei4 ».",
-    "say": {
-     "gaak3 lei4": "隔籬"
-    }
-   }
-  ],
   "0-0-5": [
    {
     "words": [
@@ -17795,11 +16473,11 @@
   "0-0-2": null,
   "0-0-3": null,
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Je ne mange pas de bœuf. — 我<b>唔</b>食牛肉。",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, le verbe ne change jamais : « ngo5 jam2 », je bois, « keoi5 jam2 », il boit. Deuxièmement, le cantonais a six tons, et la mélodie change le sens : « si1 », « si2 », « si3 », « si4 », « si5 » et « si6 » sont six mots différents. Troisièmement, être, entre deux noms, se dit « hai6 » : « keoi5 hai6 ngo5 tung4 si6 », il est mon collègue. Quatrièmement, les pronoms : « ngo5 », je, « nei5 », tu, « keoi5 », il ou elle, et on ajoute « dei6 » pour le pluriel : « ngo5 dei6 », nous. Enfin, pour dire non, on met « m4 » devant le mot : « m4 gwai3 », ce n'est pas cher.",
-   "exampleRo": "Ngo5 m4 sik6 ngau4 juk6.",
-   "lit": "je · ne pas · manger · bœuf · viande"
+   "title": "Ce que tu sais déjà sur les phrases cantonaises",
+   "example": "Ma femme vient avec moi. — 我太太<b>同</b>我<b>一齊</b>嚟。",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, le verbe ne change jamais. Je viens se dit « ngo5 lei4 ». Ils viennent se dit « keoi5 dei6 lei4 ». Deuxièmement, pour poser une question, on dit le verbe, puis ne pas, puis encore le verbe. Tu viens ? se dit « nei5 lei4 m4 lei4 ». Troisièmement, pour dire non, on met ce même petit mot juste devant le verbe. Il ne vient pas se dit « keoi5 m4 lei4 ». Quatrièmement, aussi, avec et ensemble se placent avant le verbe. Elle y va aussi se dit « keoi5 dou1 heoi3 ». Enfin, d'où l'on vient se dit avant venir, mais là où l'on va se dit juste après aller. Je viens de Paris se dit « ngo5 hai2 baa1 lai4 lei4 ». Nous allons à Hong Kong se dit « ngo5 dei6 heoi3 hoeng1 gong2 ». Et la voix compte : six tons, six mélodies. Tout le reste, ce sont des mots à assembler.",
+   "exampleRo": "Ngo5 taai3 taai2 tung4 ngo5 jat1 cai4 lei4.",
+   "lit": "je · épouse · avec · moi · ensemble · venir"
   },
   "0-0-5": null,
   "0-0-6": null,
@@ -17834,5 +16512,6624 @@
    "exampleRo": "Do1 ze6 nei5 bong1 sau2!",
    "lit": "merci · tu · aider"
   }
+ },
+ "scripts": {
+  "0-0-0": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 1. Arrivée à Hong Kong."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases."
+   ],
+   [
+    "f",
+    "Quand tu entends du cantonais, répète à voix haute pendant le silence."
+   ],
+   [
+    "f",
+    "Quand je te demande de traduire, essaie de répondre en cantonais avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+   ],
+   [
+    "sec",
+    "Venir, je"
+   ],
+   [
+    "f",
+    "Premier mot : venir."
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute bien : la voix descend, tout en bas."
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deuxième mot : je."
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ici, la voix part du bas et monte un peu. Le mot commence par un son du fond de la gorge, comme dans parking, à l'anglaise."
+   ],
+   [
+    "f",
+    "Je viens."
+   ],
+   [
+    "z",
+    "我嚟。",
+    "Ngo5 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "我嚟。",
+    "Ngo5 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "f",
+    "À toi. Venir."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Je viens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我嚟。",
+    "Ngo5 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Il, elle"
+   ],
+   [
+    "f",
+    "Pour dire il, et aussi pour dire elle, le cantonais n'a qu'un seul mot."
+   ],
+   [
+    "z",
+    "佢",
+    "keoi5"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "佢",
+    "keoi5"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il vient."
+   ],
+   [
+    "z",
+    "佢嚟。",
+    "Keoi5 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "佢嚟。",
+    "Keoi5 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient : c'est exactement pareil."
+   ],
+   [
+    "z",
+    "佢嚟。",
+    "Keoi5 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu remarques ? Je viens, il vient, elle vient : le verbe ne change pas. C'est toujours"
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "f",
+    "À toi. Il vient."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢嚟。",
+    "Keoi5 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je viens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我嚟。",
+    "Ngo5 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢嚟。",
+    "Keoi5 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Nous, tu, vous"
+   ],
+   [
+    "f",
+    "Pour dire nous, on ajoute un petit mot après je."
+   ],
+   [
+    "z",
+    "我哋",
+    "ngo5 dei6"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "我哋",
+    "ngo5 dei6"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous venons."
+   ],
+   [
+    "z",
+    "我哋嚟。",
+    "Ngo5 dei6 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "我哋嚟。",
+    "Ngo5 dei6 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Maintenant, tu."
+   ],
+   [
+    "z",
+    "你",
+    "nei5"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "你",
+    "nei5"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comme pour je, la voix part du bas et monte un peu."
+   ],
+   [
+    "f",
+    "Et pour vous, on ajoute le même petit mot du pluriel."
+   ],
+   [
+    "z",
+    "你哋",
+    "nei5 dei6"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "你哋",
+    "nei5 dei6"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous venez."
+   ],
+   [
+    "z",
+    "你哋嚟。",
+    "Nei5 dei6 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "你哋嚟。",
+    "Nei5 dei6 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et le verbe ne change toujours pas."
+   ],
+   [
+    "f",
+    "À toi. Nous."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "我哋",
+    "ngo5 dei6"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Nous venons."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我哋嚟。",
+    "Ngo5 dei6 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "你哋",
+    "nei5 dei6"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Vous venez."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你哋嚟。",
+    "Nei5 dei6 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il vient."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢嚟。",
+    "Keoi5 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Poser une question"
+   ],
+   [
+    "f",
+    "Pour poser une question, le cantonais a une astuce. On dit le verbe, puis ne pas, puis encore le verbe."
+   ],
+   [
+    "f",
+    "Voici ne pas. C'est un son fait la bouche fermée, et la voix descend."
+   ],
+   [
+    "z",
+    "唔",
+    "m4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "唔",
+    "m4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu viens ?"
+   ],
+   [
+    "z",
+    "你嚟唔嚟？",
+    "Nei5 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你嚟唔嚟？",
+    "Nei5 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "tu"
+   ],
+   [
+    "z",
+    "你",
+    "nei5"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "唔",
+    "m4"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : tu viens, tu ne viens pas ? Pas besoin de changer l'ordre des mots."
+   ],
+   [
+    "f",
+    "Vous venez ?"
+   ],
+   [
+    "z",
+    "你哋嚟唔嚟？",
+    "Nei5 dei6 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你哋嚟唔嚟？",
+    "Nei5 dei6 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Tu viens ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你嚟唔嚟？",
+    "Nei5 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il vient ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢嚟唔嚟？",
+    "Keoi5 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Vous venez ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你哋嚟唔嚟？",
+    "Nei5 dei6 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Aussi"
+   ],
+   [
+    "fw",
+    "aussi"
+   ],
+   [
+    "z",
+    "都",
+    "dou1"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "都",
+    "dou1"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la voix reste haute et bien droite."
+   ],
+   [
+    "z",
+    "都",
+    "dou1"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "z",
+    "我哋都嚟。",
+    "Ngo5 dei6 dou1 lei4."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我哋都嚟。",
+    "Ngo5 dei6 dou1 lei4."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "我哋",
+    "ngo5 dei6"
+   ],
+   [
+    "fw",
+    "aussi"
+   ],
+   [
+    "z",
+    "都",
+    "dou1"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "f",
+    "Aussi se place avant le verbe."
+   ],
+   [
+    "f",
+    "À toi. Elle vient aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢都嚟。",
+    "Keoi5 dou1 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je viens aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我都嚟。",
+    "Ngo5 dou1 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous venez aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你哋都嚟。",
+    "Nei5 dei6 dou1 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Hong Kong, nous voilà !"
+   ],
+   [
+    "f",
+    "Hong Kong. Le nom vient du cantonais. Mot à mot : le port parfumé."
+   ],
+   [
+    "z",
+    "香港",
+    "hoeng1 gong2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "香港",
+    "hoeng1 gong2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire que c'est fait, on met un petit mot juste après le verbe. La voix monte haut."
+   ],
+   [
+    "z",
+    "咗",
+    "zo2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "咗",
+    "zo2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Hong Kong, nous voilà !"
+   ],
+   [
+    "z",
+    "我哋嚟咗香港！",
+    "Ngo5 dei6 lei4 zo2 hoeng1 gong2!"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋嚟咗香港！",
+    "Ngo5 dei6 lei4 zo2 hoeng1 gong2!"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "我哋",
+    "ngo5 dei6"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "fw",
+    "petit mot de l'action accomplie"
+   ],
+   [
+    "z",
+    "咗",
+    "zo2"
+   ],
+   [
+    "fw",
+    "Hong Kong"
+   ],
+   [
+    "z",
+    "香港",
+    "hoeng1 gong2"
+   ],
+   [
+    "f",
+    "Il est arrivé !"
+   ],
+   [
+    "z",
+    "佢嚟咗！",
+    "Keoi5 lei4 zo2!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "佢嚟咗！",
+    "Keoi5 lei4 zo2!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Hong Kong, nous voilà !"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我哋嚟咗香港！",
+    "Ngo5 dei6 lei4 zo2 hoeng1 gong2!"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Elle est arrivée !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢嚟咗！",
+    "Keoi5 lei4 zo2!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je suis arrivé !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我嚟咗！",
+    "Ngo5 lei4 zo2!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "你哋嚟唔嚟？",
+    "Nei5 dei6 lei4 m4 lei4?"
+   ],
+   [
+    "z",
+    "我哋都嚟。",
+    "Ngo5 dei6 dou1 lei4."
+   ],
+   [
+    "z",
+    "佢嚟唔嚟？",
+    "Keoi5 lei4 m4 lei4?"
+   ],
+   [
+    "z",
+    "佢嚟咗。",
+    "Keoi5 lei4 zo2."
+   ],
+   [
+    "z",
+    "我哋嚟咗香港！",
+    "Ngo5 dei6 lei4 zo2 hoeng1 gong2!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "你哋嚟唔嚟？",
+    "Nei5 dei6 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez ?"
+   ],
+   [
+    "z",
+    "我哋都嚟。",
+    "Ngo5 dei6 dou1 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "z",
+    "佢嚟唔嚟？",
+    "Keoi5 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient ?"
+   ],
+   [
+    "z",
+    "佢嚟咗。",
+    "Keoi5 lei4 zo2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est arrivé."
+   ],
+   [
+    "z",
+    "我哋嚟咗香港！",
+    "Ngo5 dei6 lei4 zo2 hoeng1 gong2!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Hong Kong, nous voilà !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en cantonais."
+   ],
+   [
+    "f",
+    "Je viens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我嚟。",
+    "Ngo5 lei4."
+   ],
+   [
+    "f",
+    "Tu viens ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你嚟唔嚟？",
+    "Nei5 lei4 m4 lei4?"
+   ],
+   [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋都嚟。",
+    "Ngo5 dei6 dou1 lei4."
+   ],
+   [
+    "f",
+    "Vous venez."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你哋嚟。",
+    "Nei5 dei6 lei4."
+   ],
+   [
+    "f",
+    "Vous venez ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你哋嚟唔嚟？",
+    "Nei5 dei6 lei4 m4 lei4?"
+   ],
+   [
+    "f",
+    "Elle vient aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢都嚟。",
+    "Keoi5 dou1 lei4."
+   ],
+   [
+    "f",
+    "Il est arrivé !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢嚟咗！",
+    "Keoi5 lei4 zo2!"
+   ],
+   [
+    "f",
+    "Hong Kong, nous voilà !"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我哋嚟咗香港！",
+    "Ngo5 dei6 lei4 zo2 hoeng1 gong2!"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire une dizaine de phrases en cantonais. Tu as fini la première leçon."
+   ],
+   [
+    "f",
+    "Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-1": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 2. D'où viens-tu ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire bonjour, à dire d'où tu viens et où tu vas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en cantonais avant moi."
+   ],
+   [
+    "f",
+    "Je viens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我嚟。",
+    "Ngo5 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢都嚟。",
+    "Keoi5 dou1 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你哋嚟唔嚟？",
+    "Nei5 dei6 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋都嚟。",
+    "Ngo5 dei6 dou1 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu viens ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你嚟唔嚟？",
+    "Nei5 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est arrivé !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢嚟咗！",
+    "Keoi5 lei4 zo2!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Hong Kong, nous voilà !"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋嚟咗香港！",
+    "Ngo5 dei6 lei4 zo2 hoeng1 gong2!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. En cantonais, il y a six tons. Écoute-les sur un même petit son."
+   ],
+   [
+    "f",
+    "Premier ton : la voix reste haute et droite."
+   ],
+   [
+    "z",
+    "詩",
+    "si1"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxième ton : la voix part du milieu et monte haut."
+   ],
+   [
+    "z",
+    "史",
+    "si2"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisième ton : la voix reste droite, au milieu."
+   ],
+   [
+    "z",
+    "試",
+    "si3"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Quatrième ton : la voix descend tout en bas."
+   ],
+   [
+    "z",
+    "時",
+    "si4"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Cinquième ton : la voix part du bas et monte un peu. C'est léger : écoute bien."
+   ],
+   [
+    "z",
+    "市",
+    "si5"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Sixième ton : la voix reste droite, un peu plus bas que le troisième."
+   ],
+   [
+    "z",
+    "事",
+    "si6"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si la voix reste haute, monte haut, reste au milieu, descend tout en bas, monte un peu, ou reste basse."
+   ],
+   [
+    "z",
+    "靚",
+    "leng3"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste au milieu. Troisième ton."
+   ],
+   [
+    "z",
+    "賣",
+    "maai6"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste basse. Sixième ton."
+   ],
+   [
+    "z",
+    "糖",
+    "tong4"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend tout en bas. Quatrième ton."
+   ],
+   [
+    "z",
+    "多",
+    "do1"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute. Premier ton."
+   ],
+   [
+    "z",
+    "想",
+    "soeng2"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte haut. Deuxième ton."
+   ],
+   [
+    "z",
+    "外",
+    "ngoi6"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste basse. Sixième ton."
+   ],
+   [
+    "z",
+    "有",
+    "jau5"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte un peu. Cinquième ton."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
+   ],
+   [
+    "sec",
+    "Bonjour"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : bonjour."
+   ],
+   [
+    "z",
+    "你好",
+    "nei5 hou2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "你好",
+    "nei5 hou2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "toi"
+   ],
+   [
+    "z",
+    "你",
+    "nei5"
+   ],
+   [
+    "fw",
+    "bien"
+   ],
+   [
+    "z",
+    "好",
+    "hou2"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : toi, ça va bien. La voix monte un peu, puis monte haut."
+   ],
+   [
+    "f",
+    "À toi. Bonjour."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "你好。",
+    "Nei5 hou2."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Vous venez ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你哋嚟唔嚟？",
+    "Nei5 dei6 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "你好。",
+    "Nei5 hou2."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Elle vient aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢都嚟。",
+    "Keoi5 dou1 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Venir de Paris"
+   ],
+   [
+    "f",
+    "Paris. En cantonais, on le dit en deux syllabes."
+   ],
+   [
+    "z",
+    "巴黎",
+    "baa1 lai4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "巴黎",
+    "baa1 lai4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire depuis, un petit mot. La voix monte haut."
+   ],
+   [
+    "z",
+    "喺",
+    "hai2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "喺",
+    "hai2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Attention, l'ordre n'est pas celui du français. On dit d'abord d'où l'on vient, et venir à la fin."
+   ],
+   [
+    "f",
+    "Je viens de Paris."
+   ],
+   [
+    "z",
+    "我喺巴黎嚟。",
+    "Ngo5 hai2 baa1 lai4 lei4."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我喺巴黎嚟。",
+    "Ngo5 hai2 baa1 lai4 lei4."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "fw",
+    "depuis"
+   ],
+   [
+    "z",
+    "喺",
+    "hai2"
+   ],
+   [
+    "fw",
+    "Paris"
+   ],
+   [
+    "z",
+    "巴黎",
+    "baa1 lai4"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : moi, depuis Paris, je viens."
+   ],
+   [
+    "f",
+    "À toi. Il vient de Hong Kong."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢喺香港嚟。",
+    "Keoi5 hai2 hoeng1 gong2 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢喺巴黎嚟。",
+    "Keoi5 hai2 baa1 lai4 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Maintenant, la question. Où se dit :"
+   ],
+   [
+    "z",
+    "邊度",
+    "bin1 dou6"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "邊度",
+    "bin1 dou6"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le met à la place de la réponse. D'où viens-tu ?"
+   ],
+   [
+    "z",
+    "你喺邊度嚟？",
+    "Nei5 hai2 bin1 dou6 lei4?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你喺邊度嚟？",
+    "Nei5 hai2 bin1 dou6 lei4?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Mot à mot : toi, depuis où, tu viens ?"
+   ],
+   [
+    "f",
+    "À toi. D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你喺邊度嚟？",
+    "Nei5 hai2 bin1 dou6 lei4?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et réponds : je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我喺巴黎嚟。",
+    "Ngo5 hai2 baa1 lai4 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "D'où vient-elle ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢喺邊度嚟？",
+    "Keoi5 hai2 bin1 dou6 lei4?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Aller"
+   ],
+   [
+    "f",
+    "Aller."
+   ],
+   [
+    "z",
+    "去",
+    "heoi3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "去",
+    "heoi3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ici, la voix reste droite, au milieu. Et le lieu vient juste après, sans petit mot, comme en français."
+   ],
+   [
+    "f",
+    "Nous allons à Hong Kong."
+   ],
+   [
+    "z",
+    "我哋去香港。",
+    "Ngo5 dei6 heoi3 hoeng1 gong2."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我哋去香港。",
+    "Ngo5 dei6 heoi3 hoeng1 gong2."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "我哋",
+    "ngo5 dei6"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "去",
+    "heoi3"
+   ],
+   [
+    "fw",
+    "Hong Kong"
+   ],
+   [
+    "z",
+    "香港",
+    "hoeng1 gong2"
+   ],
+   [
+    "f",
+    "À toi. Je vais à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我去巴黎。",
+    "Ngo5 heoi3 baa1 lai4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et la question, avec la même astuce : aller, ne pas, aller. Tu vas à Hong Kong ?"
+   ],
+   [
+    "z",
+    "你去唔去香港？",
+    "Nei5 heoi3 m4 heoi3 hoeng1 gong2?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你去唔去香港？",
+    "Nei5 heoi3 m4 heoi3 hoeng1 gong2?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Tu vas à Hong Kong ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你去唔去香港？",
+    "Nei5 heoi3 m4 heoi3 hoeng1 gong2?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle y va aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢都去。",
+    "Keoi5 dou1 heoi3."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons aussi à Hong Kong."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我哋都去香港。",
+    "Ngo5 dei6 dou1 heoi3 hoeng1 gong2."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et avec le petit mot de l'action accomplie. Il y est allé."
+   ],
+   [
+    "z",
+    "佢去咗。",
+    "Keoi5 heoi3 zo2."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "佢去咗。",
+    "Keoi5 heoi3 zo2."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Il y est allé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢去咗。",
+    "Keoi5 heoi3 zo2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你去邊度？",
+    "Nei5 heoi3 bin1 dou6?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Bonjour. Tu viens ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你好。你嚟唔嚟？",
+    "Nei5 hou2. Nei5 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens aussi de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我都喺巴黎嚟。",
+    "Ngo5 dou1 hai2 baa1 lai4 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous allez à Paris ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你哋去唔去巴黎？",
+    "Nei5 dei6 heoi3 m4 heoi3 baa1 lai4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient de Hong Kong."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢喺香港嚟。",
+    "Keoi5 hai2 hoeng1 gong2 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu y vas ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你去唔去？",
+    "Nei5 heoi3 m4 heoi3?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'y vais aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我都去。",
+    "Ngo5 dou1 heoi3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你喺邊度嚟？",
+    "Nei5 hai2 bin1 dou6 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋去巴黎。",
+    "Ngo5 dei6 heoi3 baa1 lai4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "你好。",
+    "Nei5 hou2."
+   ],
+   [
+    "z",
+    "你好。你喺邊度嚟？",
+    "Nei5 hou2. Nei5 hai2 bin1 dou6 lei4?"
+   ],
+   [
+    "z",
+    "我喺巴黎嚟。你去唔去香港？",
+    "Ngo5 hai2 baa1 lai4 lei4. Nei5 heoi3 m4 heoi3 hoeng1 gong2?"
+   ],
+   [
+    "z",
+    "我去香港。佢都去。",
+    "Ngo5 heoi3 hoeng1 gong2. Keoi5 dou1 heoi3."
+   ],
+   [
+    "z",
+    "我哋都去香港。",
+    "Ngo5 dei6 dou1 heoi3 hoeng1 gong2."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "你好。",
+    "Nei5 hou2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "z",
+    "你好。你喺邊度嚟？",
+    "Nei5 hou2. Nei5 hai2 bin1 dou6 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. D'où viens-tu ?"
+   ],
+   [
+    "z",
+    "我喺巴黎嚟。你去唔去香港？",
+    "Ngo5 hai2 baa1 lai4 lei4. Nei5 heoi3 m4 heoi3 hoeng1 gong2?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de Paris. Tu vas à Hong Kong ?"
+   ],
+   [
+    "z",
+    "我去香港。佢都去。",
+    "Ngo5 heoi3 hoeng1 gong2. Keoi5 dou1 heoi3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à Hong Kong. Elle y va aussi."
+   ],
+   [
+    "z",
+    "我哋都去香港。",
+    "Ngo5 dei6 dou1 heoi3 hoeng1 gong2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons aussi à Hong Kong."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en cantonais."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你好。",
+    "Nei5 hou2."
+   ],
+   [
+    "f",
+    "Je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我喺巴黎嚟。",
+    "Ngo5 hai2 baa1 lai4 lei4."
+   ],
+   [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋都嚟。",
+    "Ngo5 dei6 dou1 lei4."
+   ],
+   [
+    "f",
+    "Tu vas à Hong Kong ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你去唔去香港？",
+    "Nei5 heoi3 m4 heoi3 hoeng1 gong2?"
+   ],
+   [
+    "f",
+    "Il vient de Hong Kong."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢喺香港嚟。",
+    "Keoi5 hai2 hoeng1 gong2 lei4."
+   ],
+   [
+    "f",
+    "Il est arrivé !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢嚟咗！",
+    "Keoi5 lei4 zo2!"
+   ],
+   [
+    "f",
+    "Je vais à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我去巴黎。",
+    "Ngo5 heoi3 baa1 lai4."
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你喺邊度嚟？",
+    "Nei5 hai2 bin1 dou6 lei4?"
+   ],
+   [
+    "f",
+    "Il y est allé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢去咗。",
+    "Keoi5 heoi3 zo2."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire bonjour, dire d'où tu viens et dire où tu vas."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-2": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 3. Où habites-tu ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu habites, et à parler de plusieurs personnes."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en cantonais avant moi."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "你好。",
+    "Nei5 hou2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我喺巴黎嚟。",
+    "Ngo5 hai2 baa1 lai4 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你喺邊度嚟？",
+    "Nei5 hai2 bin1 dou6 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas à Hong Kong ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你去唔去香港？",
+    "Nei5 heoi3 m4 heoi3 hoeng1 gong2?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我哋都嚟。",
+    "Ngo5 dei6 dou1 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y est allé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢去咗。",
+    "Keoi5 heoi3 zo2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle y va aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢都去。",
+    "Keoi5 dou1 heoi3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les six tons du cantonais."
+   ],
+   [
+    "f",
+    "Premier ton : la voix reste haute et droite."
+   ],
+   [
+    "z",
+    "詩",
+    "si1"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxième ton : la voix monte haut."
+   ],
+   [
+    "z",
+    "史",
+    "si2"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisième ton : la voix reste droite, au milieu."
+   ],
+   [
+    "z",
+    "試",
+    "si3"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Quatrième ton : la voix descend tout en bas."
+   ],
+   [
+    "z",
+    "時",
+    "si4"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Cinquième ton : la voix part du bas et monte un peu."
+   ],
+   [
+    "z",
+    "市",
+    "si5"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Sixième ton : la voix reste droite, un peu basse."
+   ],
+   [
+    "z",
+    "事",
+    "si6"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis ce que fait la voix."
+   ],
+   [
+    "z",
+    "多",
+    "do1"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute. Premier ton."
+   ],
+   [
+    "z",
+    "有",
+    "jau5"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte un peu. Cinquième ton."
+   ],
+   [
+    "z",
+    "二",
+    "ji6"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste basse. Sixième ton."
+   ],
+   [
+    "z",
+    "三",
+    "saam1"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute. Premier ton."
+   ],
+   [
+    "z",
+    "魚",
+    "jyu4"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend tout en bas. Quatrième ton."
+   ],
+   [
+    "z",
+    "四",
+    "sei3"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste au milieu. Troisième ton."
+   ],
+   [
+    "z",
+    "狗",
+    "gau2"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte haut. Deuxième ton."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Habiter à"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : habiter."
+   ],
+   [
+    "z",
+    "住",
+    "zyu6"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "住",
+    "zyu6"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La voix reste droite, un peu basse."
+   ],
+   [
+    "f",
+    "Pour dire habiter à, on garde le petit mot de la leçon d'hier. Il veut dire depuis, mais aussi à, ou dans."
+   ],
+   [
+    "z",
+    "住喺",
+    "zyu6 hai2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "住喺",
+    "zyu6 hai2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il habite à Hong Kong."
+   ],
+   [
+    "z",
+    "佢住喺香港。",
+    "Keoi5 zyu6 hai2 hoeng1 gong2."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢住喺香港。",
+    "Keoi5 zyu6 hai2 hoeng1 gong2."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "佢",
+    "keoi5"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "住",
+    "zyu6"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "喺",
+    "hai2"
+   ],
+   [
+    "fw",
+    "Hong Kong"
+   ],
+   [
+    "z",
+    "香港",
+    "hoeng1 gong2"
+   ],
+   [
+    "f",
+    "Ici, l'ordre est le même qu'en français."
+   ],
+   [
+    "f",
+    "Et la question, avec où à la place de la réponse. Tu habites où ?"
+   ],
+   [
+    "z",
+    "你住喺邊度？",
+    "Nei5 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你住喺邊度？",
+    "Nei5 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Tu habites où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你住喺邊度？",
+    "Nei5 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "J'habite à Hong Kong."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我住喺香港。",
+    "Ngo5 zyu6 hai2 hoeng1 gong2."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢住喺巴黎。",
+    "Keoi5 zyu6 hai2 baa1 lai4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "La France"
+   ],
+   [
+    "f",
+    "La France."
+   ],
+   [
+    "z",
+    "法國",
+    "faat3 gwok3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "法國",
+    "faat3 gwok3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deux syllabes courtes, qui s'arrêtent net. La voix reste au milieu."
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "z",
+    "我哋住喺法國。",
+    "Ngo5 dei6 zyu6 hai2 faat3 gwok3."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我哋住喺法國。",
+    "Ngo5 dei6 zyu6 hai2 faat3 gwok3."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Elle habite en France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢住喺法國。",
+    "Keoi5 zyu6 hai2 faat3 gwok3."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il vient de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢喺法國嚟。",
+    "Keoi5 hai2 faat3 gwok3 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu remarques ? Le même petit mot, deux places. Avant venir, il veut dire depuis. Après habiter, il veut dire à."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我喺法國嚟。",
+    "Ngo5 hai2 faat3 gwok3 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "J'habite en France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我住喺法國。",
+    "Ngo5 zyu6 hai2 faat3 gwok3."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Kowloon, Mong Kok"
+   ],
+   [
+    "f",
+    "Deux lieux de Hong Kong. D'abord Kowloon, la grande presqu'île en face de l'île."
+   ],
+   [
+    "z",
+    "九龍",
+    "gau2 lung4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "九龍",
+    "gau2 lung4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : les neuf dragons. Puis Mong Kok, un quartier très animé de Kowloon."
+   ],
+   [
+    "z",
+    "旺角",
+    "wong6 gok3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "旺角",
+    "wong6 gok3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "J'habite à Kowloon."
+   ],
+   [
+    "z",
+    "我住喺九龍。",
+    "Ngo5 zyu6 hai2 gau2 lung4."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我住喺九龍。",
+    "Ngo5 zyu6 hai2 gau2 lung4."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je vais à Kowloon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我去九龍。",
+    "Ngo5 heoi3 gau2 lung4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你去邊度？",
+    "Nei5 heoi3 bin1 dou6?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais à Mong Kok."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我去旺角。",
+    "Ngo5 heoi3 wong6 gok3."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu vas à Mong Kok ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你去唔去旺角？",
+    "Nei5 heoi3 m4 heoi3 wong6 gok3?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Ils, elles"
+   ],
+   [
+    "f",
+    "Pour dire ils, ou elles, tu connais déjà tout. Il, plus le petit mot du pluriel."
+   ],
+   [
+    "z",
+    "佢哋",
+    "keoi5 dei6"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "佢哋",
+    "keoi5 dei6"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ils habitent à Mong Kok."
+   ],
+   [
+    "z",
+    "佢哋住喺旺角。",
+    "Keoi5 dei6 zyu6 hai2 wong6 gok3."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢哋住喺旺角。",
+    "Keoi5 dei6 zyu6 hai2 wong6 gok3."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Ils viennent."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢哋嚟。",
+    "Keoi5 dei6 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ils habitent aussi à Kowloon."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢哋都住喺九龍。",
+    "Keoi5 dei6 dou1 zyu6 hai2 gau2 lung4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elles viennent de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢哋喺法國嚟。",
+    "Keoi5 dei6 hai2 faat3 gwok3 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Bonjour. Tu habites où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你好。你住喺邊度？",
+    "Nei5 hou2. Nei5 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Mong Kok."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我住喺旺角。",
+    "Ngo5 zyu6 hai2 wong6 gok3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ils habitent en France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢哋住喺法國。",
+    "Keoi5 dei6 zyu6 hai2 faat3 gwok3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à Kowloon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋去九龍。",
+    "Ngo5 dei6 heoi3 gau2 lung4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite aussi à Hong Kong."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢都住喺香港。",
+    "Keoi5 dou1 zyu6 hai2 hoeng1 gong2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你哋住喺邊度？",
+    "Nei5 dei6 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ils sont allés à Mong Kok."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢哋去咗旺角。",
+    "Keoi5 dei6 heoi3 zo2 wong6 gok3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "你好。你住喺邊度？",
+    "Nei5 hou2. Nei5 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "z",
+    "我住喺巴黎。佢哋住喺邊度？",
+    "Ngo5 zyu6 hai2 baa1 lai4. Keoi5 dei6 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "z",
+    "佢哋住喺九龍。",
+    "Keoi5 dei6 zyu6 hai2 gau2 lung4."
+   ],
+   [
+    "z",
+    "我都去九龍。",
+    "Ngo5 dou1 heoi3 gau2 lung4."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "你好。你住喺邊度？",
+    "Nei5 hou2. Nei5 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu habites où ?"
+   ],
+   [
+    "z",
+    "我住喺巴黎。佢哋住喺邊度？",
+    "Ngo5 zyu6 hai2 baa1 lai4. Keoi5 dei6 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Paris. Ils habitent où ?"
+   ],
+   [
+    "z",
+    "佢哋住喺九龍。",
+    "Keoi5 dei6 zyu6 hai2 gau2 lung4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ils habitent à Kowloon."
+   ],
+   [
+    "z",
+    "我都去九龍。",
+    "Ngo5 dou1 heoi3 gau2 lung4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais aussi à Kowloon."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en cantonais."
+   ],
+   [
+    "f",
+    "Il habite à Hong Kong."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢住喺香港。",
+    "Keoi5 zyu6 hai2 hoeng1 gong2."
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你住喺邊度？",
+    "Nei5 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "f",
+    "Ils habitent à Mong Kok."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢哋住喺旺角。",
+    "Keoi5 dei6 zyu6 hai2 wong6 gok3."
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我哋住喺法國。",
+    "Ngo5 dei6 zyu6 hai2 faat3 gwok3."
+   ],
+   [
+    "f",
+    "Il vient de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢喺法國嚟。",
+    "Keoi5 hai2 faat3 gwok3 lei4."
+   ],
+   [
+    "f",
+    "Je vais à Kowloon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我去九龍。",
+    "Ngo5 heoi3 gau2 lung4."
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "你去邊度？",
+    "Nei5 heoi3 bin1 dou6?"
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "你好。",
+    "Nei5 hou2."
+   ],
+   [
+    "f",
+    "Je vais à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我去巴黎。",
+    "Ngo5 heoi3 baa1 lai4."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire où tu habites, et parler de plusieurs personnes."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-3": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 4. Taxi, bus ou métro ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire comment tu te déplaces, et à dire non."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en cantonais avant moi."
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你住喺邊度？",
+    "Nei5 zyu6 hai2 bin1 dou6?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Kowloon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我住喺九龍。",
+    "Ngo5 zyu6 hai2 gau2 lung4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ils habitent à Mong Kok."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢哋住喺旺角。",
+    "Keoi5 dei6 zyu6 hai2 wong6 gok3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢喺法國嚟。",
+    "Keoi5 hai2 faat3 gwok3 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你哋嚟唔嚟？",
+    "Nei5 dei6 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est arrivé !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢嚟咗！",
+    "Keoi5 lei4 zo2!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à Hong Kong."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋去香港。",
+    "Ngo5 dei6 heoi3 hoeng1 gong2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les six tons du cantonais."
+   ],
+   [
+    "f",
+    "Premier ton : la voix reste haute et droite."
+   ],
+   [
+    "z",
+    "詩",
+    "si1"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxième ton : la voix monte haut."
+   ],
+   [
+    "z",
+    "史",
+    "si2"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisième ton : la voix reste droite, au milieu."
+   ],
+   [
+    "z",
+    "試",
+    "si3"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Quatrième ton : la voix descend tout en bas."
+   ],
+   [
+    "z",
+    "時",
+    "si4"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Cinquième ton : la voix part du bas et monte un peu."
+   ],
+   [
+    "z",
+    "市",
+    "si5"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Sixième ton : la voix reste droite, un peu basse."
+   ],
+   [
+    "z",
+    "事",
+    "si6"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis ce que fait la voix."
+   ],
+   [
+    "z",
+    "水",
+    "seoi2"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte haut. Deuxième ton."
+   ],
+   [
+    "z",
+    "夜",
+    "je6"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste basse. Sixième ton."
+   ],
+   [
+    "z",
+    "茶",
+    "caa4"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend tout en bas. Quatrième ton."
+   ],
+   [
+    "z",
+    "天",
+    "tin1"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute. Premier ton."
+   ],
+   [
+    "z",
+    "報",
+    "bou3"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste au milieu. Troisième ton."
+   ],
+   [
+    "z",
+    "杯",
+    "bui1"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute. Premier ton."
+   ],
+   [
+    "z",
+    "老",
+    "lou5"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte un peu. Cinquième ton."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Prendre un taxi"
+   ],
+   [
+    "f",
+    "Pour un taxi, un bus ou un métro, il y a un verbe spécial : prendre."
+   ],
+   [
+    "z",
+    "搭",
+    "daap3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "搭",
+    "daap3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un son court, qui s'arrête net. La voix reste au milieu."
+   ],
+   [
+    "f",
+    "Le taxi. C'est un mot venu de l'anglais, dit à la façon du cantonais."
+   ],
+   [
+    "z",
+    "的士",
+    "dik1 si2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "的士",
+    "dik1 si2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je prends un taxi."
+   ],
+   [
+    "z",
+    "我搭的士。",
+    "Ngo5 daap3 dik1 si2."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我搭的士。",
+    "Ngo5 daap3 dik1 si2."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "fw",
+    "prendre"
+   ],
+   [
+    "z",
+    "搭",
+    "daap3"
+   ],
+   [
+    "fw",
+    "taxi"
+   ],
+   [
+    "z",
+    "的士",
+    "dik1 si2"
+   ],
+   [
+    "f",
+    "À toi. Je prends un taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我搭的士。",
+    "Ngo5 daap3 dik1 si2."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu prends un taxi ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你搭唔搭的士？",
+    "Nei5 daap3 m4 daap3 dik1 si2?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ils prennent un taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢哋搭的士。",
+    "Keoi5 dei6 daap3 dik1 si2."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Le bus, le métro"
+   ],
+   [
+    "f",
+    "Le bus. Encore un mot venu de l'anglais."
+   ],
+   [
+    "z",
+    "巴士",
+    "baa1 si2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "巴士",
+    "baa1 si2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle prend le bus."
+   ],
+   [
+    "z",
+    "佢搭巴士。",
+    "Keoi5 daap3 baa1 si2."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢搭巴士。",
+    "Keoi5 daap3 baa1 si2."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le métro. Mot à mot : le fer sous la terre."
+   ],
+   [
+    "z",
+    "地鐵",
+    "dei6 tit3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "地鐵",
+    "dei6 tit3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu prends le métro ?"
+   ],
+   [
+    "z",
+    "你搭唔搭地鐵？",
+    "Nei5 daap3 m4 daap3 dei6 tit3?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你搭唔搭地鐵？",
+    "Nei5 daap3 m4 daap3 dei6 tit3?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Ils prennent aussi le métro."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢哋都搭地鐵。",
+    "Keoi5 dei6 dou1 daap3 dei6 tit3."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle prend le bus."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢搭巴士。",
+    "Keoi5 daap3 baa1 si2."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous prenez le bus ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你哋搭唔搭巴士？",
+    "Nei5 dei6 daap3 m4 daap3 baa1 si2?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "L'hôtel"
+   ],
+   [
+    "f",
+    "L'hôtel."
+   ],
+   [
+    "z",
+    "酒店",
+    "zau2 dim3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "酒店",
+    "zau2 dim3"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous allons à l'hôtel."
+   ],
+   [
+    "z",
+    "我哋去酒店。",
+    "Ngo5 dei6 heoi3 zau2 dim3."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我哋去酒店。",
+    "Ngo5 dei6 heoi3 zau2 dim3."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Pour dire en taxi, on dit d'abord le moyen, puis où l'on va. Je vais à l'hôtel en taxi."
+   ],
+   [
+    "z",
+    "我搭的士去酒店。",
+    "Ngo5 daap3 dik1 si2 heoi3 zau2 dim3."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我搭的士去酒店。",
+    "Ngo5 daap3 dik1 si2 heoi3 zau2 dim3."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "fw",
+    "prendre"
+   ],
+   [
+    "z",
+    "搭",
+    "daap3"
+   ],
+   [
+    "fw",
+    "taxi"
+   ],
+   [
+    "z",
+    "的士",
+    "dik1 si2"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "去",
+    "heoi3"
+   ],
+   [
+    "fw",
+    "hôtel"
+   ],
+   [
+    "z",
+    "酒店",
+    "zau2 dim3"
+   ],
+   [
+    "f",
+    "À toi. Vous allez à l'hôtel ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你哋去唔去酒店？",
+    "Nei5 dei6 heoi3 m4 heoi3 zau2 dim3?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais à l'hôtel en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我搭的士去酒店。",
+    "Ngo5 daap3 dik1 si2 heoi3 zau2 dim3."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle va à l'hôtel en métro."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢搭地鐵去酒店。",
+    "Keoi5 daap3 dei6 tit3 heoi3 zau2 dim3."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Dire non"
+   ],
+   [
+    "f",
+    "Pour dire non, tu connais déjà le petit mot. C'est celui du milieu de la question."
+   ],
+   [
+    "z",
+    "唔",
+    "m4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le met juste devant le verbe. Il ne vient pas."
+   ],
+   [
+    "z",
+    "佢唔嚟。",
+    "Keoi5 m4 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "佢唔嚟。",
+    "Keoi5 m4 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne prends pas le bus."
+   ],
+   [
+    "z",
+    "我唔搭巴士。",
+    "Ngo5 m4 daap3 baa1 si2."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我唔搭巴士。",
+    "Ngo5 m4 daap3 baa1 si2."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "唔",
+    "m4"
+   ],
+   [
+    "fw",
+    "prendre"
+   ],
+   [
+    "z",
+    "搭",
+    "daap3"
+   ],
+   [
+    "fw",
+    "bus"
+   ],
+   [
+    "z",
+    "巴士",
+    "baa1 si2"
+   ],
+   [
+    "f",
+    "À toi. Nous n'allons pas à Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我哋唔去巴黎。",
+    "Ngo5 dei6 m4 heoi3 baa1 lai4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il ne vient pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢唔嚟。",
+    "Keoi5 m4 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle ne prend pas le métro."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢唔搭地鐵。",
+    "Keoi5 m4 daap3 dei6 tit3."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu prends le métro ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你搭唔搭地鐵？",
+    "Nei5 daap3 m4 daap3 dei6 tit3?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je prends le bus."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "唔搭，我搭巴士。",
+    "M4 daap3, ngo5 daap3 baa1 si2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ils ne vont pas à l'hôtel."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢哋唔去酒店。",
+    "Keoi5 dei6 m4 heoi3 zau2 dim3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à Mong Kok en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我搭的士去旺角。",
+    "Ngo5 daap3 dik1 si2 heoi3 wong6 gok3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle n'habite pas à Kowloon."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢唔住喺九龍。",
+    "Keoi5 m4 zyu6 hai2 gau2 lung4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ils ne viennent pas."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢哋唔嚟。",
+    "Keoi5 dei6 m4 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu sais dire oui et non."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "你哋去唔去酒店？",
+    "Nei5 dei6 heoi3 m4 heoi3 zau2 dim3?"
+   ],
+   [
+    "z",
+    "去。我哋搭的士。你搭唔搭的士？",
+    "Heoi3. Ngo5 dei6 daap3 dik1 si2. Nei5 daap3 m4 daap3 dik1 si2?"
+   ],
+   [
+    "z",
+    "唔搭，我搭地鐵。",
+    "M4 daap3, ngo5 daap3 dei6 tit3."
+   ],
+   [
+    "z",
+    "佢哋都搭地鐵。",
+    "Keoi5 dei6 dou1 daap3 dei6 tit3."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "你哋去唔去酒店？",
+    "Nei5 dei6 heoi3 m4 heoi3 zau2 dim3?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous allez à l'hôtel ?"
+   ],
+   [
+    "z",
+    "去。我哋搭的士。你搭唔搭的士？",
+    "Heoi3. Ngo5 dei6 daap3 dik1 si2. Nei5 daap3 m4 daap3 dik1 si2?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. Nous prenons un taxi. Tu prends un taxi ?"
+   ],
+   [
+    "z",
+    "唔搭，我搭地鐵。",
+    "M4 daap3, ngo5 daap3 dei6 tit3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je prends le métro."
+   ],
+   [
+    "z",
+    "佢哋都搭地鐵。",
+    "Keoi5 dei6 dou1 daap3 dei6 tit3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ils prennent aussi le métro."
+   ],
+   [
+    "f",
+    "Tu remarques ? Pour répondre oui, on redit simplement le verbe. Pour non, ne pas, et le verbe."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en cantonais."
+   ],
+   [
+    "f",
+    "Je prends un taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我搭的士。",
+    "Ngo5 daap3 dik1 si2."
+   ],
+   [
+    "f",
+    "Elle prend le bus."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢搭巴士。",
+    "Keoi5 daap3 baa1 si2."
+   ],
+   [
+    "f",
+    "Vous allez à l'hôtel ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你哋去唔去酒店？",
+    "Nei5 dei6 heoi3 m4 heoi3 zau2 dim3?"
+   ],
+   [
+    "f",
+    "Je ne prends pas le bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我唔搭巴士。",
+    "Ngo5 m4 daap3 baa1 si2."
+   ],
+   [
+    "f",
+    "Il ne vient pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢唔嚟。",
+    "Keoi5 m4 lei4."
+   ],
+   [
+    "f",
+    "Nous n'allons pas à Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我哋唔去巴黎。",
+    "Ngo5 dei6 m4 heoi3 baa1 lai4."
+   ],
+   [
+    "f",
+    "Je vais à l'hôtel en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我搭的士去酒店。",
+    "Ngo5 daap3 dik1 si2 heoi3 zau2 dim3."
+   ],
+   [
+    "f",
+    "J'habite à Kowloon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我住喺九龍。",
+    "Ngo5 zyu6 hai2 gau2 lung4."
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你喺邊度嚟？",
+    "Nei5 hai2 bin1 dou6 lei4?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant prendre le taxi, le bus et le métro, et dire non."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-4": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 5. Ma femme, mon ami."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à parler de tes proches, et à dire avec qui tu y vas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en cantonais avant moi."
+   ],
+   [
+    "f",
+    "Je prends un taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我搭的士。",
+    "Ngo5 daap3 dik1 si2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu prends le métro ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你搭唔搭地鐵？",
+    "Nei5 daap3 m4 daap3 dei6 tit3?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne prends pas le bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我唔搭巴士。",
+    "Ngo5 m4 daap3 baa1 si2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋去酒店。",
+    "Ngo5 dei6 heoi3 zau2 dim3."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il ne vient pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢唔嚟。",
+    "Keoi5 m4 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我去巴黎。",
+    "Ngo5 heoi3 baa1 lai4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient de Hong Kong."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢喺香港嚟。",
+    "Keoi5 hai2 hoeng1 gong2 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les six tons du cantonais."
+   ],
+   [
+    "f",
+    "Premier ton : la voix reste haute et droite."
+   ],
+   [
+    "z",
+    "詩",
+    "si1"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxième ton : la voix monte haut."
+   ],
+   [
+    "z",
+    "史",
+    "si2"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisième ton : la voix reste droite, au milieu."
+   ],
+   [
+    "z",
+    "試",
+    "si3"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Quatrième ton : la voix descend tout en bas."
+   ],
+   [
+    "z",
+    "時",
+    "si4"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Cinquième ton : la voix part du bas et monte un peu."
+   ],
+   [
+    "z",
+    "市",
+    "si5"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Sixième ton : la voix reste droite, un peu basse."
+   ],
+   [
+    "z",
+    "事",
+    "si6"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis ce que fait la voix."
+   ],
+   [
+    "z",
+    "細",
+    "sai3"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste au milieu. Troisième ton."
+   ],
+   [
+    "z",
+    "開",
+    "hoi1"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste haute. Premier ton."
+   ],
+   [
+    "z",
+    "有",
+    "jau5"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte un peu. Cinquième ton."
+   ],
+   [
+    "z",
+    "行",
+    "haang4"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle descend tout en bas. Quatrième ton."
+   ],
+   [
+    "z",
+    "九",
+    "gau2"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte haut. Deuxième ton."
+   ],
+   [
+    "z",
+    "路",
+    "lou6"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle reste basse. Sixième ton."
+   ],
+   [
+    "z",
+    "水",
+    "seoi2"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle monte haut. Deuxième ton."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Ma femme, mon mari"
+   ],
+   [
+    "f",
+    "Épouse."
+   ],
+   [
+    "z",
+    "太太",
+    "taai3 taai2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "太太",
+    "taai3 taai2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : deux fois la même syllabe, mais la seconde monte."
+   ],
+   [
+    "f",
+    "Pour dire ma femme, on dit simplement : je, épouse."
+   ],
+   [
+    "z",
+    "我太太",
+    "ngo5 taai3 taai2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "我太太",
+    "ngo5 taai3 taai2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ma femme n'y va pas."
+   ],
+   [
+    "z",
+    "我太太唔去。",
+    "Ngo5 taai3 taai2 m4 heoi3."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我太太唔去。",
+    "Ngo5 taai3 taai2 m4 heoi3."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Mari."
+   ],
+   [
+    "z",
+    "老公",
+    "lou5 gung1"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "老公",
+    "lou5 gung1"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon mari."
+   ],
+   [
+    "z",
+    "我老公",
+    "ngo5 lou5 gung1"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À toi. Ma femme."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "我太太",
+    "ngo5 taai3 taai2"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Mon mari vient aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我老公都嚟。",
+    "Ngo5 lou5 gung1 dou1 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ma femme habite à Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我太太住喺巴黎。",
+    "Ngo5 taai3 taai2 zyu6 hai2 baa1 lai4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Mon ami, attendre"
+   ],
+   [
+    "f",
+    "Ami."
+   ],
+   [
+    "z",
+    "朋友",
+    "pang4 jau5"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "朋友",
+    "pang4 jau5"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon ami, c'est encore : je, ami."
+   ],
+   [
+    "z",
+    "我朋友",
+    "ngo5 pang4 jau5"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et son ami : il, ami. Son ami habite à Hong Kong."
+   ],
+   [
+    "z",
+    "佢朋友住喺香港。",
+    "Keoi5 pang4 jau5 zyu6 hai2 hoeng1 gong2."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "佢朋友住喺香港。",
+    "Keoi5 pang4 jau5 zyu6 hai2 hoeng1 gong2."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Attendre."
+   ],
+   [
+    "z",
+    "等",
+    "dang2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "等",
+    "dang2"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon ami nous attend."
+   ],
+   [
+    "z",
+    "我朋友等我哋。",
+    "Ngo5 pang4 jau5 dang2 ngo5 dei6."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我朋友等我哋。",
+    "Ngo5 pang4 jau5 dang2 ngo5 dei6."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "fw",
+    "ami"
+   ],
+   [
+    "z",
+    "朋友",
+    "pang4 jau5"
+   ],
+   [
+    "fw",
+    "attendre"
+   ],
+   [
+    "z",
+    "等",
+    "dang2"
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "我哋",
+    "ngo5 dei6"
+   ],
+   [
+    "f",
+    "Je, moi, nous : c'est le même mot avant et après le verbe."
+   ],
+   [
+    "f",
+    "À toi. Je t'attends."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我等你。",
+    "Ngo5 dang2 nei5."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous attendez un taxi ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你哋等唔等的士？",
+    "Nei5 dei6 dang2 m4 dang2 dik1 si2?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami prend aussi le bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我朋友都搭巴士。",
+    "Ngo5 pang4 jau5 dou1 daap3 baa1 si2."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ma femme nous attend."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我太太等我哋。",
+    "Ngo5 taai3 taai2 dang2 ngo5 dei6."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Avec, ensemble"
+   ],
+   [
+    "f",
+    "Avec."
+   ],
+   [
+    "z",
+    "同",
+    "tung4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "同",
+    "tung4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ensemble."
+   ],
+   [
+    "z",
+    "一齊",
+    "jat1 cai4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "一齊",
+    "jat1 cai4"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous y allons ensemble."
+   ],
+   [
+    "z",
+    "我哋一齊去。",
+    "Ngo5 dei6 jat1 cai4 heoi3."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我哋一齊去。",
+    "Ngo5 dei6 jat1 cai4 heoi3."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Avec qui l'on va se dit avant le verbe, et on ajoute souvent ensemble. Ma femme vient avec moi."
+   ],
+   [
+    "z",
+    "我太太同我一齊嚟。",
+    "Ngo5 taai3 taai2 tung4 ngo5 jat1 cai4 lei4."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我太太同我一齊嚟。",
+    "Ngo5 taai3 taai2 tung4 ngo5 jat1 cai4 lei4."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "fw",
+    "épouse"
+   ],
+   [
+    "z",
+    "太太",
+    "taai3 taai2"
+   ],
+   [
+    "fw",
+    "avec"
+   ],
+   [
+    "z",
+    "同",
+    "tung4"
+   ],
+   [
+    "fw",
+    "moi"
+   ],
+   [
+    "z",
+    "我",
+    "ngo5"
+   ],
+   [
+    "fw",
+    "ensemble"
+   ],
+   [
+    "z",
+    "一齊",
+    "jat1 cai4"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "嚟",
+    "lei4"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : ma femme, avec moi, ensemble, vient."
+   ],
+   [
+    "f",
+    "Sans ensemble, c'est possible aussi. Je vais à Hong Kong avec mon mari."
+   ],
+   [
+    "z",
+    "我同我老公去香港。",
+    "Ngo5 tung4 ngo5 lou5 gung1 heoi3 hoeng1 gong2."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我同我老公去香港。",
+    "Ngo5 tung4 ngo5 lou5 gung1 heoi3 hoeng1 gong2."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Pour proposer, on ajoute à la fin : bien, ne pas, bien. C'est comme dire d'accord ?"
+   ],
+   [
+    "z",
+    "好唔好？",
+    "Hou2 m4 hou2?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Viens avec nous, d'accord ?"
+   ],
+   [
+    "z",
+    "你同我哋一齊嚟，好唔好？",
+    "Nei5 tung4 ngo5 dei6 jat1 cai4 lei4, hou2 m4 hou2?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你同我哋一齊嚟，好唔好？",
+    "Nei5 tung4 ngo5 dei6 jat1 cai4 lei4, hou2 m4 hou2?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "f",
+    "À toi. Nous y allons ensemble."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋一齊去。",
+    "Ngo5 dei6 jat1 cai4 heoi3."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami vient avec moi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我朋友同我一齊嚟。",
+    "Ngo5 pang4 jau5 tung4 ngo5 jat1 cai4 lei4."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "On prend le métro ensemble, d'accord ?"
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "我哋一齊搭地鐵，好唔好？",
+    "Ngo5 dei6 jat1 cai4 daap3 dei6 tit3, hou2 m4 hou2?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Ma femme vient avec moi."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "我太太同我一齊嚟。",
+    "Ngo5 taai3 taai2 tung4 ngo5 jat1 cai4 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon mari ne prend pas le bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我老公唔搭巴士。",
+    "Ngo5 lou5 gung1 m4 daap3 baa1 si2."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ton ami vient ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "你朋友嚟唔嚟？",
+    "Nei5 pang4 jau5 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je t'attends à l'hôtel."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "我喺酒店等你。",
+    "Ngo5 hai2 zau2 dim3 dang2 nei5."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ils habitent ensemble à Kowloon."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "佢哋一齊住喺九龍。",
+    "Keoi5 dei6 jat1 cai4 zyu6 hai2 gau2 lung4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allons à Mong Kok, d'accord ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "我哋去旺角，好唔好？",
+    "Ngo5 dei6 heoi3 wong6 gok3, hou2 m4 hou2?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu remarques ? Je t'attends à l'hôtel : le lieu vient avant le verbe."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "你太太嚟唔嚟？",
+    "Nei5 taai3 taai2 lei4 m4 lei4?"
+   ],
+   [
+    "z",
+    "唔嚟。我同我朋友一齊嚟。",
+    "M4 lei4. Ngo5 tung4 ngo5 pang4 jau5 jat1 cai4 lei4."
+   ],
+   [
+    "z",
+    "你朋友喺邊度？",
+    "Nei5 pang4 jau5 hai2 bin1 dou6?"
+   ],
+   [
+    "z",
+    "佢喺酒店等我哋。",
+    "Keoi5 hai2 zau2 dim3 dang2 ngo5 dei6."
+   ],
+   [
+    "z",
+    "我哋一齊去，好唔好？",
+    "Ngo5 dei6 jat1 cai4 heoi3, hou2 m4 hou2?"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "你太太嚟唔嚟？",
+    "Nei5 taai3 taai2 lei4 m4 lei4?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ta femme vient ?"
+   ],
+   [
+    "z",
+    "唔嚟。我同我朋友一齊嚟。",
+    "M4 lei4. Ngo5 tung4 ngo5 pang4 jau5 jat1 cai4 lei4."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non. Je viens avec mon ami."
+   ],
+   [
+    "z",
+    "你朋友喺邊度？",
+    "Nei5 pang4 jau5 hai2 bin1 dou6?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ton ami est où ?"
+   ],
+   [
+    "z",
+    "佢喺酒店等我哋。",
+    "Keoi5 hai2 zau2 dim3 dang2 ngo5 dei6."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il nous attend à l'hôtel."
+   ],
+   [
+    "z",
+    "我哋一齊去，好唔好？",
+    "Ngo5 dei6 jat1 cai4 heoi3, hou2 m4 hou2?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "On y va ensemble, d'accord ?"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en cantonais."
+   ],
+   [
+    "f",
+    "Mon ami nous attend."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我朋友等我哋。",
+    "Ngo5 pang4 jau5 dang2 ngo5 dei6."
+   ],
+   [
+    "f",
+    "Je t'attends."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "我等你。",
+    "Ngo5 dang2 nei5."
+   ],
+   [
+    "f",
+    "Ma femme n'y va pas."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我太太唔去。",
+    "Ngo5 taai3 taai2 m4 heoi3."
+   ],
+   [
+    "f",
+    "Nous y allons ensemble."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋一齊去。",
+    "Ngo5 dei6 jat1 cai4 heoi3."
+   ],
+   [
+    "f",
+    "Je vais à Hong Kong avec mon mari."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "我同我老公去香港。",
+    "Ngo5 tung4 ngo5 lou5 gung1 heoi3 hoeng1 gong2."
+   ],
+   [
+    "f",
+    "Vous attendez un taxi ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "你哋等唔等的士？",
+    "Nei5 dei6 dang2 m4 dang2 dik1 si2?"
+   ],
+   [
+    "f",
+    "Son ami habite à Hong Kong."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "佢朋友住喺香港。",
+    "Keoi5 pang4 jau5 zyu6 hai2 hoeng1 gong2."
+   ],
+   [
+    "f",
+    "Viens avec nous, d'accord ?"
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "你同我哋一齊嚟，好唔好？",
+    "Nei5 tung4 ngo5 dei6 jat1 cai4 lei4, hou2 m4 hou2?"
+   ],
+   [
+    "f",
+    "Il ne vient pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "佢唔嚟。",
+    "Keoi5 m4 lei4."
+   ],
+   [
+    "f",
+    "Nous allons à Hong Kong."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "我哋去香港。",
+    "Ngo5 dei6 heoi3 hoeng1 gong2."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant parler de tes proches, et dire avec qui tu y vas."
+   ],
+   [
+    "f",
+    "Juste après cette leçon, une courte synthèse de tout ce que tu sais déjà."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ]
+ },
+ "vocab": {
+  "0-0-0": [
+   {
+    "fr": "venir",
+    "tgt": "嚟",
+    "ro": "lei4"
+   },
+   {
+    "fr": "je",
+    "tgt": "我",
+    "ro": "ngo5"
+   },
+   {
+    "fr": "il",
+    "tgt": "佢",
+    "ro": "keoi5"
+   },
+   {
+    "fr": "nous",
+    "tgt": "我哋",
+    "ro": "ngo5 dei6"
+   },
+   {
+    "fr": "tu",
+    "tgt": "你",
+    "ro": "nei5"
+   },
+   {
+    "fr": "vous",
+    "tgt": "你哋",
+    "ro": "nei5 dei6"
+   }
+  ],
+  "0-0-1": [
+   {
+    "fr": "bonjour",
+    "tgt": "你好",
+    "ro": "nei5 hou2"
+   },
+   {
+    "fr": "depuis",
+    "tgt": "喺",
+    "ro": "hai2"
+   },
+   {
+    "fr": "Paris",
+    "tgt": "巴黎",
+    "ro": "baa1 lai4"
+   },
+   {
+    "fr": "aller",
+    "tgt": "去",
+    "ro": "heoi3"
+   },
+   {
+    "fr": "où",
+    "tgt": "邊度",
+    "ro": "bin1 dou6"
+   },
+   {
+    "fr": "venir",
+    "tgt": "嚟",
+    "ro": "lei4"
+   }
+  ],
+  "0-0-2": [
+   {
+    "fr": "habiter",
+    "tgt": "住",
+    "ro": "zyu6"
+   },
+   {
+    "fr": "la France",
+    "tgt": "法國",
+    "ro": "faat3 gwok3"
+   },
+   {
+    "fr": "Kowloon",
+    "tgt": "九龍",
+    "ro": "gau2 lung4"
+   },
+   {
+    "fr": "Mong Kok",
+    "tgt": "旺角",
+    "ro": "wong6 gok3"
+   },
+   {
+    "fr": "ils",
+    "tgt": "佢哋",
+    "ro": "keoi5 dei6"
+   },
+   {
+    "fr": "bonjour",
+    "tgt": "你好",
+    "ro": "nei5 hou2"
+   }
+  ],
+  "0-0-3": [
+   {
+    "fr": "prendre",
+    "tgt": "搭",
+    "ro": "daap3"
+   },
+   {
+    "fr": "le taxi",
+    "tgt": "的士",
+    "ro": "dik1 si2"
+   },
+   {
+    "fr": "le bus",
+    "tgt": "巴士",
+    "ro": "baa1 si2"
+   },
+   {
+    "fr": "le métro",
+    "tgt": "地鐵",
+    "ro": "dei6 tit3"
+   },
+   {
+    "fr": "l'hôtel",
+    "tgt": "酒店",
+    "ro": "zau2 dim3"
+   },
+   {
+    "fr": "ne pas",
+    "tgt": "唔",
+    "ro": "m4"
+   }
+  ],
+  "0-0-4": [
+   {
+    "fr": "épouse",
+    "tgt": "太太",
+    "ro": "taai3 taai2"
+   },
+   {
+    "fr": "mari",
+    "tgt": "老公",
+    "ro": "lou5 gung1"
+   },
+   {
+    "fr": "ami",
+    "tgt": "朋友",
+    "ro": "pang4 jau5"
+   },
+   {
+    "fr": "attendre",
+    "tgt": "等",
+    "ro": "dang2"
+   },
+   {
+    "fr": "avec",
+    "tgt": "同",
+    "ro": "tung4"
+   },
+   {
+    "fr": "ensemble",
+    "tgt": "一齊",
+    "ro": "jat1 cai4"
+   }
+  ]
  }
 }

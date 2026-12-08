@@ -991,29 +991,19 @@
  },
  "yue": {
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Je ne mange pas de bœuf. — 我<b>唔</b>食牛肉。",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, le verbe ne change jamais : « ngo5 jam2 », je bois, « keoi5 jam2 », il boit. Deuxièmement, le cantonais a six tons, et la mélodie change le sens : « si1 », « si2 », « si3 », « si4 », « si5 » et « si6 » sont six mots différents. Troisièmement, être, entre deux noms, se dit « hai6 » : « keoi5 hai6 ngo5 tung4 si6 », il est mon collègue. Quatrièmement, les pronoms : « ngo5 », je, « nei5 », tu, « keoi5 », il ou elle, et on ajoute « dei6 » pour le pluriel : « ngo5 dei6 », nous. Enfin, pour dire non, on met « m4 » devant le mot : « m4 gwai3 », ce n'est pas cher.",
-   "exampleRo": "Ngo5 m4 sik6 ngau4 juk6.",
-   "lit": "je · ne pas · manger · bœuf · viande",
+   "title": "Ce que tu sais déjà sur les phrases cantonaises",
+   "example": "Ma femme vient avec moi. — 我太太<b>同</b>我<b>一齊</b>嚟。",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, le verbe ne change jamais. Je viens se dit « ngo5 lei4 ». Ils viennent se dit « keoi5 dei6 lei4 ». Deuxièmement, pour poser une question, on dit le verbe, puis ne pas, puis encore le verbe. Tu viens ? se dit « nei5 lei4 m4 lei4 ». Troisièmement, pour dire non, on met ce même petit mot juste devant le verbe. Il ne vient pas se dit « keoi5 m4 lei4 ». Quatrièmement, aussi, avec et ensemble se placent avant le verbe. Elle y va aussi se dit « keoi5 dou1 heoi3 ». Enfin, d'où l'on vient se dit avant venir, mais là où l'on va se dit juste après aller. Je viens de Paris se dit « ngo5 hai2 baa1 lai4 lei4 ». Nous allons à Hong Kong se dit « ngo5 dei6 heoi3 hoeng1 gong2 ». Et la voix compte : six tons, six mélodies. Tout le reste, ce sont des mots à assembler.",
+   "exampleRo": "Ngo5 taai3 taai2 tung4 ngo5 jat1 cai4 lei4.",
+   "lit": "je · épouse · avec · moi · ensemble · venir",
    "say": {
-    "ngo5 jam2": "我飲",
-    "keoi5 jam2": "佢飲",
-    "si1": "詩",
-    "si2": "史",
-    "si3": "試",
-    "si4": "時",
-    "si5": "市",
-    "si6": "事",
-    "hai6": "係",
-    "keoi5 hai6 ngo5 tung4 si6": "佢係我同事",
-    "ngo5": "我",
-    "nei5": "你",
-    "keoi5": "佢",
-    "dei6": "哋",
-    "ngo5 dei6": "我哋",
-    "m4": "唔",
-    "m4 gwai3": "唔貴"
+    "ngo5 lei4": "我嚟",
+    "keoi5 dei6 lei4": "佢哋嚟",
+    "nei5 lei4 m4 lei4": "你嚟唔嚟",
+    "keoi5 m4 lei4": "佢唔嚟",
+    "keoi5 dou1 heoi3": "佢都去",
+    "ngo5 hai2 baa1 lai4 lei4": "我喺巴黎嚟",
+    "ngo5 dei6 heoi3 hoeng1 gong2": "我哋去香港"
    }
   },
   "0-0-9": {
