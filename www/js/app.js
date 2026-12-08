@@ -73,7 +73,7 @@ const LANGS = {
           voice:{ exact:'tr-tr', prefix:'tr', label:'Turc', settings:'Turc', sample:"Merhaba! Size Türkçe cümleleri ben okuyacağım." },
           product:'mt_lang_tr', entitlement:'lang_tr' },
   yue:  { name:'Cantonais', group:'F', inLang:'en cantonais', learn:'le cantonais', flag:'🇭🇰', tts:'zh-HK', cps:6,
-          voice:{ exact:'zh-hk', prefix:'zh-hk', label:'Cantonais', settings:'Chinois, puis les voix « Hong Kong »', sample:"你好！我會讀廣東話句子俾你聽。" },
+          voice:{ exact:'zh-hk', prefix:'zh-hk', alt:['yue','zh-yue','zh-mo'], label:'Cantonais', settings:'Chinois, puis les voix « Hong Kong »', sample:"你好！我會讀廣東話句子俾你聽。" },
           product:'mt_lang_yue', entitlement:'lang_yue' },
   ta:   { name:'Tamoul', group:'D', inLang:'en tamoul', learn:'le tamoul', flag:'🇮🇳', tts:'ta-IN', cps:12,
           voice:{ exact:'ta-in', prefix:'ta', label:'Tamoul', settings:'Tamoul', sample:"வணக்கம்! நான் உங்களுக்குத் தமிழ் வாக்கியங்களைப் படித்துக் காட்டுவேன்." },
@@ -275,7 +275,11 @@ async function openNoVoiceHelp(){
   const h = $('voiceHelp-tgt'); if(h) h.classList.add('show');
   const box = $('voiceLists');
   if(box && tgtVoiceMissing){
-    box.insertAdjacentHTML('afterbegin', `<div class="voice-alert">Ton iPhone n'a encore <b>aucune voix ${L.inLang}</b>. Sans elle, les phrases ${L.inLang} ne seront pas lues. Suis le chemin ci-dessous pour en télécharger une (c'est gratuit), puis reviens dans l'app : elle sera choisie automatiquement.</div>`);
+    // Diagnostic : voix voisines trouvées (même famille de langue), pour comprendre un code de langue inattendu.
+    const fam = (VOICE_LANGS.tgt.prefix||'').split('-')[0];
+    const near = nativeVoiceList.filter(v=>{ const lg = normLang(v); return fam && (lg.startsWith(fam) || (VOICE_LANGS.tgt.alt||[]).some(a=>lg.startsWith(a.split('-')[0]))); })
+      .map(v=>`${v.name} (${v.lang})`).join(', ');
+    box.insertAdjacentHTML('afterbegin', `<div class="voice-alert">Ton iPhone n'a encore <b>aucune voix ${L.inLang}</b>. Sans elle, les phrases ${L.inLang} ne seront pas lues. Suis le chemin ci-dessous pour en télécharger une (c'est gratuit), puis reviens dans l'app : elle sera choisie automatiquement.${near ? `<br><small>Voix proches trouvées : ${near}</small>` : ''}</div>`);
   }
 }
 // Ferme l'écran de session sans re-rendre l'accueil (utilisé pendant un changement de langue).
@@ -1534,7 +1538,9 @@ let nativeVoiceList = [];
 let nativeVoicesLoaded = false;
 function voiceQuality(v){
   const id = ((v.voiceURI||'') + ' ' + (v.name||'')).toLowerCase();
-  if(id.includes('eloquence') || id.includes('speech.synthesis.voice') || id.includes('novelty')) return -100;
+  // Voix « fantaisie » : eloquence, novelty, et les anciennes voix anglaises « speech.synthesis.voice »
+  // (Albert, Bahh…). Ce dernier critère ne vaut que pour l'anglais : ailleurs il pourrait écarter une vraie voix.
+  if(id.includes('eloquence') || id.includes('novelty') || (id.includes('speech.synthesis.voice') && normLang(v).startsWith('en'))) return -100;
   if(id.includes('premium')) return 30;
   if(id.includes('enhanced') || id.includes('amélior') || id.includes('network') || id.includes('réseau')) return 20;
   if(id.includes('compact')) return -5;
@@ -1549,7 +1555,10 @@ function voicesFor(key){
   const L = VOICE_LANGS[key];
   const all = nativeVoiceList.map((v,i)=>({v,i})).filter(o=>voiceQuality(o.v) > -50);
   let c = all.filter(o=>normLang(o.v) === L.exact);
-  const others = all.filter(o=>normLang(o.v) !== L.exact && normLang(o.v).startsWith(L.prefix));
+  // Autres variantes acceptées : même préfixe, ou un des codes de « alt » (cantonais : les voix récentes
+  // de l'iPhone sont marquées « yue-… » et non « zh-HK »).
+  const ok = lg => lg.startsWith(L.prefix) || (L.alt||[]).some(a=>lg.startsWith(a));
+  const others = all.filter(o=>normLang(o.v) !== L.exact && ok(normLang(o.v)));
   c = c.sort((a,b)=>voiceQuality(b.v)-voiceQuality(a.v) || (a.v.name||'').localeCompare(b.v.name||''));
   return c.concat(others.sort((a,b)=>voiceQuality(b.v)-voiceQuality(a.v)));
 }
