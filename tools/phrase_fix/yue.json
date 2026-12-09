@@ -313,5 +313,320 @@
   "tgt": "我朋友都搭巴士。",
   "ro": "Ngo5 pang4 jau5 dou1 daap3 baa1 si2.",
   "lit": "je · ami · aussi · prendre · bus"
+ },
+ "0-0-5": {
+  "title": "Du thé ou du café ?"
+ },
+ "0-0-5#0": {
+  "fr": "Je veux du thé.",
+  "tgt": "我想飲茶。",
+  "ro": "Ngo5 soeng2 jam2 caa4.",
+  "lit": "je · vouloir · boire · thé"
+ },
+ "0-0-5#1": {
+  "fr": "Tu veux de l'eau ?",
+  "tgt": "你想唔想飲水？",
+  "ro": "Nei5 soeng2 m4 soeng2 jam2 seoi2?",
+  "lit": "tu · vouloir · ne pas · vouloir · boire · eau"
+ },
+ "0-0-5#2": {
+  "fr": "D'accord, merci.",
+  "tgt": "好，唔該。",
+  "ro": "Hou2, m4 goi1.",
+  "lit": "bien · merci"
+ },
+ "0-0-5#3": {
+  "fr": "Je bois du thé.",
+  "tgt": "我飲茶。",
+  "ro": "Ngo5 jam2 caa4.",
+  "lit": "je · boire · thé"
+ },
+ "0-0-5#4": {
+  "fr": "Elle ne boit pas de café.",
+  "tgt": "佢唔飲咖啡。",
+  "ro": "Keoi5 m4 jam2 gaa3 fe1.",
+  "lit": "elle · ne pas · boire · café"
+ },
+ "0-0-5#5": {
+  "fr": "Vous buvez du thé ?",
+  "tgt": "你哋飲唔飲茶？",
+  "ro": "Nei5 dei6 jam2 m4 jam2 caa4?",
+  "lit": "vous · boire · ne pas · boire · thé"
+ },
+ "0-0-5#6": {
+  "fr": "Je ne veux pas d'eau, merci.",
+  "tgt": "我唔想飲水，唔該。",
+  "ro": "Ngo5 m4 soeng2 jam2 seoi2, m4 goi1.",
+  "lit": "je · ne pas · vouloir · boire · eau · merci"
+ },
+ "0-0-5#7": {
+  "fr": "Mon ami veut un café.",
+  "tgt": "我朋友想飲咖啡。",
+  "ro": "Ngo5 pang4 jau5 soeng2 jam2 gaa3 fe1.",
+  "lit": "je · ami · vouloir · boire · café"
+ },
+ "0-0-5#8": {
+  "fr": "Nous buvons aussi du café.",
+  "tgt": "我哋都飲咖啡。",
+  "ro": "Ngo5 dei6 dou1 jam2 gaa3 fe1.",
+  "lit": "nous · aussi · boire · café"
+ },
+ "0-0-5#9": {
+  "fr": "Ma femme veut du thé.",
+  "tgt": "我太太想飲茶。",
+  "ro": "Ngo5 taai3 taai2 soeng2 jam2 caa4.",
+  "lit": "je · épouse · vouloir · boire · thé"
+ },
+ "0-0-6": {
+  "title": "C'est bon, c'est cher"
+ },
+ "0-0-6#0": {
+  "fr": "Le thé est très bon.",
+  "tgt": "茶好好飲。",
+  "ro": "Caa4 hou2 hou2 jam2.",
+  "lit": "thé · très · bon à boire"
+ },
+ "0-0-6#1": {
+  "fr": "Le café est cher.",
+  "tgt": "咖啡好貴。",
+  "ro": "Gaa3 fe1 hou2 gwai3.",
+  "lit": "café · très · cher"
+ },
+ "0-0-6#2": {
+  "fr": "L'hôtel est très grand.",
+  "tgt": "酒店好大。",
+  "ro": "Zau2 dim3 hou2 daai6.",
+  "lit": "hôtel · très · grand"
+ },
+ "0-0-6#3": {
+  "fr": "Hong Kong est très grand.",
+  "tgt": "香港好大。",
+  "ro": "Hoeng1 gong2 hou2 daai6.",
+  "lit": "Hong Kong · très · grand"
+ },
+ "0-0-6#4": {
+  "fr": "Je suis fatigué.",
+  "tgt": "我好攰。",
+  "ro": "Ngo5 hou2 gui6.",
+  "lit": "je · très · fatigué"
+ },
+ "0-0-6#5": {
+  "fr": "Tu es fatigué ?",
+  "tgt": "你攰唔攰？",
+  "ro": "Nei5 gui6 m4 gui6?",
+  "lit": "tu · fatigué · ne pas · fatigué"
+ },
+ "0-0-6#6": {
+  "fr": "Le taxi n'est pas cher.",
+  "tgt": "的士唔貴。",
+  "ro": "Dik1 si2 m4 gwai3.",
+  "lit": "taxi · ne pas · cher"
+ },
+ "0-0-6#7": {
+  "fr": "Je ne suis pas fatigué.",
+  "tgt": "我唔攰。",
+  "ro": "Ngo5 m4 gui6.",
+  "lit": "je · ne pas · fatigué"
+ },
+ "0-0-6#8": {
+  "fr": "Le métro, c'est pas cher.",
+  "tgt": "地鐵好平。",
+  "ro": "Dei6 tit3 hou2 peng4.",
+  "lit": "métro · très · pas cher"
+ },
+ "0-0-6#9": {
+  "fr": "L'hôtel n'est pas grand.",
+  "tgt": "酒店唔大。",
+  "ro": "Zau2 dim3 m4 daai6.",
+  "lit": "hôtel · ne pas · grand"
+ },
+ "0-0-7": {
+  "title": "Acheter du thé"
+ },
+ "0-0-7#0": {
+  "fr": "Vous vendez du thé ?",
+  "tgt": "你賣唔賣茶？",
+  "ro": "Nei5 maai6 m4 maai6 caa4?",
+  "lit": "vous · vendre · ne pas · vendre · thé"
+ },
+ "0-0-7#1": {
+  "fr": "Je veux acheter du thé.",
+  "tgt": "我想買茶。",
+  "ro": "Ngo5 soeng2 maai5 caa4.",
+  "lit": "je · vouloir · acheter · thé"
+ },
+ "0-0-7#2": {
+  "fr": "C'est combien ?",
+  "tgt": "幾多錢？",
+  "ro": "Gei2 do1 cin2?",
+  "lit": "combien d'argent"
+ },
+ "0-0-7#3": {
+  "fr": "Dix dollars.",
+  "tgt": "十蚊。",
+  "ro": "Sap6 man1.",
+  "lit": "dix · dollar"
+ },
+ "0-0-7#4": {
+  "fr": "Le thé, c'est combien ?",
+  "tgt": "茶幾多錢？",
+  "ro": "Caa4 gei2 do1 cin2?",
+  "lit": "thé · combien d'argent"
+ },
+ "0-0-7#5": {
+  "fr": "Je veux acheter du café.",
+  "tgt": "我想買咖啡。",
+  "ro": "Ngo5 soeng2 maai5 gaa3 fe1.",
+  "lit": "je · vouloir · acheter · café"
+ },
+ "0-0-7#6": {
+  "fr": "Il ne vend pas d'eau.",
+  "tgt": "佢唔賣水。",
+  "ro": "Keoi5 m4 maai6 seoi2.",
+  "lit": "il · ne pas · vendre · eau"
+ },
+ "0-0-7#7": {
+  "fr": "Je veux aller à Hong Kong.",
+  "tgt": "我想去香港。",
+  "ro": "Ngo5 soeng2 heoi3 hoeng1 gong2.",
+  "lit": "je · vouloir · aller · Hong Kong"
+ },
+ "0-0-7#8": {
+  "fr": "Tu veux boire du thé ?",
+  "tgt": "你想唔想飲茶？",
+  "ro": "Nei5 soeng2 m4 soeng2 jam2 caa4?",
+  "lit": "tu · vouloir · ne pas · vouloir · boire · thé"
+ },
+ "0-0-7#9": {
+  "fr": "Dix dollars, ce n'est pas cher.",
+  "tgt": "十蚊唔貴。",
+  "ro": "Sap6 man1 m4 gwai3.",
+  "lit": "dix · dollar · ne pas · cher"
+ },
+ "0-0-8": {
+  "title": "Compter les tasses"
+ },
+ "0-0-8#0": {
+  "fr": "Je voudrais une tasse de thé.",
+  "tgt": "我想飲一杯茶。",
+  "ro": "Ngo5 soeng2 jam2 jat1 bui1 caa4.",
+  "lit": "je · vouloir · boire · un · tasse · thé"
+ },
+ "0-0-8#1": {
+  "fr": "Deux cafés.",
+  "tgt": "兩杯咖啡。",
+  "ro": "Loeng5 bui1 gaa3 fe1.",
+  "lit": "deux · tasse · café"
+ },
+ "0-0-8#2": {
+  "fr": "Trois verres d'eau.",
+  "tgt": "三杯水。",
+  "ro": "Saam1 bui1 seoi2.",
+  "lit": "trois · verre · eau"
+ },
+ "0-0-8#3": {
+  "fr": "Trente dollars.",
+  "tgt": "三十蚊。",
+  "ro": "Saam1 sap6 man1.",
+  "lit": "trois · dix · dollar"
+ },
+ "0-0-8#4": {
+  "fr": "Cinq dollars.",
+  "tgt": "五蚊。",
+  "ro": "Ng5 man1.",
+  "lit": "cinq · dollar"
+ },
+ "0-0-8#5": {
+  "fr": "Un thé, c'est combien ?",
+  "tgt": "一杯茶幾多錢？",
+  "ro": "Jat1 bui1 caa4 gei2 do1 cin2?",
+  "lit": "un · tasse · thé · combien d'argent"
+ },
+ "0-0-8#6": {
+  "fr": "Je veux deux tasses de thé.",
+  "tgt": "我想飲兩杯茶。",
+  "ro": "Ngo5 soeng2 jam2 loeng5 bui1 caa4.",
+  "lit": "je · vouloir · boire · deux · tasse · thé"
+ },
+ "0-0-8#7": {
+  "fr": "Quarante dollars, c'est très cher.",
+  "tgt": "四十蚊好貴。",
+  "ro": "Sei3 sap6 man1 hou2 gwai3.",
+  "lit": "quatre · dix · dollar · très · cher"
+ },
+ "0-0-8#8": {
+  "fr": "Nous voulons trois cafés.",
+  "tgt": "我哋想飲三杯咖啡。",
+  "ro": "Ngo5 dei6 soeng2 jam2 saam1 bui1 gaa3 fe1.",
+  "lit": "nous · vouloir · boire · trois · tasse · café"
+ },
+ "0-0-8#9": {
+  "fr": "Cinquante dollars.",
+  "tgt": "五十蚊。",
+  "ro": "Ng5 sap6 man1.",
+  "lit": "cinq · dix · dollar"
+ },
+ "0-0-9": {
+  "title": "Au café de Hong Kong"
+ },
+ "0-0-9#0": {
+  "fr": "Un thé au lait glacé, s'il vous plaît.",
+  "tgt": "唔該，一杯凍奶茶。",
+  "ro": "M4 goi1, jat1 bui1 dung3 naai5 caa4.",
+  "lit": "s'il vous plaît · un · tasse · glacé · thé au lait"
+ },
+ "0-0-9#1": {
+  "fr": "C'est un peu cher.",
+  "tgt": "有啲貴。",
+  "ro": "Jau5 di1 gwai3.",
+  "lit": "un peu · cher"
+ },
+ "0-0-9#2": {
+  "fr": "S'il vous plaît, c'est combien ?",
+  "tgt": "唔該，幾多錢？",
+  "ro": "M4 goi1, gei2 do1 cin2?",
+  "lit": "s'il vous plaît · combien d'argent"
+ },
+ "0-0-9#3": {
+  "fr": "Deux thés au lait chauds, s'il vous plaît.",
+  "tgt": "唔該，兩杯熱奶茶。",
+  "ro": "M4 goi1, loeng5 bui1 jit6 naai5 caa4.",
+  "lit": "s'il vous plaît · deux · tasse · chaud · thé au lait"
+ },
+ "0-0-9#4": {
+  "fr": "Je suis un peu fatigué.",
+  "tgt": "我有啲攰。",
+  "ro": "Ngo5 jau5 di1 gui6.",
+  "lit": "je · un peu · fatigué"
+ },
+ "0-0-9#5": {
+  "fr": "Merci, au revoir.",
+  "tgt": "唔該，拜拜。",
+  "ro": "M4 goi1, baai1 baai3.",
+  "lit": "merci · au revoir"
+ },
+ "0-0-9#6": {
+  "fr": "Le thé au lait glacé est très bon.",
+  "tgt": "凍奶茶好好飲。",
+  "ro": "Dung3 naai5 caa4 hou2 hou2 jam2.",
+  "lit": "glacé · thé au lait · très · bon à boire"
+ },
+ "0-0-9#7": {
+  "fr": "De l'eau chaude, s'il vous plaît.",
+  "tgt": "唔該，一杯熱水。",
+  "ro": "M4 goi1, jat1 bui1 jit6 seoi2.",
+  "lit": "s'il vous plaît · un · verre · chaud · eau"
+ },
+ "0-0-9#8": {
+  "fr": "Le café de Hong Kong n'est pas cher.",
+  "tgt": "茶餐廳唔貴。",
+  "ro": "Caa4 caan1 teng1 m4 gwai3.",
+  "lit": "café de Hong Kong · ne pas · cher"
+ },
+ "0-0-9#9": {
+  "fr": "Au revoir.",
+  "tgt": "拜拜。",
+  "ro": "Baai1 baai3.",
+  "lit": "au revoir"
  }
 }
