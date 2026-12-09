@@ -628,5 +628,320 @@
   "tgt": "拜拜。",
   "ro": "Baai1 baai3.",
   "lit": "au revoir"
+ },
+ "0-0-10": {
+  "title": "Je suis touriste"
+ },
+ "0-0-10#0": {
+  "fr": "Je suis touriste.",
+  "tgt": "我係遊客。",
+  "ro": "Ngo5 hai6 jau4 haak3.",
+  "lit": "je · être · touriste"
+ },
+ "0-0-10#1": {
+  "fr": "Elle est étudiante.",
+  "tgt": "佢係學生。",
+  "ro": "Keoi5 hai6 hok6 saang1.",
+  "lit": "elle · être · étudiant"
+ },
+ "0-0-10#2": {
+  "fr": "Tu es français ?",
+  "tgt": "你係唔係法國人？",
+  "ro": "Nei5 hai6 m4 hai6 faat3 gwok3 jan4?",
+  "lit": "tu · être · ne pas · être · Français"
+ },
+ "0-0-10#3": {
+  "fr": "Oui, je suis français.",
+  "tgt": "係，我係法國人。",
+  "ro": "Hai6, ngo5 hai6 faat3 gwok3 jan4.",
+  "lit": "oui · je · être · Français"
+ },
+ "0-0-10#4": {
+  "fr": "C'est du thé au lait.",
+  "tgt": "呢個係奶茶。",
+  "ro": "Ni1 go3 hai6 naai5 caa4.",
+  "lit": "ceci · être · thé au lait"
+ },
+ "0-0-10#5": {
+  "fr": "Il est de Hong Kong.",
+  "tgt": "佢係香港人。",
+  "ro": "Keoi5 hai6 hoeng1 gong2 jan4.",
+  "lit": "il · être · personne de Hong Kong"
+ },
+ "0-0-10#6": {
+  "fr": "Je ne suis pas étudiant.",
+  "tgt": "我唔係學生。",
+  "ro": "Ngo5 m4 hai6 hok6 saang1.",
+  "lit": "je · ne pas · être · étudiant"
+ },
+ "0-0-10#7": {
+  "fr": "C'est mon ami.",
+  "tgt": "呢個係我朋友。",
+  "ro": "Ni1 go3 hai6 ngo5 pang4 jau5.",
+  "lit": "ceci · être · je · ami"
+ },
+ "0-0-10#8": {
+  "fr": "Elle, c'est ma femme.",
+  "tgt": "佢係我太太。",
+  "ro": "Keoi5 hai6 ngo5 taai3 taai2.",
+  "lit": "elle · être · je · épouse"
+ },
+ "0-0-10#9": {
+  "fr": "Vous êtes touristes ?",
+  "tgt": "你哋係唔係遊客？",
+  "ro": "Nei5 dei6 hai6 m4 hai6 jau4 haak3?",
+  "lit": "vous · être · ne pas · être · touriste"
+ },
+ "0-0-11": {
+  "title": "Au Pic Victoria"
+ },
+ "0-0-11#0": {
+  "fr": "Le Pic est très beau.",
+  "tgt": "山頂好靚。",
+  "ro": "Saan1 deng2 hou2 leng3.",
+  "lit": "Pic · très · beau"
+ },
+ "0-0-11#1": {
+  "fr": "J'ai un billet.",
+  "tgt": "我有飛。",
+  "ro": "Ngo5 jau5 fei1.",
+  "lit": "je · avoir · billet"
+ },
+ "0-0-11#2": {
+  "fr": "Tu as un billet ?",
+  "tgt": "你有冇飛？",
+  "ro": "Nei5 jau5 mou5 fei1?",
+  "lit": "tu · avoir · ne pas avoir · billet"
+ },
+ "0-0-11#3": {
+  "fr": "Je n'ai pas de billet.",
+  "tgt": "我冇飛。",
+  "ro": "Ngo5 mou5 fei1.",
+  "lit": "je · ne pas avoir · billet"
+ },
+ "0-0-11#4": {
+  "fr": "Nous avons un plan.",
+  "tgt": "我哋有地圖。",
+  "ro": "Ngo5 dei6 jau5 dei6 tou4.",
+  "lit": "nous · avoir · plan"
+ },
+ "0-0-11#5": {
+  "fr": "Il n'a pas de plan.",
+  "tgt": "佢冇地圖。",
+  "ro": "Keoi5 mou5 dei6 tou4.",
+  "lit": "il · ne pas avoir · plan"
+ },
+ "0-0-11#6": {
+  "fr": "Hong Kong est très beau.",
+  "tgt": "香港好靚。",
+  "ro": "Hoeng1 gong2 hou2 leng3.",
+  "lit": "Hong Kong · très · beau"
+ },
+ "0-0-11#7": {
+  "fr": "Vous voulez aller au Pic ?",
+  "tgt": "你哋想唔想去山頂？",
+  "ro": "Nei5 dei6 soeng2 m4 soeng2 heoi3 saan1 deng2?",
+  "lit": "vous · vouloir · ne pas · vouloir · aller · Pic"
+ },
+ "0-0-11#8": {
+  "fr": "Le billet, c'est combien ?",
+  "tgt": "飛幾多錢？",
+  "ro": "Fei1 gei2 do1 cin2?",
+  "lit": "billet · combien d'argent"
+ },
+ "0-0-11#9": {
+  "fr": "Elle a aussi un plan.",
+  "tgt": "佢都有地圖。",
+  "ro": "Keoi5 dou1 jau5 dei6 tou4.",
+  "lit": "elle · aussi · avoir · plan"
+ },
+ "0-0-12": {
+  "title": "Il y a des toilettes ?"
+ },
+ "0-0-12#0": {
+  "fr": "Il y a des toilettes ici ?",
+  "tgt": "呢度有冇洗手間？",
+  "ro": "Ni1 dou6 jau5 mou5 sai2 sau2 gaan1?",
+  "lit": "ici · avoir · ne pas avoir · toilettes"
+ },
+ "0-0-12#1": {
+  "fr": "Où sont les toilettes ?",
+  "tgt": "洗手間喺邊度？",
+  "ro": "Sai2 sau2 gaan1 hai2 bin1 dou6?",
+  "lit": "toilettes · être à · où"
+ },
+ "0-0-12#2": {
+  "fr": "Là-bas.",
+  "tgt": "喺嗰度。",
+  "ro": "Hai2 go2 dou6.",
+  "lit": "être à · là-bas"
+ },
+ "0-0-12#3": {
+  "fr": "C'est loin ?",
+  "tgt": "遠唔遠？",
+  "ro": "Jyun5 m4 jyun5?",
+  "lit": "loin · ne pas · loin"
+ },
+ "0-0-12#4": {
+  "fr": "Ce n'est pas loin.",
+  "tgt": "唔遠。",
+  "ro": "M4 jyun5.",
+  "lit": "ne pas · loin"
+ },
+ "0-0-12#5": {
+  "fr": "L'hôtel est tout près.",
+  "tgt": "酒店好近。",
+  "ro": "Zau2 dim3 hou2 kan5.",
+  "lit": "hôtel · très · près"
+ },
+ "0-0-12#6": {
+  "fr": "Le Pic, c'est loin ?",
+  "tgt": "山頂遠唔遠？",
+  "ro": "Saan1 deng2 jyun5 m4 jyun5?",
+  "lit": "Pic · loin · ne pas · loin"
+ },
+ "0-0-12#7": {
+  "fr": "Il y a un hôtel ici ?",
+  "tgt": "呢度有冇酒店？",
+  "ro": "Ni1 dou6 jau5 mou5 zau2 dim3?",
+  "lit": "ici · avoir · ne pas avoir · hôtel"
+ },
+ "0-0-12#8": {
+  "fr": "Où est la gare ?",
+  "tgt": "車站喺邊度？",
+  "ro": "Ce1 zaam6 hai2 bin1 dou6?",
+  "lit": "gare · être à · où"
+ },
+ "0-0-12#9": {
+  "fr": "La gare est très loin.",
+  "tgt": "車站好遠。",
+  "ro": "Ce1 zaam6 hou2 jyun5.",
+  "lit": "gare · très · loin"
+ },
+ "0-0-13": {
+  "title": "Pause au parc"
+ },
+ "0-0-13#0": {
+  "fr": "Nous allons au parc à pied.",
+  "tgt": "我哋行路去公園。",
+  "ro": "Ngo5 dei6 haang4 lou6 heoi3 gung1 jyun2.",
+  "lit": "nous · marcher · aller · parc"
+ },
+ "0-0-13#1": {
+  "fr": "On se repose un moment.",
+  "tgt": "我哋休息一陣。",
+  "ro": "Ngo5 dei6 jau1 sik1 jat1 zan6.",
+  "lit": "nous · se reposer · un moment"
+ },
+ "0-0-13#2": {
+  "fr": "Je veux m'asseoir un moment.",
+  "tgt": "我想坐一陣。",
+  "ro": "Ngo5 soeng2 co5 jat1 zan6.",
+  "lit": "je · vouloir · s'asseoir · un moment"
+ },
+ "0-0-13#3": {
+  "fr": "Le parc est très beau.",
+  "tgt": "公園好靚。",
+  "ro": "Gung1 jyun2 hou2 leng3.",
+  "lit": "parc · très · beau"
+ },
+ "0-0-13#4": {
+  "fr": "Je veux me reposer.",
+  "tgt": "我想休息。",
+  "ro": "Ngo5 soeng2 jau1 sik1.",
+  "lit": "je · vouloir · se reposer"
+ },
+ "0-0-13#5": {
+  "fr": "Le parc, c'est loin ?",
+  "tgt": "公園遠唔遠？",
+  "ro": "Gung1 jyun2 jyun5 m4 jyun5?",
+  "lit": "parc · loin · ne pas · loin"
+ },
+ "0-0-13#6": {
+  "fr": "Nous nous asseyons ici.",
+  "tgt": "我哋喺呢度坐。",
+  "ro": "Ngo5 dei6 hai2 ni1 dou6 co5.",
+  "lit": "nous · à · ici · s'asseoir"
+ },
+ "0-0-13#7": {
+  "fr": "Il marche.",
+  "tgt": "佢行路。",
+  "ro": "Keoi5 haang4 lou6.",
+  "lit": "il · marcher"
+ },
+ "0-0-13#8": {
+  "fr": "Asseyez-vous, je vous en prie.",
+  "tgt": "請坐。",
+  "ro": "Ceng2 co5.",
+  "lit": "je vous en prie · s'asseoir"
+ },
+ "0-0-13#9": {
+  "fr": "Asseyez-vous, tous les deux.",
+  "tgt": "你哋請坐。",
+  "ro": "Nei5 dei6 ceng2 co5.",
+  "lit": "vous · je vous en prie · s'asseoir"
+ },
+ "0-0-14": {
+  "title": "Des dim sum"
+ },
+ "0-0-14#0": {
+  "fr": "Je ne mange pas épicé.",
+  "tgt": "我唔食辣。",
+  "ro": "Ngo5 m4 sik6 laat6.",
+  "lit": "je · ne pas · manger · épicé"
+ },
+ "0-0-14#1": {
+  "fr": "Les dim sum sont délicieux.",
+  "tgt": "點心好好食。",
+  "ro": "Dim2 sam1 hou2 hou2 sik6.",
+  "lit": "dim sum · très · bon à manger"
+ },
+ "0-0-14#2": {
+  "fr": "Je ne veux pas de riz.",
+  "tgt": "我唔想食飯。",
+  "ro": "Ngo5 m4 soeng2 sik6 faan6.",
+  "lit": "je · ne pas · vouloir · manger · riz"
+ },
+ "0-0-14#3": {
+  "fr": "Tu manges des nouilles ?",
+  "tgt": "你食唔食麵？",
+  "ro": "Nei5 sik6 m4 sik6 min6?",
+  "lit": "tu · manger · ne pas · manger · nouilles"
+ },
+ "0-0-14#4": {
+  "fr": "Je veux manger des dim sum.",
+  "tgt": "我想食點心。",
+  "ro": "Ngo5 soeng2 sik6 dim2 sam1.",
+  "lit": "je · vouloir · manger · dim sum"
+ },
+ "0-0-14#5": {
+  "fr": "Les nouilles sont un peu épicées.",
+  "tgt": "麵有啲辣。",
+  "ro": "Min6 jau5 di1 laat6.",
+  "lit": "nouilles · un peu · épicé"
+ },
+ "0-0-14#6": {
+  "fr": "Nous mangeons ensemble.",
+  "tgt": "我哋一齊食飯。",
+  "ro": "Ngo5 dei6 jat1 cai4 sik6 faan6.",
+  "lit": "nous · ensemble · manger · riz"
+ },
+ "0-0-14#7": {
+  "fr": "Les dim sum sont bons ?",
+  "tgt": "點心好唔好食？",
+  "ro": "Dim2 sam1 hou2 m4 hou2 sik6?",
+  "lit": "dim sum · bien · ne pas · bon à manger"
+ },
+ "0-0-14#8": {
+  "fr": "Ce n'est pas épicé.",
+  "tgt": "唔辣。",
+  "ro": "M4 laat6.",
+  "lit": "ne pas · épicé"
+ },
+ "0-0-14#9": {
+  "fr": "Mon ami veut manger épicé.",
+  "tgt": "我朋友想食辣。",
+  "ro": "Ngo5 pang4 jau5 soeng2 sik6 laat6.",
+  "lit": "je · ami · vouloir · manger · épicé"
  }
 }
