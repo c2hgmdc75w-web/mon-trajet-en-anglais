@@ -682,6 +682,8 @@ const FR_VOICE = [
   // « excellent » lu comme le verbe (« ils excellent » → « excelle ») : -ant se dit toujours an
   [/\b(E|e)xcellent(s?)\b/g, (m, e, s) => `${e}xcellant${s}`],
   [/mots? à mots?/gi, 'mo ta mo'],
+  // « Hong Kong » : la voix dit « hongse kong ». En français, on dit « ongue kongue » (h muet, g final dit).
+  [/\b(H|h)ong[- ]?(K|k)ong\b/g, (m, h) => (h === 'H' ? 'O' : 'o') + 'ngue kongue'],
   // Deux-points suivis d'un mot (« Deuxième mot : il. ») : la voix enchaîne et fait la liaison
   // (« mo-t-il »). Un point marque un vrai temps et coupe la liaison.
   [/\s+:\s+(?=\S)/g, '. '],
