@@ -943,5 +943,320 @@
   "tgt": "我朋友想食辣。",
   "ro": "Ngo5 pang4 jau5 soeng2 sik6 laat6.",
   "lit": "je · ami · vouloir · manger · épicé"
+ },
+ "0-0-15": {
+  "title": "Trop épicé !"
+ },
+ "0-0-15#0": {
+  "fr": "Merci, je ne bois pas d'alcool.",
+  "tgt": "唔該，我唔飲酒。",
+  "ro": "M4 goi1, ngo5 m4 jam2 zau2.",
+  "lit": "merci · je · ne pas · boire · alcool"
+ },
+ "0-0-15#1": {
+  "fr": "Le thé au lait n'est pas très sucré.",
+  "tgt": "奶茶唔係好甜。",
+  "ro": "Naai5 caa4 m4 hai6 hou2 tim4.",
+  "lit": "thé au lait · pas très · sucré"
+ },
+ "0-0-15#2": {
+  "fr": "Je ne suis pas pressé.",
+  "tgt": "我唔趕時間。",
+  "ro": "Ngo5 m4 gon2 si4 gaan3.",
+  "lit": "je · ne pas · être pressé"
+ },
+ "0-0-15#3": {
+  "fr": "C'est trop cher !",
+  "tgt": "太貴！",
+  "ro": "Taai3 gwai3!",
+  "lit": "trop · cher"
+ },
+ "0-0-15#4": {
+  "fr": "Une bière, s'il vous plaît.",
+  "tgt": "唔該，一杯啤酒。",
+  "ro": "M4 goi1, jat1 bui1 be1 zau2.",
+  "lit": "s'il vous plaît · un · verre · bière"
+ },
+ "0-0-15#5": {
+  "fr": "C'est trop épicé !",
+  "tgt": "太辣！",
+  "ro": "Taai3 laat6!",
+  "lit": "trop · épicé"
+ },
+ "0-0-15#6": {
+  "fr": "Tu bois de l'alcool ?",
+  "tgt": "你飲唔飲酒？",
+  "ro": "Nei5 jam2 m4 jam2 zau2?",
+  "lit": "tu · boire · ne pas · boire · alcool"
+ },
+ "0-0-15#7": {
+  "fr": "La bière n'est pas très chère.",
+  "tgt": "啤酒唔係好貴。",
+  "ro": "Be1 zau2 m4 hai6 hou2 gwai3.",
+  "lit": "bière · pas très · cher"
+ },
+ "0-0-15#8": {
+  "fr": "Le café est très sucré.",
+  "tgt": "咖啡好甜。",
+  "ro": "Gaa3 fe1 hou2 tim4.",
+  "lit": "café · très · sucré"
+ },
+ "0-0-15#9": {
+  "fr": "Nous voulons deux bières.",
+  "tgt": "我哋想飲兩杯啤酒。",
+  "ro": "Ngo5 dei6 soeng2 jam2 loeng5 bui1 be1 zau2.",
+  "lit": "nous · vouloir · boire · deux · verre · bière"
+ },
+ "0-0-16": {
+  "title": "Celui-ci ou celui-là ?"
+ },
+ "0-0-16#0": {
+  "fr": "C'est combien, celui-ci ?",
+  "tgt": "呢個幾多錢？",
+  "ro": "Ni1 go3 gei2 do1 cin2?",
+  "lit": "celui-ci · combien d'argent"
+ },
+ "0-0-16#1": {
+  "fr": "Et celui-là ?",
+  "tgt": "嗰個呢？",
+  "ro": "Go2 go3 ne1?",
+  "lit": "celui-là · et"
+ },
+ "0-0-16#2": {
+  "fr": "Je prends celui-ci.",
+  "tgt": "我要呢個。",
+  "ro": "Ngo5 jiu3 ni1 go3.",
+  "lit": "je · prendre · celui-ci"
+ },
+ "0-0-16#3": {
+  "fr": "Qu'est-ce que c'est ?",
+  "tgt": "呢個係乜嘢？",
+  "ro": "Ni1 go3 hai6 mat1 je5?",
+  "lit": "ceci · être · quoi"
+ },
+ "0-0-16#4": {
+  "fr": "C'est une mangue.",
+  "tgt": "呢個係芒果。",
+  "ro": "Ni1 go3 hai6 mong1 gwo2.",
+  "lit": "ceci · être · mangue"
+ },
+ "0-0-16#5": {
+  "fr": "Non, pas celui-là.",
+  "tgt": "唔係嗰個。",
+  "ro": "M4 hai6 go2 go3.",
+  "lit": "ne pas · être · celui-là"
+ },
+ "0-0-16#6": {
+  "fr": "C'est quel fruit ?",
+  "tgt": "呢個係乜嘢生果？",
+  "ro": "Ni1 go3 hai6 mat1 je5 saang1 gwo2?",
+  "lit": "ceci · être · quoi · fruit"
+ },
+ "0-0-16#7": {
+  "fr": "Celui-là est très cher.",
+  "tgt": "嗰個好貴。",
+  "ro": "Go2 go3 hou2 gwai3.",
+  "lit": "celui-là · très · cher"
+ },
+ "0-0-16#8": {
+  "fr": "Tu veux manger quoi ?",
+  "tgt": "你想食乜嘢？",
+  "ro": "Nei5 soeng2 sik6 mat1 je5?",
+  "lit": "tu · vouloir · manger · quoi"
+ },
+ "0-0-16#9": {
+  "fr": "Je veux acheter des mangues.",
+  "tgt": "我想買芒果。",
+  "ro": "Ngo5 soeng2 maai5 mong1 gwo2.",
+  "lit": "je · vouloir · acheter · mangue"
+ },
+ "0-0-17": {
+  "title": "Chercher un appartement"
+ },
+ "0-0-17#0": {
+  "fr": "Nous cherchons un logement.",
+  "tgt": "我哋搵屋。",
+  "ro": "Ngo5 dei6 wan2 uk1.",
+  "lit": "nous · chercher · logement"
+ },
+ "0-0-17#1": {
+  "fr": "Cette maison te plaît ?",
+  "tgt": "你鍾唔鍾意呢間屋？",
+  "ro": "Nei5 zung1 m4 zung1 ji3 ni1 gaan1 uk1?",
+  "lit": "tu · aimer · ne pas · aimer · ce · petit mot pour une maison · maison"
+ },
+ "0-0-17#2": {
+  "fr": "Elle me plaît beaucoup.",
+  "tgt": "我好鍾意。",
+  "ro": "Ngo5 hou2 zung1 ji3.",
+  "lit": "je · très · aimer"
+ },
+ "0-0-17#3": {
+  "fr": "Voici ma chambre.",
+  "tgt": "呢間係我嘅房。",
+  "ro": "Ni1 gaan1 hai6 ngo5 ge3 fong2.",
+  "lit": "ce · petit mot pour une pièce · être · moi · de · chambre"
+ },
+ "0-0-17#4": {
+  "fr": "La chambre est petite.",
+  "tgt": "房好細。",
+  "ro": "Fong2 hou2 sai3.",
+  "lit": "chambre · très · petit"
+ },
+ "0-0-17#5": {
+  "fr": "Elle n'aime pas le café.",
+  "tgt": "佢唔鍾意飲咖啡。",
+  "ro": "Keoi5 m4 zung1 ji3 jam2 gaa3 fe1.",
+  "lit": "elle · ne pas · aimer · boire · café"
+ },
+ "0-0-17#6": {
+  "fr": "Cette chambre est confortable.",
+  "tgt": "呢間房好舒服。",
+  "ro": "Ni1 gaan1 fong2 hou2 syu1 fuk6.",
+  "lit": "ce · petit mot pour une pièce · chambre · très · confortable"
+ },
+ "0-0-17#7": {
+  "fr": "J'aime beaucoup Hong Kong.",
+  "tgt": "我好鍾意香港。",
+  "ro": "Ngo5 hou2 zung1 ji3 hoeng1 gong2.",
+  "lit": "je · très · aimer · Hong Kong"
+ },
+ "0-0-17#8": {
+  "fr": "Tu cherches quoi ?",
+  "tgt": "你搵乜嘢？",
+  "ro": "Nei5 wan2 mat1 je5?",
+  "lit": "tu · chercher · quoi"
+ },
+ "0-0-17#9": {
+  "fr": "Notre maison n'est pas grande.",
+  "tgt": "我哋嘅屋唔大。",
+  "ro": "Ngo5 dei6 ge3 uk1 m4 daai6.",
+  "lit": "nous · de · maison · ne pas · grand"
+ },
+ "0-0-18": {
+  "title": "Le temps qu'il fait"
+ },
+ "0-0-18#0": {
+  "fr": "Aujourd'hui, il fait très chaud.",
+  "tgt": "今日好熱。",
+  "ro": "Gam1 jat6 hou2 jit6.",
+  "lit": "aujourd'hui · très · chaud"
+ },
+ "0-0-18#1": {
+  "fr": "Demain, il fera froid.",
+  "tgt": "聽日好凍。",
+  "ro": "Ting1 jat6 hou2 dung3.",
+  "lit": "demain · très · froid"
+ },
+ "0-0-18#2": {
+  "fr": "Il fait beau ?",
+  "tgt": "天氣好唔好？",
+  "ro": "Tin1 hei3 hou2 m4 hou2?",
+  "lit": "temps · bien · ne pas · bien"
+ },
+ "0-0-18#3": {
+  "fr": "Mon ami vient ce soir.",
+  "tgt": "我朋友今晚嚟。",
+  "ro": "Ngo5 pang4 jau5 gam1 maan5 lei4.",
+  "lit": "je · ami · ce soir · venir"
+ },
+ "0-0-18#4": {
+  "fr": "Demain, nous allons au Pic.",
+  "tgt": "我哋聽日去山頂。",
+  "ro": "Ngo5 dei6 ting1 jat6 heoi3 saan1 deng2.",
+  "lit": "nous · demain · aller · Pic"
+ },
+ "0-0-18#5": {
+  "fr": "Il ne fait pas froid aujourd'hui.",
+  "tgt": "今日唔凍。",
+  "ro": "Gam1 jat6 m4 dung3.",
+  "lit": "aujourd'hui · ne pas · froid"
+ },
+ "0-0-18#6": {
+  "fr": "Tu viens demain ?",
+  "tgt": "你聽日嚟唔嚟？",
+  "ro": "Nei5 ting1 jat6 lei4 m4 lei4?",
+  "lit": "tu · demain · venir · ne pas · venir"
+ },
+ "0-0-18#7": {
+  "fr": "L'eau est très chaude.",
+  "tgt": "水好熱。",
+  "ro": "Seoi2 hou2 jit6.",
+  "lit": "eau · très · chaud"
+ },
+ "0-0-18#8": {
+  "fr": "Ce soir, nous mangeons des nouilles.",
+  "tgt": "我哋今晚食麵。",
+  "ro": "Ngo5 dei6 gam1 maan5 sik6 min6.",
+  "lit": "nous · ce soir · manger · nouilles"
+ },
+ "0-0-18#9": {
+  "fr": "Il fait très beau aujourd'hui.",
+  "tgt": "今日天氣好好。",
+  "ro": "Gam1 jat6 tin1 hei3 hou2 hou2.",
+  "lit": "aujourd'hui · temps · très · bien"
+ },
+ "0-0-19": {
+  "title": "Je parle un peu cantonais"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu cantonais.",
+  "tgt": "我識講少少廣東話。",
+  "ro": "Ngo5 sik1 gong2 siu2 siu2 gwong2 dung1 waa2.",
+  "lit": "je · savoir · parler · un peu · cantonais"
+ },
+ "0-0-19#1": {
+  "fr": "Tu parles cantonais ?",
+  "tgt": "你識唔識講廣東話？",
+  "ro": "Nei5 sik1 m4 sik1 gong2 gwong2 dung1 waa2?",
+  "lit": "tu · savoir · ne pas · savoir · parler · cantonais"
+ },
+ "0-0-19#2": {
+  "fr": "J'apprends le cantonais.",
+  "tgt": "我學廣東話。",
+  "ro": "Ngo5 hok6 gwong2 dung1 waa2.",
+  "lit": "je · apprendre · cantonais"
+ },
+ "0-0-19#3": {
+  "fr": "Il ne parle pas cantonais.",
+  "tgt": "佢唔識講廣東話。",
+  "ro": "Keoi5 m4 sik1 gong2 gwong2 dung1 waa2.",
+  "lit": "il · ne pas · savoir · parler · cantonais"
+ },
+ "0-0-19#4": {
+  "fr": "J'aime beaucoup le cantonais.",
+  "tgt": "我好鍾意廣東話。",
+  "ro": "Ngo5 hou2 zung1 ji3 gwong2 dung1 waa2.",
+  "lit": "je · très · aimer · cantonais"
+ },
+ "0-0-19#5": {
+  "fr": "Ma femme apprend aussi le cantonais.",
+  "tgt": "我太太都學廣東話。",
+  "ro": "Ngo5 taai3 taai2 dou1 hok6 gwong2 dung1 waa2.",
+  "lit": "je · épouse · aussi · apprendre · cantonais"
+ },
+ "0-0-19#6": {
+  "fr": "Nous apprenons le cantonais ensemble.",
+  "tgt": "我哋一齊學廣東話。",
+  "ro": "Ngo5 dei6 jat1 cai4 hok6 gwong2 dung1 waa2.",
+  "lit": "nous · ensemble · apprendre · cantonais"
+ },
+ "0-0-19#7": {
+  "fr": "Vous parlez cantonais ?",
+  "tgt": "你哋識唔識講廣東話？",
+  "ro": "Nei5 dei6 sik1 m4 sik1 gong2 gwong2 dung1 waa2?",
+  "lit": "vous · savoir · ne pas · savoir · parler · cantonais"
+ },
+ "0-0-19#8": {
+  "fr": "Un petit peu.",
+  "tgt": "少少。",
+  "ro": "Siu2 siu2.",
+  "lit": "un peu"
+ },
+ "0-0-19#9": {
+  "fr": "Demain, je vais à Hong Kong.",
+  "tgt": "我聽日去香港。",
+  "ro": "Ngo5 ting1 jat6 heoi3 hoeng1 gong2.",
+  "lit": "je · demain · aller · Hong Kong"
  }
 }
