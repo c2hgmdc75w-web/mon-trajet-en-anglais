@@ -83,7 +83,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 맛있어요  *(masisseoyo)*
 - *(silence 2,5 s)*
-- **FR** — Ma, chi, sseo, yo. Mot à mot : il y a du goût.
+- **FR** — Mot à mot : il y a du goût.
 - **FR** — Et comme tout verbe, il va à la fin. Pas besoin du verbe être. C'est bon ?
 - **한국어** — 맛있어요?  *(Masisseoyo?)*
 - *(silence 3,5 s)*
@@ -176,7 +176,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 비싸요  *(bissayo)*
 - *(silence 2,5 s)*
-- **FR** — Écoute le milieu : ssa. Une consonne serrée, sèche, sans souffle.
+- **FR** — Écoute le milieu. Une consonne serrée, sèche, sans souffle.
 - **FR** — Et ce n'est pas cher : un autre mot, le même son serré.
 - **한국어** — 싸요  *(ssayo)*
 - *(silence 2,5 s)*

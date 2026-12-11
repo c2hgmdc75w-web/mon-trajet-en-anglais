@@ -92,10 +92,10 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 안녕하세요  *(annyeonghaseyo)*
 - *(silence 2,5 s)*
-- **FR** — Maintenant, morceau par morceau. An, nyeong.
+- **FR** — Maintenant, en deux morceaux. D'abord :
 - **한국어** — 안녕  *(annyeong)*
 - *(silence 2,5 s)*
-- **FR** — Puis, ha, sé, yo.
+- **FR** — Puis :
 - **한국어** — 하세요  *(haseyo)*
 - *(silence 2,5 s)*
 - **FR** — Et tout ensemble.

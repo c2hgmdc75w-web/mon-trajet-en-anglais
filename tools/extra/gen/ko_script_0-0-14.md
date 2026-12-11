@@ -83,7 +83,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 먹어요  *(meogeoyo)*
 - *(silence 2,5 s)*
-- **FR** — Meo, geo, yo. Tu manges quoi ?
+- **FR** — Tu manges quoi ?
 - **한국어** — 뭐 먹어요?  *(Mwo meogeoyo?)*
 - *(silence 3,5 s)*
 - **한국어** — 뭐 먹어요?  *(Mwo meogeoyo?)*
@@ -157,7 +157,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 하나  *(hana)*
 - *(silence 2,5 s)*
-- **FR** — Ha, na. Un bibimbap, s'il vous plaît.
+- **FR** — Un bibimbap, s'il vous plaît.
 - **한국어** — 비빔밥 하나 주세요.  *(Bibimbap hana juseyo.)*
 - *(silence 4,0 s)*
 - **한국어** — 비빔밥 하나 주세요.  *(Bibimbap hana juseyo.)*
@@ -178,7 +178,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 둘  *(dul)*
 - *(silence 2,5 s)*
-- **FR** — Tu entends ? Devant tasse, on dit du. Tout seul, on dit dul.
+- **FR** — Tu entends ? Devant tasse, deux est court. Tout seul, il finit par un l.
 - **한국어** — 두 잔  *(Du jan)*
 - *(silence 2,0 s)*
 - **한국어** — 둘  *(dul)*

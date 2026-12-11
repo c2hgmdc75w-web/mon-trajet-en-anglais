@@ -149,7 +149,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 같이  *(gachi)*
 - *(silence 2,5 s)*
-- **FR** — Écoute bien : on dit ga, tchi. Avec et ensemble vont souvent par deux. Je viens avec ma femme.
+- **FR** — Écoute bien la fin, comme un tch. Avec et ensemble vont souvent par deux. Je viens avec ma femme.
 - **한국어** — 아내하고 같이 와요.  *(Anaehago gachi wayo.)*
 - *(silence 4,0 s)*
 - **한국어** — 아내하고 같이 와요.  *(Anaehago gachi wayo.)*
@@ -211,7 +211,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - **한국어** — 홍대에서  *(Hongdaeeseo)*
 - **FR** — travailler
 - **한국어** — 일해요  *(ilhaeyo)*
-- **FR** — Retiens bien. Avec aller, venir et habiter : é. Avec travailler : eseo, là où se passe l'action.
+- **FR** — Retiens bien. Avec aller, venir et habiter, le petit mot à. Avec travailler, le petit mot depuis, là où se passe l'action.
 - **FR** — Je travaille à Hongdae.
 - *(silence 4,0 s)*
 - **한국어** — 홍대에서 일해요.  *(Hongdaeeseo ilhaeyo.)*

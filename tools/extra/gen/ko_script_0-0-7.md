@@ -101,7 +101,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 사요  *(sayo)*
 - *(silence 2,5 s)*
-- **FR** — Attention : ce n'est pas cher se dit ssa, yo, avec une consonne serrée. Acheter se dit sa, yo, tout doux. Écoute.
+- **FR** — Attention : ce n'est pas cher commence par une consonne serrée. Acheter commence tout doux. Écoute.
 - **FR** — Acheter.
 - **한국어** — 사요.  *(Sayo.)*
 - *(silence 2,0 s)*
@@ -118,7 +118,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 김치  *(gimchi)*
 - *(silence 2,5 s)*
-- **FR** — Comme pour boire : la chose, le petit mot de l'objet, puis acheter. Et le lieu de l'action avec eseo.
+- **FR** — Comme pour boire : la chose, le petit mot de l'objet, puis acheter. Et le lieu de l'action avec le petit mot depuis.
 - **FR** — J'achète des pommes au marché.
 - **한국어** — 시장에서 사과를 사요.  *(Sijangeseo sagwareul sayo.)*
 - *(silence 4,5 s)*
@@ -155,12 +155,12 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 얼마  *(eolma)*
 - *(silence 2,5 s)*
-- **FR** — Pour dire c'est, devant un nom, on ajoute une fin au nom. Après une consonne, c'est i, é, yo.
+- **FR** — Pour dire c'est, devant un nom, on ajoute une fin au nom. Après une consonne, cette fin est un peu longue.
 - **한국어** — 이에요  *(ieyo)*
 - *(silence 2,5 s)*
 - **한국어** — 이에요  *(ieyo)*
 - *(silence 2,5 s)*
-- **FR** — Après une voyelle, c'est plus court : yé, yo.
+- **FR** — Après une voyelle, elle est plus courte.
 - **한국어** — 예요  *(yeyo)*
 - *(silence 2,5 s)*
 - **한국어** — 예요  *(yeyo)*
@@ -205,7 +205,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 천  *(cheon)*
 - *(silence 2,5 s)*
-- **FR** — Mille wons. Won finit par une consonne : on dit i, é, yo.
+- **FR** — Mille wons. Won finit par une consonne : la fin est la longue.
 - **한국어** — 천 원이에요.  *(Cheon wonieyo.)*
 - *(silence 3,5 s)*
 - **한국어** — 천 원이에요.  *(Cheon wonieyo.)*

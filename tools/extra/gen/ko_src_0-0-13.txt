@@ -18,7 +18,7 @@ F Très bien.
 # Prendre
 F Prendre, pour un transport : monter dedans.
 NEW 타요
-F Une consonne soufflée au début : ta, yo.
+F Une consonne soufflée au début.
 F Le bus, dit à la coréenne.
 NEW 버스
 F Je prends le bus. Le bus, le petit mot de l'objet, puis prendre.
@@ -33,7 +33,7 @@ ASK Ma femme prend aussi le bus. | 제 아내도 버스를 타요.
 ASK Aujourd'hui, je ne prends pas de taxi. | 오늘은 택시를 안 타요.
 
 # En bus, en métro
-F Pour dire en, avec un moyen de transport, on ajoute un petit mot après : ro.
+F Pour dire en, avec un moyen de transport, on ajoute un petit mot après.
 NEW 로
 F En taxi.
 NEW 택시로
@@ -42,17 +42,17 @@ PH 택시로 가요.
 LIT en taxi|택시로 ; aller|가요
 ASK On y va en taxi. | 택시로 가요.
 ASK Tu viens en bus ? | 버스로 와요?
-F Après le métro, aussi ro. Je vais en métro.
+F Après le métro, le même petit mot. Je vais en métro.
 PH 지하철로 가요.
 ASK Je vais en métro. | 지하철로 가요.
 ASK Je vais au bureau en métro. | 회사에 지하철로 가요.
-F Après d'autres consonnes, ce petit mot devient plus long : euro. Tu l'entendras plus tard.
+F Après d'autres consonnes, ce petit mot devient plus long. Écoute.
 NEW 으로
 
 # À pied, loin
 F À pied.
 NEW 걸어서
-F Geo, reo, seo. Il se met devant le verbe, comme en taxi.
+F Il se met devant le verbe, comme en taxi.
 ASK J'y vais à pied. | 걸어서 가요.
 ASK Non, je viens à pied. | 아니요, 걸어서 와요.
 F C'est loin. Encore un verbe.

@@ -83,7 +83,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 아니요  *(aniyo)*
 - *(silence 2,5 s)*
-- **FR** — A, ni, yo. Encore yo à la fin : c'est un non poli.
+- **FR** — Encore yo à la fin : c'est un non poli.
 - **FR** — Tu vas à Hongdae ?
 - *(silence 3,5 s)*
 - **한국어** — 홍대에 가요?  *(Hongdaee gayo?)*
@@ -221,10 +221,10 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 4,5 s)*
 - **한국어** — 아니요, 회사에 가요.  *(Aniyo, hoesae gayo.)*
 - *(silence 3,5 s)*
-- **FR** — Maintenant, une petite chose sur le petit mot du thème. Après moi, il se dit neun.
+- **FR** — Maintenant, une petite chose sur le petit mot du thème. Après moi, tu l'entends ici.
 - **한국어** — 저는  *(jeoneun)*
 - *(silence 2,0 s)*
-- **FR** — Mais après un mot qui finit par une consonne, comme aujourd'hui, il se dit eun.
+- **FR** — Mais après un mot qui finit par une consonne, comme aujourd'hui, il change un peu. Écoute.
 - **한국어** — 은  *(eun)*
 - *(silence 2,5 s)*
 - **한국어** — 은  *(eun)*

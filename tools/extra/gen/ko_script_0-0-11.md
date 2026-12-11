@@ -83,7 +83,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 있어요  *(isseoyo)*
 - *(silence 2,5 s)*
-- **FR** — I, sseo, yo. Tu l'as déjà entendu dans c'est bon : il y a du goût.
+- **FR** — Tu l'as déjà entendu dans c'est bon : il y a du goût.
 - **FR** — Les toilettes.
 - **한국어** — 화장실  *(hwajangsil)*
 - *(silence 2,5 s)*
@@ -129,7 +129,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 없어요  *(eopseoyo)*
 - *(silence 2,5 s)*
-- **FR** — Eop, sseo, yo. Il n'y a pas, ou je n'ai pas.
+- **FR** — Il n'y a pas, ou je n'ai pas.
 - **FR** — Écoute les deux à la suite. Il y a.
 - **한국어** — 있어요.  *(Isseoyo.)*
 - *(silence 2,0 s)*
@@ -151,7 +151,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 
 ## 6. Le petit mot du sujet — ≈ 2 min 10 s
 
-- **FR** — Avec il y a, on ajoute souvent un petit mot après la chose : le petit mot du sujet. Après une voyelle, il se dit ga.
+- **FR** — Avec il y a, on ajoute souvent un petit mot après la chose : le petit mot du sujet. Après une voyelle, le voici.
 - **한국어** — 가  *(ga)*
 - *(silence 2,5 s)*
 - **한국어** — 가  *(ga)*
@@ -208,7 +208,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 시간  *(sigan)*
 - *(silence 2,5 s)*
-- **FR** — Après une consonne, le petit mot du sujet se dit i.
+- **FR** — Après une consonne, le petit mot du sujet change. Écoute.
 - **한국어** — 이  *(i)*
 - *(silence 2,5 s)*
 - **한국어** — 이  *(i)*

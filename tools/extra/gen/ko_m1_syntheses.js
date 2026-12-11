@@ -23,6 +23,11 @@ const S = {
   example: ["Un bibimbap, s'il vous plaît.", '비빔밥 <b>하나</b> 주세요.'], lit: 'bibimbap · un · donnez-moi',
   body: "Tu as fait quinze leçons. Voici ce que tu as compris depuis la leçon onze. Premièrement, pour dire je suis, devant un nom, on reprend la fin qui veut dire c'est. Je suis Français se dit [저는 프랑스 사람이에요]. Deuxièmement, il y a et j'ai sont le même verbe. Il y a des toilettes se dit [화장실 있어요]. Le contraire est un autre mot, comme pour c'est bon. Je n'ai pas le temps se dit [시간이 없어요]. Troisièmement, avec ces verbes, on colle souvent après la chose le petit mot du sujet. Il y a le wifi se dit [와이파이가 있어요]. Quatrièmement, pour demander où est une chose, on dit : où, il y a ? Où est la station de métro se dit [지하철역 어디 있어요]. Cinquièmement, pour dire en bus ou en taxi, un petit mot se colle après. En taxi se dit [택시로]. Enfin, au restaurant, on compte les plats avec un, deux, tout seuls. Deux bulgogis se dit [불고기 둘].",
  },
+ '0-0-19': {
+  title: 'Le temps, l\'heure, les envies',
+  example: ["Lentement, s'il vous plaît.", '천천히 <b>말해 주세요</b>.'], lit: 'lentement · parler · donnez-moi',
+  body: "Tu as fini le module. Voici ce que tu as compris depuis la leçon seize. Premièrement, le temps qu'il fait se dit avec des verbes, à la fin. Il fait froid se dit [추워요]. Pour la pluie, on dit : la pluie vient. Il pleut se dit [비가 와요]. Deuxièmement, pour l'heure, on compte avec les nombres des choses, et on ajoute le petit mot à. À deux heures se dit [두 시에]. Troisièmement, pour dire j'ai envie de, on garde le début du verbe et on change sa fin. J'ai envie de manger se dit [먹고 싶어요]. Quatrièmement, beaucoup de verbes finissent par faire. Travailler se dit [일해요]. Aimer se dit [좋아해요]. Merci se dit [감사해요]. Enfin, pour demander poliment, on finit par donnez-moi, même après un verbe. Lentement, s'il vous plaît, se dit [천천히 말해 주세요]. Tout le module, tu as parlé avec la même politesse, celle de tous les jours.",
+ },
 };
 const file = path.join(__dirname, 'syntheses_m1.json');
 const all = JSON.parse(fs.readFileSync(file, 'utf8'));

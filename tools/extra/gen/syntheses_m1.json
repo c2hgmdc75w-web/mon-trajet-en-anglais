@@ -723,20 +723,20 @@
    }
   },
   "0-0-19": {
-   "title": "Ce que tu sais déjà : leçons 16 à 20",
-   "example": "Merci beaucoup, professeur ! — 선생님, 정말 <b>감사합니다</b>!",
-   "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, pour compter les objets et les personnes, on utilise une autre série : « hana, dul, set, net », un, deux, trois, quatre. Deuxièmement, pour l'heure, on dit les heures avec cette série-là, et les minutes avec l'autre : « du si ban », deux heures et demie, « sip bun », dix minutes. Troisièmement, pour demander quelque chose, on dit « juseyo », donnez-moi : « Bibimbap hana juseyo », un bibimbap, s'il vous plaît. Quatrièmement, « joayo » veut dire c'est bien, ou ça me plaît : « nalssiga joayo », il fait beau. Enfin, les formules magiques : « gamsahamnida, joesonghamnida, gwaenchanayo, sillyehamnida », merci, pardon, ce n'est pas grave, et excusez-moi. Tu as maintenant de quoi te débrouiller dans les situations de tous les jours.",
-   "exampleRo": "Seonsaengnim, jeongmal gamsahamnida!",
-   "lit": "professeur · vraiment · merci-[formel]",
+   "title": "Le temps, l'heure, les envies",
+   "example": "Lentement, s'il vous plaît. — 천천히 <b>말해 주세요</b>.",
+   "body": "Tu as fini le module. Voici ce que tu as compris depuis la leçon seize. Premièrement, le temps qu'il fait se dit avec des verbes, à la fin. Il fait froid se dit « chuwoyo ». Pour la pluie, on dit : la pluie vient. Il pleut se dit « Biga wayo ». Deuxièmement, pour l'heure, on compte avec les nombres des choses, et on ajoute le petit mot à. À deux heures se dit « Du sie ». Troisièmement, pour dire j'ai envie de, on garde le début du verbe et on change sa fin. J'ai envie de manger se dit « Meokgo sipeoyo ». Quatrièmement, beaucoup de verbes finissent par faire. Travailler se dit « ilhaeyo ». Aimer se dit « joahaeyo ». Merci se dit « gamsahaeyo ». Enfin, pour demander poliment, on finit par donnez-moi, même après un verbe. Lentement, s'il vous plaît, se dit « Cheoncheonhi malhae juseyo ». Tout le module, tu as parlé avec la même politesse, celle de tous les jours.",
+   "exampleRo": "Cheoncheonhi malhae juseyo.",
+   "lit": "lentement · parler · donnez-moi",
    "say": {
-    "hana, dul, set, net": "하나, 둘, 셋, 넷",
-    "du si ban": "두 시 반",
-    "sip bun": "십 분",
-    "juseyo": "주세요",
-    "Bibimbap hana juseyo": "비빔밥 하나 주세요",
-    "joayo": "좋아요",
-    "nalssiga joayo": "날씨가 좋아요",
-    "gamsahamnida, joesonghamnida, gwaenchanayo, sillyehamnida": "감사합니다, 죄송합니다, 괜찮아요, 실례합니다"
+    "chuwoyo": "추워요",
+    "Biga wayo": "비가 와요",
+    "Du sie": "두 시에",
+    "Meokgo sipeoyo": "먹고 싶어요",
+    "ilhaeyo": "일해요",
+    "joahaeyo": "좋아해요",
+    "gamsahaeyo": "감사해요",
+    "Cheoncheonhi malhae juseyo": "천천히 말해 주세요"
    }
   }
  },

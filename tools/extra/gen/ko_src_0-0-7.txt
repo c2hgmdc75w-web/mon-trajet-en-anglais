@@ -24,7 +24,7 @@ ASK Je vais au marché. | 시장에 가요.
 ASK Demain, je vais au marché avec ma femme. | 내일 아내하고 같이 시장에 가요.
 F Acheter.
 NEW 사요
-F Attention : ce n'est pas cher se dit ssa, yo, avec une consonne serrée. Acheter se dit sa, yo, tout doux. Écoute.
+F Attention : ce n'est pas cher commence par une consonne serrée. Acheter commence tout doux. Écoute.
 F Acheter.
 K 사요.
 W 2
@@ -35,7 +35,7 @@ F La pomme.
 NEW 사과
 F Et le kimchi, le chou pimenté qu'on mange à chaque repas.
 NEW 김치
-F Comme pour boire : la chose, le petit mot de l'objet, puis acheter. Et le lieu de l'action avec eseo.
+F Comme pour boire : la chose, le petit mot de l'objet, puis acheter. Et le lieu de l'action avec le petit mot depuis.
 F J'achète des pommes au marché.
 PH 시장에서 사과를 사요.
 LIT au marché|시장에서 ; pommes|사과를 ; acheter|사요
@@ -47,9 +47,9 @@ ASK Moi, je n'achète pas de pommes. | 저는 사과를 안 사요.
 # Combien, c'est
 F Combien.
 NEW 얼마
-F Pour dire c'est, devant un nom, on ajoute une fin au nom. Après une consonne, c'est i, é, yo.
+F Pour dire c'est, devant un nom, on ajoute une fin au nom. Après une consonne, cette fin est un peu longue.
 NEW 이에요
-F Après une voyelle, c'est plus court : yé, yo.
+F Après une voyelle, elle est plus courte.
 NEW 예요
 F Combien finit par une voyelle. C'est combien ?
 NEW 얼마예요
@@ -65,7 +65,7 @@ F La monnaie coréenne, le won.
 NEW 원
 F Et mille.
 NEW 천
-F Mille wons. Won finit par une consonne : on dit i, é, yo.
+F Mille wons. Won finit par une consonne : la fin est la longue.
 PH 천 원이에요.
 LIT mille|천 ; wons être|원이에요
 ASK C'est mille wons. | 천 원이에요.

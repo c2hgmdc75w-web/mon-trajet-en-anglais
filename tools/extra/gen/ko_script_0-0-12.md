@@ -230,7 +230,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 가까워요  *(gakkawoyo)*
 - *(silence 2,5 s)*
-- **FR** — Ga, kka, wo, yo. Au milieu, une consonne serrée.
+- **FR** — Au milieu, une consonne serrée.
 - **FR** — C'est près ?
 - *(silence 3,5 s)*
 - **한국어** — 가까워요?  *(Gakkawoyo?)*

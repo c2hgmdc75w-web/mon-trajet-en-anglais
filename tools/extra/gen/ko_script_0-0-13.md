@@ -83,7 +83,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 타요  *(tayo)*
 - *(silence 2,5 s)*
-- **FR** — Une consonne soufflée au début : ta, yo.
+- **FR** — Une consonne soufflée au début.
 - **FR** — Le bus, dit à la coréenne.
 - **한국어** — 버스  *(beoseu)*
 - *(silence 2,5 s)*
@@ -127,7 +127,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 
 ## 5. En bus, en métro — ≈ 2 min 0 s
 
-- **FR** — Pour dire en, avec un moyen de transport, on ajoute un petit mot après : ro.
+- **FR** — Pour dire en, avec un moyen de transport, on ajoute un petit mot après.
 - **한국어** — 로  *(ro)*
 - *(silence 2,5 s)*
 - **한국어** — 로  *(ro)*
@@ -155,7 +155,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 3,5 s)*
 - **한국어** — 버스로 와요?  *(Beoseuro wayo?)*
 - *(silence 3,0 s)*
-- **FR** — Après le métro, aussi ro. Je vais en métro.
+- **FR** — Après le métro, le même petit mot. Je vais en métro.
 - **한국어** — 지하철로 가요.  *(Jihacheollo gayo.)*
 - *(silence 3,5 s)*
 - **한국어** — 지하철로 가요.  *(Jihacheollo gayo.)*
@@ -168,7 +168,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 4,5 s)*
 - **한국어** — 회사에 지하철로 가요.  *(Hoesae jihacheollo gayo.)*
 - *(silence 3,5 s)*
-- **FR** — Après d'autres consonnes, ce petit mot devient plus long : euro. Tu l'entendras plus tard.
+- **FR** — Après d'autres consonnes, ce petit mot devient plus long. Écoute.
 - **한국어** — 으로  *(euro)*
 - *(silence 2,5 s)*
 - **한국어** — 으로  *(euro)*
@@ -181,7 +181,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 걸어서  *(georeoseo)*
 - *(silence 2,5 s)*
-- **FR** — Geo, reo, seo. Il se met devant le verbe, comme en taxi.
+- **FR** — Il se met devant le verbe, comme en taxi.
 - **FR** — J'y vais à pied.
 - *(silence 3,5 s)*
 - **한국어** — 걸어서 가요.  *(Georeoseo gayo.)*

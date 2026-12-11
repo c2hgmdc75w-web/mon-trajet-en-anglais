@@ -18,7 +18,7 @@ F Très bien.
 # Manger
 F Manger.
 NEW 먹어요
-F Meo, geo, yo. Tu manges quoi ?
+F Tu manges quoi ?
 PH 뭐 먹어요?
 LIT quoi|뭐 ; manger|먹어요
 ASK Tu manges quoi ? | 뭐 먹어요?
@@ -42,13 +42,13 @@ NEW 메뉴
 ASK Le menu, s'il vous plaît. | 메뉴 주세요.
 F Pour commander des plats, on compte avec un autre mot : un, tout seul, sans tasse.
 NEW 하나
-F Ha, na. Un bibimbap, s'il vous plaît.
+F Un bibimbap, s'il vous plaît.
 PH 비빔밥 하나 주세요.
 LIT bibimbap|비빔밥 ; un|하나 ; donnez-moi|주세요
 ASK Un bibimbap, s'il vous plaît. | 비빔밥 하나 주세요.
 F Et deux, tout seul.
 NEW 둘
-F Tu entends ? Devant tasse, on dit du. Tout seul, on dit dul.
+F Tu entends ? Devant tasse, deux est court. Tout seul, il finit par un l.
 K 두 잔
 W 2
 K 둘

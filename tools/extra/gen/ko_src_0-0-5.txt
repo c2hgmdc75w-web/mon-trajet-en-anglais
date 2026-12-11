@@ -21,12 +21,12 @@ NEW 커피
 F Tu entends le souffle au début ? C'est une consonne soufflée, comme dans l'exercice d'oreille.
 F Le thé.
 NEW 차
-F Encore une consonne soufflée, tcha, avec de l'air.
+F Encore une consonne soufflée, avec de l'air.
 F L'eau.
 NEW 물
 F Boire.
 NEW 마셔요
-F Ma, chyo, yo. Encore yo à la fin, la forme polie.
+F Encore yo à la fin, la forme polie.
 F Pour boire quelque chose, on dit d'abord la chose, puis boire. Le verbe, à la fin.
 
 # Le petit mot de l'objet
@@ -38,12 +38,12 @@ LIT café|커피를 ; boire|마셔요
 F C'est comme si on disait : du café, je bois.
 ASK Je bois du café. | 커피를 마셔요.
 ASK Moi, je bois du thé. | 저는 차를 마셔요.
-F Après un mot qui finit par une consonne, comme l'eau, il se dit eul.
+F Après un mot qui finit par une consonne, comme l'eau, il change un peu. Écoute.
 NEW 을
 F Tu bois de l'eau ?
 PH 물을 마셔요?
 LIT eau|물을 ; boire|마셔요
-F Tu entends ? Le dernier son de l'eau s'accroche au petit mot : mu, reul.
+F Tu entends ? Le dernier son de l'eau s'accroche au petit mot qui suit.
 ASK Tu bois de l'eau ? | 물을 마셔요?
 F Bonne nouvelle : à l'oral, on oublie souvent ce petit mot. Oui, je bois de l'eau.
 PH 네, 물 마셔요.
@@ -70,7 +70,7 @@ ASK On boit un café ensemble ? | 같이 커피 마셔요?
 # S'il vous plaît
 F Pour commander, un mot très utile : donnez-moi, s'il vous plaît.
 NEW 주세요
-F Ju, sé, yo. On le met après la chose. Un café, s'il vous plaît.
+F On le met après la chose. Un café, s'il vous plaît.
 PH 커피 주세요.
 LIT café|커피 ; donnez-moi|주세요
 ASK Un café, s'il vous plaît. | 커피 주세요.

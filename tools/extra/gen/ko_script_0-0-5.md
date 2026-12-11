@@ -89,7 +89,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 차  *(cha)*
 - *(silence 2,5 s)*
-- **FR** — Encore une consonne soufflée, tcha, avec de l'air.
+- **FR** — Encore une consonne soufflée, avec de l'air.
 - **FR** — L'eau.
 - **한국어** — 물  *(mul)*
 - *(silence 2,5 s)*
@@ -100,7 +100,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 마셔요  *(masyeoyo)*
 - *(silence 2,5 s)*
-- **FR** — Ma, chyo, yo. Encore yo à la fin, la forme polie.
+- **FR** — Encore yo à la fin, la forme polie.
 - **FR** — Pour boire quelque chose, on dit d'abord la chose, puis boire. Le verbe, à la fin.
 
 ## 5. Le petit mot de l'objet — ≈ 3 min 10 s
@@ -129,7 +129,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 4,0 s)*
 - **한국어** — 저는 차를 마셔요.  *(Jeoneun chareul masyeoyo.)*
 - *(silence 3,0 s)*
-- **FR** — Après un mot qui finit par une consonne, comme l'eau, il se dit eul.
+- **FR** — Après un mot qui finit par une consonne, comme l'eau, il change un peu. Écoute.
 - **한국어** — 을  *(eul)*
 - *(silence 2,5 s)*
 - **한국어** — 을  *(eul)*
@@ -144,7 +144,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - **한국어** — 물을  *(mureul)*
 - **FR** — boire
 - **한국어** — 마셔요  *(masyeoyo)*
-- **FR** — Tu entends ? Le dernier son de l'eau s'accroche au petit mot : mu, reul.
+- **FR** — Tu entends ? Le dernier son de l'eau s'accroche au petit mot qui suit.
 - **FR** — Tu bois de l'eau ?
 - *(silence 3,5 s)*
 - **한국어** — 물을 마셔요?  *(Mureul masyeoyo?)*
@@ -222,7 +222,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 주세요  *(juseyo)*
 - *(silence 2,5 s)*
-- **FR** — Ju, sé, yo. On le met après la chose. Un café, s'il vous plaît.
+- **FR** — On le met après la chose. Un café, s'il vous plaît.
 - **한국어** — 커피 주세요.  *(Keopi juseyo.)*
 - *(silence 3,5 s)*
 - **한국어** — 커피 주세요.  *(Keopi juseyo.)*

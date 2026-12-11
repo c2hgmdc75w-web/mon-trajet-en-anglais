@@ -28,7 +28,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 가요  *(gayo)*
 - *(silence 2,5 s)*
-- **FR** — Tu entends la même fin : yo. Ga, puis yo.
+- **FR** — Tu entends la même fin, yo.
 - **FR** — Autre bonne nouvelle : le verbe ne change pas avec la personne. Je viens, tu viens, il vient : toujours le même mot.
 - **FR** — À toi. Venir.
 - *(silence 3,0 s)*

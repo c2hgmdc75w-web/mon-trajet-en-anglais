@@ -83,7 +83,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 여기요  *(yeogiyo)*
 - *(silence 2,5 s)*
-- **FR** — Yeo, gi, yo. Avec yo, c'est poli. C'est l'équivalent de s'il vous plaît, quand on appelle.
+- **FR** — Avec yo, c'est poli. C'est l'équivalent de s'il vous plaît, quand on appelle.
 - **FR** — S'il vous plaît !
 - *(silence 3,5 s)*
 - **한국어** — 여기요!  *(Yeogiyo!)*

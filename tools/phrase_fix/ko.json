@@ -943,5 +943,320 @@
   "tgt": "이 불고기 정말 맛있어요.",
   "ro": "I bulgogi jeongmal masisseoyo.",
   "lit": "ce · bulgogi · vraiment · être bon"
+ },
+ "0-0-15": {
+  "title": "Quel temps fait-il ?"
+ },
+ "0-0-15#0": {
+  "fr": "Aujourd'hui, il fait beau.",
+  "tgt": "오늘 날씨 좋아요.",
+  "ro": "Oneul nalssi joayo.",
+  "lit": "aujourd'hui · temps · être bien"
+ },
+ "0-0-15#1": {
+  "fr": "Il fait vraiment beau !",
+  "tgt": "날씨가 정말 좋아요!",
+  "ro": "Nalssiga jeongmal joayo!",
+  "lit": "temps · vraiment · être bien"
+ },
+ "0-0-15#2": {
+  "fr": "Il fait froid, à Séoul ?",
+  "tgt": "서울은 추워요?",
+  "ro": "Seoureun chuwoyo?",
+  "lit": "Séoul · faire froid"
+ },
+ "0-0-15#3": {
+  "fr": "Aujourd'hui, il fait un peu chaud.",
+  "tgt": "오늘은 좀 더워요.",
+  "ro": "Oneureun jom deowoyo.",
+  "lit": "aujourd'hui · un peu · faire chaud"
+ },
+ "0-0-15#4": {
+  "fr": "Il pleut.",
+  "tgt": "비가 와요.",
+  "ro": "Biga wayo.",
+  "lit": "pluie · venir"
+ },
+ "0-0-15#5": {
+  "fr": "Il pleut beaucoup.",
+  "tgt": "비가 많이 와요.",
+  "ro": "Biga mani wayo.",
+  "lit": "pluie · beaucoup · venir"
+ },
+ "0-0-15#6": {
+  "fr": "Il pleut aussi demain ?",
+  "tgt": "내일도 비가 와요?",
+  "ro": "Naeildo biga wayo?",
+  "lit": "demain aussi · pluie · venir"
+ },
+ "0-0-15#7": {
+  "fr": "Non, demain, il ne pleut pas.",
+  "tgt": "아니요, 내일은 안 와요.",
+  "ro": "Aniyo, naeireun an wayo.",
+  "lit": "non · demain · ne pas · venir"
+ },
+ "0-0-15#8": {
+  "fr": "À Paris, il ne fait pas froid.",
+  "tgt": "파리는 안 추워요.",
+  "ro": "Parineun an chuwoyo.",
+  "lit": "Paris · ne pas · faire froid"
+ },
+ "0-0-15#9": {
+  "fr": "Aujourd'hui, il fait vraiment froid.",
+  "tgt": "오늘은 정말 추워요.",
+  "ro": "Oneureun jeongmal chuwoyo.",
+  "lit": "aujourd'hui · vraiment · faire froid"
+ },
+ "0-0-16": {
+  "title": "À quelle heure ?"
+ },
+ "0-0-16#0": {
+  "fr": "Il est quelle heure, maintenant ?",
+  "tgt": "지금 몇 시예요?",
+  "ro": "Jigeum myeot siyeyo?",
+  "lit": "maintenant · combien · heure être"
+ },
+ "0-0-16#1": {
+  "fr": "Il est trois heures.",
+  "tgt": "세 시예요.",
+  "ro": "Se siyeyo.",
+  "lit": "trois · heure être"
+ },
+ "0-0-16#2": {
+  "fr": "J'y vais à deux heures.",
+  "tgt": "두 시에 가요.",
+  "ro": "Du sie gayo.",
+  "lit": "deux · à heure · aller"
+ },
+ "0-0-16#3": {
+  "fr": "Le matin, je bois un café.",
+  "tgt": "아침에 커피를 마셔요.",
+  "ro": "Achime keopireul masyeoyo.",
+  "lit": "au matin · café · boire"
+ },
+ "0-0-16#4": {
+  "fr": "Le soir, je rentre à la maison.",
+  "tgt": "저녁에 집에 와요.",
+  "ro": "Jeonyeoge jibe wayo.",
+  "lit": "au soir · à la maison · venir"
+ },
+ "0-0-16#5": {
+  "fr": "Tu viens à quelle heure ?",
+  "tgt": "몇 시에 와요?",
+  "ro": "Myeot sie wayo?",
+  "lit": "combien · à heure · venir"
+ },
+ "0-0-16#6": {
+  "fr": "Je viens à cinq heures.",
+  "tgt": "다섯 시에 와요.",
+  "ro": "Daseot sie wayo.",
+  "lit": "cinq · à heure · venir"
+ },
+ "0-0-16#7": {
+  "fr": "À midi, je mange un bibimbap.",
+  "tgt": "점심에 비빔밥을 먹어요.",
+  "ro": "Jeomsime bibimbabeul meogeoyo.",
+  "lit": "à midi · bibimbap · manger"
+ },
+ "0-0-16#8": {
+  "fr": "Je vais au bureau à quatre heures.",
+  "tgt": "네 시에 회사에 가요.",
+  "ro": "Ne sie hoesae gayo.",
+  "lit": "quatre · à heure · au bureau · aller"
+ },
+ "0-0-16#9": {
+  "fr": "On mange ensemble ce soir ?",
+  "tgt": "오늘 저녁에 같이 먹어요?",
+  "ro": "Oneul jeonyeoge gachi meogeoyo?",
+  "lit": "aujourd'hui · au soir · ensemble · manger"
+ },
+ "0-0-17": {
+  "title": "J'aime, j'ai envie"
+ },
+ "0-0-17#0": {
+  "fr": "J'aime la cuisine coréenne.",
+  "tgt": "저는 한국 음식을 좋아해요.",
+  "ro": "Jeoneun Hanguk eumsigeul joahaeyo.",
+  "lit": "moi · Corée · cuisine · aimer"
+ },
+ "0-0-17#1": {
+  "fr": "Tu aimes le kimchi ?",
+  "tgt": "김치를 좋아해요?",
+  "ro": "Gimchireul joahaeyo?",
+  "lit": "kimchi · aimer"
+ },
+ "0-0-17#2": {
+  "fr": "Oui, j'aime vraiment ça.",
+  "tgt": "네, 정말 좋아해요.",
+  "ro": "Ne, jeongmal joahaeyo.",
+  "lit": "oui · vraiment · aimer"
+ },
+ "0-0-17#3": {
+  "fr": "J'ai envie de manger du bulgogi.",
+  "tgt": "불고기 먹고 싶어요.",
+  "ro": "Bulgogi meokgo sipeoyo.",
+  "lit": "bulgogi · manger · avoir envie"
+ },
+ "0-0-17#4": {
+  "fr": "J'ai envie d'aller à Busan.",
+  "tgt": "부산에 가고 싶어요.",
+  "ro": "Busane gago sipeoyo.",
+  "lit": "à Busan · aller · avoir envie"
+ },
+ "0-0-17#5": {
+  "fr": "J'ai envie de boire un café.",
+  "tgt": "커피 마시고 싶어요.",
+  "ro": "Keopi masigo sipeoyo.",
+  "lit": "café · boire · avoir envie"
+ },
+ "0-0-17#6": {
+  "fr": "Tu as envie de manger quoi ?",
+  "tgt": "뭐 먹고 싶어요?",
+  "ro": "Mwo meokgo sipeoyo?",
+  "lit": "quoi · manger · avoir envie"
+ },
+ "0-0-17#7": {
+  "fr": "Moi, j'aime le coréen.",
+  "tgt": "저는 한국어를 좋아해요.",
+  "ro": "Jeoneun Hangugeoreul joahaeyo.",
+  "lit": "moi · coréen · aimer"
+ },
+ "0-0-17#8": {
+  "fr": "Demain, j'ai envie d'aller au marché.",
+  "tgt": "내일 시장에 가고 싶어요.",
+  "ro": "Naeil sijange gago sipeoyo.",
+  "lit": "demain · au marché · aller · avoir envie"
+ },
+ "0-0-17#9": {
+  "fr": "Ma femme aime le thé.",
+  "tgt": "아내는 차를 좋아해요.",
+  "ro": "Anaeneun chareul joahaeyo.",
+  "lit": "épouse · thé · aimer"
+ },
+ "0-0-18": {
+  "title": "Le week-end"
+ },
+ "0-0-18#0": {
+  "fr": "Tu fais quoi ce week-end ?",
+  "tgt": "주말에 뭐 해요?",
+  "ro": "Jumare mwo haeyo?",
+  "lit": "au week-end · quoi · faire"
+ },
+ "0-0-18#1": {
+  "fr": "Je vois un ami.",
+  "tgt": "친구를 만나요.",
+  "ro": "Chingureul mannayo.",
+  "lit": "ami · voir"
+ },
+ "0-0-18#2": {
+  "fr": "Je vais au parc du fleuve Han.",
+  "tgt": "한강 공원에 가요.",
+  "ro": "Hangang gongwone gayo.",
+  "lit": "fleuve Han · au parc · aller"
+ },
+ "0-0-18#3": {
+  "fr": "On regarde un film ensemble ?",
+  "tgt": "같이 영화 봐요?",
+  "ro": "Gachi yeonghwa bwayo?",
+  "lit": "ensemble · film · regarder"
+ },
+ "0-0-18#4": {
+  "fr": "J'ai envie de voir un film.",
+  "tgt": "영화 보고 싶어요.",
+  "ro": "Yeonghwa bogo sipeoyo.",
+  "lit": "film · regarder · avoir envie"
+ },
+ "0-0-18#5": {
+  "fr": "Tu as le temps ce week-end ?",
+  "tgt": "주말에 시간 있어요?",
+  "ro": "Jumare sigan isseoyo?",
+  "lit": "au week-end · temps · il y a"
+ },
+ "0-0-18#6": {
+  "fr": "On se voit à quelle heure demain ?",
+  "tgt": "내일 몇 시에 만나요?",
+  "ro": "Naeil myeot sie mannayo?",
+  "lit": "demain · combien · à heure · se voir"
+ },
+ "0-0-18#7": {
+  "fr": "On se voit à deux heures.",
+  "tgt": "두 시에 만나요.",
+  "ro": "Du sie mannayo.",
+  "lit": "deux · à heure · se voir"
+ },
+ "0-0-18#8": {
+  "fr": "On se retrouve au fleuve Han.",
+  "tgt": "한강에서 만나요.",
+  "ro": "Hangangeseo mannayo.",
+  "lit": "au fleuve Han · se voir"
+ },
+ "0-0-18#9": {
+  "fr": "Moi, je regarde un film à la maison.",
+  "tgt": "저는 집에서 영화를 봐요.",
+  "ro": "Jeoneun jibeseo yeonghwareul bwayo.",
+  "lit": "moi · à la maison · film · regarder"
+ },
+ "0-0-19": {
+  "title": "Tu parles bien coréen !"
+ },
+ "0-0-19#0": {
+  "fr": "Tu parles bien coréen !",
+  "tgt": "한국어 잘해요!",
+  "ro": "Hangugeo jalhaeyo!",
+  "lit": "coréen · bien faire"
+ },
+ "0-0-19#1": {
+  "fr": "Non, juste un peu.",
+  "tgt": "아니요, 조금 해요.",
+  "ro": "Aniyo, jogeum haeyo.",
+  "lit": "non · un peu · faire"
+ },
+ "0-0-19#2": {
+  "fr": "Merci.",
+  "tgt": "감사해요.",
+  "ro": "Gamsahaeyo.",
+  "lit": "merci"
+ },
+ "0-0-19#3": {
+  "fr": "Pas de souci.",
+  "tgt": "괜찮아요.",
+  "ro": "Gwaenchanayo.",
+  "lit": "ça va"
+ },
+ "0-0-19#4": {
+  "fr": "Je ne sais pas.",
+  "tgt": "몰라요.",
+  "ro": "Mollayo.",
+  "lit": "ne pas savoir"
+ },
+ "0-0-19#5": {
+  "fr": "Lentement, s'il vous plaît.",
+  "tgt": "천천히 말해 주세요.",
+  "ro": "Cheoncheonhi malhae juseyo.",
+  "lit": "lentement · parler · donnez-moi"
+ },
+ "0-0-19#6": {
+  "fr": "J'apprends le coréen.",
+  "tgt": "저는 한국어를 배워요.",
+  "ro": "Jeoneun Hangugeoreul baewoyo.",
+  "lit": "moi · coréen · apprendre"
+ },
+ "0-0-19#7": {
+  "fr": "Tu apprends le coréen ?",
+  "tgt": "한국어 배워요?",
+  "ro": "Hangugeo baewoyo?",
+  "lit": "coréen · apprendre"
+ },
+ "0-0-19#8": {
+  "fr": "À demain !",
+  "tgt": "내일 또 만나요!",
+  "ro": "Naeil tto mannayo!",
+  "lit": "demain · encore · se voir"
+ },
+ "0-0-19#9": {
+  "fr": "Merci, vraiment.",
+  "tgt": "정말 감사해요.",
+  "ro": "Jeongmal gamsahaeyo.",
+  "lit": "vraiment · merci"
  }
 }

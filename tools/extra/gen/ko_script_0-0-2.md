@@ -87,7 +87,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 살아요  *(sarayo)*
 - *(silence 2,5 s)*
-- **FR** — Sa, ra, yo. Le son du milieu est un r très léger, presque un l.
+- **FR** — Le son du milieu est un r très léger, presque un l.
 - **FR** — Pour dire où l'on habite, on reprend le petit mot à, comme avec aller. J'habite à Séoul.
 - **한국어** — 서울에 살아요.  *(Seoure sarayo.)*
 - *(silence 3,5 s)*
@@ -182,7 +182,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - *(silence 2,5 s)*
 - **한국어** — 집  *(jip)*
 - *(silence 2,5 s)*
-- **FR** — Le mot finit par une lèvre fermée, sans bruit. Jip.
+- **FR** — Le mot finit par une lèvre fermée, sans bruit.
 - **FR** — Rentrer à la maison se dit simplement : aller à la maison.
 - **한국어** — 집에 가요.  *(Jibe gayo.)*
 - *(silence 3,5 s)*
@@ -193,7 +193,7 @@ Un seul niveau de politesse dans tout le module : la forme polie de tous les jou
 - **한국어** — 집에  *(jibe)*
 - **FR** — aller
 - **한국어** — 가요  *(gayo)*
-- **FR** — Tu entends ? Le dernier son de la maison s'accroche au petit mot : ji, bé.
+- **FR** — Tu entends ? Le dernier son de la maison s'accroche au petit mot qui suit.
 - **FR** — Je rentre à la maison.
 - *(silence 3,5 s)*
 - **한국어** — 집에 가요.  *(Jibe gayo.)*

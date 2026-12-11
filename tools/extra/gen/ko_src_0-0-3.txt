@@ -18,7 +18,7 @@ F Très bien.
 # Non, ne pas
 F Premier mot nouveau : non.
 NEW 아니요
-F A, ni, yo. Encore yo à la fin : c'est un non poli.
+F Encore yo à la fin : c'est un non poli.
 ASK Tu vas à Hongdae ? | 홍대에 가요?
 F Réponds non.
 W 3
@@ -64,10 +64,10 @@ PH 내일 회사에 가요.
 LIT demain|내일 ; au bureau|회사에 ; aller|가요
 ASK Demain, je vais au bureau. | 내일 회사에 가요.
 ASK Non, je vais au bureau. | 아니요, 회사에 가요.
-F Maintenant, une petite chose sur le petit mot du thème. Après moi, il se dit neun.
+F Maintenant, une petite chose sur le petit mot du thème. Après moi, tu l'entends ici.
 K 저는
 W 2
-F Mais après un mot qui finit par une consonne, comme aujourd'hui, il se dit eun.
+F Mais après un mot qui finit par une consonne, comme aujourd'hui, il change un peu. Écoute.
 NEW 은
 F Aujourd'hui, en parlant d'aujourd'hui.
 NEW 오늘은

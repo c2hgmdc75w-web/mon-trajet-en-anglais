@@ -18,7 +18,7 @@ F Très bien.
 # C'est bon
 F Premier mot nouveau. En coréen, c'est bon est un seul mot, et c'est un verbe.
 NEW 맛있어요
-F Ma, chi, sseo, yo. Mot à mot : il y a du goût.
+F Mot à mot : il y a du goût.
 F Et comme tout verbe, il va à la fin. Pas besoin du verbe être. C'est bon ?
 PH 맛있어요?
 ASK C'est bon ? | 맛있어요?
@@ -55,7 +55,7 @@ ASK Ce café est vraiment bon. | 이 커피는 정말 맛있어요.
 # Cher, pas cher
 F C'est cher.
 NEW 비싸요
-F Écoute le milieu : ssa. Une consonne serrée, sèche, sans souffle.
+F Écoute le milieu. Une consonne serrée, sèche, sans souffle.
 F Et ce n'est pas cher : un autre mot, le même son serré.
 NEW 싸요
 F C'est cher ?
