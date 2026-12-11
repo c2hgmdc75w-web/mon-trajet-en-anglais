@@ -1,0 +1,29 @@
+// Les 4 synthèses du module 1 de coréen (après les leçons 5, 10, 15 et 20), écrites ici puis
+// copiées dans syntheses_m1.json sous la clé « ko » (seule cette clé est touchée : les autres
+// langues ne bougent pas). La transcription des passages entre « » et de l'exemple est calculée
+// par ko_romaja.js, et le dictionnaire « say » (passage → coréen lu par la voix native) aussi.
+// Dans le corps : écrire [coréen] là où un passage doit être dit par la voix coréenne ; il devient
+// « transcription » dans le texte, et say[transcription] = coréen.
+// Usage : node ko_m1_syntheses.js   puis   node syntheses_m1_apply.js && node ../../build_data.js ko
+const fs = require('fs'), path = require('path');
+const ro = require('./ko_romaja.js');
+const S = {
+ '0-0-4': {
+  title: 'Ce que tu sais déjà sur les phrases coréennes',
+  example: ['Je viens avec ma femme.', '<b>아내하고</b> 같이 와요.'], lit: 'avec épouse · ensemble · venir',
+  body: "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, le verbe est toujours à la fin. Moi, je vais à Séoul se dit [저는 서울에 가요]. Deuxièmement, le verbe ne change jamais avec la personne. Et il finit toujours de la même façon, la forme polie de tous les jours. Venir se dit [와요]. Troisièmement, les petits mots se mettent après le mot, jamais avant. À Séoul se dit [서울에]. Depuis Paris se dit [파리에서]. Quatrièmement, on ne dit presque jamais tu. Pour poser une question, on garde la même phrase, et la voix monte. Tu viens ? se dit [와요?]. Cinquièmement, pour dire non, on met ne pas juste devant le verbe. Je n'y vais pas se dit [안 가요]. Enfin, avec et aussi se collent après la personne. Avec ma femme se dit [아내하고]. Moi aussi se dit [저도].",
+ },
+};
+const file = path.join(__dirname, 'syntheses_m1.json');
+const all = JSON.parse(fs.readFileSync(file, 'utf8'));
+const out = {};
+for (const [k, s] of Object.entries(S)) {
+  const say = {};
+  const body = s.body.replace(/\[([^\]]+)\]/g, (_, ko) => { const r = ro(ko).replace(/\?$/, ' ?'); say[r] = ko.replace(/[.]$/, ''); return `« ${r} »`; });
+  const plain = s.example[1].replace(/<\/?b>/g, '');
+  out[k] = { title: s.title, example: `${s.example[0]} — ${s.example[1]}`, body, exampleRo: ro(plain), lit: s.lit, say };
+}
+// les synthèses pas encore réécrites gardent l'ancienne version
+all.ko = Object.fromEntries(['0-0-4', '0-0-9', '0-0-14', '0-0-19'].map(k => [k, out[k] || all.ko[k]]));
+fs.writeFileSync(file, JSON.stringify(all, null, 1) + '\n');
+console.log(`coréen : ${Object.keys(out).length} synthèse(s) réécrite(s) (${Object.keys(out).join(', ')})`);

@@ -1,1079 +1,5 @@
 {
  "notes": {
-  "0-0-0": [
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "à Mapo",
-      "마포에"
-     ],
-     [
-      "habiter",
-      "살아요"
-     ]
-    ],
-    "note": "En coréen, le verbe arrive toujours à la fin de la phrase. On dit moi, à Mapo, puis habiter. Habiter, à la forme polie, se dit « sarayo ».",
-    "say": {
-     "sarayo": "살아요"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "le matin",
-      "아침에"
-     ],
-     [
-      "du riz",
-      "밥을"
-     ],
-     [
-      "manger",
-      "먹어요"
-     ]
-    ],
-    "note": "Le mot riz cuit veut aussi dire repas. Manger du riz, c'est souvent manger tout court. Le riz cuit se dit « bap ».",
-    "say": {
-     "bap": "밥"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "제"
-     ],
-     [
-      "logement",
-      "집은"
-     ],
-     [
-      "très",
-      "아주"
-     ],
-     [
-      "être petit",
-      "작아요"
-     ]
-    ],
-    "note": "L'adjectif se comporte comme un verbe. Il se place à la fin et se conjugue. Être petit se dit « jagayo ».",
-    "say": {
-     "jagayo": "작아요"
-    }
-   },
-   {
-    "words": [
-     [
-      "chaque jour",
-      "매일"
-     ],
-     [
-      "matin",
-      "아침"
-     ],
-     [
-      "thé au maïs",
-      "옥수수차를"
-     ],
-     [
-      "boire",
-      "마셔요"
-     ]
-    ],
-    "note": "Pas besoin de dire je quand c'est évident. Le sujet disparaît très souvent. Je bois se dit simplement « masyeoyo ».",
-    "say": {
-     "masyeoyo": "마셔요"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit frère",
-      "남동생은"
-     ],
-     [
-      "à Hongdae",
-      "홍대에"
-     ],
-     [
-      "habiter",
-      "살아요"
-     ]
-    ],
-    "note": "Le petit frère a son mot à lui. On précise cadet et garçon. Petit frère se dit « namdongsaeng ».",
-    "say": {
-     "namdongsaeng": "남동생"
-    }
-   },
-   {
-    "words": [
-     [
-      "le soir",
-      "저녁에"
-     ],
-     [
-      "Corée",
-      "한국"
-     ],
-     [
-      "série",
-      "드라마를"
-     ],
-     [
-      "regarder",
-      "봐요"
-     ]
-    ],
-    "note": "Pour dire coréen devant un nom, on met simplement le nom du pays. Une série coréenne, c'est une série Corée. Corée se dit « Hanguk ».",
-    "say": {
-     "Hanguk": "한국"
-    }
-   },
-   {
-    "words": [
-     [
-      "maison d'à côté",
-      "옆집"
-     ],
-     [
-      "monsieur",
-      "아저씨는"
-     ],
-     [
-      "le journal",
-      "신문을"
-     ],
-     [
-      "lire",
-      "읽어요"
-     ]
-    ],
-    "note": "Pour un homme d'âge mûr, on utilise un mot familier et respectueux. Ce monsieur du quotidien se dit « ajeossi ».",
-    "say": {
-     "ajeossi": "아저씨"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "제"
-     ],
-     [
-      "chambre",
-      "방"
-     ],
-     [
-      "la fenêtre",
-      "창문을"
-     ],
-     [
-      "ouvrir",
-      "열어요"
-     ]
-    ],
-    "note": "Pour dire la fenêtre de ma chambre, on met les noms bout à bout. Ma chambre vient d'abord. Fenêtre se dit « changmun ».",
-    "say": {
-     "changmun": "창문"
-    }
-   },
-   {
-    "words": [
-     [
-      "le samedi",
-      "토요일에"
-     ],
-     [
-      "le ménage",
-      "청소를"
-     ],
-     [
-      "faire",
-      "해요"
-     ]
-    ],
-    "note": "Beaucoup d'actions se forment avec le verbe faire. Faire le ménage, c'est ménage puis faire. Faire se dit « haeyo ».",
-    "say": {
-     "haeyo": "해요"
-    }
-   },
-   {
-    "words": [
-     [
-      "Mapo",
-      "마포는"
-     ],
-     [
-      "calme",
-      "조용한"
-     ],
-     [
-      "c'est un quartier",
-      "동네예요"
-     ]
-    ],
-    "note": "L'adjectif se place avant le nom. Calme vient donc avant quartier. Quartier se dit « dongne ».",
-    "say": {
-     "dongne": "동네"
-    }
-   }
-  ],
-  "0-0-1": [
-   {
-    "words": [
-     [
-      "bonjour",
-      "안녕하세요"
-     ],
-     [
-      "à côté",
-      "옆집에"
-     ],
-     [
-      "habiter",
-      "살아요"
-     ]
-    ],
-    "note": "Bonjour se dit pareil le matin, à midi et le soir. C'est la formule polie de tous les jours, « annyeonghaseyo ».",
-    "say": {
-     "annyeonghaseyo": "안녕하세요"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "안녕하세요"
-     ],
-     [
-      "gardien",
-      "경비"
-     ],
-     [
-      "monsieur",
-      "아저씨"
-     ]
-    ],
-    "note": "On appelle les gens par leur métier, suivi de monsieur. Le gardien d'immeuble se dit « gyeongbi ».",
-    "say": {
-     "gyeongbi": "경비"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "안녕하세요"
-     ],
-     [
-      "juste",
-      "바로"
-     ],
-     [
-      "à l'étage du dessus",
-      "위층에"
-     ],
-     [
-      "habiter",
-      "살아요"
-     ]
-    ],
-    "note": "L'étage du dessus se dit en un seul mot. Il réunit dessus et étage, « wicheung ».",
-    "say": {
-     "wicheung": "위층"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "안녕하세요"
-     ],
-     [
-      "aujourd'hui",
-      "오늘"
-     ],
-     [
-      "ce soir",
-      "저녁은"
-     ],
-     [
-      "faire froid",
-      "추워요"
-     ]
-    ],
-    "note": "Il fait froid se dit en un seul mot, sans il. Pour la météo, pas besoin de sujet. Il fait froid se dit « chuwoyo ».",
-    "say": {
-     "chuwoyo": "추워요"
-    }
-   },
-   {
-    "words": [
-     [
-      "en paix",
-      "안녕히"
-     ],
-     [
-      "rester",
-      "계세요"
-     ],
-     [
-      "monsieur",
-      "아저씨"
-     ]
-    ],
-    "note": "Au revoir dépend de qui s'en va. Celui qui part dit restez en paix, « annyeonghi gyeseyo ».",
-    "say": {
-     "annyeonghi gyeseyo": "안녕히 계세요"
-    }
-   },
-   {
-    "words": [
-     [
-      "en paix",
-      "안녕히"
-     ],
-     [
-      "aller",
-      "가세요"
-     ],
-     [
-      "prochaine",
-      "다음"
-     ],
-     [
-      "à la semaine",
-      "주에"
-     ],
-     [
-      "se voir",
-      "봐요"
-     ]
-    ],
-    "note": "Si c'est l'autre qui part, on lui dit partez en paix. À la semaine prochaine, c'est on se voit, « bwayo ».",
-    "say": {
-     "bwayo": "봐요"
-    }
-   },
-   {
-    "words": [
-     [
-      "tout le monde",
-      "여러분"
-     ],
-     [
-      "bonjour",
-      "안녕하세요"
-     ]
-    ],
-    "note": "Pour saluer un groupe, on commence par tout le monde. Ce mot poli se dit « yeoreobun ».",
-    "say": {
-     "yeoreobun": "여러분"
-    }
-   },
-   {
-    "words": [
-     [
-      "chaque jour",
-      "매일"
-     ],
-     [
-      "matin",
-      "아침"
-     ],
-     [
-      "aux voisins",
-      "이웃에게"
-     ],
-     [
-      "saluer",
-      "인사해요"
-     ]
-    ],
-    "note": "Pour dire à quelqu'un, on ajoute un petit mot après la personne. Aux voisins se dit « iuseege ».",
-    "say": {
-     "iuseege": "이웃에게"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "안녕하세요"
-     ],
-     [
-      "ici",
-      "여기"
-     ],
-     [
-      "habiter",
-      "살아요"
-     ]
-    ],
-    "note": "Pour poser une question, on garde la même phrase. Seule la voix monte à la fin. Vous habitez ici se dit « yeogi sarayo ».",
-    "say": {
-     "yeogi sarayo": "여기 살아요"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "안녕하세요"
-     ],
-     [
-      "aujourd'hui",
-      "오늘"
-     ],
-     [
-      "Séoul",
-      "서울은"
-     ],
-     [
-      "le temps",
-      "날씨가"
-     ],
-     [
-      "être bon",
-      "좋아요"
-     ]
-    ],
-    "note": "Pour dire qu'il fait beau, on dit le temps est bon. Le temps qu'il fait se dit « nalssi ».",
-    "say": {
-     "nalssi": "날씨"
-    }
-   }
-  ],
-  "0-0-2": [
-   {
-    "words": [
-     [
-      "en semaine",
-      "평일에는"
-     ],
-     [
-      "tôt",
-      "일찍"
-     ],
-     [
-      "se lever",
-      "일어나요"
-     ]
-    ],
-    "note": "La forme polie finit par un petit son yo. Si le verbe contient a ou o, on dit ayo. Se lever se dit « ireonayo ».",
-    "say": {
-     "ireonayo": "일어나요"
-    }
-   },
-   {
-    "words": [
-     [
-      "le matin",
-      "아침에"
-     ],
-     [
-      "du kimchi",
-      "김치를"
-     ],
-     [
-      "manger",
-      "먹어요"
-     ]
-    ],
-    "note": "Avec les autres voyelles, la fin du verbe devient eoyo. C'est le cas de manger, « meogeoyo ».",
-    "say": {
-     "meogeoyo": "먹어요"
-    }
-   },
-   {
-    "words": [
-     [
-      "d'abord",
-      "먼저"
-     ],
-     [
-      "de l'eau",
-      "물을"
-     ],
-     [
-      "un",
-      "한"
-     ],
-     [
-      "verre",
-      "잔"
-     ],
-     [
-      "boire",
-      "마셔요"
-     ]
-    ],
-    "note": "Pour compter les verres, on ajoute un mot de comptage après le nombre. Un verre se dit « han jan ».",
-    "say": {
-     "han jan": "한 잔"
-    }
-   },
-   {
-    "words": [
-     [
-      "en métro",
-      "지하철로"
-     ],
-     [
-      "au bureau",
-      "회사에"
-     ],
-     [
-      "aller",
-      "가요"
-     ]
-    ],
-    "note": "Aller au bureau, c'est aller à l'entreprise. Entreprise se dit « hoesa ».",
-    "say": {
-     "hoesa": "회사"
-    }
-   },
-   {
-    "words": [
-     [
-      "ligne deux",
-      "이호선"
-     ],
-     [
-      "métro",
-      "지하철이"
-     ],
-     [
-      "venir",
-      "와요"
-     ]
-    ],
-    "note": "Le métro arrive se dit le métro vient. Venir, à la forme polie, se dit « wayo ».",
-    "say": {
-     "wayo": "와요"
-    }
-   },
-   {
-    "words": [
-     [
-      "dans le métro",
-      "지하철에서"
-     ],
-     [
-      "un livre",
-      "책을"
-     ],
-     [
-      "lire",
-      "읽어요"
-     ]
-    ],
-    "note": "Pour dire où se passe une action, on ajoute un petit mot après le lieu. Dans le métro se dit « jihacheoreseo ».",
-    "say": {
-     "jihacheoreseo": "지하철에서"
-    }
-   },
-   {
-    "words": [
-     [
-      "dans le bus",
-      "버스에서"
-     ],
-     [
-      "Corée",
-      "한국"
-     ],
-     [
-      "musique",
-      "음악을"
-     ],
-     [
-      "écouter",
-      "들어요"
-     ]
-    ],
-    "note": "Le verbe écouter change un peu à la forme polie. Son t final devient un r. Écouter se dit « deureoyo ».",
-    "say": {
-     "deureoyo": "들어요"
-    }
-   },
-   {
-    "words": [
-     [
-      "Hongdae",
-      "홍대"
-     ],
-     [
-      "près de",
-      "근처에서"
-     ],
-     [
-      "travailler",
-      "일해요"
-     ]
-    ],
-    "note": "Près de se place après le lieu, pas avant. On dit Hongdae, près de. Près de se dit « geuncheo ».",
-    "say": {
-     "geuncheo": "근처"
-    }
-   },
-   {
-    "words": [
-     [
-      "bus",
-      "버스"
-     ],
-     [
-      "l'intérieur",
-      "안이"
-     ],
-     [
-      "faire chaud",
-      "더워요"
-     ]
-    ],
-    "note": "Pour la chaleur de l'air, on a un mot à part. Une boisson chaude, c'est un autre mot. Il fait chaud se dit « deowoyo ».",
-    "say": {
-     "deowoyo": "더워요"
-    }
-   },
-   {
-    "words": [
-     [
-      "le soir",
-      "저녁에"
-     ],
-     [
-      "Mapo",
-      "마포"
-     ],
-     [
-      "à la maison",
-      "집에"
-     ],
-     [
-      "aller",
-      "가요"
-     ]
-    ],
-    "note": "Rentrer chez soi se dit simplement aller à la maison. La maison se dit « jip ».",
-    "say": {
-     "jip": "집"
-    }
-   }
-  ],
-  "0-0-3": [
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "être employé de bureau",
-      "회사원이에요"
-     ]
-    ],
-    "note": "Pour dire je suis, suivi d'un métier, on colle être après le nom. Après une consonne, être se dit « ieyo ».",
-    "say": {
-     "ieyo": "이에요"
-    }
-   },
-   {
-    "words": [
-     [
-      "ici",
-      "여기가"
-     ],
-     [
-      "mon",
-      "제"
-     ],
-     [
-      "être bureau",
-      "사무실이에요"
-     ]
-    ],
-    "note": "Ici se place au début, comme un sujet. On dit ici est mon bureau. Ici se dit « yeogi ».",
-    "say": {
-     "yeogi": "여기"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "제"
-     ],
-     [
-      "collègue",
-      "동료는"
-     ],
-     [
-      "Corée",
-      "한국"
-     ],
-     [
-      "être personne",
-      "사람이에요"
-     ]
-    ],
-    "note": "Pour une nationalité, on dit personne de tel pays. Un Coréen, c'est « Hanguk saram ».",
-    "say": {
-     "Hanguk saram": "한국 사람"
-    }
-   },
-   {
-    "words": [
-     [
-      "le déjeuner",
-      "점심은"
-     ],
-     [
-      "être kimbap",
-      "김밥이에요"
-     ]
-    ],
-    "note": "Le mot midi sert aussi pour le repas de midi. Le déjeuner se dit « jeomsim ».",
-    "say": {
-     "jeomsim": "점심"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "France",
-      "프랑스"
-     ],
-     [
-      "Lyon",
-      "리옹"
-     ],
-     [
-      "être personne",
-      "사람이에요"
-     ]
-    ],
-    "note": "On va du plus grand au plus petit. D'abord le pays, puis la ville. La France se dit « Peurangseu ».",
-    "say": {
-     "Peurangseu": "프랑스"
-    }
-   },
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "오늘이"
-     ],
-     [
-      "être premier jour",
-      "첫날이에요"
-     ]
-    ],
-    "note": "Premier jour se dit en un seul mot. Il se prononce « cheonnal ».",
-    "say": {
-     "cheonnal": "첫날"
-    }
-   },
-   {
-    "words": [
-     [
-      "place d'à côté",
-      "옆자리"
-     ],
-     [
-      "collègue",
-      "동료는"
-     ],
-     [
-      "être designer",
-      "디자이너예요"
-     ]
-    ],
-    "note": "Après une voyelle, être devient plus court. Designer finit par une voyelle, donc on dit « yeyo ».",
-    "say": {
-     "yeyo": "예요"
-    }
-   },
-   {
-    "words": [
-     [
-      "de repos",
-      "쉬는"
-     ],
-     [
-      "être moment",
-      "시간이에요"
-     ]
-    ],
-    "note": "La pause se dit le moment où l'on se repose. Le moment, le temps, se dit « sigan ».",
-    "say": {
-     "sigan": "시간"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "이"
-     ],
-     [
-      "bâtiment",
-      "건물이"
-     ],
-     [
-      "notre",
-      "우리"
-     ],
-     [
-      "être entreprise",
-      "회사예요"
-     ]
-    ],
-    "note": "Pour parler de son entreprise, on dit notre, même quand on parle seul. Notre se dit « uri ».",
-    "say": {
-     "uri": "우리"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "nouveau",
-      "새"
-     ],
-     [
-      "être stagiaire",
-      "인턴이에요"
-     ]
-    ],
-    "note": "Nouveau se met devant le nom et ne change jamais. Il se dit « sae ».",
-    "say": {
-     "sae": "새"
-    }
-   }
-  ],
-  "0-0-4": [
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "le coréen",
-      "한국어를"
-     ],
-     [
-      "étudier",
-      "공부해요"
-     ]
-    ],
-    "note": "Pour dire moi poliment, on utilise un mot modeste. Avec le petit mot du thème, cela donne « jeoneun ».",
-    "say": {
-     "jeoneun": "저는"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "glacé",
-      "아이스"
-     ],
-     [
-      "café",
-      "커피를"
-     ],
-     [
-      "boire",
-      "마셔요"
-     ]
-    ],
-    "note": "Beaucoup de mots viennent de l'anglais. Café glacé se dit « aiseu keopi ».",
-    "say": {
-     "aiseu keopi": "아이스 커피"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "à Hongdae",
-      "홍대에서"
-     ],
-     [
-      "travailler",
-      "일해요"
-     ]
-    ],
-    "note": "Travailler se forme avec travail et faire. Il se dit « ilhaeyo ».",
-    "say": {
-     "ilhaeyo": "일해요"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi aussi",
-      "저도"
-     ],
-     [
-      "à Mapo",
-      "마포에"
-     ],
-     [
-      "habiter",
-      "살아요"
-     ]
-    ],
-    "note": "Pour dire moi aussi, on remplace le petit mot du thème par aussi. Moi aussi se dit « jeodo ».",
-    "say": {
-     "jeodo": "저도"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "être Marie",
-      "마리예요"
-     ]
-    ],
-    "note": "Pour se présenter, pas besoin du verbe s'appeler. On dit simplement moi, être Marie. Je suis Marie se dit « Mariyeyo ».",
-    "say": {
-     "Mariyeyo": "마리예요"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "ici",
-      "여기"
-     ],
-     [
-      "personne",
-      "사람이"
-     ],
-     [
-      "ne pas être",
-      "아니에요"
-     ]
-    ],
-    "note": "Pour dire ne pas être, on utilise un verbe à part. Il se dit « anieyo ».",
-    "say": {
-     "anieyo": "아니에요"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "chaque jour",
-      "매일"
-     ],
-     [
-      "ici",
-      "여기"
-     ],
-     [
-      "venir",
-      "와요"
-     ]
-    ],
-    "note": "Les mots de temps se placent tôt dans la phrase, avant le verbe. Tous les jours se dit « maeil ».",
-    "say": {
-     "maeil": "매일"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "제"
-     ],
-     [
-      "être carte de visite",
-      "명함이에요"
-     ]
-    ],
-    "note": "La carte de visite compte beaucoup en Corée. On la tend avec les deux mains. Carte de visite se dit « myeongham ».",
-    "say": {
-     "myeongham": "명함"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "저는"
-     ],
-     [
-      "le français",
-      "프랑스어"
-     ],
-     [
-      "être professeur",
-      "선생님이에요"
-     ]
-    ],
-    "note": "Professeur se dit avec une marque de respect à la fin. On dit « seonsaengnim ».",
-    "say": {
-     "seonsaengnim": "선생님"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "제"
-     ],
-     [
-      "amie",
-      "친구"
-     ],
-     [
-      "être Sora",
-      "소라예요"
-     ]
-    ],
-    "note": "Le même mot sert pour un ami et pour une amie. Ce mot se dit « chingu ».",
-    "say": {
-     "chingu": "친구"
-    }
-   }
-  ],
   "0-0-5": [
    {
     "words": [
@@ -12419,11 +11345,11 @@
   "0-0-2": null,
   "0-0-3": null,
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Moi, je travaille à Hongdae. — <b>저는</b> 홍대에서 일해요.",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, le verbe est toujours à la fin : « Jeoneun achime babeul meogeoyo », mot à mot moi, le matin, riz, mange. Deuxièmement, « Annyeonghaseyo » veut dire bonjour, à toute heure de la journée. Troisièmement, la forme polie de tous les jours : « meogeoyo », je mange, « haeyo », je fais, « sarayo », j'habite. Quatrièmement, pour dire je suis, entre deux noms, on ajoute « ieyo » ou « yeyo » : « Jeoneun hoesawonieyo », je suis employé de bureau. Enfin, « jeo » veut dire moi, poliment, et « jeoneun » veut dire quant à moi : « Jeoneun Hongdaeeseo ilhaeyo », moi, je travaille à Hongdae.",
-   "exampleRo": "Jeoneun Hongdaeeseo ilhaeyo.",
-   "lit": "moi-[thème] · Hongdae-[dans] · travaille-[politesse]"
+   "title": "Ce que tu sais déjà sur les phrases coréennes",
+   "example": "Je viens avec ma femme. — <b>아내하고</b> 같이 와요.",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, le verbe est toujours à la fin. Moi, je vais à Séoul se dit « Jeoneun Seoure gayo ». Deuxièmement, le verbe ne change jamais avec la personne. Et il finit toujours de la même façon, la forme polie de tous les jours. Venir se dit « wayo ». Troisièmement, les petits mots se mettent après le mot, jamais avant. À Séoul se dit « Seoure ». Depuis Paris se dit « Parieseo ». Quatrièmement, on ne dit presque jamais tu. Pour poser une question, on garde la même phrase, et la voix monte. Tu viens ? se dit « Wayo ? ». Cinquièmement, pour dire non, on met ne pas juste devant le verbe. Je n'y vais pas se dit « An gayo ». Enfin, avec et aussi se collent après la personne. Avec ma femme se dit « anaehago ». Moi aussi se dit « jeodo ».",
+   "exampleRo": "Anaehago gachi wayo.",
+   "lit": "avec épouse · ensemble · venir"
   },
   "0-0-5": null,
   "0-0-6": null,
@@ -12458,5 +11384,7112 @@
    "exampleRo": "Seonsaengnim, jeongmal gamsahamnida!",
    "lit": "professeur · vraiment · merci-[formel]"
   }
+ },
+ "scripts": {
+  "0-0-0": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 1. Arrivée à Séoul."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre neuf petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases."
+   ],
+   [
+    "f",
+    "Quand tu entends du coréen, répète à voix haute pendant le silence."
+   ],
+   [
+    "f",
+    "Quand je te demande de traduire, essaie de répondre en coréen avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+   ],
+   [
+    "sec",
+    "Venir, aller"
+   ],
+   [
+    "f",
+    "Premier mot : venir."
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin : yo. En coréen, la fin du verbe dit à qui l'on parle. Avec yo, c'est poli, sans être raide. C'est la forme de tous les jours."
+   ],
+   [
+    "f",
+    "Dans toutes les leçons de ce module, on parle comme ça : poliment, avec yo à la fin."
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deuxième mot : aller."
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu entends la même fin : yo. Ga, puis yo."
+   ],
+   [
+    "f",
+    "Autre bonne nouvelle : le verbe ne change pas avec la personne. Je viens, tu viens, il vient : toujours le même mot."
+   ],
+   [
+    "f",
+    "À toi. Venir."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Aller."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Venir."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "sec",
+    "Moi, je"
+   ],
+   [
+    "f",
+    "Pour dire moi, poliment, un tout petit mot."
+   ],
+   [
+    "z",
+    "저",
+    "jeo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "저",
+    "jeo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le son est entre o et eu, la bouche bien ouverte."
+   ],
+   [
+    "f",
+    "Juste après, on ajoute un petit mot qui veut dire : je parle de moi. C'est le petit mot du thème."
+   ],
+   [
+    "z",
+    "는",
+    "neun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "는",
+    "neun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ensemble : moi, et le petit mot du thème."
+   ],
+   [
+    "z",
+    "저는",
+    "jeoneun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "저는",
+    "jeoneun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le petit mot se met toujours après le mot, jamais avant. Moi, je viens."
+   ],
+   [
+    "z",
+    "저는 와요.",
+    "Jeoneun wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "저는 와요.",
+    "Jeoneun wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "moi"
+   ],
+   [
+    "z",
+    "저는",
+    "jeoneun"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "f",
+    "Le verbe est à la fin. C'est la règle d'or du coréen : le verbe arrive toujours en dernier."
+   ],
+   [
+    "f",
+    "Moi, je viens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "저는 와요.",
+    "Jeoneun wayo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Moi, je vais."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "저는 가요.",
+    "Jeoneun gayo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Séoul, à"
+   ],
+   [
+    "f",
+    "Séoul. En coréen, on dit deux syllabes."
+   ],
+   [
+    "z",
+    "서울",
+    "Seoul"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "서울",
+    "Seoul"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire à Séoul, on ajoute un petit mot juste après le lieu. Il se dit é."
+   ],
+   [
+    "z",
+    "에",
+    "e"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "에",
+    "e"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ensemble : à Séoul."
+   ],
+   [
+    "z",
+    "서울에",
+    "Seoure"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "서울에",
+    "Seoure"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je viens à Séoul."
+   ],
+   [
+    "z",
+    "서울에 와요.",
+    "Seoure wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "서울에 와요.",
+    "Seoure wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "à Séoul"
+   ],
+   [
+    "z",
+    "서울에",
+    "Seoure"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "f",
+    "Tu remarques ? Pas besoin de dire je. En coréen, quand on comprend de qui on parle, on ne le dit pas."
+   ],
+   [
+    "f",
+    "Moi, je vais à Séoul."
+   ],
+   [
+    "z",
+    "저는 서울에 가요.",
+    "Jeoneun Seoure gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저는 서울에 가요.",
+    "Jeoneun Seoure gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "moi"
+   ],
+   [
+    "z",
+    "저는",
+    "jeoneun"
+   ],
+   [
+    "fw",
+    "à Séoul"
+   ],
+   [
+    "z",
+    "서울에",
+    "Seoure"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : moi, à Séoul, je vais. Le verbe, toujours à la fin."
+   ],
+   [
+    "f",
+    "Je viens à Séoul."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "서울에 와요.",
+    "Seoure wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저는 서울에 가요.",
+    "Jeoneun Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à Séoul."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "서울에 가요.",
+    "Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "La question"
+   ],
+   [
+    "f",
+    "Maintenant, la question. Tu viens ? En coréen, on dit seulement : venir. Et la voix monte à la fin."
+   ],
+   [
+    "z",
+    "와요?",
+    "Wayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "와요?",
+    "Wayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Écoute bien la différence. D'abord, je viens."
+   ],
+   [
+    "z",
+    "와요.",
+    "Wayo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Puis, tu viens ?"
+   ],
+   [
+    "z",
+    "와요?",
+    "Wayo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et tu, alors ? En coréen, on évite de dire tu. Ce serait trop direct. On ne dit rien : la situation suffit."
+   ],
+   [
+    "f",
+    "Tu vas à Séoul ?"
+   ],
+   [
+    "z",
+    "서울에 가요?",
+    "Seoure gayo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "서울에 가요?",
+    "Seoure gayo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu viens ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "와요?",
+    "Wayo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu vas à Séoul ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "서울에 가요?",
+    "Seoure gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Oui, aussi"
+   ],
+   [
+    "f",
+    "Oui se dit :"
+   ],
+   [
+    "z",
+    "네",
+    "ne"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "네",
+    "ne"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comme le mot français né. Oui, je viens."
+   ],
+   [
+    "z",
+    "네, 와요.",
+    "Ne, wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "네, 와요.",
+    "Ne, wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 와요.",
+    "Ne, wayo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Oui, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "네, 서울에 가요.",
+    "Ne, Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pour dire aussi, encore un petit mot qui se met après. Il remplace le petit mot du thème."
+   ],
+   [
+    "z",
+    "도",
+    "do"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "도",
+    "do"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Moi aussi."
+   ],
+   [
+    "z",
+    "저도",
+    "jeodo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "저도",
+    "jeodo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Moi aussi, je viens."
+   ],
+   [
+    "z",
+    "저도 와요.",
+    "Jeodo wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "저도 와요.",
+    "Jeodo wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "moi aussi"
+   ],
+   [
+    "z",
+    "저도",
+    "jeodo"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "f",
+    "Moi aussi, je viens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "저도 와요.",
+    "Jeodo wayo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Moi aussi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "L'ami"
+   ],
+   [
+    "f",
+    "Dernier mot : ami."
+   ],
+   [
+    "z",
+    "친구",
+    "chingu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "친구",
+    "chingu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au début, un son soufflé, avec de l'air. On y reviendra."
+   ],
+   [
+    "f",
+    "Mon ami vient aussi. Ici encore, pas besoin de dire mon : on comprend."
+   ],
+   [
+    "z",
+    "친구도 와요.",
+    "Chingudo wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "친구도 와요.",
+    "Chingudo wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ami aussi"
+   ],
+   [
+    "z",
+    "친구도",
+    "chingudo"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "f",
+    "Et avec le petit mot du thème : mon ami va à Séoul."
+   ],
+   [
+    "z",
+    "친구는 서울에 가요.",
+    "Chinguneun Seoure gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "친구는 서울에 가요.",
+    "Chinguneun Seoure gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ami"
+   ],
+   [
+    "z",
+    "친구는",
+    "chinguneun"
+   ],
+   [
+    "fw",
+    "à Séoul"
+   ],
+   [
+    "z",
+    "서울에",
+    "Seoure"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "f",
+    "Mon ami vient aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "친구도 와요.",
+    "Chingudo wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami va à Séoul."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 서울에 가요.",
+    "Chinguneun Seoure gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami vient ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "친구는 와요?",
+    "Chinguneun wayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu viens ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "와요?",
+    "Wayo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Oui, je viens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 와요.",
+    "Ne, wayo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Moi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저는 서울에 가요.",
+    "Jeoneun Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami vient aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "친구도 와요.",
+    "Chingudo wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas à Séoul ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "서울에 가요?",
+    "Seoure gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "네, 서울에 가요.",
+    "Ne, Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "서울에 가요?",
+    "Seoure gayo?"
+   ],
+   [
+    "z",
+    "네, 서울에 가요.",
+    "Ne, Seoure gayo."
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "z",
+    "친구도 와요?",
+    "Chingudo wayo?"
+   ],
+   [
+    "z",
+    "네, 친구도 와요.",
+    "Ne, chingudo wayo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "서울에 가요?",
+    "Seoure gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas à Séoul ?"
+   ],
+   [
+    "z",
+    "네, 서울에 가요.",
+    "Ne, Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je vais à Séoul."
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, je vais à Séoul."
+   ],
+   [
+    "z",
+    "친구도 와요?",
+    "Chingudo wayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ton ami vient aussi ?"
+   ],
+   [
+    "z",
+    "네, 친구도 와요.",
+    "Ne, chingudo wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, mon ami vient aussi."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en coréen."
+   ],
+   [
+    "f",
+    "Je viens à Séoul."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "서울에 와요.",
+    "Seoure wayo."
+   ],
+   [
+    "f",
+    "Tu viens ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "와요?",
+    "Wayo?"
+   ],
+   [
+    "f",
+    "Moi aussi, je viens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "저도 와요.",
+    "Jeodo wayo."
+   ],
+   [
+    "f",
+    "Mon ami va à Séoul."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 서울에 가요.",
+    "Chinguneun Seoure gayo."
+   ],
+   [
+    "f",
+    "Moi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저는 서울에 가요.",
+    "Jeoneun Seoure gayo."
+   ],
+   [
+    "f",
+    "Oui, je viens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 와요.",
+    "Ne, wayo."
+   ],
+   [
+    "f",
+    "Mon ami vient aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "친구도 와요.",
+    "Chingudo wayo."
+   ],
+   [
+    "f",
+    "Moi aussi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais dire venir et aller, poliment. Tu sais que le verbe va toujours à la fin, et que les petits mots se mettent après."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-1": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 2. D'où viens-tu ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire bonjour, à dire d'où tu viens et où tu vas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en coréen avant moi."
+   ],
+   [
+    "f",
+    "Je viens à Séoul."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "서울에 와요.",
+    "Seoure wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu viens ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "와요?",
+    "Wayo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Moi aussi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami vient aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "친구도 와요.",
+    "Chingudo wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 와요.",
+    "Ne, wayo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon ami va à Séoul."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 서울에 가요.",
+    "Chinguneun Seoure gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Le coréen n'a pas de tons. Mais il a trois sortes de consonnes, qui se ressemblent beaucoup pour une oreille française."
+   ],
+   [
+    "f",
+    "Écoute-les sur un même petit son."
+   ],
+   [
+    "f",
+    "D'abord, la consonne douce : un petit souffle léger, et la voix démarre un peu plus bas."
+   ],
+   [
+    "z",
+    "다",
+    "da"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Puis la consonne soufflée : elle part avec un grand souffle, comme pour éteindre une bougie."
+   ],
+   [
+    "z",
+    "타",
+    "ta"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Enfin, la consonne serrée : sèche, sans aucun souffle, et la voix démarre plus haut."
+   ],
+   [
+    "z",
+    "따",
+    "tta"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Encore une fois, les trois à la suite : douce, soufflée, serrée."
+   ],
+   [
+    "z",
+    "다",
+    "da"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "타",
+    "ta"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "따",
+    "tta"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si la consonne du début est douce, soufflée, ou serrée."
+   ],
+   [
+    "z",
+    "칼",
+    "kal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "돈",
+    "don"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "택시",
+    "taeksi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "찌개",
+    "jjigae"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "팔",
+    "pal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "깨",
+    "kkae"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "배",
+    "bae"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
+   ],
+   [
+    "sec",
+    "Bonjour"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : bonjour. Il est un peu long. Écoute-le d'abord en entier."
+   ],
+   [
+    "z",
+    "안녕하세요",
+    "annyeonghaseyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "안녕하세요",
+    "annyeonghaseyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Maintenant, morceau par morceau. An, nyeong."
+   ],
+   [
+    "z",
+    "안녕",
+    "annyeong"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Puis, ha, sé, yo."
+   ],
+   [
+    "z",
+    "하세요",
+    "haseyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et tout ensemble."
+   ],
+   [
+    "z",
+    "안녕하세요",
+    "annyeonghaseyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "안녕하세요",
+    "annyeonghaseyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu entends la fin ? Encore yo : c'est poli. On le dit le matin, à midi, le soir, à tout le monde."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "안녕하세요.",
+    "Annyeonghaseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, je viens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "저도 와요.",
+    "Jeodo wayo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "안녕하세요.",
+    "Annyeonghaseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Venir de Paris"
+   ],
+   [
+    "f",
+    "Paris. En coréen, on dit pa, ri."
+   ],
+   [
+    "z",
+    "파리",
+    "Pari"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "파리",
+    "Pari"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La France. Écoute bien : les Coréens ajoutent de petites voyelles entre les consonnes."
+   ],
+   [
+    "z",
+    "프랑스",
+    "Peurangseu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "프랑스",
+    "Peurangseu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire depuis, un petit mot qui se met après le lieu."
+   ],
+   [
+    "z",
+    "에서",
+    "eseo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "에서",
+    "eseo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Depuis Paris."
+   ],
+   [
+    "z",
+    "파리에서",
+    "Parieseo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "파리에서",
+    "Parieseo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et pour dire je suis venu, venir au passé."
+   ],
+   [
+    "z",
+    "왔어요",
+    "wasseoyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "왔어요",
+    "wasseoyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu entends encore yo à la fin. Je viens de Paris se dit donc : depuis Paris, je suis venu."
+   ],
+   [
+    "f",
+    "Moi, je viens de Paris."
+   ],
+   [
+    "z",
+    "저는 파리에서 왔어요.",
+    "Jeoneun Parieseo wasseoyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 파리에서 왔어요.",
+    "Jeoneun Parieseo wasseoyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "moi"
+   ],
+   [
+    "z",
+    "저는",
+    "jeoneun"
+   ],
+   [
+    "fw",
+    "depuis Paris"
+   ],
+   [
+    "z",
+    "파리에서",
+    "Parieseo"
+   ],
+   [
+    "fw",
+    "être venu"
+   ],
+   [
+    "z",
+    "왔어요",
+    "wasseoyo"
+   ],
+   [
+    "f",
+    "Le verbe, toujours à la fin. Le lieu, puis le petit mot."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "프랑스에서 왔어요.",
+    "Peurangseueseo wasseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Moi, je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 파리에서 왔어요.",
+    "Jeoneun Parieseo wasseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Moi aussi, je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "저도 프랑스에서 왔어요.",
+    "Jeodo Peurangseueseo wasseoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Mon ami vient de Séoul."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "친구는 서울에서 왔어요.",
+    "Chinguneun Seoureseo wasseoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Et la question, toujours sans dire tu. Où se dit :"
+   ],
+   [
+    "z",
+    "어디",
+    "eodi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "어디",
+    "eodi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le met à la place de la réponse. Depuis où, tu es venu ?"
+   ],
+   [
+    "z",
+    "어디에서 왔어요?",
+    "Eodieseo wasseoyo?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에서 왔어요?",
+    "Eodieseo wasseoyo?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "depuis où"
+   ],
+   [
+    "z",
+    "어디에서",
+    "eodieseo"
+   ],
+   [
+    "fw",
+    "être venu"
+   ],
+   [
+    "z",
+    "왔어요",
+    "wasseoyo"
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에서 왔어요?",
+    "Eodieseo wasseoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et réponds : je viens de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "프랑스에서 왔어요.",
+    "Peurangseueseo wasseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ton ami aussi vient de Paris ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "친구도 파리에서 왔어요?",
+    "Chingudo Parieseo wasseoyo?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Oui, il vient de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "네, 파리에서 왔어요.",
+    "Ne, Parieseo wasseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Aller à Paris"
+   ],
+   [
+    "f",
+    "Avec aller, on garde le petit mot de la leçon un : é, à. À Paris."
+   ],
+   [
+    "z",
+    "파리에",
+    "Parie"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "파리에",
+    "Parie"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je vais à Paris."
+   ],
+   [
+    "z",
+    "파리에 가요.",
+    "Parie gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "파리에 가요.",
+    "Parie gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "à Paris"
+   ],
+   [
+    "z",
+    "파리에",
+    "Parie"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "f",
+    "Attention à ne pas confondre les deux petits mots. Écoute. Depuis Paris."
+   ],
+   [
+    "z",
+    "파리에서",
+    "Parieseo"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "À Paris."
+   ],
+   [
+    "z",
+    "파리에",
+    "Parie"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "z",
+    "어디에 가요?",
+    "Eodie gayo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "어디에 가요?",
+    "Eodie gayo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "à où"
+   ],
+   [
+    "z",
+    "어디에",
+    "eodie"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "어디에 가요?",
+    "Eodie gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à Paris."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "파리에 가요.",
+    "Parie gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais en France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "프랑스에 가요.",
+    "Peurangseue gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami va à Paris aussi ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구도 파리에 가요?",
+    "Chingudo Parie gayo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Bonjour. D'où viens-tu ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "안녕하세요. 어디에서 왔어요?",
+    "Annyeonghaseyo. eodieseo wasseoyo?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "프랑스에서 왔어요.",
+    "Peurangseueseo wasseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "어디에 가요?",
+    "Eodie gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저는 서울에 가요.",
+    "Jeoneun Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami vient de Séoul."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "친구는 서울에서 왔어요.",
+    "Chinguneun Seoureseo wasseoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Moi aussi, je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저도 파리에서 왔어요.",
+    "Jeodo Parieseo wasseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu vas à Paris ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "파리에 가요?",
+    "Parie gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "안녕하세요.",
+    "Annyeonghaseyo."
+   ],
+   [
+    "z",
+    "안녕하세요. 어디에서 왔어요?",
+    "Annyeonghaseyo. eodieseo wasseoyo?"
+   ],
+   [
+    "z",
+    "파리에서 왔어요. 어디에 가요?",
+    "Parieseo wasseoyo. eodie gayo?"
+   ],
+   [
+    "z",
+    "서울에 가요. 친구도 와요.",
+    "Seoure gayo. chingudo wayo."
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "안녕하세요.",
+    "Annyeonghaseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "z",
+    "안녕하세요. 어디에서 왔어요?",
+    "Annyeonghaseyo. eodieseo wasseoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. D'où viens-tu ?"
+   ],
+   [
+    "z",
+    "파리에서 왔어요. 어디에 가요?",
+    "Parieseo wasseoyo. eodie gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de Paris. Tu vas où ?"
+   ],
+   [
+    "z",
+    "서울에 가요. 친구도 와요.",
+    "Seoure gayo. chingudo wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à Séoul. Mon ami vient aussi."
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, je vais à Séoul."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en coréen."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "안녕하세요.",
+    "Annyeonghaseyo."
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에서 왔어요?",
+    "Eodieseo wasseoyo?"
+   ],
+   [
+    "f",
+    "Moi, je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 파리에서 왔어요.",
+    "Jeoneun Parieseo wasseoyo."
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "어디에 가요?",
+    "Eodie gayo?"
+   ],
+   [
+    "f",
+    "Je vais à Paris."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "파리에 가요.",
+    "Parie gayo."
+   ],
+   [
+    "f",
+    "Moi aussi, je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "저도 프랑스에서 왔어요.",
+    "Jeodo Peurangseueseo wasseoyo."
+   ],
+   [
+    "f",
+    "Moi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저는 서울에 가요.",
+    "Jeoneun Seoure gayo."
+   ],
+   [
+    "f",
+    "Mon ami vient aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "친구도 와요.",
+    "Chingudo wayo."
+   ],
+   [
+    "f",
+    "Oui, il vient de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "네, 파리에서 왔어요.",
+    "Ne, Parieseo wasseoyo."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire bonjour, dire d'où tu viens et dire où tu vas."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-2": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 3. Où habites-tu ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu habites, et à rentrer chez toi."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en coréen avant moi."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "안녕하세요.",
+    "Annyeonghaseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에서 왔어요?",
+    "Eodieseo wasseoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "프랑스에서 왔어요.",
+    "Peurangseueseo wasseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "어디에 가요?",
+    "Eodie gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami vient de Séoul."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "친구는 서울에서 왔어요.",
+    "Chinguneun Seoureseo wasseoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Moi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저는 서울에 가요.",
+    "Jeoneun Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ton ami aussi vient de Paris ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "친구도 파리에서 왔어요?",
+    "Chingudo Parieseo wasseoyo?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les trois consonnes du coréen."
+   ],
+   [
+    "f",
+    "Douce."
+   ],
+   [
+    "z",
+    "가",
+    "ga"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Soufflée."
+   ],
+   [
+    "z",
+    "카",
+    "ka"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Serrée."
+   ],
+   [
+    "z",
+    "까",
+    "kka"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la consonne est douce, soufflée, ou serrée."
+   ],
+   [
+    "z",
+    "빨리",
+    "ppalli"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "개",
+    "gae"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "토마토",
+    "tomato"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "딸",
+    "ttal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "친구",
+    "chingu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "두부",
+    "dubu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "코",
+    "ko"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Habiter"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : habiter."
+   ],
+   [
+    "z",
+    "살아요",
+    "sarayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "살아요",
+    "sarayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Sa, ra, yo. Le son du milieu est un r très léger, presque un l."
+   ],
+   [
+    "f",
+    "Pour dire où l'on habite, on reprend le petit mot à, comme avec aller. J'habite à Séoul."
+   ],
+   [
+    "z",
+    "서울에 살아요.",
+    "Seoure sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "서울에 살아요.",
+    "Seoure sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "à Séoul"
+   ],
+   [
+    "z",
+    "서울에",
+    "Seoure"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "살아요",
+    "sarayo"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : à Séoul, j'habite. Le verbe à la fin, encore."
+   ],
+   [
+    "f",
+    "J'habite à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "서울에 살아요.",
+    "Seoure sarayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "파리에 살아요.",
+    "Parie sarayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et la question : tu habites où ?"
+   ],
+   [
+    "z",
+    "어디에 살아요?",
+    "Eodie sarayo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "어디에 살아요?",
+    "Eodie sarayo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "à où"
+   ],
+   [
+    "z",
+    "어디에",
+    "eodie"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "살아요",
+    "sarayo"
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에 살아요?",
+    "Eodie sarayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, j'habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 파리에 살아요.",
+    "Jeoneun Parie sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Mapo, Hongdae"
+   ],
+   [
+    "f",
+    "Deux quartiers de Séoul. Mapo, au bord du grand fleuve."
+   ],
+   [
+    "z",
+    "마포",
+    "Mapo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "마포",
+    "Mapo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et Hongdae, le quartier des étudiants, avec ses cafés et sa musique."
+   ],
+   [
+    "z",
+    "홍대",
+    "Hongdae"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "홍대",
+    "Hongdae"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Moi, j'habite à Mapo."
+   ],
+   [
+    "z",
+    "저는 마포에 살아요.",
+    "Jeoneun Mapoe sarayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저는 마포에 살아요.",
+    "Jeoneun Mapoe sarayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "moi"
+   ],
+   [
+    "z",
+    "저는",
+    "jeoneun"
+   ],
+   [
+    "fw",
+    "à Mapo"
+   ],
+   [
+    "z",
+    "마포에",
+    "Mapoe"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "살아요",
+    "sarayo"
+   ],
+   [
+    "f",
+    "Moi, j'habite à Mapo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 마포에 살아요.",
+    "Jeoneun Mapoe sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami habite à Hongdae."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 홍대에 살아요.",
+    "Chinguneun Hongdaee sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Moi aussi, j'habite à Mapo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저도 마포에 살아요.",
+    "Jeodo Mapoe sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu vas à Hongdae ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "홍대에 가요?",
+    "Hongdaee gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites à Hongdae ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "홍대에 살아요?",
+    "Hongdaee sarayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, j'habite à Hongdae."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "네, 홍대에 살아요.",
+    "Ne, Hongdaee sarayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "La maison, maintenant"
+   ],
+   [
+    "f",
+    "La maison. Aussi : chez moi."
+   ],
+   [
+    "z",
+    "집",
+    "jip"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "집",
+    "jip"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le mot finit par une lèvre fermée, sans bruit. Jip."
+   ],
+   [
+    "f",
+    "Rentrer à la maison se dit simplement : aller à la maison."
+   ],
+   [
+    "z",
+    "집에 가요.",
+    "Jibe gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "집에 가요.",
+    "Jibe gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "à la maison"
+   ],
+   [
+    "z",
+    "집에",
+    "jibe"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "f",
+    "Tu entends ? Le dernier son de la maison s'accroche au petit mot : ji, bé."
+   ],
+   [
+    "f",
+    "Je rentre à la maison."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "집에 가요.",
+    "Jibe gayo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Oui, je rentre à la maison."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 집에 가요.",
+    "Ne, jibe gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant."
+   ],
+   [
+    "z",
+    "지금",
+    "jigeum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "지금",
+    "jigeum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il se met tout au début. Maintenant, je rentre à la maison."
+   ],
+   [
+    "z",
+    "지금 집에 가요.",
+    "Jigeum jibe gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "지금 집에 가요.",
+    "Jigeum jibe gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "maintenant"
+   ],
+   [
+    "z",
+    "지금",
+    "jigeum"
+   ],
+   [
+    "fw",
+    "à la maison"
+   ],
+   [
+    "z",
+    "집에",
+    "jibe"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "f",
+    "Je rentre à la maison maintenant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "지금 집에 가요.",
+    "Jigeum jibe gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, j'habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "지금 파리에 살아요.",
+    "Jigeum Parie sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu vas où, maintenant ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "지금 어디에 가요?",
+    "Jigeum eodie gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, je vais à Hongdae."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "지금 홍대에 가요.",
+    "Jigeum Hongdaee gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites où, maintenant ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "지금 어디에 살아요?",
+    "Jigeum eodie sarayo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Bonjour. Tu habites où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "안녕하세요. 어디에 살아요?",
+    "Annyeonghaseyo. eodie sarayo?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "J'habite à Mapo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "마포에 살아요.",
+    "Mapoe sarayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami habite à Hongdae."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 홍대에 살아요.",
+    "Chinguneun Hongdaee sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je viens de France. Maintenant, j'habite à Séoul."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "프랑스에서 왔어요. 지금 서울에 살아요.",
+    "Peurangseueseo wasseoyo. jigeum Seoure sarayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Tu vas à Hongdae ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "홍대에 가요?",
+    "Hongdaee gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je rentre à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저는 집에 가요.",
+    "Jeoneun jibe gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, je rentre à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저도 집에 가요.",
+    "Jeodo jibe gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "안녕하세요. 어디에 살아요?",
+    "Annyeonghaseyo. eodie sarayo?"
+   ],
+   [
+    "z",
+    "마포에 살아요.",
+    "Mapoe sarayo."
+   ],
+   [
+    "z",
+    "저도 마포에 살아요. 지금 어디에 가요?",
+    "Jeodo Mapoe sarayo. jigeum eodie gayo?"
+   ],
+   [
+    "z",
+    "홍대에 가요. 친구는 홍대에 살아요.",
+    "Hongdaee gayo. chinguneun Hongdaee sarayo."
+   ],
+   [
+    "z",
+    "저는 지금 집에 가요.",
+    "Jeoneun jigeum jibe gayo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "안녕하세요. 어디에 살아요?",
+    "Annyeonghaseyo. eodie sarayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu habites où ?"
+   ],
+   [
+    "z",
+    "마포에 살아요.",
+    "Mapoe sarayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Mapo."
+   ],
+   [
+    "z",
+    "저도 마포에 살아요. 지금 어디에 가요?",
+    "Jeodo Mapoe sarayo. jigeum eodie gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, j'habite à Mapo. Tu vas où, maintenant ?"
+   ],
+   [
+    "z",
+    "홍대에 가요. 친구는 홍대에 살아요.",
+    "Hongdaee gayo. chinguneun Hongdaee sarayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à Hongdae. Mon ami habite à Hongdae."
+   ],
+   [
+    "z",
+    "저는 지금 집에 가요.",
+    "Jeoneun jigeum jibe gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je rentre à la maison maintenant."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en coréen."
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에 살아요?",
+    "Eodie sarayo?"
+   ],
+   [
+    "f",
+    "Moi, j'habite à Mapo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 마포에 살아요.",
+    "Jeoneun Mapoe sarayo."
+   ],
+   [
+    "f",
+    "Mon ami habite à Hongdae."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 홍대에 살아요.",
+    "Chinguneun Hongdaee sarayo."
+   ],
+   [
+    "f",
+    "Je rentre à la maison maintenant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "지금 집에 가요.",
+    "Jigeum jibe gayo."
+   ],
+   [
+    "f",
+    "J'habite à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "서울에 살아요.",
+    "Seoure sarayo."
+   ],
+   [
+    "f",
+    "Moi, je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 파리에서 왔어요.",
+    "Jeoneun Parieseo wasseoyo."
+   ],
+   [
+    "f",
+    "Tu vas où, maintenant ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "지금 어디에 가요?",
+    "Jigeum eodie gayo?"
+   ],
+   [
+    "f",
+    "Moi aussi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "f",
+    "Oui, je rentre à la maison."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 집에 가요.",
+    "Ne, jibe gayo."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire où tu habites, et que tu rentres chez toi."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-3": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 4. Non, pas aujourd'hui."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire non, à dire ne pas, et à parler d'aujourd'hui et de demain."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en coréen avant moi."
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에 살아요?",
+    "Eodie sarayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, j'habite à Mapo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 마포에 살아요.",
+    "Jeoneun Mapoe sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je rentre à la maison maintenant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "지금 집에 가요.",
+    "Jigeum jibe gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami habite à Hongdae."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 홍대에 살아요.",
+    "Chinguneun Hongdaee sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami vient aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "친구도 와요.",
+    "Chingudo wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 파리에서 왔어요.",
+    "Jeoneun Parieseo wasseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les trois consonnes du coréen."
+   ],
+   [
+    "f",
+    "Douce."
+   ],
+   [
+    "z",
+    "바",
+    "ba"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Soufflée."
+   ],
+   [
+    "z",
+    "파",
+    "pa"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Serrée."
+   ],
+   [
+    "z",
+    "빠",
+    "ppa"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la consonne est douce, soufflée, ou serrée."
+   ],
+   [
+    "z",
+    "빵",
+    "ppang"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "가방",
+    "gabang"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "책",
+    "chaek"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "땀",
+    "ttam"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "기차",
+    "gicha"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "뿔",
+    "ppul"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "콩",
+    "kong"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Non, ne pas"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : non."
+   ],
+   [
+    "z",
+    "아니요",
+    "aniyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "아니요",
+    "aniyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "A, ni, yo. Encore yo à la fin : c'est un non poli."
+   ],
+   [
+    "f",
+    "Tu vas à Hongdae ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "홍대에 가요?",
+    "Hongdaee gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Réponds non."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "아니요.",
+    "Aniyo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire ne pas, un tout petit mot, juste devant le verbe."
+   ],
+   [
+    "z",
+    "안",
+    "an"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "안",
+    "an"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je ne vais pas."
+   ],
+   [
+    "z",
+    "안 가요.",
+    "An gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "안 가요.",
+    "An gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "안",
+    "an"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "f",
+    "Juste devant le verbe, jamais ailleurs. Non, je n'y vais pas."
+   ],
+   [
+    "z",
+    "아니요, 안 가요.",
+    "Aniyo, an gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "아니요, 안 가요.",
+    "Aniyo, an gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je n'y vais pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "아니요, 안 가요.",
+    "Aniyo, an gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne viens pas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "안 와요.",
+    "An wayo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Non, je ne viens pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "아니요, 안 와요.",
+    "Aniyo, an wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je n'habite pas à Mapo."
+   ],
+   [
+    "z",
+    "저는 마포에 안 살아요.",
+    "Jeoneun Mapoe an sarayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 마포에 안 살아요.",
+    "Jeoneun Mapoe an sarayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "moi"
+   ],
+   [
+    "z",
+    "저는",
+    "jeoneun"
+   ],
+   [
+    "fw",
+    "à Mapo"
+   ],
+   [
+    "z",
+    "마포에",
+    "Mapoe"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "안",
+    "an"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "살아요",
+    "sarayo"
+   ],
+   [
+    "f",
+    "Moi, je n'habite pas à Mapo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 마포에 안 살아요.",
+    "Jeoneun Mapoe an sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je n'habite pas à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "서울에 안 살아요.",
+    "Seoure an sarayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Aujourd'hui, demain"
+   ],
+   [
+    "f",
+    "Aujourd'hui."
+   ],
+   [
+    "z",
+    "오늘",
+    "oneul"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "오늘",
+    "oneul"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Demain."
+   ],
+   [
+    "z",
+    "내일",
+    "naeil"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "내일",
+    "naeil"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ces mots se mettent au début de la phrase, comme maintenant. Demain, je vais à Séoul."
+   ],
+   [
+    "z",
+    "내일 서울에 가요.",
+    "Naeil Seoure gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 서울에 가요.",
+    "Naeil Seoure gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Demain, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 서울에 가요.",
+    "Naeil Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je vais à Séoul demain."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 내일 서울에 가요.",
+    "Jeoneun naeil Seoure gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu rentres à la maison aujourd'hui ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "오늘 집에 가요?",
+    "Oneul jibe gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et avec aussi : demain aussi."
+   ],
+   [
+    "z",
+    "내일도",
+    "naeildo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "내일도",
+    "naeildo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu viens demain aussi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "내일도 와요?",
+    "Naeildo wayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens demain aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "네, 내일도 와요.",
+    "Ne, naeildo wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami ne vient pas aujourd'hui."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 오늘 안 와요.",
+    "Chinguneun oneul an wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Le bureau, et le petit mot du thème"
+   ],
+   [
+    "f",
+    "Le bureau. Le même mot veut dire l'entreprise."
+   ],
+   [
+    "z",
+    "회사",
+    "hoesa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "회사",
+    "hoesa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Demain, je vais au bureau."
+   ],
+   [
+    "z",
+    "내일 회사에 가요.",
+    "Naeil hoesae gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 회사에 가요.",
+    "Naeil hoesae gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "demain"
+   ],
+   [
+    "z",
+    "내일",
+    "naeil"
+   ],
+   [
+    "fw",
+    "au bureau"
+   ],
+   [
+    "z",
+    "회사에",
+    "hoesae"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "f",
+    "Demain, je vais au bureau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 회사에 가요.",
+    "Naeil hoesae gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je vais au bureau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "아니요, 회사에 가요.",
+    "Aniyo, hoesae gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Maintenant, une petite chose sur le petit mot du thème. Après moi, il se dit neun."
+   ],
+   [
+    "z",
+    "저는",
+    "jeoneun"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Mais après un mot qui finit par une consonne, comme aujourd'hui, il se dit eun."
+   ],
+   [
+    "z",
+    "은",
+    "eun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "은",
+    "eun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Aujourd'hui, en parlant d'aujourd'hui."
+   ],
+   [
+    "z",
+    "오늘은",
+    "oneureun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "오늘은",
+    "oneureun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est le même petit mot, il change seulement de son. On s'en sert pour opposer : aujourd'hui, non ; demain, oui."
+   ],
+   [
+    "f",
+    "Aujourd'hui, je ne vais pas au bureau."
+   ],
+   [
+    "z",
+    "오늘은 회사에 안 가요.",
+    "Oneureun hoesae an gayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "오늘은 회사에 안 가요.",
+    "Oneureun hoesae an gayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "aujourd'hui"
+   ],
+   [
+    "z",
+    "오늘은",
+    "oneureun"
+   ],
+   [
+    "fw",
+    "au bureau"
+   ],
+   [
+    "z",
+    "회사에",
+    "hoesae"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "안",
+    "an"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "가요",
+    "gayo"
+   ],
+   [
+    "f",
+    "Aujourd'hui, je ne vais pas au bureau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "오늘은 회사에 안 가요.",
+    "Oneureun hoesae an gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Aujourd'hui, je rentre à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "오늘은 집에 가요.",
+    "Oneureun jibe gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Aujourd'hui, je ne viens pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "오늘은 안 와요.",
+    "Oneureun an wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu vas au bureau aujourd'hui ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "오늘 회사에 가요?",
+    "Oneul hoesae gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je n'y vais pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "아니요, 안 가요.",
+    "Aniyo, an gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, je vais au bureau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 회사에 가요.",
+    "Naeil hoesae gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami ne vient pas aujourd'hui."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 오늘 안 와요.",
+    "Chinguneun oneul an wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu viens demain aussi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "내일도 와요?",
+    "Naeildo wayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je n'habite pas à Mapo. J'habite à Hongdae."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "저는 마포에 안 살아요. 홍대에 살아요.",
+    "Jeoneun Mapoe an sarayo. Hongdaee sarayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Aujourd'hui, je ne vais pas à Hongdae."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "오늘은 홍대에 안 가요.",
+    "Oneureun Hongdaee an gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "오늘 회사에 가요?",
+    "Oneul hoesae gayo?"
+   ],
+   [
+    "z",
+    "아니요, 오늘은 안 가요.",
+    "Aniyo, oneureun an gayo."
+   ],
+   [
+    "z",
+    "내일 가요?",
+    "Naeil gayo?"
+   ],
+   [
+    "z",
+    "네, 내일 회사에 가요.",
+    "Ne, naeil hoesae gayo."
+   ],
+   [
+    "z",
+    "저도 내일 가요.",
+    "Jeodo naeil gayo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "오늘 회사에 가요?",
+    "Oneul hoesae gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas au bureau aujourd'hui ?"
+   ],
+   [
+    "z",
+    "아니요, 오늘은 안 가요.",
+    "Aniyo, oneureun an gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, aujourd'hui, je n'y vais pas."
+   ],
+   [
+    "z",
+    "내일 가요?",
+    "Naeil gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu y vas demain ?"
+   ],
+   [
+    "z",
+    "네, 내일 회사에 가요.",
+    "Ne, naeil hoesae gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, demain, je vais au bureau."
+   ],
+   [
+    "z",
+    "저도 내일 가요.",
+    "Jeodo naeil gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, j'y vais demain."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en coréen."
+   ],
+   [
+    "f",
+    "Non, je n'y vais pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "아니요, 안 가요.",
+    "Aniyo, an gayo."
+   ],
+   [
+    "f",
+    "Aujourd'hui, je ne vais pas au bureau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "오늘은 회사에 안 가요.",
+    "Oneureun hoesae an gayo."
+   ],
+   [
+    "f",
+    "Demain, je vais au bureau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 회사에 가요.",
+    "Naeil hoesae gayo."
+   ],
+   [
+    "f",
+    "Mon ami ne vient pas aujourd'hui."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 오늘 안 와요.",
+    "Chinguneun oneul an wayo."
+   ],
+   [
+    "f",
+    "Tu viens demain aussi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "내일도 와요?",
+    "Naeildo wayo?"
+   ],
+   [
+    "f",
+    "Moi, je n'habite pas à Mapo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 마포에 안 살아요.",
+    "Jeoneun Mapoe an sarayo."
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에 살아요?",
+    "Eodie sarayo?"
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에서 왔어요?",
+    "Eodieseo wasseoyo?"
+   ],
+   [
+    "f",
+    "Oui, je viens demain aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "네, 내일도 와요.",
+    "Ne, naeildo wayo."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire non, ne pas, aujourd'hui et demain."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-4": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 5. Ma femme, mon mari."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à parler de ta famille, à dire avec et ensemble, et à dire où tu travailles."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en coréen avant moi."
+   ],
+   [
+    "f",
+    "Non, je n'y vais pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "아니요, 안 가요.",
+    "Aniyo, an gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Aujourd'hui, je ne vais pas au bureau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "오늘은 회사에 안 가요.",
+    "Oneureun hoesae an gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Demain, je vais au bureau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 회사에 가요.",
+    "Naeil hoesae gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu viens demain aussi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "내일도 와요?",
+    "Naeildo wayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 파리에서 왔어요.",
+    "Jeoneun Parieseo wasseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "어디에 가요?",
+    "Eodie gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les trois consonnes du coréen."
+   ],
+   [
+    "f",
+    "Douce."
+   ],
+   [
+    "z",
+    "자",
+    "ja"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Soufflée."
+   ],
+   [
+    "z",
+    "차",
+    "cha"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Serrée."
+   ],
+   [
+    "z",
+    "짜",
+    "jja"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la consonne est douce, soufflée, ou serrée."
+   ],
+   [
+    "z",
+    "뼈",
+    "ppyeo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "두부",
+    "dubu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "코",
+    "ko"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "도시",
+    "dosi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "쪽",
+    "jjok"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "택시",
+    "taeksi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "찌개",
+    "jjigae"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Ma femme, mon mari"
+   ],
+   [
+    "f",
+    "Pour dire mon, ou ma, un petit mot poli, devant le mot."
+   ],
+   [
+    "z",
+    "제",
+    "je"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "제",
+    "je"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ma femme, l'épouse."
+   ],
+   [
+    "z",
+    "아내",
+    "anae"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "아내",
+    "anae"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ma femme."
+   ],
+   [
+    "z",
+    "제 아내",
+    "Je anae"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "제 아내",
+    "Je anae"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon mari."
+   ],
+   [
+    "z",
+    "남편",
+    "nampyeon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "남편",
+    "nampyeon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon mari."
+   ],
+   [
+    "z",
+    "제 남편",
+    "Je nampyeon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "제 남편",
+    "Je nampyeon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ma femme vient aussi."
+   ],
+   [
+    "z",
+    "제 아내도 와요.",
+    "Je anaedo wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "제 아내도 와요.",
+    "Je anaedo wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ma"
+   ],
+   [
+    "z",
+    "제",
+    "je"
+   ],
+   [
+    "fw",
+    "épouse aussi"
+   ],
+   [
+    "z",
+    "아내도",
+    "anaedo"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "f",
+    "Ma femme vient aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "제 아내도 와요.",
+    "Je anaedo wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon mari vient aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "제 남편도 와요.",
+    "Je nampyeondo wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon mari ne vient pas aujourd'hui."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "제 남편은 오늘 안 와요.",
+    "Je nampyeoneun oneul an wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ma femme va à Séoul demain."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "제 아내는 내일 서울에 가요.",
+    "Je anaeneun naeil Seoure gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Avec, ensemble"
+   ],
+   [
+    "f",
+    "Pour dire avec, un petit mot qui se met après la personne."
+   ],
+   [
+    "z",
+    "하고",
+    "hago"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "하고",
+    "hago"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Avec ma femme."
+   ],
+   [
+    "z",
+    "아내하고",
+    "anaehago"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "아내하고",
+    "anaehago"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et ensemble."
+   ],
+   [
+    "z",
+    "같이",
+    "gachi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "같이",
+    "gachi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute bien : on dit ga, tchi. Avec et ensemble vont souvent par deux. Je viens avec ma femme."
+   ],
+   [
+    "z",
+    "아내하고 같이 와요.",
+    "Anaehago gachi wayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "아내하고 같이 와요.",
+    "Anaehago gachi wayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "avec épouse"
+   ],
+   [
+    "z",
+    "아내하고",
+    "anaehago"
+   ],
+   [
+    "fw",
+    "ensemble"
+   ],
+   [
+    "z",
+    "같이",
+    "gachi"
+   ],
+   [
+    "fw",
+    "venir"
+   ],
+   [
+    "z",
+    "와요",
+    "wayo"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : ma femme avec, ensemble, je viens. Le verbe, toujours à la fin."
+   ],
+   [
+    "f",
+    "Je viens avec ma femme."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "아내하고 같이 와요.",
+    "Anaehago gachi wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais avec mon ami."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구하고 같이 가요.",
+    "Chinguhago gachi gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais à Séoul avec mon mari."
+   ],
+   [
+    "z",
+    "남편하고 같이 서울에 가요.",
+    "Nampyeonhago gachi Seoure gayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "남편하고 같이 서울에 가요.",
+    "Nampyeonhago gachi Seoure gayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Je vais à Séoul avec mon mari."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "남편하고 같이 서울에 가요.",
+    "Nampyeonhago gachi Seoure gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ensemble, tout seul, sert aussi à proposer. On y va ensemble demain ?"
+   ],
+   [
+    "z",
+    "내일 같이 가요?",
+    "Naeil gachi gayo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "내일 같이 가요?",
+    "Naeil gachi gayo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "On y va ensemble demain ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 같이 가요?",
+    "Naeil gachi gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, on y va ensemble."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 같이 가요.",
+    "Ne, gachi gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Travailler"
+   ],
+   [
+    "f",
+    "Travailler."
+   ],
+   [
+    "z",
+    "일해요",
+    "ilhaeyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "일해요",
+    "ilhaeyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire où l'on travaille, on reprend le petit mot depuis. Il veut dire aussi : là où l'on fait quelque chose."
+   ],
+   [
+    "f",
+    "Je travaille à Hongdae."
+   ],
+   [
+    "z",
+    "홍대에서 일해요.",
+    "Hongdaeeseo ilhaeyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "홍대에서 일해요.",
+    "Hongdaeeseo ilhaeyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "à Hongdae"
+   ],
+   [
+    "z",
+    "홍대에서",
+    "Hongdaeeseo"
+   ],
+   [
+    "fw",
+    "travailler"
+   ],
+   [
+    "z",
+    "일해요",
+    "ilhaeyo"
+   ],
+   [
+    "f",
+    "Retiens bien. Avec aller, venir et habiter : é. Avec travailler : eseo, là où se passe l'action."
+   ],
+   [
+    "f",
+    "Je travaille à Hongdae."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "홍대에서 일해요.",
+    "Hongdaeeseo ilhaeyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu travailles où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에서 일해요?",
+    "Eodieseo ilhaeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon mari travaille au bureau."
+   ],
+   [
+    "z",
+    "제 남편은 회사에서 일해요.",
+    "Je nampyeoneun hoesaeseo ilhaeyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "제 남편은 회사에서 일해요.",
+    "Je nampyeoneun hoesaeseo ilhaeyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "mon"
+   ],
+   [
+    "z",
+    "제",
+    "je"
+   ],
+   [
+    "fw",
+    "mari"
+   ],
+   [
+    "z",
+    "남편은",
+    "nampyeoneun"
+   ],
+   [
+    "fw",
+    "au bureau"
+   ],
+   [
+    "z",
+    "회사에서",
+    "hoesaeseo"
+   ],
+   [
+    "fw",
+    "travailler"
+   ],
+   [
+    "z",
+    "일해요",
+    "ilhaeyo"
+   ],
+   [
+    "f",
+    "Mon mari travaille au bureau."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "제 남편은 회사에서 일해요.",
+    "Je nampyeoneun hoesaeseo ilhaeyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Aujourd'hui, je travaille à la maison."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "오늘은 집에서 일해요.",
+    "Oneureun jibeseo ilhaeyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami travaille à Mapo."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "제 친구는 마포에서 일해요.",
+    "Je chinguneun Mapoeseo ilhaeyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Aujourd'hui, ma femme ne va pas au bureau."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "제 아내는 오늘 회사에 안 가요.",
+    "Je anaeneun oneul hoesae an gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu travailles où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에서 일해요?",
+    "Eodieseo ilhaeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je travaille à Hongdae."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "홍대에서 일해요.",
+    "Hongdaeeseo ilhaeyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme vient aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "제 아내도 와요.",
+    "Je anaedo wayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais avec mon ami."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구하고 같이 가요.",
+    "Chinguhago gachi gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon mari habite à Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "제 남편은 파리에 살아요.",
+    "Je nampyeoneun Parie sarayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "On y va ensemble demain ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 같이 가요?",
+    "Naeil gachi gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Aujourd'hui, je travaille à la maison."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "오늘은 집에서 일해요.",
+    "Oneureun jibeseo ilhaeyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "어디에서 일해요?",
+    "Eodieseo ilhaeyo?"
+   ],
+   [
+    "z",
+    "홍대에서 일해요.",
+    "Hongdaeeseo ilhaeyo."
+   ],
+   [
+    "z",
+    "제 남편도 홍대에서 일해요.",
+    "Je nampyeondo Hongdaeeseo ilhaeyo."
+   ],
+   [
+    "z",
+    "내일 같이 가요?",
+    "Naeil gachi gayo?"
+   ],
+   [
+    "z",
+    "네, 남편하고 같이 가요.",
+    "Ne, nampyeonhago gachi gayo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "어디에서 일해요?",
+    "Eodieseo ilhaeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu travailles où ?"
+   ],
+   [
+    "z",
+    "홍대에서 일해요.",
+    "Hongdaeeseo ilhaeyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je travaille à Hongdae."
+   ],
+   [
+    "z",
+    "제 남편도 홍대에서 일해요.",
+    "Je nampyeondo Hongdaeeseo ilhaeyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon mari aussi travaille à Hongdae."
+   ],
+   [
+    "z",
+    "내일 같이 가요?",
+    "Naeil gachi gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "On y va ensemble demain ?"
+   ],
+   [
+    "z",
+    "네, 남편하고 같이 가요.",
+    "Ne, nampyeonhago gachi gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, j'y vais avec mon mari."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en coréen."
+   ],
+   [
+    "f",
+    "Je viens avec ma femme."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "아내하고 같이 와요.",
+    "Anaehago gachi wayo."
+   ],
+   [
+    "f",
+    "Je vais à Séoul avec mon mari."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "남편하고 같이 서울에 가요.",
+    "Nampyeonhago gachi Seoure gayo."
+   ],
+   [
+    "f",
+    "Mon mari travaille au bureau."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "제 남편은 회사에서 일해요.",
+    "Je nampyeoneun hoesaeseo ilhaeyo."
+   ],
+   [
+    "f",
+    "Tu travailles où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에서 일해요?",
+    "Eodieseo ilhaeyo?"
+   ],
+   [
+    "f",
+    "Mon ami travaille à Mapo."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "제 친구는 마포에서 일해요.",
+    "Je chinguneun Mapoeseo ilhaeyo."
+   ],
+   [
+    "f",
+    "On y va ensemble demain ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 같이 가요?",
+    "Naeil gachi gayo?"
+   ],
+   [
+    "f",
+    "Non, je n'y vais pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "아니요, 안 가요.",
+    "Aniyo, an gayo."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "프랑스에서 왔어요.",
+    "Peurangseueseo wasseoyo."
+   ],
+   [
+    "f",
+    "Ma femme vient aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "제 아내도 와요.",
+    "Je anaedo wayo."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant parler de ta femme ou de ton mari, dire avec, ensemble, et où tu travailles."
+   ],
+   [
+    "f",
+    "Cinq leçons déjà. Tout de suite après, un petit point pour faire le bilan."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ]
+ },
+ "vocab": {
+  "0-0-0": [
+   {
+    "fr": "venir",
+    "tgt": "와요",
+    "ro": "wayo"
+   },
+   {
+    "fr": "aller",
+    "tgt": "가요",
+    "ro": "gayo"
+   },
+   {
+    "fr": "moi",
+    "tgt": "저",
+    "ro": "jeo"
+   },
+   {
+    "fr": "Séoul",
+    "tgt": "서울",
+    "ro": "Seoul"
+   },
+   {
+    "fr": "oui",
+    "tgt": "네",
+    "ro": "ne"
+   },
+   {
+    "fr": "ami",
+    "tgt": "친구",
+    "ro": "chingu"
+   }
+  ],
+  "0-0-1": [
+   {
+    "fr": "bonjour",
+    "tgt": "안녕하세요",
+    "ro": "annyeonghaseyo"
+   },
+   {
+    "fr": "où",
+    "tgt": "어디",
+    "ro": "eodi"
+   },
+   {
+    "fr": "venu",
+    "tgt": "왔어요",
+    "ro": "wasseoyo"
+   },
+   {
+    "fr": "la France",
+    "tgt": "프랑스",
+    "ro": "Peurangseu"
+   },
+   {
+    "fr": "Paris",
+    "tgt": "파리",
+    "ro": "Pari"
+   },
+   {
+    "fr": "venir",
+    "tgt": "와요",
+    "ro": "wayo"
+   }
+  ],
+  "0-0-2": [
+   {
+    "fr": "habiter",
+    "tgt": "살아요",
+    "ro": "sarayo"
+   },
+   {
+    "fr": "Mapo",
+    "tgt": "마포",
+    "ro": "Mapo"
+   },
+   {
+    "fr": "Hongdae",
+    "tgt": "홍대",
+    "ro": "Hongdae"
+   },
+   {
+    "fr": "la maison",
+    "tgt": "집",
+    "ro": "jip"
+   },
+   {
+    "fr": "maintenant",
+    "tgt": "지금",
+    "ro": "jigeum"
+   },
+   {
+    "fr": "bonjour",
+    "tgt": "안녕하세요",
+    "ro": "annyeonghaseyo"
+   }
+  ],
+  "0-0-3": [
+   {
+    "fr": "non",
+    "tgt": "아니요",
+    "ro": "aniyo"
+   },
+   {
+    "fr": "ne pas",
+    "tgt": "안",
+    "ro": "an"
+   },
+   {
+    "fr": "aujourd'hui",
+    "tgt": "오늘",
+    "ro": "oneul"
+   },
+   {
+    "fr": "demain",
+    "tgt": "내일",
+    "ro": "naeil"
+   },
+   {
+    "fr": "le bureau",
+    "tgt": "회사",
+    "ro": "hoesa"
+   },
+   {
+    "fr": "habiter",
+    "tgt": "살아요",
+    "ro": "sarayo"
+   }
+  ],
+  "0-0-4": [
+   {
+    "fr": "mon",
+    "tgt": "제",
+    "ro": "je"
+   },
+   {
+    "fr": "épouse",
+    "tgt": "아내",
+    "ro": "anae"
+   },
+   {
+    "fr": "mari",
+    "tgt": "남편",
+    "ro": "nampyeon"
+   },
+   {
+    "fr": "avec",
+    "tgt": "하고",
+    "ro": "hago"
+   },
+   {
+    "fr": "ensemble",
+    "tgt": "같이",
+    "ro": "gachi"
+   },
+   {
+    "fr": "travailler",
+    "tgt": "일해요",
+    "ro": "ilhaeyo"
+   }
+  ]
  }
 }

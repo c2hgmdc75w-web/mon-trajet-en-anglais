@@ -674,23 +674,20 @@
  },
  "ko": {
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Moi, je travaille à Hongdae. — <b>저는</b> 홍대에서 일해요.",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, le verbe est toujours à la fin : « Jeoneun achime babeul meogeoyo », mot à mot moi, le matin, riz, mange. Deuxièmement, « Annyeonghaseyo » veut dire bonjour, à toute heure de la journée. Troisièmement, la forme polie de tous les jours : « meogeoyo », je mange, « haeyo », je fais, « sarayo », j'habite. Quatrièmement, pour dire je suis, entre deux noms, on ajoute « ieyo » ou « yeyo » : « Jeoneun hoesawonieyo », je suis employé de bureau. Enfin, « jeo » veut dire moi, poliment, et « jeoneun » veut dire quant à moi : « Jeoneun Hongdaeeseo ilhaeyo », moi, je travaille à Hongdae.",
-   "exampleRo": "Jeoneun Hongdaeeseo ilhaeyo.",
-   "lit": "moi-[thème] · Hongdae-[dans] · travaille-[politesse]",
+   "title": "Ce que tu sais déjà sur les phrases coréennes",
+   "example": "Je viens avec ma femme. — <b>아내하고</b> 같이 와요.",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, le verbe est toujours à la fin. Moi, je vais à Séoul se dit « Jeoneun Seoure gayo ». Deuxièmement, le verbe ne change jamais avec la personne. Et il finit toujours de la même façon, la forme polie de tous les jours. Venir se dit « wayo ». Troisièmement, les petits mots se mettent après le mot, jamais avant. À Séoul se dit « Seoure ». Depuis Paris se dit « Parieseo ». Quatrièmement, on ne dit presque jamais tu. Pour poser une question, on garde la même phrase, et la voix monte. Tu viens ? se dit « Wayo ? ». Cinquièmement, pour dire non, on met ne pas juste devant le verbe. Je n'y vais pas se dit « An gayo ». Enfin, avec et aussi se collent après la personne. Avec ma femme se dit « anaehago ». Moi aussi se dit « jeodo ».",
+   "exampleRo": "Anaehago gachi wayo.",
+   "lit": "avec épouse · ensemble · venir",
    "say": {
-    "Jeoneun achime babeul meogeoyo": "저는 아침에 밥을 먹어요",
-    "Annyeonghaseyo": "안녕하세요",
-    "meogeoyo": "먹어요",
-    "haeyo": "해요",
-    "sarayo": "살아요",
-    "ieyo": "이에요",
-    "yeyo": "예요",
-    "Jeoneun hoesawonieyo": "저는 회사원이에요",
-    "jeo": "저",
-    "jeoneun": "저는",
-    "Jeoneun Hongdaeeseo ilhaeyo": "저는 홍대에서 일해요"
+    "Jeoneun Seoure gayo": "저는 서울에 가요",
+    "wayo": "와요",
+    "Seoure": "서울에",
+    "Parieseo": "파리에서",
+    "Wayo ?": "와요?",
+    "An gayo": "안 가요",
+    "anaehago": "아내하고",
+    "jeodo": "저도"
    }
   },
   "0-0-9": {
