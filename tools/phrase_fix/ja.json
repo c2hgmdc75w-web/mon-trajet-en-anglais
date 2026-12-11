@@ -628,5 +628,320 @@
   "tgt": "さようなら。",
   "ro": "Sayōnara.",
   "lit": "au revoir"
+ },
+ "0-0-10": {
+  "title": "Je suis touriste"
+ },
+ "0-0-10#0": {
+  "fr": "Je suis touriste.",
+  "tgt": "私は観光客です。",
+  "ro": "Watashi wa kankōkyaku desu.",
+  "lit": "je · petit mot du sujet · touriste · être"
+ },
+ "0-0-10#1": {
+  "fr": "Elle est étudiante.",
+  "tgt": "彼女は学生です。",
+  "ro": "Kanojo wa gakusei desu.",
+  "lit": "elle · petit mot du sujet · étudiant · être"
+ },
+ "0-0-10#2": {
+  "fr": "Tu es français ?",
+  "tgt": "あなたはフランス人ですか？",
+  "ro": "Anata wa Furansujin desu ka?",
+  "lit": "tu · petit mot du sujet · Français · être · petit mot de question"
+ },
+ "0-0-10#3": {
+  "fr": "Oui, c'est ça.",
+  "tgt": "はい、そうです。",
+  "ro": "Hai, sō desu.",
+  "lit": "oui · c'est ça"
+ },
+ "0-0-10#4": {
+  "fr": "C'est du thé.",
+  "tgt": "これはお茶です。",
+  "ro": "Kore wa ocha desu.",
+  "lit": "ceci · petit mot du sujet · thé · être"
+ },
+ "0-0-10#5": {
+  "fr": "Il est japonais.",
+  "tgt": "彼は日本人です。",
+  "ro": "Kare wa Nihonjin desu.",
+  "lit": "il · petit mot du sujet · Japonais · être"
+ },
+ "0-0-10#6": {
+  "fr": "Je ne suis pas étudiant.",
+  "tgt": "学生じゃありません。",
+  "ro": "Gakusei ja arimasen.",
+  "lit": "étudiant · ne pas être"
+ },
+ "0-0-10#7": {
+  "fr": "C'est mon ami.",
+  "tgt": "彼は私の友達です。",
+  "ro": "Kare wa watashi no tomodachi desu.",
+  "lit": "lui · petit mot du sujet · moi · de · ami · être"
+ },
+ "0-0-10#8": {
+  "fr": "Elle, c'est ma femme.",
+  "tgt": "彼女は妻です。",
+  "ro": "Kanojo wa tsuma desu.",
+  "lit": "elle · petit mot du sujet · ma femme · être"
+ },
+ "0-0-10#9": {
+  "fr": "Ce n'est pas du café.",
+  "tgt": "これはコーヒーじゃありません。",
+  "ro": "Kore wa kōhī ja arimasen.",
+  "lit": "ceci · petit mot du sujet · café · ne pas être"
+ },
+ "0-0-11": {
+  "title": "À la Skytree"
+ },
+ "0-0-11#0": {
+  "fr": "La Skytree est très belle.",
+  "tgt": "スカイツリーはとてもきれいです。",
+  "ro": "Sukaitsurī wa totemo kirei desu.",
+  "lit": "Skytree · petit mot du sujet · très · beau · petit mot poli"
+ },
+ "0-0-11#1": {
+  "fr": "J'ai un billet.",
+  "tgt": "チケットがあります。",
+  "ro": "Chiketto ga arimasu.",
+  "lit": "billet · petit mot de la chose · il y a"
+ },
+ "0-0-11#2": {
+  "fr": "Tu as un billet ?",
+  "tgt": "チケットがありますか？",
+  "ro": "Chiketto ga arimasu ka?",
+  "lit": "billet · petit mot de la chose · il y a · petit mot de question"
+ },
+ "0-0-11#3": {
+  "fr": "Je n'ai pas de billet.",
+  "tgt": "チケットがありません。",
+  "ro": "Chiketto ga arimasen.",
+  "lit": "billet · petit mot de la chose · il n'y a pas"
+ },
+ "0-0-11#4": {
+  "fr": "J'ai un plan.",
+  "tgt": "地図があります。",
+  "ro": "Chizu ga arimasu.",
+  "lit": "plan · petit mot de la chose · il y a"
+ },
+ "0-0-11#5": {
+  "fr": "Il n'a pas de plan.",
+  "tgt": "彼は地図がありません。",
+  "ro": "Kare wa chizu ga arimasen.",
+  "lit": "il · petit mot du sujet · plan · petit mot de la chose · il n'y a pas"
+ },
+ "0-0-11#6": {
+  "fr": "Tokyo est très beau.",
+  "tgt": "東京はとてもきれいです。",
+  "ro": "Tōkyō wa totemo kirei desu.",
+  "lit": "Tokyo · petit mot du sujet · très · beau · petit mot poli"
+ },
+ "0-0-11#7": {
+  "fr": "Tu veux aller à la Skytree ?",
+  "tgt": "スカイツリーに行きたいですか？",
+  "ro": "Sukaitsurī ni ikitai desu ka?",
+  "lit": "Skytree · vers · vouloir aller · petit mot de question"
+ },
+ "0-0-11#8": {
+  "fr": "Le billet, c'est combien ?",
+  "tgt": "チケットはいくらですか？",
+  "ro": "Chiketto wa ikura desu ka?",
+  "lit": "billet · petit mot du sujet · combien · petit mot poli · petit mot de question"
+ },
+ "0-0-11#9": {
+  "fr": "Elle a aussi un plan.",
+  "tgt": "彼女も地図があります。",
+  "ro": "Kanojo mo chizu ga arimasu.",
+  "lit": "elle · aussi · plan · petit mot de la chose · il y a"
+ },
+ "0-0-12": {
+  "title": "Il y a des toilettes ?"
+ },
+ "0-0-12#0": {
+  "fr": "Il y a des toilettes ici ?",
+  "tgt": "ここにトイレがありますか？",
+  "ro": "Koko ni toire ga arimasu ka?",
+  "lit": "ici · à · toilettes · petit mot de la chose · il y a · petit mot de question"
+ },
+ "0-0-12#1": {
+  "fr": "Où sont les toilettes ?",
+  "tgt": "トイレはどこですか？",
+  "ro": "Toire wa doko desu ka?",
+  "lit": "toilettes · petit mot du sujet · où · être · petit mot de question"
+ },
+ "0-0-12#2": {
+  "fr": "C'est là-bas.",
+  "tgt": "あそこです。",
+  "ro": "Asoko desu.",
+  "lit": "là-bas · être"
+ },
+ "0-0-12#3": {
+  "fr": "C'est loin ?",
+  "tgt": "遠いですか？",
+  "ro": "Tōi desu ka?",
+  "lit": "loin · petit mot poli · petit mot de question"
+ },
+ "0-0-12#4": {
+  "fr": "Non, c'est près.",
+  "tgt": "いいえ、近いです。",
+  "ro": "Iie, chikai desu.",
+  "lit": "non · près · petit mot poli"
+ },
+ "0-0-12#5": {
+  "fr": "L'hôtel est tout près.",
+  "tgt": "ホテルはとても近いです。",
+  "ro": "Hoteru wa totemo chikai desu.",
+  "lit": "hôtel · petit mot du sujet · très · près · petit mot poli"
+ },
+ "0-0-12#6": {
+  "fr": "La Skytree, c'est loin ?",
+  "tgt": "スカイツリーは遠いですか？",
+  "ro": "Sukaitsurī wa tōi desu ka?",
+  "lit": "Skytree · petit mot du sujet · loin · petit mot poli · petit mot de question"
+ },
+ "0-0-12#7": {
+  "fr": "Il y a un hôtel ici ?",
+  "tgt": "ここにホテルがありますか？",
+  "ro": "Koko ni hoteru ga arimasu ka?",
+  "lit": "ici · à · hôtel · petit mot de la chose · il y a · petit mot de question"
+ },
+ "0-0-12#8": {
+  "fr": "Où est la gare ?",
+  "tgt": "駅はどこですか？",
+  "ro": "Eki wa doko desu ka?",
+  "lit": "gare · petit mot du sujet · où · être · petit mot de question"
+ },
+ "0-0-12#9": {
+  "fr": "La gare est très loin.",
+  "tgt": "駅はとても遠いです。",
+  "ro": "Eki wa totemo tōi desu.",
+  "lit": "gare · petit mot du sujet · très · loin · petit mot poli"
+ },
+ "0-0-13": {
+  "title": "Pause au parc"
+ },
+ "0-0-13#0": {
+  "fr": "Allons au parc.",
+  "tgt": "公園に行きましょう。",
+  "ro": "Kōen ni ikimashō.",
+  "lit": "parc · vers · allons"
+ },
+ "0-0-13#1": {
+  "fr": "Reposons-nous un peu.",
+  "tgt": "少し休みましょう。",
+  "ro": "Sukoshi yasumimashō.",
+  "lit": "un peu · reposons-nous"
+ },
+ "0-0-13#2": {
+  "fr": "Je veux m'asseoir un peu.",
+  "tgt": "少し座りたいです。",
+  "ro": "Sukoshi suwaritai desu.",
+  "lit": "un peu · s'asseoir · vouloir"
+ },
+ "0-0-13#3": {
+  "fr": "Le parc est très beau.",
+  "tgt": "公園はとてもきれいです。",
+  "ro": "Kōen wa totemo kirei desu.",
+  "lit": "parc · petit mot du sujet · très · beau · petit mot poli"
+ },
+ "0-0-13#4": {
+  "fr": "Je veux me reposer.",
+  "tgt": "休みたいです。",
+  "ro": "Yasumitai desu.",
+  "lit": "se reposer · vouloir"
+ },
+ "0-0-13#5": {
+  "fr": "Le parc, c'est loin ?",
+  "tgt": "公園は遠いですか？",
+  "ro": "Kōen wa tōi desu ka?",
+  "lit": "parc · petit mot du sujet · loin · petit mot poli · petit mot de question"
+ },
+ "0-0-13#6": {
+  "fr": "Asseyons-nous ici.",
+  "tgt": "ここに座りましょう。",
+  "ro": "Koko ni suwarimashō.",
+  "lit": "ici · à · asseyons-nous"
+ },
+ "0-0-13#7": {
+  "fr": "Marchons ensemble.",
+  "tgt": "一緒に歩きましょう。",
+  "ro": "Issho ni arukimashō.",
+  "lit": "ensemble · marchons"
+ },
+ "0-0-13#8": {
+  "fr": "Tenez, de l'eau.",
+  "tgt": "どうぞ、水です。",
+  "ro": "Dōzo, mizu desu.",
+  "lit": "tenez · eau · être"
+ },
+ "0-0-13#9": {
+  "fr": "On se repose dans le parc.",
+  "tgt": "公園で休みます。",
+  "ro": "Kōen de yasumimasu.",
+  "lit": "parc · dans · se reposer"
+ },
+ "0-0-14": {
+  "title": "Sushis et ramen"
+ },
+ "0-0-14#0": {
+  "fr": "Les ramen sont épicés ?",
+  "tgt": "ラーメンはからいですか？",
+  "ro": "Rāmen wa karai desu ka?",
+  "lit": "ramen · petit mot du sujet · épicé · petit mot poli · petit mot de question"
+ },
+ "0-0-14#1": {
+  "fr": "Les sushis sont délicieux.",
+  "tgt": "寿司はとてもおいしいです。",
+  "ro": "Sushi wa totemo oishii desu.",
+  "lit": "sushis · petit mot du sujet · très · bon · petit mot poli"
+ },
+ "0-0-14#2": {
+  "fr": "Je veux manger des sushis.",
+  "tgt": "寿司を食べたいです。",
+  "ro": "Sushi o tabetai desu.",
+  "lit": "sushis · petit mot de l'objet · manger · vouloir"
+ },
+ "0-0-14#3": {
+  "fr": "Tu manges des ramen ?",
+  "tgt": "ラーメンを食べますか？",
+  "ro": "Rāmen o tabemasu ka?",
+  "lit": "ramen · petit mot de l'objet · manger · petit mot de question"
+ },
+ "0-0-14#4": {
+  "fr": "Bon appétit !",
+  "tgt": "いただきます！",
+  "ro": "Itadakimasu!",
+  "lit": "bon appétit"
+ },
+ "0-0-14#5": {
+  "fr": "Les ramen sont un peu épicés.",
+  "tgt": "ラーメンはちょっとからいです。",
+  "ro": "Rāmen wa chotto karai desu.",
+  "lit": "ramen · petit mot du sujet · un peu · épicé · petit mot poli"
+ },
+ "0-0-14#6": {
+  "fr": "Mangeons ensemble.",
+  "tgt": "一緒にご飯を食べましょう。",
+  "ro": "Issho ni gohan o tabemashō.",
+  "lit": "ensemble · repas · petit mot de l'objet · mangeons"
+ },
+ "0-0-14#7": {
+  "fr": "Il ne mange pas de sushis.",
+  "tgt": "彼は寿司を食べません。",
+  "ro": "Kare wa sushi o tabemasen.",
+  "lit": "il · petit mot du sujet · sushis · petit mot de l'objet · ne pas manger"
+ },
+ "0-0-14#8": {
+  "fr": "Mon ami veut manger des ramen.",
+  "tgt": "友達はラーメンを食べたいです。",
+  "ro": "Tomodachi wa rāmen o tabetai desu.",
+  "lit": "ami · petit mot du sujet · ramen · petit mot de l'objet · manger · vouloir"
+ },
+ "0-0-14#9": {
+  "fr": "Du riz, s'il vous plaît.",
+  "tgt": "ご飯をください。",
+  "ro": "Gohan o kudasai.",
+  "lit": "riz · petit mot de l'objet · s'il vous plaît"
  }
 }
