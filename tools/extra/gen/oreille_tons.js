@@ -1,4 +1,4 @@
-// Partie « Oreille » des leçons scénarisées des langues à tons (chinois, vietnamien).
+// Partie « Oreille » des leçons scénarisées des langues à tons (chinois, vietnamien, cantonais).
 // Demande d'Alexis (04/12/2026) : deux mots à distinguer, c'est trop facile. Désormais :
 //   1. la voix présente TOUS les tons de la langue sur une même syllabe (ma, má, mà…) ;
 //   2. puis 7 mots, connus ou non (le but est le ton, pas le sens), avec au moins 4 tons
@@ -7,9 +7,9 @@
 // la réponse ne peut pas être fausse. Le choix des mots change à chaque leçon.
 //
 // Usage (depuis tools/extra/gen) :
-//   node oreille_tons.js            réécrit la partie Oreille de zh_script_0-0-1…19 et vi_script_0-0-1…
+//   node oreille_tons.js            réécrit la partie Oreille de zh_script_0-0-1…19, vi_script_… et yue_script_…
 //   node oreille_tons.js vi         une seule langue
-// puis : node zh_m1_apply.js && node vi_m1_apply.js (et build_data, voir CLAUDE.md)
+// puis : node zh_m1_apply.js && node vi_m1_apply.js && node yue_m1_apply.js (et build_data, voir CLAUDE.md)
 const fs = require('fs'), path = require('path');
 
 const LANG = {
@@ -39,7 +39,7 @@ const LANG = {
     },
   },
   zh: {
-    label: '中文', name: 'le chinois', recall: 'Pour rappel, les quatre tons du chinois, et le ton léger.', count: 'quatre tons, plus un ton léger', minTones: 4,
+    label: '中文', name: 'le chinois', recall: 'Pour rappel, les quatre tons du chinois, et le ton léger.', count: 'quatre tons, plus un ton léger', minTones: 4, han: true,
     line: (w) => `- **中文** — ${w.w}  *(${w.py})*`,
     tones: [
       { id: '1', show: ['妈', 'mā'], intro: 'Premier ton : la voix reste haute et droite.', answer: 'Elle reste haute et droite. Premier ton.' },
@@ -55,6 +55,31 @@ const LANG = {
       '2': [['来', 'lái'], ['茶', 'chá'], ['人', 'rén'], ['学', 'xué'], ['钱', 'qián'], ['门', 'mén'], ['十', 'shí'], ['鱼', 'yú'], ['白', 'bái'], ['房', 'fáng'], ['谁', 'shéi']],
       '3': [['我', 'wǒ'], ['你', 'nǐ'], ['好', 'hǎo'], ['水', 'shuǐ'], ['买', 'mǎi'], ['五', 'wǔ'], ['九', 'jiǔ'], ['走', 'zǒu'], ['小', 'xiǎo'], ['很', 'hěn'], ['想', 'xiǎng']],
       '4': [['去', 'qù'], ['大', 'dà'], ['是', 'shì'], ['四', 'sì'], ['卖', 'mài'], ['看', 'kàn'], ['饭', 'fàn'], ['要', 'yào'], ['六', 'liù'], ['路', 'lù'], ['不', 'bù']],
+    },
+  },
+  yue: {
+    // Cantonais (ajouté le 08/12/2026) : six tons, numérotés de un à six comme dans le jyutping.
+    // Le 3 et le 6 restent droits tous les deux : seule la hauteur change (au milieu, ou plus bas).
+    label: '粵語', name: 'le cantonais', recall: 'Pour rappel, les six tons du cantonais.', count: 'six tons', minTones: 5, han: true,
+    line: (w) => `- **粵語** — ${w.w}  *(${w.py})*`,
+    tones: [
+      { id: '1', show: ['詩', 'si1'], intro: 'Premier ton : la voix reste haute et droite.', answer: 'Elle reste haute. Premier ton.' },
+      { id: '2', show: ['史', 'si2'], intro: 'Deuxième ton : la voix part du milieu et monte haut.', short: 'Deuxième ton : la voix monte haut.', answer: 'Elle monte haut. Deuxième ton.' },
+      { id: '3', show: ['試', 'si3'], intro: 'Troisième ton : la voix reste droite, au milieu.', answer: 'Elle reste au milieu. Troisième ton.' },
+      { id: '4', show: ['時', 'si4'], intro: 'Quatrième ton : la voix descend tout en bas.', answer: 'Elle descend tout en bas. Quatrième ton.' },
+      { id: '5', show: ['市', 'si5'], intro: 'Cinquième ton : la voix part du bas et monte un peu. C\'est léger : écoute bien.', short: 'Cinquième ton : la voix part du bas et monte un peu.', answer: 'Elle monte un peu. Cinquième ton.' },
+      { id: '6', show: ['事', 'si6'], intro: 'Sixième ton : la voix reste droite, un peu plus bas que le troisième.', short: 'Sixième ton : la voix reste droite, un peu basse.', answer: 'Elle reste basse. Sixième ton.' },
+    ],
+    choices: "si la voix reste haute, monte haut, reste au milieu, descend tout en bas, monte un peu, ou reste basse",
+    toneOf: (py) => (py.match(/[1-6]/) || ['0'])[0],
+    // mots d'une syllabe, lecture sans ambiguïté, sans les tons courts (syllabes finies par p, t, k)
+    pool: {
+      '1': [['三', 'saam1'], ['杯', 'bui1'], ['飛', 'fei1'], ['天', 'tin1'], ['書', 'syu1'], ['花', 'faa1'], ['車', 'ce1'], ['新', 'san1'], ['開', 'hoi1'], ['多', 'do1'], ['衫', 'saam1'], ['先', 'sin1']],
+      '2': [['好', 'hou2'], ['水', 'seoi2'], ['九', 'gau2'], ['酒', 'zau2'], ['想', 'soeng2'], ['走', 'zau2'], ['狗', 'gau2'], ['手', 'sau2'], ['等', 'dang2'], ['講', 'gong2'], ['果', 'gwo2']],
+      '3': [['去', 'heoi3'], ['四', 'sei3'], ['貴', 'gwai3'], ['凍', 'dung3'], ['細', 'sai3'], ['菜', 'coi3'], ['靚', 'leng3'], ['要', 'jiu3'], ['唱', 'coeng3'], ['店', 'dim3'], ['報', 'bou3']],
+      '4': [['茶', 'caa4'], ['人', 'jan4'], ['嚟', 'lei4'], ['平', 'peng4'], ['甜', 'tim4'], ['糖', 'tong4'], ['門', 'mun4'], ['魚', 'jyu4'], ['行', 'haang4'], ['年', 'nin4'], ['頭', 'tau4']],
+      '5': [['我', 'ngo5'], ['你', 'nei5'], ['買', 'maai5'], ['有', 'jau5'], ['冇', 'mou5'], ['五', 'ng5'], ['近', 'kan5'], ['遠', 'jyun5'], ['坐', 'co5'], ['老', 'lou5'], ['女', 'neoi5']],
+      '6': [['賣', 'maai6'], ['大', 'daai6'], ['飯', 'faan6'], ['麵', 'min6'], ['住', 'zyu6'], ['地', 'dei6'], ['夜', 'je6'], ['路', 'lou6'], ['二', 'ji6'], ['外', 'ngoi6'], ['用', 'jung6']],
     },
   },
 };
@@ -74,7 +99,7 @@ function words(code, n) {
     const pool = C.pool[t]; let k = (n * 3 + out.length * 5) % pool.length, tries = 0;
     while (used.has(String(pool[k])) && tries++ < pool.length) k = (k + 1) % pool.length;
     const it = pool[k]; used.add(String(it));
-    out.push(code === 'zh' ? { w: it[0], py: it[1], tone: C.toneOf(it[1]) } : { w: it, tone: C.toneOf(it) });
+    out.push(C.han ? { w: it[0], py: it[1], tone: C.toneOf(it[1]) } : { w: it, tone: C.toneOf(it) });
   }
   // deux mots de suite n'ont jamais le même ton
   for (let i = 1; i < out.length; i++) if (out[i].tone === out[i - 1].tone) { const j = out.findIndex((x, k) => k > i && x.tone !== out[i - 1].tone && (!out[k + 1] || x.tone !== out[k + 1]?.tone)); if (j > 0) [out[i], out[j]] = [out[j], out[i]]; }
@@ -90,7 +115,7 @@ function section(code, n) {
   else L.push(`- **FR** — On entraîne ton oreille. ${C.recall}`);
   for (const t of C.tones) {
     L.push(`- **FR** — ${first ? t.intro : (t.short || t.intro)}`);
-    L.push(C.line(code === 'zh' ? { w: t.show[0], py: t.show[1] } : { w: t.show }));
+    L.push(C.line(C.han ? { w: t.show[0], py: t.show[1] } : { w: t.show }));
     L.push('- *(silence 1,5 s)*');
   }
   if (first) {
@@ -103,7 +128,7 @@ function section(code, n) {
   return { text: L.join('\n'), ws };
 }
 
-const codes = process.argv.slice(2).length ? process.argv.slice(2) : ['zh', 'vi'];
+const codes = process.argv.slice(2).length ? process.argv.slice(2) : ['zh', 'vi', 'yue'];
 for (const code of codes) {
   for (let i = 1; i < 20; i++) {
     const f = path.join(__dirname, `${code}_script_0-0-${i}.md`);
