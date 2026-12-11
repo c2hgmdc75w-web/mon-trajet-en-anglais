@@ -1,1251 +1,5 @@
 {
  "notes": {
-  "0-0-5": [
-   {
-    "words": [
-     [
-      "ceci",
-      "これ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "quoi",
-      "何"
-     ],
-     [
-      "être",
-      "です"
-     ],
-     [
-      "petit mot de question",
-      "か"
-     ]
-    ],
-    "note": "Ceci, tout près de moi, se dit « kore ». On montre l'objet en le disant. Quoi se place juste avant le petit mot poli.",
-    "say": {
-     "kore": "これ"
-    }
-   },
-   {
-    "words": [
-     [
-      "cela",
-      "それ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "appareil photo",
-      "カメラ"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Cela, près de la personne en face, se dit « sore ». C'est l'objet que l'autre tient ou montre. Appareil photo vient de l'anglais.",
-    "say": {
-     "sore": "それ"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "これ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "combien",
-      "いくら"
-     ],
-     [
-      "être",
-      "です"
-     ],
-     [
-      "petit mot de question",
-      "か"
-     ]
-    ],
-    "note": "Combien ça coûte se dit « ikura ». C'est la question la plus utile dans un magasin. On la dit avec ceci devant.",
-    "say": {
-     "ikura": "いくら"
-    }
-   },
-   {
-    "words": [
-     [
-      "trente mille",
-      "三万"
-     ],
-     [
-      "yen",
-      "円"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "En japonais, on compte par dix mille. Dix mille se dit « man ». Trente mille, c'est trois fois dix mille.",
-    "say": {
-     "man": "万"
-    }
-   },
-   {
-    "words": [
-     [
-      "cher",
-      "高い"
-     ],
-     [
-      "être",
-      "です"
-     ],
-     [
-      "petit mot d'accord",
-      "ね"
-     ]
-    ],
-    "note": "Cher se dit « takai ». Ce même mot veut aussi dire haut. Le petit mot final cherche l'accord du vendeur.",
-    "say": {
-     "takai": "高い"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce là-bas",
-      "あれ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "quoi",
-      "何"
-     ],
-     [
-      "être",
-      "です"
-     ],
-     [
-      "petit mot de question",
-      "か"
-     ]
-    ],
-    "note": "Pour un objet loin de nous deux, on dit « are ». Il y a donc trois mots là où le français en a deux. Tout dépend de la distance.",
-    "say": {
-     "are": "あれ"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce là-bas",
-      "あれ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "robot",
-      "ロボット"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Robot se dit « robotto ». Beaucoup de mots étrangers sont adaptés aux sons japonais. On ajoute souvent une voyelle à la fin.",
-    "say": {
-     "robotto": "ロボット"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "この"
-     ],
-     [
-      "jeu",
-      "ゲーム"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "amusant",
-      "おもしろい"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Amusant ou intéressant se dit « omoshiroi ». C'est un adjectif très courant. On l'utilise pour un jeu, un film ou une histoire.",
-    "say": {
-     "omoshiroi": "おもしろい"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "これ"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "donnez-moi",
-      "ください"
-     ]
-    ],
-    "note": "Pour acheter, on montre l'objet et on dit « kudasai ». Ce mot veut dire donnez-moi, poliment. Ceci vient avant, avec le petit mot du complément.",
-    "say": {
-     "kudasai": "ください"
-    }
-   },
-   {
-    "words": [
-     [
-      "Akihabara",
-      "秋葉原"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "électricité",
-      "電気"
-     ],
-     [
-      "petit mot de liaison",
-      "の"
-     ],
-     [
-      "quartier",
-      "町"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Le quartier de l'électronique se dit mot à mot le quartier de l'électricité. Électricité se dit « denki ». Ce mot se place avant quartier, relié par le petit mot de liaison.",
-    "say": {
-     "denki": "電気"
-    }
-   }
-  ],
-  "0-0-6": [
-   {
-    "words": [
-     [
-      "ici",
-      "ここ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "moi",
-      "私"
-     ],
-     [
-      "petit mot du possessif",
-      "の"
-     ],
-     [
-      "appartement",
-      "アパート"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Pour dire mon, on dit moi, suivi de « no ». Ce petit mot crée le possessif. Mon appartement, c'est l'appartement de moi.",
-    "say": {
-     "no": "の"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "これ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "moi",
-      "私"
-     ],
-     [
-      "petit mot du possessif",
-      "の"
-     ],
-     [
-      "clé",
-      "鍵"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Clé se dit « kagi ». Ma clé se dit moi, puis le petit mot du possessif, puis clé. L'ordre est le même pour toutes les choses à soi.",
-    "say": {
-     "kagi": "鍵"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "私"
-     ],
-     [
-      "petit mot du possessif",
-      "の"
-     ],
-     [
-      "chambre",
-      "部屋"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "petit",
-      "小さい"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Petit se dit « chiisai ». C'est un adjectif qui finit par le son i. Il se place à la fin, avant le petit mot poli.",
-    "say": {
-     "chiisai": "小さい"
-    }
-   },
-   {
-    "words": [
-     [
-      "cela",
-      "それ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "Satō",
-      "佐藤"
-     ],
-     [
-      "monsieur",
-      "さん"
-     ],
-     [
-      "petit mot du possessif",
-      "の"
-     ],
-     [
-      "vélo",
-      "自転車"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Vélo se dit « jitensha ». Le propriétaire vient en premier, puis le possessif, puis l'objet. C'est l'inverse du français.",
-    "say": {
-     "jitensha": "自転車"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "私"
-     ],
-     [
-      "petit mot du possessif",
-      "の"
-     ],
-     [
-      "appartement",
-      "アパート"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "gare",
-      "駅"
-     ],
-     [
-      "petit mot de liaison",
-      "の"
-     ],
-     [
-      "proximité",
-      "近く"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Près de la gare se dit mot à mot la proximité de la gare. Gare se dit « eki ». Ce mot sert tous les jours au Japon.",
-    "say": {
-     "eki": "駅"
-    }
-   },
-   {
-    "words": [
-     [
-      "bain",
-      "お風呂"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "neuf",
-      "新しい"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Le bain se dit « ofuro ». Le petit son du début est une marque de politesse. Au Japon, le bain du soir est un vrai moment de détente.",
-    "say": {
-     "ofuro": "お風呂"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "これ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "qui",
-      "だれ"
-     ],
-     [
-      "petit mot du possessif",
-      "の"
-     ],
-     [
-      "parapluie",
-      "傘"
-     ],
-     [
-      "être",
-      "です"
-     ],
-     [
-      "petit mot de question",
-      "か"
-     ]
-    ],
-    "note": "Pour demander à qui, on dit qui, suivi du possessif. Qui se dit « dare ». Le parapluie vient après, comme pour un nom.",
-    "say": {
-     "dare": "だれ"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "私"
-     ],
-     [
-      "petit mot du possessif",
-      "の"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Pour dire le mien, on dit simplement « watashi no ». L'objet n'est pas répété. On comprend de quoi on parle.",
-    "say": {
-     "watashi no": "私の"
-    }
-   },
-   {
-    "words": [
-     [
-      "loyer",
-      "家賃"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "quatre-vingt mille",
-      "八万"
-     ],
-     [
-      "yen",
-      "円"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Loyer se dit « yachin ». Quatre-vingt mille, c'est huit fois dix mille. On compte toujours par paquets de dix mille.",
-    "say": {
-     "yachin": "家賃"
-    }
-   },
-   {
-    "words": [
-     [
-      "propriétaire",
-      "大家"
-     ],
-     [
-      "madame",
-      "さん"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "gentil",
-      "優しい"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Gentil ou doux se dit « yasashii ». Le petit mot de politesse s'ajoute même après un métier. On parle ainsi poliment de la propriétaire.",
-    "say": {
-     "yasashii": "優しい"
-    }
-   }
-  ],
-  "0-0-7": [
-   {
-    "words": [
-     [
-      "ce",
-      "この"
-     ],
-     [
-      "ramen",
-      "ラーメン"
-     ],
-     [
-      "boutique",
-      "屋"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "célèbre",
-      "有名"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Après le nom d'un produit, boutique se dit « ya ». Une boutique de ramen, c'est donc ramen suivi de ce mot. Le même mot sert pour le boulanger ou le fleuriste.",
-    "say": {
-     "ya": "屋"
-    }
-   },
-   {
-    "words": [
-     [
-      "mais",
-      "でも"
-     ],
-     [
-      "cher",
-      "高い"
-     ],
-     [
-      "restaurant",
-      "店"
-     ],
-     [
-      "ne pas être",
-      "じゃありません"
-     ]
-    ],
-    "note": "Pour dire ce n'est pas, on remplace le petit mot poli par « ja arimasen ». Le reste de la phrase ne change pas. Mais se place en tout début de phrase.",
-    "say": {
-     "ja arimasen": "じゃありません"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "これ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "miso",
-      "味噌"
-     ],
-     [
-      "ramen",
-      "ラーメン"
-     ],
-     [
-      "être",
-      "です"
-     ],
-     [
-      "petit mot de question",
-      "か"
-     ]
-    ],
-    "note": "Ramen se prononce avec un a long, « rāmen ». Les voyelles longues comptent en japonais. Le type de soupe se place devant.",
-    "say": {
-     "rāmen": "ラーメン"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "いいえ"
-     ],
-     [
-      "miso",
-      "味噌"
-     ],
-     [
-      "ne pas être",
-      "じゃありません"
-     ]
-    ],
-    "note": "Ici, on répète le mot de la question, puis on le nie. C'est la réponse la plus naturelle. Non se dit « iie ».",
-    "say": {
-     "iie": "いいえ"
-    }
-   },
-   {
-    "words": [
-     [
-      "sauce soja",
-      "醤油"
-     ],
-     [
-      "ramen",
-      "ラーメン"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Sauce soja se dit « shōyu ». On la met avant ramen pour dire le goût. Le sujet n'est pas dit, on le devine.",
-    "say": {
-     "shōyu": "醤油"
-    }
-   },
-   {
-    "words": [
-     [
-      "cela",
-      "それ"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "moi",
-      "私"
-     ],
-     [
-      "petit mot du possessif",
-      "の"
-     ],
-     [
-      "commande",
-      "注文"
-     ],
-     [
-      "ne pas être",
-      "じゃありません"
-     ]
-    ],
-    "note": "Commande se dit « chūmon ». Ma commande, c'est moi, le possessif, puis commande. La négation polie vient en dernier.",
-    "say": {
-     "chūmon": "注文"
-    }
-   },
-   {
-    "words": [
-     [
-      "pardon",
-      "すみません"
-     ],
-     [
-      "moi",
-      "私"
-     ],
-     [
-      "petit mot du possessif",
-      "の"
-     ],
-     [
-      "petit mot du thème",
-      "は"
-     ],
-     [
-      "gyōza",
-      "餃子"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Pour s'excuser ou interpeller, on dit « sumimasen ». C'est le mot le plus utile au restaurant. Il sert aussi à appeler le serveur.",
-    "say": {
-     "sumimasen": "すみません"
-    }
-   },
-   {
-    "words": [
-     [
-      "épicé",
-      "辛い"
-     ],
-     [
-      "plat",
-      "料理"
-     ],
-     [
-      "ne pas être",
-      "じゃありません"
-     ]
-    ],
-    "note": "Épicé se dit « karai ». L'adjectif se place devant le nom. On dit donc épicé plat.",
-    "say": {
-     "karai": "辛い"
-    }
-   },
-   {
-    "words": [
-     [
-      "première fois",
-      "初めて"
-     ],
-     [
-      "ne pas être",
-      "じゃありません"
-     ]
-    ],
-    "note": "Première fois se dit « hajimete ». On reconnaît le début du mot enchanté. Ici, on le nie avec la forme polie.",
-    "say": {
-     "hajimete": "初めて"
-    }
-   },
-   {
-    "words": [
-     [
-      "neuf cents",
-      "九百"
-     ],
-     [
-      "yen",
-      "円"
-     ],
-     [
-      "être",
-      "です"
-     ]
-    ],
-    "note": "Neuf cents se dit « kyūhyaku ». Le mot cent change un peu de son selon le chiffre devant. Le prix vient toujours avant yen.",
-    "say": {
-     "kyūhyaku": "九百"
-    }
-   }
-  ],
-  "0-0-8": [
-   {
-    "words": [
-     [
-      "six heures",
-      "六時"
-     ],
-     [
-      "petit mot du moment",
-      "に"
-     ],
-     [
-      "se lever",
-      "起きます"
-     ]
-    ],
-    "note": "Les verbes polis finissent tous par le même son. Ce son se dit « masu ». Il sert pour le présent comme pour le futur.",
-    "say": {
-     "masu": "ます"
-    }
-   },
-   {
-    "words": [
-     [
-      "dents",
-      "歯"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "brosser",
-      "磨きます"
-     ]
-    ],
-    "note": "Dent se dit « ha ». Il n'y a pas de pluriel, une dent ou des dents, c'est pareil. Le verbe brosser vient à la fin.",
-    "say": {
-     "ha": "歯"
-    }
-   },
-   {
-    "words": [
-     [
-      "douche",
-      "シャワー"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "recevoir sur soi",
-      "浴びます"
-     ]
-    ],
-    "note": "Pour une douche, on dit qu'on la reçoit sur soi. Ce verbe se dit « abimasu ». Douche vient de l'anglais.",
-    "say": {
-     "abimasu": "浴びます"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit-déjeuner",
-      "朝ごはん"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "manger",
-      "食べます"
-     ]
-    ],
-    "note": "Le petit-déjeuner se dit mot à mot le repas du matin. Manger se dit « tabemasu ». C'est un verbe de tous les jours.",
-    "say": {
-     "tabemasu": "食べます"
-    }
-   },
-   {
-    "words": [
-     [
-      "thé",
-      "お茶"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "boire",
-      "飲みます"
-     ]
-    ],
-    "note": "Boire se dit « nomimasu ». Thé vert se dit simplement thé, avec le petit son poli devant. Au Japon, le thé est vert par défaut.",
-    "say": {
-     "nomimasu": "飲みます"
-    }
-   },
-   {
-    "words": [
-     [
-      "huit heures",
-      "八時"
-     ],
-     [
-      "petit mot du moment",
-      "に"
-     ],
-     [
-      "sortir",
-      "出かけます"
-     ]
-    ],
-    "note": "Après une heure, on ajoute le petit mot « ni ». C'est comme à en français, à huit heures. Le verbe sortir vient ensuite.",
-    "say": {
-     "ni": "に"
-    }
-   },
-   {
-    "words": [
-     [
-      "demain",
-      "明日"
-     ],
-     [
-      "Asakusa",
-      "浅草"
-     ],
-     [
-      "vers",
-      "に"
-     ],
-     [
-      "aller",
-      "行きます"
-     ]
-    ],
-    "note": "Le même verbe sert pour le présent et le futur. Avec demain, on comprend que c'est le futur. Je vais se dit donc « ikimasu ».",
-    "say": {
-     "ikimasu": "行きます"
-    }
-   },
-   {
-    "words": [
-     [
-      "week-end",
-      "週末"
-     ],
-     [
-      "ménage",
-      "掃除"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "faire",
-      "します"
-     ]
-    ],
-    "note": "Faire se dit « shimasu ». On le combine avec beaucoup de noms. Ménage plus faire, c'est faire le ménage.",
-    "say": {
-     "shimasu": "します"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce soir",
-      "今晩"
-     ],
-     [
-      "télé",
-      "テレビ"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "regarder",
-      "見ます"
-     ]
-    ],
-    "note": "Ce soir se dit « konban ». On le retrouve dans bonsoir, qui se dit presque pareil. Le moment vient en premier.",
-    "say": {
-     "konban": "今晩"
-    }
-   },
-   {
-    "words": [
-     [
-      "onze heures",
-      "十一時"
-     ],
-     [
-      "petit mot du moment",
-      "に"
-     ],
-     [
-      "dormir",
-      "寝ます"
-     ]
-    ],
-    "note": "Se coucher et dormir, c'est le même verbe, « nemasu ». Onze, c'est dix et un. C'est très régulier.",
-    "say": {
-     "nemasu": "寝ます"
-    }
-   }
-  ],
-  "0-0-9": [
-   {
-    "words": [
-     [
-      "bentō",
-      "お弁当"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "acheter",
-      "買います"
-     ]
-    ],
-    "note": "Le complément est suivi de « o ». Ce petit mot marque ce qu'on achète, mange ou boit. Il se place ici juste avant le verbe.",
-    "say": {
-     "o": "を"
-    }
-   },
-   {
-    "words": [
-     [
-      "onigiri",
-      "おにぎり"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "manger",
-      "食べます"
-     ]
-    ],
-    "note": "Une boule de riz se dit « onigiri ». On en trouve dans tous les konbinis. Elle est souvent garnie de thon ou de saumon.",
-    "say": {
-     "onigiri": "おにぎり"
-    }
-   },
-   {
-    "words": [
-     [
-      "eau",
-      "水"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "boire",
-      "飲みます"
-     ]
-    ],
-    "note": "Eau se dit « mizu ». On ne dit pas de l'eau, juste eau. Le japonais n'a pas d'article.",
-    "say": {
-     "mizu": "水"
-    }
-   },
-   {
-    "words": [
-     [
-      "bentō",
-      "お弁当"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "réchauffer",
-      "温めます"
-     ],
-     [
-      "petit mot de question",
-      "か"
-     ]
-    ],
-    "note": "C'est la question qu'on entend toujours au konbini. Réchauffer se dit « atatamemasu ». Le petit mot de question vient en dernier.",
-    "say": {
-     "atatamemasu": "温めます"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "はい"
-     ],
-     [
-      "je vous le demande",
-      "お願いします"
-     ]
-    ],
-    "note": "S'il vous plaît, pour accepter, se dit « onegaishimasu ». Mot à mot, c'est je vous le demande. C'est la réponse polie à une offre.",
-    "say": {
-     "onegaishimasu": "お願いします"
-    }
-   },
-   {
-    "words": [
-     [
-      "poulet frit",
-      "唐揚げ"
-     ],
-     [
-      "bentō",
-      "弁当"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "choisir",
-      "選びます"
-     ]
-    ],
-    "note": "Le poulet frit japonais se dit « karaage ». C'est un des bentōs préférés des Japonais. Choisir vient à la fin.",
-    "say": {
-     "karaage": "唐揚げ"
-    }
-   },
-   {
-    "words": [
-     [
-      "porte-monnaie",
-      "財布"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "sortir",
-      "出します"
-     ]
-    ],
-    "note": "Porte-monnaie se dit « saifu ». Sortir, ici, veut dire sortir quelque chose. C'est un autre verbe que sortir de chez soi.",
-    "say": {
-     "saifu": "財布"
-    }
-   },
-   {
-    "words": [
-     [
-      "prix",
-      "値段"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "regarder",
-      "見ます"
-     ]
-    ],
-    "note": "Prix se dit « nedan ». Le complément vient avant le verbe regarder. On dit juste prix, sans article.",
-    "say": {
-     "nedan": "値段"
-    }
-   },
-   {
-    "words": [
-     [
-      "bentō",
-      "お弁当"
-     ],
-     [
-      "petit mot de liaison",
-      "の"
-     ],
-     [
-      "photo",
-      "写真"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "prendre",
-      "撮ります"
-     ]
-    ],
-    "note": "Photo se dit « shashin ». Prendre en photo se dit mot à mot prendre la photo du bentō. Le bentō vient avant, avec le petit mot de liaison.",
-    "say": {
-     "shashin": "写真"
-    }
-   },
-   {
-    "words": [
-     [
-      "quoi",
-      "何"
-     ],
-     [
-      "petit mot du complément",
-      "を"
-     ],
-     [
-      "manger",
-      "食べます"
-     ],
-     [
-      "petit mot de question",
-      "か"
-     ]
-    ],
-    "note": "Quoi, comme complément, se dit « nani ». Il prend simplement la place de la chose mangée. L'ordre de la phrase reste le même.",
-    "say": {
-     "nani": "何"
-    }
-   }
-  ],
   "0-0-10": [
    {
     "words": [
@@ -21799,6 +20553,6529 @@
     "w",
     3000
    ]
+  ],
+  "0-0-5": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon six. Du thé ou du café ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à commander à boire, à dire ce que tu veux, et à dire merci."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en japonais avant moi."
+   ],
+   [
+    "f",
+    "Nous y allons ensemble."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "私たちは一緒に行きます。",
+    "Watashitachi wa issho ni ikimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami vient aussi en bus."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "私の友達もバスで来ます。",
+    "Watashi no tomodachi mo basu de kimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je t'attends."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "あなたを待っています。",
+    "Anata o matte imasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites à Asakusa ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "あなたは浅草に住んでいますか？",
+    "Anata wa Asakusa ni sunde imasu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'y vais en taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "タクシーで行きます。",
+    "Takushī de ikimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Son ami habite à Tokyo."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "彼の友達は東京に住んでいます。",
+    "Kare no tomodachi wa Tōkyō ni sunde imasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à Tokyo avec mon mari."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "夫と東京に行きます。",
+    "Otto to Tōkyō ni ikimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les sons doublés."
+   ],
+   [
+    "f",
+    "Devant, sans arrêt."
+   ],
+   [
+    "z",
+    "さき",
+    "saki"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Tout à l'heure, avec un petit arrêt."
+   ],
+   [
+    "z",
+    "さっき",
+    "sakki"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends un son doublé."
+   ],
+   [
+    "z",
+    "がっき",
+    "gakki"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son doublé."
+   ],
+   [
+    "z",
+    "はっぱ",
+    "happa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son doublé."
+   ],
+   [
+    "z",
+    "みせ",
+    "mise"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son doublé."
+   ],
+   [
+    "z",
+    "おと",
+    "oto"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son doublé."
+   ],
+   [
+    "z",
+    "まっすぐ",
+    "massugu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son doublé."
+   ],
+   [
+    "z",
+    "はな",
+    "hana"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son doublé."
+   ],
+   [
+    "z",
+    "いた",
+    "ita"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son doublé."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Boire du thé"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : boire."
+   ],
+   [
+    "z",
+    "飲みます",
+    "nomimasu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "飲みます",
+    "nomimasu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le thé."
+   ],
+   [
+    "z",
+    "お茶",
+    "ocha"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "お茶",
+    "ocha"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au Japon, c'est le thé vert. Le petit o du début est une marque de politesse."
+   ],
+   [
+    "f",
+    "Je bois du thé."
+   ],
+   [
+    "z",
+    "お茶を飲みます。",
+    "Ocha o nomimasu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "お茶を飲みます。",
+    "Ocha o nomimasu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "お茶",
+    "ocha"
+   ],
+   [
+    "fw",
+    "petit mot de l'objet"
+   ],
+   [
+    "z",
+    "を",
+    "o"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "飲みます",
+    "nomimasu"
+   ],
+   [
+    "f",
+    "La boisson d'abord, avec le petit mot de l'objet, et boire à la fin."
+   ],
+   [
+    "f",
+    "L'eau."
+   ],
+   [
+    "z",
+    "水",
+    "mizu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "水",
+    "mizu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le café."
+   ],
+   [
+    "z",
+    "コーヒー",
+    "kōhī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "コーヒー",
+    "kōhī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Venu de l'anglais. Écoute : deux voyelles longues."
+   ],
+   [
+    "f",
+    "Tu bois du café ?"
+   ],
+   [
+    "z",
+    "コーヒーを飲みますか？",
+    "Kōhī o nomimasu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "コーヒーを飲みますか？",
+    "Kōhī o nomimasu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle ne boit pas de café."
+   ],
+   [
+    "z",
+    "彼女はコーヒーを飲みません。",
+    "Kanojo wa kōhī o nomimasen."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "彼女はコーヒーを飲みません。",
+    "Kanojo wa kōhī o nomimasen."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle ne boit pas : la fin du verbe change, comme pour aller."
+   ],
+   [
+    "f",
+    "À toi. Je bois du thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶を飲みます。",
+    "Ocha o nomimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu bois du café ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーを飲みますか？",
+    "Kōhī o nomimasu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle ne boit pas de café."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "彼女はコーヒーを飲みません。",
+    "Kanojo wa kōhī o nomimasen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je bois de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "水を飲みます。",
+    "Mizu o nomimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Vouloir"
+   ],
+   [
+    "f",
+    "Pour dire je veux boire, on change encore la fin du verbe."
+   ],
+   [
+    "f",
+    "Vouloir se dit avec une nouvelle fin :"
+   ],
+   [
+    "z",
+    "たいです",
+    "tai desu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "たいです",
+    "tai desu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle se colle au verbe, à la place de la fin habituelle."
+   ],
+   [
+    "f",
+    "Boire, sans sa fin :"
+   ],
+   [
+    "z",
+    "飲み",
+    "nomi"
+   ],
+   [
+    "f",
+    "Puis vouloir :"
+   ],
+   [
+    "z",
+    "たいです",
+    "tai desu"
+   ],
+   [
+    "f",
+    "Je veux boire du thé."
+   ],
+   [
+    "z",
+    "お茶を飲みたいです。",
+    "Ocha o nomitai desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶を飲みたいです。",
+    "Ocha o nomitai desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "お茶",
+    "ocha"
+   ],
+   [
+    "fw",
+    "petit mot de l'objet"
+   ],
+   [
+    "z",
+    "を",
+    "o"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "飲み",
+    "nomi"
+   ],
+   [
+    "fw",
+    "vouloir"
+   ],
+   [
+    "z",
+    "たいです",
+    "tai desu"
+   ],
+   [
+    "f",
+    "Tu veux de l'eau ?"
+   ],
+   [
+    "z",
+    "水を飲みたいですか？",
+    "Mizu o nomitai desu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "水を飲みたいですか？",
+    "Mizu o nomitai desu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je veux boire du thé."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶を飲みたいです。",
+    "Ocha o nomitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu veux de l'eau ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "水を飲みたいですか？",
+    "Mizu o nomitai desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami veut un café."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "友達はコーヒーを飲みたいです。",
+    "Tomodachi wa kōhī o nomitai desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ma femme veut du thé."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "妻はお茶を飲みたいです。",
+    "Tsuma wa ocha o nomitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "S'il vous plaît, merci"
+   ],
+   [
+    "f",
+    "Pour demander quelque chose, on dit la chose, puis :"
+   ],
+   [
+    "z",
+    "ください",
+    "kudasai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ください",
+    "kudasai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : donnez-moi, s'il vous plaît."
+   ],
+   [
+    "f",
+    "Du thé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "お茶をください。",
+    "Ocha o kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "お茶をください。",
+    "Ocha o kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "お茶",
+    "ocha"
+   ],
+   [
+    "fw",
+    "petit mot de l'objet"
+   ],
+   [
+    "z",
+    "を",
+    "o"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "ください",
+    "kudasai"
+   ],
+   [
+    "f",
+    "À toi. Du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶をください。",
+    "Ocha o kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "De l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "水をください。",
+    "Mizu o kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーをください。",
+    "Kōhī o kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et pour dire merci :"
+   ],
+   [
+    "z",
+    "ありがとうございます",
+    "arigatō gozaimasu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ありがとうございます",
+    "arigatō gozaimasu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est long, mais très utile. Écoute : le o du milieu est long."
+   ],
+   [
+    "f",
+    "À toi. Merci."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ありがとうございます。",
+    "Arigatō gozaimasu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Du thé, s'il vous plaît. Merci."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "お茶をください。ありがとうございます。",
+    "Ocha o kudasai. Arigatō gozaimasu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu veux boire du café ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "コーヒーを飲みたいですか？",
+    "Kōhī o nomitai desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je veux boire de l'eau."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "いいえ、水を飲みたいです。",
+    "Iie, mizu o nomitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami veut un café."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "友達はコーヒーを飲みたいです。",
+    "Tomodachi wa kōhī o nomitai desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ma femme ne boit pas de café."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "妻はコーヒーを飲みません。",
+    "Tsuma wa kōhī o nomimasen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous buvons du thé ensemble."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "私たちは一緒にお茶を飲みます。",
+    "Watashitachi wa issho ni ocha o nomimasu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Tu veux de l'eau ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "水を飲みたいですか？",
+    "Mizu o nomitai desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ma femme veut du thé."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "妻はお茶を飲みたいです。",
+    "Tsuma wa ocha o nomitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "De l'eau, s'il vous plaît. Merci."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "水をください。ありがとうございます。",
+    "Mizu o kudasai. Arigatō gozaimasu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "こんにちは。お茶を飲みたいですか？",
+    "Konnichiwa. Ocha o nomitai desu ka?"
+   ],
+   [
+    "z",
+    "いいえ、お茶を飲みません。",
+    "Iie, ocha o nomimasen."
+   ],
+   [
+    "z",
+    "コーヒーを飲みますか？",
+    "Kōhī o nomimasu ka?"
+   ],
+   [
+    "z",
+    "はい。コーヒーをください。",
+    "Hai. Kōhī o kudasai."
+   ],
+   [
+    "z",
+    "ありがとうございます。",
+    "Arigatō gozaimasu."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "こんにちは。お茶を飲みたいですか？",
+    "Konnichiwa. Ocha o nomitai desu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu veux boire du thé ?"
+   ],
+   [
+    "z",
+    "いいえ、お茶を飲みません。",
+    "Iie, ocha o nomimasen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non. Je ne bois pas de thé."
+   ],
+   [
+    "z",
+    "コーヒーを飲みますか？",
+    "Kōhī o nomimasu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu bois du café ?"
+   ],
+   [
+    "z",
+    "はい。コーヒーをください。",
+    "Hai. Kōhī o kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. Du café, s'il vous plaît."
+   ],
+   [
+    "z",
+    "ありがとうございます。",
+    "Arigatō gozaimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en japonais."
+   ],
+   [
+    "f",
+    "Je veux boire du thé."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "お茶を飲みたいです。",
+    "Ocha o nomitai desu."
+   ],
+   [
+    "f",
+    "Du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶をください。",
+    "Ocha o kudasai."
+   ],
+   [
+    "f",
+    "Elle ne boit pas de café."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "彼女はコーヒーを飲みません。",
+    "Kanojo wa kōhī o nomimasen."
+   ],
+   [
+    "f",
+    "De l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "水をください。",
+    "Mizu o kudasai."
+   ],
+   [
+    "f",
+    "Merci."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ありがとうございます。",
+    "Arigatō gozaimasu."
+   ],
+   [
+    "f",
+    "Ma femme veut du thé."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "妻はお茶を飲みたいです。",
+    "Tsuma wa ocha o nomitai desu."
+   ],
+   [
+    "f",
+    "Mon ami nous attend."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "友達は私たちを待っています。",
+    "Tomodachi wa watashitachi o matte imasu."
+   ],
+   [
+    "f",
+    "Nous allons à l'hôtel."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "私たちはホテルに行きます。",
+    "Watashitachi wa hoteru ni ikimasu."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon six."
+   ],
+   [
+    "f",
+    "Demain, la leçon sept commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-6": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon sept. C'est bon, c'est cher."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire comment sont les choses : bon, cher, pas cher, grand. Et à dire que tu es fatigué."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en japonais avant moi."
+   ],
+   [
+    "f",
+    "Mon ami veut un café."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "友達はコーヒーを飲みたいです。",
+    "Tomodachi wa kōhī o nomitai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux boire du thé."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶を飲みたいです。",
+    "Ocha o nomitai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je bois du thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶を飲みます。",
+    "Ocha o nomimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à l'hôtel en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ホテルにタクシーで行きます。",
+    "Hoteru ni takushī de ikimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami nous attend."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "友達は私たちを待っています。",
+    "Tomodachi wa watashitachi o matte imasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu bois du café ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーを飲みますか？",
+    "Kōhī o nomimasu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ありがとうございます。",
+    "Arigatō gozaimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la hauteur de la voix."
+   ],
+   [
+    "f",
+    "Les baguettes : haut, puis bas."
+   ],
+   [
+    "z",
+    "箸",
+    "hashi"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le pont : bas, puis haut."
+   ],
+   [
+    "z",
+    "橋",
+    "hashi"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la voix commence haut, ou bas."
+   ],
+   [
+    "z",
+    "紙",
+    "kami"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bas, puis haut."
+   ],
+   [
+    "z",
+    "鳥",
+    "tori"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bas, puis haut."
+   ],
+   [
+    "z",
+    "夜",
+    "yoru"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Haut, puis bas."
+   ],
+   [
+    "z",
+    "柿",
+    "kaki"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bas, puis haut."
+   ],
+   [
+    "z",
+    "犬",
+    "inu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bas, puis haut."
+   ],
+   [
+    "z",
+    "朝",
+    "asa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Haut, puis bas."
+   ],
+   [
+    "z",
+    "牡蠣",
+    "kaki"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Haut, puis bas."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "C'est bon !"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : bon, délicieux."
+   ],
+   [
+    "z",
+    "おいしい",
+    "oishii"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "おいしい",
+    "oishii"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour le dire poliment, on ajoute un petit mot à la fin."
+   ],
+   [
+    "z",
+    "です",
+    "desu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "です",
+    "desu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : le u de la fin s'entend à peine."
+   ],
+   [
+    "f",
+    "C'est délicieux !"
+   ],
+   [
+    "z",
+    "おいしいです！",
+    "Oishii desu!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "おいしいです！",
+    "Oishii desu!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "bon"
+   ],
+   [
+    "z",
+    "おいしい",
+    "oishii"
+   ],
+   [
+    "fw",
+    "petit mot poli"
+   ],
+   [
+    "z",
+    "です",
+    "desu"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : délicieux, poliment."
+   ],
+   [
+    "f",
+    "Très se place juste devant le mot."
+   ],
+   [
+    "z",
+    "とても",
+    "totemo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "とても",
+    "totemo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le thé est très bon."
+   ],
+   [
+    "z",
+    "お茶はとてもおいしいです。",
+    "Ocha wa totemo oishii desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶はとてもおいしいです。",
+    "Ocha wa totemo oishii desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "お茶",
+    "ocha"
+   ],
+   [
+    "fw",
+    "petit mot du sujet"
+   ],
+   [
+    "z",
+    "は",
+    "wa"
+   ],
+   [
+    "fw",
+    "très"
+   ],
+   [
+    "z",
+    "とても",
+    "totemo"
+   ],
+   [
+    "fw",
+    "bon"
+   ],
+   [
+    "z",
+    "おいしい",
+    "oishii"
+   ],
+   [
+    "fw",
+    "petit mot poli"
+   ],
+   [
+    "z",
+    "です",
+    "desu"
+   ],
+   [
+    "f",
+    "À toi. C'est délicieux !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "おいしいです！",
+    "Oishii desu!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé est très bon."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "お茶はとてもおいしいです。",
+    "Ocha wa totemo oishii desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le café est très bon."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "コーヒーはとてもおいしいです。",
+    "Kōhī wa totemo oishii desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Cher, pas cher"
+   ],
+   [
+    "f",
+    "Cher."
+   ],
+   [
+    "z",
+    "高い",
+    "takai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "高い",
+    "takai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le café est cher."
+   ],
+   [
+    "z",
+    "コーヒーは高いです。",
+    "Kōhī wa takai desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "コーヒーは高いです。",
+    "Kōhī wa takai desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Pas de verbe être : le mot qui décrit, puis le petit mot poli, à la fin."
+   ],
+   [
+    "f",
+    "Et pas cher."
+   ],
+   [
+    "z",
+    "安い",
+    "yasui"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "安い",
+    "yasui"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le bus n'est pas cher."
+   ],
+   [
+    "z",
+    "バスは安いです。",
+    "Basu wa yasui desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "バスは安いです。",
+    "Basu wa yasui desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour la question, toujours le même petit mot, tout à la fin."
+   ],
+   [
+    "f",
+    "C'est cher ?"
+   ],
+   [
+    "z",
+    "高いですか？",
+    "Takai desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "高いですか？",
+    "Takai desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Le café est cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーは高いです。",
+    "Kōhī wa takai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le bus n'est pas cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "バスは安いです。",
+    "Basu wa yasui desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le taxi est cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "タクシーは高いです。",
+    "Takushī wa takai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est cher ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "高いですか？",
+    "Takai desu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Grand"
+   ],
+   [
+    "f",
+    "Grand."
+   ],
+   [
+    "z",
+    "大きい",
+    "ōkii"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "大きい",
+    "ōkii"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : le o du début est long."
+   ],
+   [
+    "f",
+    "L'hôtel est très grand."
+   ],
+   [
+    "z",
+    "ホテルはとても大きいです。",
+    "Hoteru wa totemo ōkii desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ホテルはとても大きいです。",
+    "Hoteru wa totemo ōkii desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. L'hôtel est très grand."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ホテルはとても大きいです。",
+    "Hoteru wa totemo ōkii desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tokyo est très grand."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "東京はとても大きいです。",
+    "Tōkyō wa totemo ōkii desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Fatigué"
+   ],
+   [
+    "f",
+    "Pour dire je suis fatigué, on dit :"
+   ],
+   [
+    "z",
+    "疲れました",
+    "tsukaremashita"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "疲れました",
+    "tsukaremashita"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : je me suis fatigué. C'est la fin du passé, comme pour venir."
+   ],
+   [
+    "f",
+    "Je suis fatigué."
+   ],
+   [
+    "z",
+    "疲れました。",
+    "Tsukaremashita."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "疲れました。",
+    "Tsukaremashita."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu es fatigué ?"
+   ],
+   [
+    "z",
+    "疲れましたか？",
+    "Tsukaremashita ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "疲れましたか？",
+    "Tsukaremashita ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je suis fatigué."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "疲れました。",
+    "Tsukaremashita."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es fatigué ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "疲れましたか？",
+    "Tsukaremashita ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme est fatiguée."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "妻は疲れました。",
+    "Tsuma wa tsukaremashita."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "L'eau n'est pas chère."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "水は安いです。",
+    "Mizu wa yasui desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé est cher ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶は高いですか？",
+    "Ocha wa takai desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tokyo est très grand."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "東京はとても大きいです。",
+    "Tōkyō wa totemo ōkii desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je suis fatigué. Je veux un café."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "疲れました。コーヒーを飲みたいです。",
+    "Tsukaremashita. Kōhī o nomitai desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le taxi est cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "タクシーは高いです。",
+    "Takushī wa takai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "L'hôtel est très cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ホテルはとても高いです。",
+    "Hoteru wa totemo takai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est délicieux !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "おいしいです！",
+    "Oishii desu!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé est très bon."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "お茶はとてもおいしいです。",
+    "Ocha wa totemo oishii desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "疲れましたか？",
+    "Tsukaremashita ka?"
+   ],
+   [
+    "z",
+    "はい、とても疲れました。",
+    "Hai, totemo tsukaremashita."
+   ],
+   [
+    "z",
+    "お茶を飲みたいですか？",
+    "Ocha o nomitai desu ka?"
+   ],
+   [
+    "z",
+    "はい、ありがとうございます。",
+    "Hai, arigatō gozaimasu."
+   ],
+   [
+    "z",
+    "おいしいです！",
+    "Oishii desu!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "疲れましたか？",
+    "Tsukaremashita ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es fatigué ?"
+   ],
+   [
+    "z",
+    "はい、とても疲れました。",
+    "Hai, totemo tsukaremashita."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis très fatigué."
+   ],
+   [
+    "z",
+    "お茶を飲みたいですか？",
+    "Ocha o nomitai desu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux boire du thé ?"
+   ],
+   [
+    "z",
+    "はい、ありがとうございます。",
+    "Hai, arigatō gozaimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, merci."
+   ],
+   [
+    "z",
+    "おいしいです！",
+    "Oishii desu!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est délicieux !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en japonais."
+   ],
+   [
+    "f",
+    "Le thé est très bon."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "お茶はとてもおいしいです。",
+    "Ocha wa totemo oishii desu."
+   ],
+   [
+    "f",
+    "L'hôtel est très grand."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "ホテルはとても大きいです。",
+    "Hoteru wa totemo ōkii desu."
+   ],
+   [
+    "f",
+    "Je suis fatigué."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "疲れました。",
+    "Tsukaremashita."
+   ],
+   [
+    "f",
+    "Le taxi est cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "タクシーは高いです。",
+    "Takushī wa takai desu."
+   ],
+   [
+    "f",
+    "C'est délicieux !"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "おいしいです！",
+    "Oishii desu!"
+   ],
+   [
+    "f",
+    "C'est cher ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "高いですか？",
+    "Takai desu ka?"
+   ],
+   [
+    "f",
+    "Du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶をください。",
+    "Ocha o kudasai."
+   ],
+   [
+    "f",
+    "Son ami habite à Tokyo."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "彼の友達は東京に住んでいます。",
+    "Kare no tomodachi wa Tōkyō ni sunde imasu."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon sept."
+   ],
+   [
+    "f",
+    "Demain, la leçon huit commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-7": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon huit. Acheter du thé."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à acheter, à demander combien ça coûte, et à comprendre les prix."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en japonais avant moi."
+   ],
+   [
+    "f",
+    "C'est délicieux !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "おいしいです！",
+    "Oishii desu!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café est cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーは高いです。",
+    "Kōhī wa takai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis fatigué."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "疲れました。",
+    "Tsukaremashita."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami vient aussi en bus."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "私の友達もバスで来ます。",
+    "Watashi no tomodachi mo basu de kimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "私は来ます。",
+    "Watashi wa kimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶をください。",
+    "Ocha o kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le taxi est cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "タクシーは高いです。",
+    "Takushī wa takai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les voyelles longues."
+   ],
+   [
+    "f",
+    "La neige, voyelles courtes."
+   ],
+   [
+    "z",
+    "ゆき",
+    "yuki"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le courage, avec une voyelle longue."
+   ],
+   [
+    "z",
+    "ゆうき",
+    "yūki"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends une voyelle longue."
+   ],
+   [
+    "z",
+    "くつ",
+    "kutsu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Que des voyelles courtes."
+   ],
+   [
+    "z",
+    "おじさん",
+    "ojisan"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Que des voyelles courtes."
+   ],
+   [
+    "z",
+    "こうえん",
+    "kōen"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une voyelle longue."
+   ],
+   [
+    "z",
+    "おばさん",
+    "obasan"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Que des voyelles courtes."
+   ],
+   [
+    "z",
+    "ねこ",
+    "neko"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Que des voyelles courtes."
+   ],
+   [
+    "z",
+    "おじいさん",
+    "ojīsan"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une voyelle longue."
+   ],
+   [
+    "z",
+    "ラーメン",
+    "rāmen"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une voyelle longue."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Acheter, vendre"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : acheter."
+   ],
+   [
+    "z",
+    "買います",
+    "kaimasu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "買います",
+    "kaimasu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "J'achète de l'eau."
+   ],
+   [
+    "z",
+    "水を買います。",
+    "Mizu o kaimasu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "水を買います。",
+    "Mizu o kaimasu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour dire je veux acheter, on fait comme pour boire. Acheter, sans sa fin :"
+   ],
+   [
+    "z",
+    "買い",
+    "kai"
+   ],
+   [
+    "f",
+    "Puis vouloir :"
+   ],
+   [
+    "z",
+    "たいです",
+    "tai desu"
+   ],
+   [
+    "f",
+    "Je veux acheter du thé."
+   ],
+   [
+    "z",
+    "お茶を買いたいです。",
+    "Ocha o kaitai desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶を買いたいです。",
+    "Ocha o kaitai desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "お茶",
+    "ocha"
+   ],
+   [
+    "fw",
+    "petit mot de l'objet"
+   ],
+   [
+    "z",
+    "を",
+    "o"
+   ],
+   [
+    "fw",
+    "acheter"
+   ],
+   [
+    "z",
+    "買い",
+    "kai"
+   ],
+   [
+    "fw",
+    "vouloir"
+   ],
+   [
+    "z",
+    "たいです",
+    "tai desu"
+   ],
+   [
+    "f",
+    "À toi. Je veux acheter du thé."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶を買いたいです。",
+    "Ocha o kaitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je veux acheter du café."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーを買いたいです。",
+    "Kōhī o kaitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "J'achète de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "水を買います。",
+    "Mizu o kaimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vendre."
+   ],
+   [
+    "z",
+    "売っています",
+    "utte imasu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "売っています",
+    "utte imasu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le son doublé, au début. Mot à mot : être en train de vendre."
+   ],
+   [
+    "f",
+    "Vous vendez du thé ?"
+   ],
+   [
+    "z",
+    "お茶を売っていますか？",
+    "Ocha o utte imasu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶を売っていますか？",
+    "Ocha o utte imasu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Dans un magasin, on demande ainsi : vous vendez du thé ?"
+   ],
+   [
+    "f",
+    "Ils ne vendent pas d'eau."
+   ],
+   [
+    "z",
+    "水は売っていません。",
+    "Mizu wa utte imasen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "水は売っていません。",
+    "Mizu wa utte imasen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mot à mot : de l'eau, on n'en vend pas."
+   ],
+   [
+    "f",
+    "À toi. Vous vendez du thé ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶を売っていますか？",
+    "Ocha o utte imasu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ils ne vendent pas d'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "水は売っていません。",
+    "Mizu wa utte imasen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Combien ?"
+   ],
+   [
+    "f",
+    "Combien se dit :"
+   ],
+   [
+    "z",
+    "いくら",
+    "ikura"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "いくら",
+    "ikura"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est combien ?"
+   ],
+   [
+    "z",
+    "いくらですか？",
+    "Ikura desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "いくらですか？",
+    "Ikura desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "combien"
+   ],
+   [
+    "z",
+    "いくら",
+    "ikura"
+   ],
+   [
+    "fw",
+    "petit mot poli"
+   ],
+   [
+    "z",
+    "です",
+    "desu"
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "か",
+    "ka"
+   ],
+   [
+    "f",
+    "Le thé, c'est combien ?"
+   ],
+   [
+    "z",
+    "お茶はいくらですか？",
+    "Ocha wa ikura desu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶はいくらですか？",
+    "Ocha wa ikura desu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. C'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "いくらですか？",
+    "Ikura desu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé, c'est combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶はいくらですか？",
+    "Ocha wa ikura desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le café, c'est combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーはいくらですか？",
+    "Kōhī wa ikura desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Les prix"
+   ],
+   [
+    "f",
+    "La monnaie du Japon, le yen, se dit simplement :"
+   ],
+   [
+    "z",
+    "円",
+    "en"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "円",
+    "en"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cent se dit :"
+   ],
+   [
+    "z",
+    "百",
+    "hyaku"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "百",
+    "hyaku"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cent yens."
+   ],
+   [
+    "z",
+    "百円です。",
+    "Hyaku en desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "百円です。",
+    "Hyaku en desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et mille :"
+   ],
+   [
+    "z",
+    "千",
+    "sen"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "千",
+    "sen"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mille yens."
+   ],
+   [
+    "z",
+    "千円です。",
+    "Sen en desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "千円です。",
+    "Sen en desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mille yens, c'est cher."
+   ],
+   [
+    "z",
+    "千円は高いです。",
+    "Sen en wa takai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "千円は高いです。",
+    "Sen en wa takai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Cent yens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "百円です。",
+    "Hyaku en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mille yens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "千円です。",
+    "Sen en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mille yens, c'est cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "千円は高いです。",
+    "Sen en wa takai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cent yens, ce n'est pas cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "百円は安いです。",
+    "Hyaku en wa yasui desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous vendez du café ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーを売っていますか？",
+    "Kōhī o utte imasu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le thé, c'est mille yens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶は千円です。",
+    "Ocha wa sen en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux acheter du café."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーを買いたいです。",
+    "Kōhī o kaitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "とても高いです。",
+    "Totemo takai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je n'achète pas de café."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーを買いません。",
+    "Kōhī o kaimasen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "J'achète de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "水を買います。",
+    "Mizu o kaimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme veut acheter du thé."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "妻はお茶を買いたいです。",
+    "Tsuma wa ocha o kaitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le thé, c'est combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶はいくらですか？",
+    "Ocha wa ikura desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "こんにちは。お茶を売っていますか？",
+    "Konnichiwa. Ocha o utte imasu ka?"
+   ],
+   [
+    "z",
+    "はい。千円です。",
+    "Hai. Sen en desu."
+   ],
+   [
+    "z",
+    "千円ですか？高いです！",
+    "Sen en desu ka? Takai desu!"
+   ],
+   [
+    "z",
+    "水はいくらですか？",
+    "Mizu wa ikura desu ka?"
+   ],
+   [
+    "z",
+    "百円です。",
+    "Hyaku en desu."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "こんにちは。お茶を売っていますか？",
+    "Konnichiwa. Ocha o utte imasu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Vous vendez du thé ?"
+   ],
+   [
+    "z",
+    "はい。千円です。",
+    "Hai. Sen en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. C'est mille yens."
+   ],
+   [
+    "z",
+    "千円ですか？高いです！",
+    "Sen en desu ka? Takai desu!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mille yens ? C'est cher !"
+   ],
+   [
+    "z",
+    "水はいくらですか？",
+    "Mizu wa ikura desu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'eau, c'est combien ?"
+   ],
+   [
+    "z",
+    "百円です。",
+    "Hyaku en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cent yens."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en japonais."
+   ],
+   [
+    "f",
+    "Vous vendez du thé ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "お茶を売っていますか？",
+    "Ocha o utte imasu ka?"
+   ],
+   [
+    "f",
+    "C'est combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "いくらですか？",
+    "Ikura desu ka?"
+   ],
+   [
+    "f",
+    "Le thé, c'est combien ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "お茶はいくらですか？",
+    "Ocha wa ikura desu ka?"
+   ],
+   [
+    "f",
+    "Ils ne vendent pas d'eau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "水は売っていません。",
+    "Mizu wa utte imasen."
+   ],
+   [
+    "f",
+    "J'achète de l'eau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "水を買います。",
+    "Mizu o kaimasu."
+   ],
+   [
+    "f",
+    "Mille yens, c'est cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "千円は高いです。",
+    "Sen en wa takai desu."
+   ],
+   [
+    "f",
+    "Tokyo est très grand."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "東京はとても大きいです。",
+    "Tōkyō wa totemo ōkii desu."
+   ],
+   [
+    "f",
+    "Tu bois du café ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "コーヒーを飲みますか？",
+    "Kōhī o nomimasu ka?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon huit."
+   ],
+   [
+    "f",
+    "Demain, la leçon neuf commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-8": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon neuf. Compter les choses."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à compter les choses, de un à cinq, et à dire quelques prix."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en japonais avant moi."
+   ],
+   [
+    "f",
+    "Mille yens, c'est cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "千円は高いです。",
+    "Sen en wa takai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "いくらですか？",
+    "Ikura desu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux acheter du café."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーを買いたいです。",
+    "Kōhī o kaitai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux boire du thé."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶を飲みたいです。",
+    "Ocha o nomitai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "私はフランスから来ました。",
+    "Watashi wa Furansu kara kimashita."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tokyo est très grand."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "東京はとても大きいです。",
+    "Tōkyō wa totemo ōkii desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mille yens."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "千円です。",
+    "Sen en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les sons doublés."
+   ],
+   [
+    "f",
+    "Le passé, sans arrêt."
+   ],
+   [
+    "z",
+    "かこ",
+    "kako"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La parenthèse, avec un petit arrêt."
+   ],
+   [
+    "z",
+    "かっこ",
+    "kakko"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends un son doublé."
+   ],
+   [
+    "z",
+    "きって",
+    "kitte"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son doublé."
+   ],
+   [
+    "z",
+    "くち",
+    "kuchi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son doublé."
+   ],
+   [
+    "z",
+    "きて",
+    "kite"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son doublé."
+   ],
+   [
+    "z",
+    "がっき",
+    "gakki"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son doublé."
+   ],
+   [
+    "z",
+    "まっすぐ",
+    "massugu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son doublé."
+   ],
+   [
+    "z",
+    "みせ",
+    "mise"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son doublé."
+   ],
+   [
+    "z",
+    "にっき",
+    "nikki"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son doublé."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Un, deux, trois"
+   ],
+   [
+    "f",
+    "Pour compter les choses, le japonais a une série de nombres bien à lui."
+   ],
+   [
+    "f",
+    "Un."
+   ],
+   [
+    "z",
+    "一つ",
+    "hitotsu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "一つ",
+    "hitotsu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deux."
+   ],
+   [
+    "z",
+    "二つ",
+    "futatsu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "二つ",
+    "futatsu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Trois."
+   ],
+   [
+    "z",
+    "三つ",
+    "mittsu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "三つ",
+    "mittsu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le son doublé : un petit arrêt avant le t."
+   ],
+   [
+    "f",
+    "Le nombre se place après la chose et son petit mot, juste avant s'il vous plaît."
+   ],
+   [
+    "f",
+    "Un thé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "お茶を一つください。",
+    "Ocha o hitotsu kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶を一つください。",
+    "Ocha o hitotsu kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "お茶",
+    "ocha"
+   ],
+   [
+    "fw",
+    "petit mot de l'objet"
+   ],
+   [
+    "z",
+    "を",
+    "o"
+   ],
+   [
+    "fw",
+    "un"
+   ],
+   [
+    "z",
+    "一つ",
+    "hitotsu"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "ください",
+    "kudasai"
+   ],
+   [
+    "f",
+    "Deux cafés, s'il vous plaît."
+   ],
+   [
+    "z",
+    "コーヒーを二つください。",
+    "Kōhī o futatsu kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "コーヒーを二つください。",
+    "Kōhī o futatsu kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶を一つください。",
+    "Ocha o hitotsu kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Deux cafés, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "コーヒーを二つください。",
+    "Kōhī o futatsu kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Trois eaux, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "水を三つください。",
+    "Mizu o mittsu kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Quatre, cinq"
+   ],
+   [
+    "f",
+    "Quatre."
+   ],
+   [
+    "z",
+    "四つ",
+    "yottsu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "四つ",
+    "yottsu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore un son doublé."
+   ],
+   [
+    "f",
+    "Cinq."
+   ],
+   [
+    "z",
+    "五つ",
+    "itsutsu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "五つ",
+    "itsutsu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je veux en acheter quatre."
+   ],
+   [
+    "z",
+    "四つ買いたいです。",
+    "Yottsu kaitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "四つ買いたいです。",
+    "Yottsu kaitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pas besoin de dire la chose quand elle est claire."
+   ],
+   [
+    "f",
+    "Cinq, s'il vous plaît."
+   ],
+   [
+    "z",
+    "五つください。",
+    "Itsutsu kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "五つください。",
+    "Itsutsu kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je veux en acheter quatre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "四つ買いたいです。",
+    "Yottsu kaitai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "五つください。",
+    "Itsutsu kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quatre cafés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーを四つください。",
+    "Kōhī o yottsu kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Deux, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "二つください。",
+    "Futatsu kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Les prix"
+   ],
+   [
+    "f",
+    "Pour les prix, on reprend cent. Cinq cents se dit : cinq, cent."
+   ],
+   [
+    "z",
+    "五百",
+    "gohyaku"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "五百",
+    "gohyaku"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cinq cents yens."
+   ],
+   [
+    "z",
+    "五百円です。",
+    "Gohyaku en desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "五百円です。",
+    "Gohyaku en desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Deux cents et trois cents se disent de la même façon. Écoute : pour trois cents, le son change un peu."
+   ],
+   [
+    "z",
+    "二百",
+    "nihyaku"
+   ],
+   [
+    "z",
+    "三百",
+    "sanbyaku"
+   ],
+   [
+    "f",
+    "Trois cents yens."
+   ],
+   [
+    "z",
+    "三百円です。",
+    "Sanbyaku en desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "三百円です。",
+    "Sanbyaku en desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Deux cents yens, ce n'est pas cher."
+   ],
+   [
+    "z",
+    "二百円は安いです。",
+    "Nihyaku en wa yasui desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "二百円は安いです。",
+    "Nihyaku en wa yasui desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Trois cents yens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "三百円です。",
+    "Sanbyaku en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq cents yens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "五百円です。",
+    "Gohyaku en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux cents yens, ce n'est pas cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "二百円は安いです。",
+    "Nihyaku en wa yasui desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Un thé, c'est combien ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "お茶は一ついくらですか？",
+    "Ocha wa hitotsu ikura desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Et"
+   ],
+   [
+    "f",
+    "Enfin, pour dire et entre deux choses, on reprend le petit mot qui veut dire avec."
+   ],
+   [
+    "f",
+    "Du thé et du café, s'il vous plaît."
+   ],
+   [
+    "z",
+    "お茶とコーヒーをください。",
+    "Ocha to kōhī o kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "お茶とコーヒーをください。",
+    "Ocha to kōhī o kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "お茶",
+    "ocha"
+   ],
+   [
+    "fw",
+    "et"
+   ],
+   [
+    "z",
+    "と",
+    "to"
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "コーヒー",
+    "kōhī"
+   ],
+   [
+    "fw",
+    "petit mot de l'objet"
+   ],
+   [
+    "z",
+    "を",
+    "o"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "ください",
+    "kudasai"
+   ],
+   [
+    "f",
+    "À toi. Du thé et du café, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "お茶とコーヒーをください。",
+    "Ocha to kōhī o kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Du thé et de l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶と水をください。",
+    "Ocha to mizu o kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Trois thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶を三つください。",
+    "Ocha o mittsu kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le café, c'est cinq cents yens."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーは五百円です。",
+    "Kōhī wa gohyaku en desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je veux en acheter quatre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "四つ買いたいです。",
+    "Yottsu kaitai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux cafés, c'est combien ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "コーヒーは二ついくらですか？",
+    "Kōhī wa futatsu ikura desu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Deux cafés, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "コーヒーを二つください。",
+    "Kōhī o futatsu kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Cinq cents yens, c'est cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "五百円は高いです。",
+    "Gohyaku en wa takai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Cinq, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "五つください。",
+    "Itsutsu kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un thé, c'est combien ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "お茶は一ついくらですか？",
+    "Ocha wa hitotsu ikura desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "コーヒーとお茶をください。",
+    "Kōhī to ocha o kudasai."
+   ],
+   [
+    "z",
+    "コーヒーは一つですか？",
+    "Kōhī wa hitotsu desu ka?"
+   ],
+   [
+    "z",
+    "いいえ、二つください。",
+    "Iie, futatsu kudasai."
+   ],
+   [
+    "z",
+    "五百円です。",
+    "Gohyaku en desu."
+   ],
+   [
+    "z",
+    "ありがとうございます。",
+    "Arigatō gozaimasu."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "コーヒーとお茶をください。",
+    "Kōhī to ocha o kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du café et du thé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "コーヒーは一つですか？",
+    "Kōhī wa hitotsu desu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café ?"
+   ],
+   [
+    "z",
+    "いいえ、二つください。",
+    "Iie, futatsu kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, deux, s'il vous plaît."
+   ],
+   [
+    "z",
+    "五百円です。",
+    "Gohyaku en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq cents yens."
+   ],
+   [
+    "z",
+    "ありがとうございます。",
+    "Arigatō gozaimasu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en japonais."
+   ],
+   [
+    "f",
+    "Un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "お茶を一つください。",
+    "Ocha o hitotsu kudasai."
+   ],
+   [
+    "f",
+    "Trois eaux, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "水を三つください。",
+    "Mizu o mittsu kudasai."
+   ],
+   [
+    "f",
+    "Cinq cents yens."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "五百円です。",
+    "Gohyaku en desu."
+   ],
+   [
+    "f",
+    "Je veux en acheter quatre."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "四つ買いたいです。",
+    "Yottsu kaitai desu."
+   ],
+   [
+    "f",
+    "Cinq, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "五つください。",
+    "Itsutsu kudasai."
+   ],
+   [
+    "f",
+    "Du thé et du café, s'il vous plaît."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "お茶とコーヒーをください。",
+    "Ocha to kōhī o kudasai."
+   ],
+   [
+    "f",
+    "Le thé, c'est combien ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "お茶はいくらですか？",
+    "Ocha wa ikura desu ka?"
+   ],
+   [
+    "f",
+    "Le taxi est cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "タクシーは高いです。",
+    "Takushī wa takai desu."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon neuf."
+   ],
+   [
+    "f",
+    "Demain, la leçon dix commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-9": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon dix. Au café."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas commander dans un café : appeler le serveur, choisir glacé ou chaud, et dire au revoir."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en japonais avant moi."
+   ],
+   [
+    "f",
+    "Un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶を一つください。",
+    "Ocha o hitotsu kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Trois cents yens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "三百円です。",
+    "Sanbyaku en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux en acheter quatre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "四つ買いたいです。",
+    "Yottsu kaitai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café est cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "コーヒーは高いです。",
+    "Kōhī wa takai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "あなたはどこに住んでいますか？",
+    "Anata wa doko ni sunde imasu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé, c'est combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶はいくらですか？",
+    "Ocha wa ikura desu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "五つください。",
+    "Itsutsu kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la hauteur de la voix."
+   ],
+   [
+    "f",
+    "Les huîtres : haut, puis bas."
+   ],
+   [
+    "z",
+    "牡蠣",
+    "kaki"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le kaki, un fruit : bas, puis haut."
+   ],
+   [
+    "z",
+    "柿",
+    "kaki"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la voix commence haut, ou bas."
+   ],
+   [
+    "z",
+    "飴",
+    "ame"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bas, puis haut."
+   ],
+   [
+    "z",
+    "箸",
+    "hashi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Haut, puis bas."
+   ],
+   [
+    "z",
+    "紙",
+    "kami"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bas, puis haut."
+   ],
+   [
+    "z",
+    "朝",
+    "asa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Haut, puis bas."
+   ],
+   [
+    "z",
+    "犬",
+    "inu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bas, puis haut."
+   ],
+   [
+    "z",
+    "夜",
+    "yoru"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Haut, puis bas."
+   ],
+   [
+    "z",
+    "雨",
+    "ame"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Haut, puis bas."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Appeler le serveur"
+   ],
+   [
+    "f",
+    "Premier mot nouveau. Pour appeler le serveur, ou pour dire pardon :"
+   ],
+   [
+    "z",
+    "すみません",
+    "sumimasen"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "すみません",
+    "sumimasen"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Excusez-moi, c'est combien ?"
+   ],
+   [
+    "z",
+    "すみません、いくらですか？",
+    "Sumimasen, ikura desu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "すみません、いくらですか？",
+    "Sumimasen, ikura desu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Excusez-moi, du thé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "すみません、お茶をください。",
+    "Sumimasen, ocha o kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "すみません、お茶をください。",
+    "Sumimasen, ocha o kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Excusez-moi, c'est combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "すみません、いくらですか？",
+    "Sumimasen, ikura desu ka?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Excusez-moi, du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "すみません、お茶をください。",
+    "Sumimasen, ocha o kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Glacé ou chaud"
+   ],
+   [
+    "f",
+    "Glacé se dit avec un mot venu de l'anglais :"
+   ],
+   [
+    "z",
+    "アイス",
+    "aisu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "アイス",
+    "aisu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un café glacé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "アイスコーヒーを一つください。",
+    "Aisu kōhī o hitotsu kudasai."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "アイスコーヒーを一つください。",
+    "Aisu kōhī o hitotsu kudasai."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "café glacé"
+   ],
+   [
+    "z",
+    "アイスコーヒー",
+    "aisu kōhī"
+   ],
+   [
+    "fw",
+    "petit mot de l'objet"
+   ],
+   [
+    "z",
+    "を",
+    "o"
+   ],
+   [
+    "fw",
+    "un"
+   ],
+   [
+    "z",
+    "一つ",
+    "hitotsu"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "ください",
+    "kudasai"
+   ],
+   [
+    "f",
+    "Glacé, café : un seul mot, comme en anglais."
+   ],
+   [
+    "f",
+    "Et chaud :"
+   ],
+   [
+    "z",
+    "ホット",
+    "hotto"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ホット",
+    "hotto"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le son doublé."
+   ],
+   [
+    "f",
+    "Deux cafés chauds, s'il vous plaît."
+   ],
+   [
+    "z",
+    "ホットコーヒーを二つください。",
+    "Hotto kōhī o futatsu kudasai."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ホットコーヒーを二つください。",
+    "Hotto kōhī o futatsu kudasai."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Un café glacé, s'il vous plaît."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "アイスコーヒーを一つください。",
+    "Aisu kōhī o hitotsu kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Deux cafés chauds, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ホットコーヒーを二つください。",
+    "Hotto kōhī o futatsu kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le café glacé est très bon."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "アイスコーヒーはとてもおいしいです。",
+    "Aisu kōhī wa totemo oishii desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Du lait"
+   ],
+   [
+    "f",
+    "Le lait."
+   ],
+   [
+    "z",
+    "ミルク",
+    "miruku"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ミルク",
+    "miruku"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Du lait, s'il vous plaît."
+   ],
+   [
+    "z",
+    "ミルクをください。",
+    "Miruku o kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ミルクをください。",
+    "Miruku o kudasai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Du lait, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ミルクをください。",
+    "Miruku o kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café chaud et du lait, s'il vous plaît."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "ホットコーヒーとミルクをください。",
+    "Hotto kōhī to miruku o kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Un peu"
+   ],
+   [
+    "f",
+    "Pour un petit défaut, un peu se dit :"
+   ],
+   [
+    "z",
+    "ちょっと",
+    "chotto"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ちょっと",
+    "chotto"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le son doublé. On le met devant le mot."
+   ],
+   [
+    "f",
+    "C'est un peu cher."
+   ],
+   [
+    "z",
+    "ちょっと高いです。",
+    "Chotto takai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ちょっと高いです。",
+    "Chotto takai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je suis un peu fatigué."
+   ],
+   [
+    "z",
+    "ちょっと疲れました。",
+    "Chotto tsukaremashita."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ちょっと疲れました。",
+    "Chotto tsukaremashita."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. C'est un peu cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ちょっと高いです。",
+    "Chotto takai desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis un peu fatigué."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ちょっと疲れました。",
+    "Chotto tsukaremashita."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé est un peu cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "お茶はちょっと高いです。",
+    "Ocha wa chotto takai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Au revoir"
+   ],
+   [
+    "f",
+    "Et pour partir, au revoir :"
+   ],
+   [
+    "z",
+    "さようなら",
+    "sayōnara"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "さようなら",
+    "sayōnara"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le o long, au milieu."
+   ],
+   [
+    "f",
+    "Merci, au revoir."
+   ],
+   [
+    "z",
+    "ありがとうございます。さようなら。",
+    "Arigatō gozaimasu. Sayōnara."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ありがとうございます。さようなら。",
+    "Arigatō gozaimasu. Sayōnara."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Au revoir."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "さようなら。",
+    "Sayōnara."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci, au revoir."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "ありがとうございます。さようなら。",
+    "Arigatō gozaimasu. Sayōnara."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Excusez-moi, un café glacé, s'il vous plaît."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "すみません、アイスコーヒーをください。",
+    "Sumimasen, aisu kōhī o kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le café glacé est très bon."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "アイスコーヒーはとてもおいしいです。",
+    "Aisu kōhī wa totemo oishii desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le café chaud est un peu cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ホットコーヒーはちょっと高いです。",
+    "Hotto kōhī wa chotto takai desu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je suis un peu fatigué."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ちょっと疲れました。",
+    "Chotto tsukaremashita."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux boire du lait."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ミルクを飲みたいです。",
+    "Miruku o nomitai desu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Deux cafés chauds, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ホットコーヒーを二つください。",
+    "Hotto kōhī o futatsu kudasai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le café glacé, c'est combien ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "アイスコーヒーはいくらですか？",
+    "Aisu kōhī wa ikura desu ka?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Merci, au revoir."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "ありがとうございます。さようなら。",
+    "Arigatō gozaimasu. Sayōnara."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "すみません、アイスコーヒーをください。",
+    "Sumimasen, aisu kōhī o kudasai."
+   ],
+   [
+    "z",
+    "はい。ミルクは？",
+    "Hai. Miruku wa?"
+   ],
+   [
+    "z",
+    "はい、ください。いくらですか？",
+    "Hai, kudasai. Ikura desu ka?"
+   ],
+   [
+    "z",
+    "五百円です。",
+    "Gohyaku en desu."
+   ],
+   [
+    "z",
+    "ありがとうございます。さようなら。",
+    "Arigatō gozaimasu. Sayōnara."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "すみません、アイスコーヒーをください。",
+    "Sumimasen, aisu kōhī o kudasai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Excusez-moi, un café glacé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "はい。ミルクは？",
+    "Hai. Miruku wa?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. Et du lait ?"
+   ],
+   [
+    "z",
+    "はい、ください。いくらですか？",
+    "Hai, kudasai. Ikura desu ka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, s'il vous plaît. C'est combien ?"
+   ],
+   [
+    "z",
+    "五百円です。",
+    "Gohyaku en desu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq cents yens."
+   ],
+   [
+    "z",
+    "ありがとうございます。さようなら。",
+    "Arigatō gozaimasu. Sayōnara."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci, au revoir."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en japonais."
+   ],
+   [
+    "f",
+    "Un café glacé, s'il vous plaît."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "アイスコーヒーを一つください。",
+    "Aisu kōhī o hitotsu kudasai."
+   ],
+   [
+    "f",
+    "Excusez-moi, c'est combien ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "すみません、いくらですか？",
+    "Sumimasen, ikura desu ka?"
+   ],
+   [
+    "f",
+    "Je suis un peu fatigué."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ちょっと疲れました。",
+    "Chotto tsukaremashita."
+   ],
+   [
+    "f",
+    "Le café glacé est très bon."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "アイスコーヒーはとてもおいしいです。",
+    "Aisu kōhī wa totemo oishii desu."
+   ],
+   [
+    "f",
+    "Excusez-moi, du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "すみません、お茶をください。",
+    "Sumimasen, ocha o kudasai."
+   ],
+   [
+    "f",
+    "Au revoir."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "さようなら。",
+    "Sayōnara."
+   ],
+   [
+    "f",
+    "Un thé, c'est combien ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "お茶は一ついくらですか？",
+    "Ocha wa hitotsu ikura desu ka?"
+   ],
+   [
+    "f",
+    "Mille yens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "千円です。",
+    "Sen en desu."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon dix."
+   ],
+   [
+    "f",
+    "Demain, la leçon onze commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
   ]
  },
  "vocab": {
@@ -21960,6 +27237,166 @@
     "fr": "le taxi",
     "tgt": "タクシー",
     "ro": "takushī"
+   }
+  ],
+  "0-0-5": [
+   {
+    "fr": "boire",
+    "tgt": "飲みます",
+    "ro": "nomimasu"
+   },
+   {
+    "fr": "le thé",
+    "tgt": "お茶",
+    "ro": "ocha"
+   },
+   {
+    "fr": "l'eau",
+    "tgt": "水",
+    "ro": "mizu"
+   },
+   {
+    "fr": "le café",
+    "tgt": "コーヒー",
+    "ro": "kōhī"
+   },
+   {
+    "fr": "merci",
+    "tgt": "ありがとうございます",
+    "ro": "arigatō gozaimasu"
+   },
+   {
+    "fr": "ma femme",
+    "tgt": "妻",
+    "ro": "tsuma"
+   }
+  ],
+  "0-0-6": [
+   {
+    "fr": "bon",
+    "tgt": "おいしい",
+    "ro": "oishii"
+   },
+   {
+    "fr": "très",
+    "tgt": "とても",
+    "ro": "totemo"
+   },
+   {
+    "fr": "cher",
+    "tgt": "高い",
+    "ro": "takai"
+   },
+   {
+    "fr": "pas cher",
+    "tgt": "安い",
+    "ro": "yasui"
+   },
+   {
+    "fr": "grand",
+    "tgt": "大きい",
+    "ro": "ōkii"
+   },
+   {
+    "fr": "être fatigué",
+    "tgt": "疲れました",
+    "ro": "tsukaremashita"
+   }
+  ],
+  "0-0-7": [
+   {
+    "fr": "acheter",
+    "tgt": "買います",
+    "ro": "kaimasu"
+   },
+   {
+    "fr": "vendre",
+    "tgt": "売っています",
+    "ro": "utte imasu"
+   },
+   {
+    "fr": "combien",
+    "tgt": "いくら",
+    "ro": "ikura"
+   },
+   {
+    "fr": "cent",
+    "tgt": "百",
+    "ro": "hyaku"
+   },
+   {
+    "fr": "mille",
+    "tgt": "千",
+    "ro": "sen"
+   },
+   {
+    "fr": "yen",
+    "tgt": "円",
+    "ro": "en"
+   }
+  ],
+  "0-0-8": [
+   {
+    "fr": "un",
+    "tgt": "一つ",
+    "ro": "hitotsu"
+   },
+   {
+    "fr": "deux",
+    "tgt": "二つ",
+    "ro": "futatsu"
+   },
+   {
+    "fr": "trois",
+    "tgt": "三つ",
+    "ro": "mittsu"
+   },
+   {
+    "fr": "quatre",
+    "tgt": "四つ",
+    "ro": "yottsu"
+   },
+   {
+    "fr": "cinq",
+    "tgt": "五つ",
+    "ro": "itsutsu"
+   },
+   {
+    "fr": "cinq cents",
+    "tgt": "五百",
+    "ro": "gohyaku"
+   }
+  ],
+  "0-0-9": [
+   {
+    "fr": "excusez-moi",
+    "tgt": "すみません",
+    "ro": "sumimasen"
+   },
+   {
+    "fr": "glacé",
+    "tgt": "アイス",
+    "ro": "aisu"
+   },
+   {
+    "fr": "chaud",
+    "tgt": "ホット",
+    "ro": "hotto"
+   },
+   {
+    "fr": "le lait",
+    "tgt": "ミルク",
+    "ro": "miruku"
+   },
+   {
+    "fr": "un peu",
+    "tgt": "ちょっと",
+    "ro": "chotto"
+   },
+   {
+    "fr": "au revoir",
+    "tgt": "さようなら",
+    "ro": "sayōnara"
    }
   ]
  }

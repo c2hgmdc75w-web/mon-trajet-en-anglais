@@ -313,5 +313,320 @@
   "tgt": "私の友達もバスで来ます。",
   "ro": "Watashi no tomodachi mo basu de kimasu.",
   "lit": "moi · de · ami · aussi · bus · en · venir"
+ },
+ "0-0-5": {
+  "title": "Du thé ou du café ?"
+ },
+ "0-0-5#0": {
+  "fr": "Je veux boire du thé.",
+  "tgt": "お茶を飲みたいです。",
+  "ro": "Ocha o nomitai desu.",
+  "lit": "thé · petit mot de l'objet · boire · vouloir"
+ },
+ "0-0-5#1": {
+  "fr": "Tu veux de l'eau ?",
+  "tgt": "水を飲みたいですか？",
+  "ro": "Mizu o nomitai desu ka?",
+  "lit": "eau · petit mot de l'objet · boire · vouloir · petit mot de question"
+ },
+ "0-0-5#2": {
+  "fr": "Du thé, s'il vous plaît.",
+  "tgt": "お茶をください。",
+  "ro": "Ocha o kudasai.",
+  "lit": "thé · petit mot de l'objet · s'il vous plaît"
+ },
+ "0-0-5#3": {
+  "fr": "Je bois du thé.",
+  "tgt": "お茶を飲みます。",
+  "ro": "Ocha o nomimasu.",
+  "lit": "thé · petit mot de l'objet · boire"
+ },
+ "0-0-5#4": {
+  "fr": "Elle ne boit pas de café.",
+  "tgt": "彼女はコーヒーを飲みません。",
+  "ro": "Kanojo wa kōhī o nomimasen.",
+  "lit": "elle · petit mot du sujet · café · petit mot de l'objet · ne pas boire"
+ },
+ "0-0-5#5": {
+  "fr": "Tu bois du café ?",
+  "tgt": "コーヒーを飲みますか？",
+  "ro": "Kōhī o nomimasu ka?",
+  "lit": "café · petit mot de l'objet · boire · petit mot de question"
+ },
+ "0-0-5#6": {
+  "fr": "De l'eau, s'il vous plaît.",
+  "tgt": "水をください。",
+  "ro": "Mizu o kudasai.",
+  "lit": "eau · petit mot de l'objet · s'il vous plaît"
+ },
+ "0-0-5#7": {
+  "fr": "Mon ami veut un café.",
+  "tgt": "友達はコーヒーを飲みたいです。",
+  "ro": "Tomodachi wa kōhī o nomitai desu.",
+  "lit": "ami · petit mot du sujet · café · petit mot de l'objet · boire · vouloir"
+ },
+ "0-0-5#8": {
+  "fr": "Merci.",
+  "tgt": "ありがとうございます。",
+  "ro": "Arigatō gozaimasu.",
+  "lit": "merci"
+ },
+ "0-0-5#9": {
+  "fr": "Ma femme veut du thé.",
+  "tgt": "妻はお茶を飲みたいです。",
+  "ro": "Tsuma wa ocha o nomitai desu.",
+  "lit": "ma femme · petit mot du sujet · thé · petit mot de l'objet · boire · vouloir"
+ },
+ "0-0-6": {
+  "title": "C'est bon, c'est cher"
+ },
+ "0-0-6#0": {
+  "fr": "Le thé est très bon.",
+  "tgt": "お茶はとてもおいしいです。",
+  "ro": "Ocha wa totemo oishii desu.",
+  "lit": "thé · petit mot du sujet · très · bon · petit mot poli"
+ },
+ "0-0-6#1": {
+  "fr": "Le café est cher.",
+  "tgt": "コーヒーは高いです。",
+  "ro": "Kōhī wa takai desu.",
+  "lit": "café · petit mot du sujet · cher · petit mot poli"
+ },
+ "0-0-6#2": {
+  "fr": "L'hôtel est très grand.",
+  "tgt": "ホテルはとても大きいです。",
+  "ro": "Hoteru wa totemo ōkii desu.",
+  "lit": "hôtel · petit mot du sujet · très · grand · petit mot poli"
+ },
+ "0-0-6#3": {
+  "fr": "Tokyo est très grand.",
+  "tgt": "東京はとても大きいです。",
+  "ro": "Tōkyō wa totemo ōkii desu.",
+  "lit": "Tokyo · petit mot du sujet · très · grand · petit mot poli"
+ },
+ "0-0-6#4": {
+  "fr": "Je suis fatigué.",
+  "tgt": "疲れました。",
+  "ro": "Tsukaremashita.",
+  "lit": "être fatigué"
+ },
+ "0-0-6#5": {
+  "fr": "Tu es fatigué ?",
+  "tgt": "疲れましたか？",
+  "ro": "Tsukaremashita ka?",
+  "lit": "être fatigué · petit mot de question"
+ },
+ "0-0-6#6": {
+  "fr": "Le taxi est cher.",
+  "tgt": "タクシーは高いです。",
+  "ro": "Takushī wa takai desu.",
+  "lit": "taxi · petit mot du sujet · cher · petit mot poli"
+ },
+ "0-0-6#7": {
+  "fr": "Le bus n'est pas cher.",
+  "tgt": "バスは安いです。",
+  "ro": "Basu wa yasui desu.",
+  "lit": "bus · petit mot du sujet · pas cher · petit mot poli"
+ },
+ "0-0-6#8": {
+  "fr": "C'est délicieux !",
+  "tgt": "おいしいです！",
+  "ro": "Oishii desu!",
+  "lit": "bon · petit mot poli"
+ },
+ "0-0-6#9": {
+  "fr": "C'est cher ?",
+  "tgt": "高いですか？",
+  "ro": "Takai desu ka?",
+  "lit": "cher · petit mot poli · petit mot de question"
+ },
+ "0-0-7": {
+  "title": "Acheter du thé"
+ },
+ "0-0-7#0": {
+  "fr": "Vous vendez du thé ?",
+  "tgt": "お茶を売っていますか？",
+  "ro": "Ocha o utte imasu ka?",
+  "lit": "thé · petit mot de l'objet · vendre · petit mot de question"
+ },
+ "0-0-7#1": {
+  "fr": "Je veux acheter du thé.",
+  "tgt": "お茶を買いたいです。",
+  "ro": "Ocha o kaitai desu.",
+  "lit": "thé · petit mot de l'objet · acheter · vouloir"
+ },
+ "0-0-7#2": {
+  "fr": "C'est combien ?",
+  "tgt": "いくらですか？",
+  "ro": "Ikura desu ka?",
+  "lit": "combien · petit mot poli · petit mot de question"
+ },
+ "0-0-7#3": {
+  "fr": "Cent yens.",
+  "tgt": "百円です。",
+  "ro": "Hyaku en desu.",
+  "lit": "cent · yen · petit mot poli"
+ },
+ "0-0-7#4": {
+  "fr": "Le thé, c'est combien ?",
+  "tgt": "お茶はいくらですか？",
+  "ro": "Ocha wa ikura desu ka?",
+  "lit": "thé · petit mot du sujet · combien · petit mot poli · petit mot de question"
+ },
+ "0-0-7#5": {
+  "fr": "Je veux acheter du café.",
+  "tgt": "コーヒーを買いたいです。",
+  "ro": "Kōhī o kaitai desu.",
+  "lit": "café · petit mot de l'objet · acheter · vouloir"
+ },
+ "0-0-7#6": {
+  "fr": "Ils ne vendent pas d'eau.",
+  "tgt": "水は売っていません。",
+  "ro": "Mizu wa utte imasen.",
+  "lit": "eau · petit mot du sujet · ne pas vendre"
+ },
+ "0-0-7#7": {
+  "fr": "Mille yens.",
+  "tgt": "千円です。",
+  "ro": "Sen en desu.",
+  "lit": "mille · yen · petit mot poli"
+ },
+ "0-0-7#8": {
+  "fr": "J'achète de l'eau.",
+  "tgt": "水を買います。",
+  "ro": "Mizu o kaimasu.",
+  "lit": "eau · petit mot de l'objet · acheter"
+ },
+ "0-0-7#9": {
+  "fr": "Mille yens, c'est cher.",
+  "tgt": "千円は高いです。",
+  "ro": "Sen en wa takai desu.",
+  "lit": "mille · yen · petit mot du sujet · cher · petit mot poli"
+ },
+ "0-0-8": {
+  "title": "Compter les choses"
+ },
+ "0-0-8#0": {
+  "fr": "Un thé, s'il vous plaît.",
+  "tgt": "お茶を一つください。",
+  "ro": "Ocha o hitotsu kudasai.",
+  "lit": "thé · petit mot de l'objet · un · s'il vous plaît"
+ },
+ "0-0-8#1": {
+  "fr": "Deux cafés, s'il vous plaît.",
+  "tgt": "コーヒーを二つください。",
+  "ro": "Kōhī o futatsu kudasai.",
+  "lit": "café · petit mot de l'objet · deux · s'il vous plaît"
+ },
+ "0-0-8#2": {
+  "fr": "Trois eaux, s'il vous plaît.",
+  "tgt": "水を三つください。",
+  "ro": "Mizu o mittsu kudasai.",
+  "lit": "eau · petit mot de l'objet · trois · s'il vous plaît"
+ },
+ "0-0-8#3": {
+  "fr": "Trois cents yens.",
+  "tgt": "三百円です。",
+  "ro": "Sanbyaku en desu.",
+  "lit": "trois cents · yen · petit mot poli"
+ },
+ "0-0-8#4": {
+  "fr": "Cinq cents yens.",
+  "tgt": "五百円です。",
+  "ro": "Gohyaku en desu.",
+  "lit": "cinq cents · yen · petit mot poli"
+ },
+ "0-0-8#5": {
+  "fr": "Un thé, c'est combien ?",
+  "tgt": "お茶は一ついくらですか？",
+  "ro": "Ocha wa hitotsu ikura desu ka?",
+  "lit": "thé · petit mot du sujet · un · combien · petit mot poli · petit mot de question"
+ },
+ "0-0-8#6": {
+  "fr": "Je veux en acheter quatre.",
+  "tgt": "四つ買いたいです。",
+  "ro": "Yottsu kaitai desu.",
+  "lit": "quatre · acheter · vouloir"
+ },
+ "0-0-8#7": {
+  "fr": "Deux cents yens, ce n'est pas cher.",
+  "tgt": "二百円は安いです。",
+  "ro": "Nihyaku en wa yasui desu.",
+  "lit": "deux cents · yen · petit mot du sujet · pas cher · petit mot poli"
+ },
+ "0-0-8#8": {
+  "fr": "Cinq, s'il vous plaît.",
+  "tgt": "五つください。",
+  "ro": "Itsutsu kudasai.",
+  "lit": "cinq · s'il vous plaît"
+ },
+ "0-0-8#9": {
+  "fr": "Du thé et du café, s'il vous plaît.",
+  "tgt": "お茶とコーヒーをください。",
+  "ro": "Ocha to kōhī o kudasai.",
+  "lit": "thé · et · café · petit mot de l'objet · s'il vous plaît"
+ },
+ "0-0-9": {
+  "title": "Au café"
+ },
+ "0-0-9#0": {
+  "fr": "Un café glacé, s'il vous plaît.",
+  "tgt": "アイスコーヒーを一つください。",
+  "ro": "Aisu kōhī o hitotsu kudasai.",
+  "lit": "café glacé · petit mot de l'objet · un · s'il vous plaît"
+ },
+ "0-0-9#1": {
+  "fr": "C'est un peu cher.",
+  "tgt": "ちょっと高いです。",
+  "ro": "Chotto takai desu.",
+  "lit": "un peu · cher · petit mot poli"
+ },
+ "0-0-9#2": {
+  "fr": "Excusez-moi, c'est combien ?",
+  "tgt": "すみません、いくらですか？",
+  "ro": "Sumimasen, ikura desu ka?",
+  "lit": "excusez-moi · combien · petit mot poli · petit mot de question"
+ },
+ "0-0-9#3": {
+  "fr": "Deux cafés chauds, s'il vous plaît.",
+  "tgt": "ホットコーヒーを二つください。",
+  "ro": "Hotto kōhī o futatsu kudasai.",
+  "lit": "café chaud · petit mot de l'objet · deux · s'il vous plaît"
+ },
+ "0-0-9#4": {
+  "fr": "Je suis un peu fatigué.",
+  "tgt": "ちょっと疲れました。",
+  "ro": "Chotto tsukaremashita.",
+  "lit": "un peu · être fatigué"
+ },
+ "0-0-9#5": {
+  "fr": "Merci, au revoir.",
+  "tgt": "ありがとうございます。さようなら。",
+  "ro": "Arigatō gozaimasu. Sayōnara.",
+  "lit": "merci · au revoir"
+ },
+ "0-0-9#6": {
+  "fr": "Le café glacé est très bon.",
+  "tgt": "アイスコーヒーはとてもおいしいです。",
+  "ro": "Aisu kōhī wa totemo oishii desu.",
+  "lit": "café glacé · petit mot du sujet · très · bon · petit mot poli"
+ },
+ "0-0-9#7": {
+  "fr": "Du lait, s'il vous plaît.",
+  "tgt": "ミルクをください。",
+  "ro": "Miruku o kudasai.",
+  "lit": "lait · petit mot de l'objet · s'il vous plaît"
+ },
+ "0-0-9#8": {
+  "fr": "Excusez-moi, du thé, s'il vous plaît.",
+  "tgt": "すみません、お茶をください。",
+  "ro": "Sumimasen, ocha o kudasai.",
+  "lit": "excusez-moi · thé · petit mot de l'objet · s'il vous plaît"
+ },
+ "0-0-9#9": {
+  "fr": "Au revoir.",
+  "tgt": "さようなら。",
+  "ro": "Sayōnara.",
+  "lit": "au revoir"
  }
 }
