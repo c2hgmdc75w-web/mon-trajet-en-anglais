@@ -13,6 +13,11 @@ const S = {
   example: ['Je viens avec ma femme.', '<b>아내하고</b> 같이 와요.'], lit: 'avec épouse · ensemble · venir',
   body: "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, le verbe est toujours à la fin. Moi, je vais à Séoul se dit [저는 서울에 가요]. Deuxièmement, le verbe ne change jamais avec la personne. Et il finit toujours de la même façon, la forme polie de tous les jours. Venir se dit [와요]. Troisièmement, les petits mots se mettent après le mot, jamais avant. À Séoul se dit [서울에]. Depuis Paris se dit [파리에서]. Quatrièmement, on ne dit presque jamais tu. Pour poser une question, on garde la même phrase, et la voix monte. Tu viens ? se dit [와요?]. Cinquièmement, pour dire non, on met ne pas juste devant le verbe. Je n'y vais pas se dit [안 가요]. Enfin, avec et aussi se collent après la personne. Avec ma femme se dit [아내하고]. Moi aussi se dit [저도].",
  },
+ '0-0-9': {
+  title: 'Boire, acheter, compter',
+  example: ["Deux lattes, s'il vous plaît.", '라테 <b>두 잔</b> 주세요.'], lit: 'latte · deux · tasse · donnez-moi',
+  body: "Tu as fait dix leçons. Voici ce que tu as compris depuis la leçon six. Premièrement, après la chose qu'on boit ou qu'on achète, on peut ajouter le petit mot de l'objet. Je bois du café se dit [커피를 마셔요]. À l'oral, on l'oublie souvent. Deuxièmement, c'est bon et c'est cher sont des verbes. Pas de verbe être : ils vont à la fin, comme tous les verbes. C'est vraiment bon se dit [정말 맛있어요]. Troisièmement, devant un nom, c'est se dit avec une fin collée au nom. C'est mille wons se dit [천 원이에요]. Après une voyelle, cette fin est plus courte. C'est combien se dit [얼마예요]. Quatrièmement, il y a deux séries de nombres. Pour les prix, on compte par dix mille. Vingt mille wons se dit [이만 원]. Pour les choses, on dit la chose, puis le nombre, puis tasse. Deux cafés se dit [커피 두 잔]. Enfin, pour commander, on finit par donnez-moi. Un verre d'eau, s'il vous plaît, se dit [물 한 잔 주세요].",
+ },
 };
 const file = path.join(__dirname, 'syntheses_m1.json');
 const all = JSON.parse(fs.readFileSync(file, 'utf8'));

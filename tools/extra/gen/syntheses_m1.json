@@ -691,22 +691,19 @@
    }
   },
   "0-0-9": {
-   "title": "Ce que tu sais déjà : leçons 6 à 10",
-   "example": "Vous travaillez ici ? — 여기서 <b>일해요</b>?",
-   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, oui se dit « ne », et non se dit « aniyo ». Deuxièmement, après le sujet, on ajoute un petit mot : « biga wayo », il pleut, mot à mot pluie, vient. Troisièmement, après l'objet, on ajoute « eul » ou « reul » : « dubureul », le tofu, « gyeraneul », les œufs. Quatrièmement, pour dire non, on met « an » juste devant le verbe : « an meogeoyo », je ne mange pas. Enfin, pour poser une question, on garde la même phrase et la voix monte à la fin : « masisseoyo ? », c'est bon ?",
-   "exampleRo": "Yeogiseo ilhaeyo?",
-   "lit": "ici-[dans] · travaillez-[politesse][question]",
+   "title": "Boire, acheter, compter",
+   "example": "Deux lattes, s'il vous plaît. — 라테 <b>두 잔</b> 주세요.",
+   "body": "Tu as fait dix leçons. Voici ce que tu as compris depuis la leçon six. Premièrement, après la chose qu'on boit ou qu'on achète, on peut ajouter le petit mot de l'objet. Je bois du café se dit « Keopireul masyeoyo ». À l'oral, on l'oublie souvent. Deuxièmement, c'est bon et c'est cher sont des verbes. Pas de verbe être : ils vont à la fin, comme tous les verbes. C'est vraiment bon se dit « Jeongmal masisseoyo ». Troisièmement, devant un nom, c'est se dit avec une fin collée au nom. C'est mille wons se dit « Cheon wonieyo ». Après une voyelle, cette fin est plus courte. C'est combien se dit « eolmayeyo ». Quatrièmement, il y a deux séries de nombres. Pour les prix, on compte par dix mille. Vingt mille wons se dit « Iman won ». Pour les choses, on dit la chose, puis le nombre, puis tasse. Deux cafés se dit « Keopi du jan ». Enfin, pour commander, on finit par donnez-moi. Un verre d'eau, s'il vous plaît, se dit « Mul han jan juseyo ».",
+   "exampleRo": "Rate du jan juseyo.",
+   "lit": "latte · deux · tasse · donnez-moi",
    "say": {
-    "ne": "네",
-    "aniyo": "아니요",
-    "biga wayo": "비가 와요",
-    "eul": "을",
-    "reul": "를",
-    "dubureul": "두부를",
-    "gyeraneul": "계란을",
-    "an": "안",
-    "an meogeoyo": "안 먹어요",
-    "masisseoyo ?": "맛있어요?"
+    "Keopireul masyeoyo": "커피를 마셔요",
+    "Jeongmal masisseoyo": "정말 맛있어요",
+    "Cheon wonieyo": "천 원이에요",
+    "eolmayeyo": "얼마예요",
+    "Iman won": "이만 원",
+    "Keopi du jan": "커피 두 잔",
+    "Mul han jan juseyo": "물 한 잔 주세요"
    }
   },
   "0-0-14": {

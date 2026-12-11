@@ -313,5 +313,320 @@
   "tgt": "내일 같이 가요?",
   "ro": "Naeil gachi gayo?",
   "lit": "demain · ensemble · aller"
+ },
+ "0-0-5": {
+  "title": "Du café ou du thé ?"
+ },
+ "0-0-5#0": {
+  "fr": "Je bois du café.",
+  "tgt": "커피를 마셔요.",
+  "ro": "Keopireul masyeoyo.",
+  "lit": "café · boire"
+ },
+ "0-0-5#1": {
+  "fr": "Moi, je bois du thé.",
+  "tgt": "저는 차를 마셔요.",
+  "ro": "Jeoneun chareul masyeoyo.",
+  "lit": "moi · thé · boire"
+ },
+ "0-0-5#2": {
+  "fr": "Tu bois quoi ?",
+  "tgt": "뭐 마셔요?",
+  "ro": "Mwo masyeoyo?",
+  "lit": "quoi · boire"
+ },
+ "0-0-5#3": {
+  "fr": "De l'eau, s'il vous plaît.",
+  "tgt": "물 주세요.",
+  "ro": "Mul juseyo.",
+  "lit": "eau · donnez-moi"
+ },
+ "0-0-5#4": {
+  "fr": "Un café, s'il vous plaît.",
+  "tgt": "커피 주세요.",
+  "ro": "Keopi juseyo.",
+  "lit": "café · donnez-moi"
+ },
+ "0-0-5#5": {
+  "fr": "Ma femme ne boit pas de café.",
+  "tgt": "아내는 커피를 안 마셔요.",
+  "ro": "Anaeneun keopireul an masyeoyo.",
+  "lit": "épouse · café · ne pas · boire"
+ },
+ "0-0-5#6": {
+  "fr": "Mon ami aussi boit du thé.",
+  "tgt": "친구도 차를 마셔요.",
+  "ro": "Chingudo chareul masyeoyo.",
+  "lit": "ami aussi · thé · boire"
+ },
+ "0-0-5#7": {
+  "fr": "Tu bois de l'eau ?",
+  "tgt": "물을 마셔요?",
+  "ro": "Mureul masyeoyo?",
+  "lit": "eau · boire"
+ },
+ "0-0-5#8": {
+  "fr": "Oui, je bois de l'eau.",
+  "tgt": "네, 물 마셔요.",
+  "ro": "Ne, mul masyeoyo.",
+  "lit": "oui · eau · boire"
+ },
+ "0-0-5#9": {
+  "fr": "On boit un café ensemble ?",
+  "tgt": "같이 커피 마셔요?",
+  "ro": "Gachi keopi masyeoyo?",
+  "lit": "ensemble · café · boire"
+ },
+ "0-0-6": {
+  "title": "C'est bon, c'est cher"
+ },
+ "0-0-6#0": {
+  "fr": "Ce café est bon.",
+  "tgt": "이 커피는 맛있어요.",
+  "ro": "I keopineun masisseoyo.",
+  "lit": "ce · café · être bon"
+ },
+ "0-0-6#1": {
+  "fr": "C'est vraiment bon !",
+  "tgt": "정말 맛있어요!",
+  "ro": "Jeongmal masisseoyo!",
+  "lit": "vraiment · être bon"
+ },
+ "0-0-6#2": {
+  "fr": "Ce thé est un peu cher.",
+  "tgt": "이 차는 좀 비싸요.",
+  "ro": "I chaneun jom bissayo.",
+  "lit": "ce · thé · un peu · être cher"
+ },
+ "0-0-6#3": {
+  "fr": "C'est cher ?",
+  "tgt": "비싸요?",
+  "ro": "Bissayo?",
+  "lit": "être cher"
+ },
+ "0-0-6#4": {
+  "fr": "Non, ce n'est pas cher.",
+  "tgt": "아니요, 싸요.",
+  "ro": "Aniyo, ssayo.",
+  "lit": "non · être bon marché"
+ },
+ "0-0-6#5": {
+  "fr": "Le café n'est pas cher.",
+  "tgt": "커피는 안 비싸요.",
+  "ro": "Keopineun an bissayo.",
+  "lit": "café · ne pas · être cher"
+ },
+ "0-0-6#6": {
+  "fr": "Ce thé n'est pas bon.",
+  "tgt": "이 차는 맛없어요.",
+  "ro": "I chaneun madeopseoyo.",
+  "lit": "ce · thé · être mauvais"
+ },
+ "0-0-6#7": {
+  "fr": "Séoul, c'est un peu cher.",
+  "tgt": "서울은 좀 비싸요.",
+  "ro": "Seoureun jom bissayo.",
+  "lit": "Séoul · un peu · être cher"
+ },
+ "0-0-6#8": {
+  "fr": "C'est bon ?",
+  "tgt": "맛있어요?",
+  "ro": "Masisseoyo?",
+  "lit": "être bon"
+ },
+ "0-0-6#9": {
+  "fr": "Oui, c'est vraiment bon.",
+  "tgt": "네, 정말 맛있어요.",
+  "ro": "Ne, jeongmal masisseoyo.",
+  "lit": "oui · vraiment · être bon"
+ },
+ "0-0-7": {
+  "title": "Au marché"
+ },
+ "0-0-7#0": {
+  "fr": "Je vais au marché.",
+  "tgt": "시장에 가요.",
+  "ro": "Sijange gayo.",
+  "lit": "au marché · aller"
+ },
+ "0-0-7#1": {
+  "fr": "J'achète des pommes au marché.",
+  "tgt": "시장에서 사과를 사요.",
+  "ro": "Sijangeseo sagwareul sayo.",
+  "lit": "au marché · pommes · acheter"
+ },
+ "0-0-7#2": {
+  "fr": "Le kimchi, c'est combien ?",
+  "tgt": "김치 얼마예요?",
+  "ro": "Gimchi eolmayeyo?",
+  "lit": "kimchi · combien être"
+ },
+ "0-0-7#3": {
+  "fr": "C'est mille wons.",
+  "tgt": "천 원이에요.",
+  "ro": "Cheon wonieyo.",
+  "lit": "mille · wons être"
+ },
+ "0-0-7#4": {
+  "fr": "Les pommes, c'est combien ?",
+  "tgt": "사과는 얼마예요?",
+  "ro": "Sagwaneun eolmayeyo?",
+  "lit": "pommes · combien être"
+ },
+ "0-0-7#5": {
+  "fr": "Cette pomme coûte mille wons.",
+  "tgt": "이 사과는 천 원이에요.",
+  "ro": "I sagwaneun cheon wonieyo.",
+  "lit": "cette · pomme · mille · wons être"
+ },
+ "0-0-7#6": {
+  "fr": "Ce n'est vraiment pas cher !",
+  "tgt": "정말 싸요!",
+  "ro": "Jeongmal ssayo!",
+  "lit": "vraiment · être bon marché"
+ },
+ "0-0-7#7": {
+  "fr": "Tu achètes du kimchi ?",
+  "tgt": "김치를 사요?",
+  "ro": "Gimchireul sayo?",
+  "lit": "kimchi · acheter"
+ },
+ "0-0-7#8": {
+  "fr": "Oui, j'achète du kimchi.",
+  "tgt": "네, 김치 사요.",
+  "ro": "Ne, gimchi sayo.",
+  "lit": "oui · kimchi · acheter"
+ },
+ "0-0-7#9": {
+  "fr": "Moi, je n'achète pas de pommes.",
+  "tgt": "저는 사과를 안 사요.",
+  "ro": "Jeoneun sagwareul an sayo.",
+  "lit": "moi · pommes · ne pas · acheter"
+ },
+ "0-0-8": {
+  "title": "Combien ça coûte ?"
+ },
+ "0-0-8#0": {
+  "fr": "C'est deux mille wons.",
+  "tgt": "이천 원이에요.",
+  "ro": "Icheon wonieyo.",
+  "lit": "deux mille · wons être"
+ },
+ "0-0-8#1": {
+  "fr": "C'est trois mille wons.",
+  "tgt": "삼천 원이에요.",
+  "ro": "Samcheon wonieyo.",
+  "lit": "trois mille · wons être"
+ },
+ "0-0-8#2": {
+  "fr": "Le kimchi coûte cinq mille wons.",
+  "tgt": "김치는 오천 원이에요.",
+  "ro": "Gimchineun ocheon wonieyo.",
+  "lit": "kimchi · cinq mille · wons être"
+ },
+ "0-0-8#3": {
+  "fr": "Les pommes coûtent quatre mille wons ?",
+  "tgt": "사과는 사천 원이에요?",
+  "ro": "Sagwaneun sacheon wonieyo?",
+  "lit": "pommes · quatre mille · wons être"
+ },
+ "0-0-8#4": {
+  "fr": "Non, trois mille wons.",
+  "tgt": "아니요, 삼천 원이에요.",
+  "ro": "Aniyo, samcheon wonieyo.",
+  "lit": "non · trois mille · wons être"
+ },
+ "0-0-8#5": {
+  "fr": "C'est combien en tout ?",
+  "tgt": "모두 얼마예요?",
+  "ro": "Modu eolmayeyo?",
+  "lit": "en tout · combien être"
+ },
+ "0-0-8#6": {
+  "fr": "Dix mille wons en tout.",
+  "tgt": "모두 만 원이에요.",
+  "ro": "Modu man wonieyo.",
+  "lit": "en tout · dix mille · wons être"
+ },
+ "0-0-8#7": {
+  "fr": "Ce thé coûte vingt mille wons ?",
+  "tgt": "이 차는 이만 원이에요?",
+  "ro": "I chaneun iman wonieyo?",
+  "lit": "ce · thé · deux dix mille · wons être"
+ },
+ "0-0-8#8": {
+  "fr": "C'est vraiment cher !",
+  "tgt": "정말 비싸요!",
+  "ro": "Jeongmal bissayo!",
+  "lit": "vraiment · être cher"
+ },
+ "0-0-8#9": {
+  "fr": "Le café coûte cinq mille wons.",
+  "tgt": "커피는 오천 원이에요.",
+  "ro": "Keopineun ocheon wonieyo.",
+  "lit": "café · cinq mille · wons être"
+ },
+ "0-0-9": {
+  "title": "Au café, à Hongdae"
+ },
+ "0-0-9#0": {
+  "fr": "Une tasse de café, s'il vous plaît.",
+  "tgt": "커피 한 잔 주세요.",
+  "ro": "Keopi han jan juseyo.",
+  "lit": "café · un · tasse · donnez-moi"
+ },
+ "0-0-9#1": {
+  "fr": "Deux lattes, s'il vous plaît.",
+  "tgt": "라테 두 잔 주세요.",
+  "ro": "Rate du jan juseyo.",
+  "lit": "latte · deux · tasse · donnez-moi"
+ },
+ "0-0-9#2": {
+  "fr": "S'il vous plaît !",
+  "tgt": "여기요!",
+  "ro": "Yeogiyo!",
+  "lit": "s'il vous plaît"
+ },
+ "0-0-9#3": {
+  "fr": "Trois thés, s'il vous plaît.",
+  "tgt": "차 세 잔 주세요.",
+  "ro": "Cha se jan juseyo.",
+  "lit": "thé · trois · tasse · donnez-moi"
+ },
+ "0-0-9#4": {
+  "fr": "Un verre d'eau, s'il vous plaît.",
+  "tgt": "물 한 잔 주세요.",
+  "ro": "Mul han jan juseyo.",
+  "lit": "eau · un · verre · donnez-moi"
+ },
+ "0-0-9#5": {
+  "fr": "Deux cafés glacés, s'il vous plaît.",
+  "tgt": "아이스 커피 두 잔 주세요.",
+  "ro": "Aiseu keopi du jan juseyo.",
+  "lit": "glacé · café · deux · tasse · donnez-moi"
+ },
+ "0-0-9#6": {
+  "fr": "Un latte coûte cinq mille wons.",
+  "tgt": "라테 한 잔은 오천 원이에요.",
+  "ro": "Rate han janeun ocheon wonieyo.",
+  "lit": "latte · un · tasse · cinq mille · wons être"
+ },
+ "0-0-9#7": {
+  "fr": "Je bois une tasse de café.",
+  "tgt": "커피 한 잔 마셔요.",
+  "ro": "Keopi han jan masyeoyo.",
+  "lit": "café · un · tasse · boire"
+ },
+ "0-0-9#8": {
+  "fr": "Le latte glacé est bon ?",
+  "tgt": "아이스 라테 맛있어요?",
+  "ro": "Aiseu rate masisseoyo?",
+  "lit": "glacé · latte · être bon"
+ },
+ "0-0-9#9": {
+  "fr": "Trois cafés, ça fait dix mille wons.",
+  "tgt": "커피 세 잔은 만 원이에요.",
+  "ro": "Keopi se janeun man wonieyo.",
+  "lit": "café · trois · tasse · dix mille · wons être"
  }
 }

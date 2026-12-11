@@ -1,1047 +1,5 @@
 {
  "notes": {
-  "0-0-5": [
-   {
-    "words": [
-     [
-      "oui",
-      "네"
-     ],
-     [
-      "banane",
-      "바나나"
-     ],
-     [
-      "être lait",
-      "우유예요"
-     ]
-    ],
-    "note": "Oui se dit avec un petit mot très court. Il sonne comme notre nez, « ne ».",
-    "say": {
-     "ne": "네"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "아니요"
-     ],
-     [
-      "lait",
-      "우유가"
-     ],
-     [
-      "ne pas être",
-      "아니에요"
-     ]
-    ],
-    "note": "Non, poli, ressemble au verbe ne pas être. Non se dit « aniyo ».",
-    "say": {
-     "aniyo": "아니요"
-    }
-   },
-   {
-    "words": [
-     [
-      "sac",
-      "봉투"
-     ],
-     [
-      "avoir besoin",
-      "필요해요"
-     ]
-    ],
-    "note": "Avoir besoin se dit en un seul mot, sans je. Il se dit « piryohaeyo ».",
-    "say": {
-     "piryohaeyo": "필요해요"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "아니요"
-     ],
-     [
-      "le sac",
-      "봉투는"
-     ],
-     [
-      "ça va",
-      "괜찮아요"
-     ]
-    ],
-    "note": "Pour refuser poliment, on dit ça va, pas besoin. C'est le mot « gwaenchanayo ».",
-    "say": {
-     "gwaenchanayo": "괜찮아요"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "네"
-     ],
-     [
-      "par carte",
-      "카드로"
-     ],
-     [
-      "payer",
-      "계산해요"
-     ]
-    ],
-    "note": "Pour dire par carte, on colle un petit mot après carte. Par carte se dit « kadeuro ».",
-    "say": {
-     "kadeuro": "카드로"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "아니요"
-     ],
-     [
-      "étudiant",
-      "학생이"
-     ],
-     [
-      "ne pas être",
-      "아니에요"
-     ]
-    ],
-    "note": "Avec ne pas être, le nom prend le petit mot du sujet. Étudiant devient alors « haksaengi ».",
-    "say": {
-     "haksaengi": "학생이"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "네"
-     ],
-     [
-      "oui",
-      "네"
-     ],
-     [
-      "comprendre",
-      "알겠어요"
-     ]
-    ],
-    "note": "J'ai compris, poliment, se dit avec une forme figée. On l'entend partout, « algesseoyo ».",
-    "say": {
-     "algesseoyo": "알겠어요"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "네"
-     ],
-     [
-      "être nouilles instantanées",
-      "라면이에요"
-     ]
-    ],
-    "note": "Les nouilles instantanées sont un vrai plat national. Elles se disent « ramyeon ».",
-    "say": {
-     "ramyeon": "라면"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "아니요"
-     ],
-     [
-      "mon",
-      "제"
-     ],
-     [
-      "parapluie",
-      "우산이"
-     ],
-     [
-      "ne pas être",
-      "아니에요"
-     ]
-    ],
-    "note": "Mon parapluie se dit simplement mon puis parapluie. Parapluie se dit « usan ».",
-    "say": {
-     "usan": "우산"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "네"
-     ],
-     [
-      "la supérette",
-      "편의점은"
-     ],
-     [
-      "la nuit aussi",
-      "밤에도"
-     ],
-     [
-      "ouvrir",
-      "열어요"
-     ]
-    ],
-    "note": "La supérette est partout, et souvent ouverte jour et nuit. Elle se dit « pyeonuijeom ».",
-    "say": {
-     "pyeonuijeom": "편의점"
-    }
-   }
-  ],
-  "0-0-6": [
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "오늘"
-     ],
-     [
-      "matin",
-      "아침"
-     ],
-     [
-      "sur Mapo",
-      "마포에"
-     ],
-     [
-      "la pluie",
-      "비가"
-     ],
-     [
-      "venir",
-      "와요"
-     ]
-    ],
-    "note": "Il pleut se dit la pluie vient. La pluie prend le petit mot du sujet, « biga ».",
-    "say": {
-     "biga": "비가"
-    }
-   },
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "오늘은"
-     ],
-     [
-      "le ciel",
-      "하늘이"
-     ],
-     [
-      "être couvert",
-      "흐려요"
-     ]
-    ],
-    "note": "Après une consonne, le petit mot du sujet est une simple voyelle. Le ciel, comme sujet, se dit « haneuri ».",
-    "say": {
-     "haneuri": "하늘이"
-    }
-   },
-   {
-    "words": [
-     [
-      "sur le fleuve Han",
-      "한강에"
-     ],
-     [
-      "le vent",
-      "바람이"
-     ],
-     [
-      "beaucoup",
-      "많이"
-     ],
-     [
-      "souffler",
-      "불어요"
-     ]
-    ],
-    "note": "On dit le vent souffle beaucoup. Beaucoup se place juste avant le verbe, « mani ».",
-    "say": {
-     "mani": "많이"
-    }
-   },
-   {
-    "words": [
-     [
-      "parapluie",
-      "우산이"
-     ],
-     [
-      "trop",
-      "너무"
-     ],
-     [
-      "être petit",
-      "작아요"
-     ]
-    ],
-    "note": "Trop se place juste avant l'adjectif. Il se dit « neomu ».",
-    "say": {
-     "neomu": "너무"
-    }
-   },
-   {
-    "words": [
-     [
-      "vert",
-      "초록색"
-     ],
-     [
-      "bus",
-      "버스가"
-     ],
-     [
-      "venir",
-      "와요"
-     ]
-    ],
-    "note": "Bus finit par une voyelle, donc le petit mot du sujet change. Le bus, comme sujet, se dit « beoseuga ».",
-    "say": {
-     "beoseuga": "버스가"
-    }
-   },
-   {
-    "words": [
-     [
-      "la route",
-      "길이"
-     ],
-     [
-      "être glissant",
-      "미끄러워요"
-     ]
-    ],
-    "note": "Pour prévenir d'un danger, on décrit simplement la chose. Glissant se dit « mikkeureowoyo ».",
-    "say": {
-     "mikkeureowoyo": "미끄러워요"
-    }
-   },
-   {
-    "words": [
-     [
-      "ami",
-      "친구가"
-     ],
-     [
-      "bientôt",
-      "곧"
-     ],
-     [
-      "venir",
-      "와요"
-     ]
-    ],
-    "note": "Bientôt se place juste avant le verbe. Il se dit « got ».",
-    "say": {
-     "got": "곧"
-    }
-   },
-   {
-    "words": [
-     [
-      "Séoul",
-      "서울은"
-     ],
-     [
-      "le temps",
-      "날씨가"
-     ],
-     [
-      "être froid",
-      "추워요"
-     ]
-    ],
-    "note": "Séoul prend le petit mot du thème, et le temps celui du sujet. Séoul, comme thème, se dit « Seoureun ».",
-    "say": {
-     "Seoureun": "서울은"
-    }
-   },
-   {
-    "words": [
-     [
-      "dans le métro",
-      "지하철에"
-     ],
-     [
-      "gens",
-      "사람이"
-     ],
-     [
-      "être nombreux",
-      "많아요"
-     ]
-    ],
-    "note": "Il y a beaucoup de monde se dit les gens sont nombreux. Être nombreux se dit « manayo ».",
-    "say": {
-     "manayo": "많아요"
-    }
-   },
-   {
-    "words": [
-     [
-      "attention",
-      "조심하세요"
-     ],
-     [
-      "café",
-      "커피가"
-     ],
-     [
-      "être brûlant",
-      "뜨거워요"
-     ]
-    ],
-    "note": "Pour une chose brûlante au toucher, on a un mot à part. Ce n'est pas le chaud de la météo. Brûlant se dit « tteugeowoyo ».",
-    "say": {
-     "tteugeowoyo": "뜨거워요"
-    }
-   }
-  ],
-  "0-0-7": [
-   {
-    "words": [
-     [
-      "Mangwon",
-      "망원"
-     ],
-     [
-      "au marché",
-      "시장에서"
-     ],
-     [
-      "des pommes",
-      "사과를"
-     ],
-     [
-      "acheter",
-      "사요"
-     ]
-    ],
-    "note": "Ce qu'on achète prend le petit mot du complément. Après une voyelle, des pommes se dit « sagwareul ».",
-    "say": {
-     "sagwareul": "사과를"
-    }
-   },
-   {
-    "words": [
-     [
-      "du tofu",
-      "두부를"
-     ],
-     [
-      "chercher",
-      "찾아요"
-     ]
-    ],
-    "note": "Le verbe chercher se place à la fin, après la chose cherchée. Chercher se dit « chajayo ».",
-    "say": {
-     "chajayo": "찾아요"
-    }
-   },
-   {
-    "words": [
-     [
-      "mère",
-      "어머니가"
-     ],
-     [
-      "du kimchi",
-      "김치를"
-     ],
-     [
-      "fabriquer",
-      "만들어요"
-     ]
-    ],
-    "note": "Préparer un plat se dit fabriquer. Ce verbe se dit « mandeureoyo ».",
-    "say": {
-     "mandeureoyo": "만들어요"
-    }
-   },
-   {
-    "words": [
-     [
-      "du riz et",
-      "쌀하고"
-     ],
-     [
-      "des œufs",
-      "계란을"
-     ],
-     [
-      "acheter",
-      "사요"
-     ]
-    ],
-    "note": "Le riz cru et le riz cuit sont deux mots différents. Le riz cru, celui qu'on achète, se dit « ssal ».",
-    "say": {
-     "ssal": "쌀"
-    }
-   },
-   {
-    "words": [
-     [
-      "au marché",
-      "시장에서"
-     ],
-     [
-      "des tteokbokki",
-      "떡볶이를"
-     ],
-     [
-      "manger",
-      "먹어요"
-     ]
-    ],
-    "note": "Ce plat de gâteaux de riz pimentés est le casse-croûte des marchés. Il se dit « tteokbokki ».",
-    "say": {
-     "tteokbokki": "떡볶이"
-    }
-   },
-   {
-    "words": [
-     [
-      "monsieur",
-      "아저씨가"
-     ],
-     [
-      "le poisson",
-      "생선을"
-     ],
-     [
-      "couper",
-      "잘라요"
-     ]
-    ],
-    "note": "Le poisson qu'on cuisine a son propre nom, différent du poisson vivant. Le poisson à manger se dit « saengseon ».",
-    "say": {
-     "saengseon": "생선"
-    }
-   },
-   {
-    "words": [
-     [
-      "frais",
-      "신선한"
-     ],
-     [
-      "légumes",
-      "채소를"
-     ],
-     [
-      "regarder",
-      "봐요"
-     ]
-    ],
-    "note": "Regarder et voir, c'est le même verbe. Il se dit « bwayo ».",
-    "say": {
-     "bwayo": "봐요"
-    }
-   },
-   {
-    "words": [
-     [
-      "du kimchi",
-      "김치를"
-     ],
-     [
-      "un peu",
-      "조금"
-     ],
-     [
-      "goûter",
-      "맛봐요"
-     ]
-    ],
-    "note": "Goûter, c'est voir le goût. Le verbe se dit « matbwayo ».",
-    "say": {
-     "matbwayo": "맛봐요"
-    }
-   },
-   {
-    "words": [
-     [
-      "mari",
-      "남편이"
-     ],
-     [
-      "le panier",
-      "장바구니를"
-     ],
-     [
-      "porter",
-      "들어요"
-     ]
-    ],
-    "note": "Pour parler de son mari, on dit souvent mari, sans mon. Mari se dit « nampyeon ».",
-    "say": {
-     "nampyeon": "남편"
-    }
-   },
-   {
-    "words": [
-     [
-      "Jeju",
-      "제주"
-     ],
-     [
-      "des mandarines",
-      "귤을"
-     ],
-     [
-      "acheter",
-      "사요"
-     ]
-    ],
-    "note": "L'île de Jeju est célèbre pour ses mandarines. Mandarine se dit « gyul ».",
-    "say": {
-     "gyul": "귤"
-    }
-   }
-  ],
-  "0-0-8": [
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "오늘은"
-     ],
-     [
-      "travail",
-      "일"
-     ],
-     [
-      "ne pas",
-      "안"
-     ],
-     [
-      "faire",
-      "해요"
-     ]
-    ],
-    "note": "Pour nier, on met un petit mot juste avant le verbe. Ce petit mot, c'est « an ».",
-    "say": {
-     "an": "안"
-    }
-   },
-   {
-    "words": [
-     [
-      "maison",
-      "집"
-     ],
-     [
-      "dehors",
-      "밖에"
-     ],
-     [
-      "ne pas",
-      "안"
-     ],
-     [
-      "sortir",
-      "나가요"
-     ]
-    ],
-    "note": "Dehors se place après le lieu. On dit maison, dehors. Dehors se dit « bakke ».",
-    "say": {
-     "bakke": "밖에"
-    }
-   },
-   {
-    "words": [
-     [
-      "le dimanche",
-      "일요일에는"
-     ],
-     [
-      "le réveil",
-      "알람을"
-     ],
-     [
-      "ne pas",
-      "안"
-     ],
-     [
-      "régler",
-      "맞춰요"
-     ]
-    ],
-    "note": "Les jours de la semaine finissent tous par le même son. Dimanche se dit « iryoil ».",
-    "say": {
-     "iryoil": "일요일"
-    }
-   },
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "오늘"
-     ],
-     [
-      "ce soir",
-      "저녁은"
-     ],
-     [
-      "cuisine",
-      "요리"
-     ],
-     [
-      "ne pas",
-      "안"
-     ],
-     [
-      "faire",
-      "해요"
-     ]
-    ],
-    "note": "Avec les verbes en faire, la négation se glisse juste avant faire. Ne pas faire se dit « an haeyo ».",
-    "say": {
-     "an haeyo": "안 해요"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "이"
-     ],
-     [
-      "restaurant",
-      "식당은"
-     ],
-     [
-      "ne pas",
-      "안"
-     ],
-     [
-      "être cher",
-      "비싸요"
-     ]
-    ],
-    "note": "La négation marche aussi avec les adjectifs. Pas cher se dit « an bissayo ».",
-    "say": {
-     "an bissayo": "안 비싸요"
-    }
-   },
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "오늘은"
-     ],
-     [
-      "ne pas",
-      "안"
-     ],
-     [
-      "faire froid",
-      "추워요"
-     ]
-    ],
-    "note": "En début de phrase, aujourd'hui prend souvent le petit mot du thème. Aujourd'hui se dit « oneul ».",
-    "say": {
-     "oneul": "오늘"
-    }
-   },
-   {
-    "words": [
-     [
-      "du soju",
-      "소주를"
-     ],
-     [
-      "ne pas",
-      "안"
-     ],
-     [
-      "boire",
-      "마셔요"
-     ]
-    ],
-    "note": "L'alcool coréen le plus populaire est très bon marché. Il se dit « soju ».",
-    "say": {
-     "soju": "소주"
-    }
-   },
-   {
-    "words": [
-     [
-      "colocataire",
-      "룸메이트는"
-     ],
-     [
-      "de la viande",
-      "고기를"
-     ],
-     [
-      "ne pas",
-      "안"
-     ],
-     [
-      "manger",
-      "먹어요"
-     ]
-    ],
-    "note": "Un seul mot sert pour toutes les viandes. Viande se dit « gogi ».",
-    "say": {
-     "gogi": "고기"
-    }
-   },
-   {
-    "words": [
-     [
-      "le bus",
-      "버스가"
-     ],
-     [
-      "encore",
-      "아직"
-     ],
-     [
-      "ne pas",
-      "안"
-     ],
-     [
-      "venir",
-      "와요"
-     ]
-    ],
-    "note": "Toujours pas se dit encore, puis la négation. Encore se dit « ajik ».",
-    "say": {
-     "ajik": "아직"
-    }
-   },
-   {
-    "words": [
-     [
-      "même un",
-      "하나도"
-     ],
-     [
-      "ne pas",
-      "안"
-     ],
-     [
-      "être fatigué",
-      "피곤해요"
-     ]
-    ],
-    "note": "Pas du tout se dit même un, puis la négation. Même un se dit « hanado ».",
-    "say": {
-     "hanado": "하나도"
-    }
-   }
-  ],
-  "0-0-9": [
-   {
-    "words": [
-     [
-      "ce",
-      "이"
-     ],
-     [
-      "dans le café",
-      "카페에"
-     ],
-     [
-      "wifi",
-      "와이파이"
-     ],
-     [
-      "il y a",
-      "있어요"
-     ]
-    ],
-    "note": "Pour demander s'il y a quelque chose, on dit le nom puis il y a. La voix monte sur « isseoyo ».",
-    "say": {
-     "isseoyo": "있어요"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "이"
-     ],
-     [
-      "gâteau",
-      "케이크"
-     ],
-     [
-      "être bon",
-      "맛있어요"
-     ]
-    ],
-    "note": "Bon, pour un plat, se dit il y a du goût. Ce mot se dit « masisseoyo ».",
-    "say": {
-     "masisseoyo": "맛있어요"
-    }
-   },
-   {
-    "words": [
-     [
-      "ici",
-      "여기"
-     ],
-     [
-      "souvent",
-      "자주"
-     ],
-     [
-      "venir",
-      "와요"
-     ]
-    ],
-    "note": "Souvent se place avant le verbe. Il se dit « jaju ».",
-    "say": {
-     "jaju": "자주"
-    }
-   },
-   {
-    "words": [
-     [
-      "glacé",
-      "아이스"
-     ],
-     [
-      "être café",
-      "커피예요"
-     ]
-    ],
-    "note": "Avec être, la question se fait aussi en montant la voix. C'est un café se dit « keopiyeyo ».",
-    "say": {
-     "keopiyeyo": "커피예요"
-    }
-   },
-   {
-    "words": [
-     [
-      "ici",
-      "여기서"
-     ],
-     [
-      "travailler",
-      "일해요"
-     ]
-    ],
-    "note": "Ici, comme lieu d'une action, se raccourcit à l'oral. On dit « yeogiseo ».",
-    "say": {
-     "yeogiseo": "여기서"
-    }
-   },
-   {
-    "words": [
-     [
-      "le français",
-      "프랑스어"
-     ],
-     [
-      "étudier",
-      "공부해요"
-     ]
-    ],
-    "note": "Le nom d'une langue se forme avec le pays et un petit mot de langue. Le français se dit « Peurangseueo ».",
-    "say": {
-     "Peurangseueo": "프랑스어"
-    }
-   },
-   {
-    "words": [
-     [
-      "ici",
-      "여기"
-     ],
-     [
-      "place",
-      "자리"
-     ],
-     [
-      "il y a",
-      "있어요"
-     ]
-    ],
-    "note": "Pour demander si une place est prise, on dit ici, place, il y a. Une place se dit « jari ».",
-    "say": {
-     "jari": "자리"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "네"
-     ],
-     [
-      "ici",
-      "여기서"
-     ],
-     [
-      "travailler",
-      "일해요"
-     ]
-    ],
-    "note": "Pour répondre, on reprend la même phrase, mais la voix descend. Oui se dit « ne ».",
-    "say": {
-     "ne": "네"
-    }
-   },
-   {
-    "words": [
-     [
-      "Hongdae",
-      "홍대는"
-     ],
-     [
-      "café",
-      "커피가"
-     ],
-     [
-      "être cher",
-      "비싸요"
-     ]
-    ],
-    "note": "On dit à Hongdae, le café est cher. Cher se dit « bissayo ».",
-    "say": {
-     "bissayo": "비싸요"
-    }
-   },
-   {
-    "words": [
-     [
-      "café",
-      "카페가"
-     ],
-     [
-      "tard",
-      "늦게"
-     ],
-     [
-      "fermer",
-      "닫아요"
-     ]
-    ],
-    "note": "Tard se place avant le verbe, comme souvent. Il se dit « neutge ».",
-    "say": {
-     "neutge": "늦게"
-    }
-   }
-  ],
   "0-0-10": [
    {
     "words": [
@@ -11356,11 +10314,11 @@
   "0-0-7": null,
   "0-0-8": null,
   "0-0-9": {
-   "title": "Ce que tu sais déjà : leçons 6 à 10",
-   "example": "Vous travaillez ici ? — 여기서 <b>일해요</b>?",
-   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, oui se dit « ne », et non se dit « aniyo ». Deuxièmement, après le sujet, on ajoute un petit mot : « biga wayo », il pleut, mot à mot pluie, vient. Troisièmement, après l'objet, on ajoute « eul » ou « reul » : « dubureul », le tofu, « gyeraneul », les œufs. Quatrièmement, pour dire non, on met « an » juste devant le verbe : « an meogeoyo », je ne mange pas. Enfin, pour poser une question, on garde la même phrase et la voix monte à la fin : « masisseoyo ? », c'est bon ?",
-   "exampleRo": "Yeogiseo ilhaeyo?",
-   "lit": "ici-[dans] · travaillez-[politesse][question]"
+   "title": "Boire, acheter, compter",
+   "example": "Deux lattes, s'il vous plaît. — 라테 <b>두 잔</b> 주세요.",
+   "body": "Tu as fait dix leçons. Voici ce que tu as compris depuis la leçon six. Premièrement, après la chose qu'on boit ou qu'on achète, on peut ajouter le petit mot de l'objet. Je bois du café se dit « Keopireul masyeoyo ». À l'oral, on l'oublie souvent. Deuxièmement, c'est bon et c'est cher sont des verbes. Pas de verbe être : ils vont à la fin, comme tous les verbes. C'est vraiment bon se dit « Jeongmal masisseoyo ». Troisièmement, devant un nom, c'est se dit avec une fin collée au nom. C'est mille wons se dit « Cheon wonieyo ». Après une voyelle, cette fin est plus courte. C'est combien se dit « eolmayeyo ». Quatrièmement, il y a deux séries de nombres. Pour les prix, on compte par dix mille. Vingt mille wons se dit « Iman won ». Pour les choses, on dit la chose, puis le nombre, puis tasse. Deux cafés se dit « Keopi du jan ». Enfin, pour commander, on finit par donnez-moi. Un verre d'eau, s'il vous plaît, se dit « Mul han jan juseyo ».",
+   "exampleRo": "Rate du jan juseyo.",
+   "lit": "latte · deux · tasse · donnez-moi"
   },
   "0-0-10": null,
   "0-0-11": null,
@@ -18328,6 +17286,6862 @@
     "w",
     3000
    ]
+  ],
+  "0-0-5": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 6. Du café ou du thé ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à boire, à commander, et à demander quoi."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en coréen avant moi."
+   ],
+   [
+    "f",
+    "Je viens avec ma femme."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "아내하고 같이 와요.",
+    "Anaehago gachi wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon mari travaille au bureau."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "제 남편은 회사에서 일해요.",
+    "Je nampyeoneun hoesaeseo ilhaeyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Tu travailles où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에서 일해요?",
+    "Eodieseo ilhaeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "On y va ensemble demain ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "내일 같이 가요?",
+    "Naeil gachi gayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, j'habite à Mapo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 마포에 살아요.",
+    "Jeoneun Mapoe sarayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Aujourd'hui, je ne vais pas au bureau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "오늘은 회사에 안 가요.",
+    "Oneureun hoesae an gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les trois consonnes du coréen."
+   ],
+   [
+    "f",
+    "Douce."
+   ],
+   [
+    "z",
+    "다",
+    "da"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Soufflée."
+   ],
+   [
+    "z",
+    "타",
+    "ta"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Serrée."
+   ],
+   [
+    "z",
+    "따",
+    "tta"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la consonne est douce, soufflée, ou serrée."
+   ],
+   [
+    "z",
+    "뿌리",
+    "ppuri"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "풀",
+    "pul"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "떡",
+    "tteok"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "자요",
+    "jayo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "차",
+    "cha"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "또",
+    "tto"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "달",
+    "dal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Café, thé, eau"
+   ],
+   [
+    "f",
+    "Le café. Un mot venu de l'anglais, dit à la coréenne."
+   ],
+   [
+    "z",
+    "커피",
+    "keopi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "커피",
+    "keopi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu entends le souffle au début ? C'est une consonne soufflée, comme dans l'exercice d'oreille."
+   ],
+   [
+    "f",
+    "Le thé."
+   ],
+   [
+    "z",
+    "차",
+    "cha"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "차",
+    "cha"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore une consonne soufflée, tcha, avec de l'air."
+   ],
+   [
+    "f",
+    "L'eau."
+   ],
+   [
+    "z",
+    "물",
+    "mul"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "물",
+    "mul"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Boire."
+   ],
+   [
+    "z",
+    "마셔요",
+    "masyeoyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "마셔요",
+    "masyeoyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ma, chyo, yo. Encore yo à la fin, la forme polie."
+   ],
+   [
+    "f",
+    "Pour boire quelque chose, on dit d'abord la chose, puis boire. Le verbe, à la fin."
+   ],
+   [
+    "sec",
+    "Le petit mot de l'objet"
+   ],
+   [
+    "f",
+    "Après la chose qu'on boit, on peut ajouter un petit mot : le petit mot de l'objet."
+   ],
+   [
+    "z",
+    "를",
+    "reul"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "를",
+    "reul"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je bois du café."
+   ],
+   [
+    "z",
+    "커피를 마셔요.",
+    "Keopireul masyeoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "커피를 마셔요.",
+    "Keopireul masyeoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "커피를",
+    "keopireul"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "마셔요",
+    "masyeoyo"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : du café, je bois."
+   ],
+   [
+    "f",
+    "Je bois du café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피를 마셔요.",
+    "Keopireul masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je bois du thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저는 차를 마셔요.",
+    "Jeoneun chareul masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Après un mot qui finit par une consonne, comme l'eau, il se dit eul."
+   ],
+   [
+    "z",
+    "을",
+    "eul"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "을",
+    "eul"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu bois de l'eau ?"
+   ],
+   [
+    "z",
+    "물을 마셔요?",
+    "Mureul masyeoyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "물을 마셔요?",
+    "Mureul masyeoyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "eau"
+   ],
+   [
+    "z",
+    "물을",
+    "mureul"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "마셔요",
+    "masyeoyo"
+   ],
+   [
+    "f",
+    "Tu entends ? Le dernier son de l'eau s'accroche au petit mot : mu, reul."
+   ],
+   [
+    "f",
+    "Tu bois de l'eau ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "물을 마셔요?",
+    "Mureul masyeoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonne nouvelle : à l'oral, on oublie souvent ce petit mot. Oui, je bois de l'eau."
+   ],
+   [
+    "z",
+    "네, 물 마셔요.",
+    "Ne, mul masyeoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 물 마셔요.",
+    "Ne, mul masyeoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, je bois de l'eau."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 물 마셔요.",
+    "Ne, mul masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme ne boit pas de café."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "아내는 커피를 안 마셔요.",
+    "Anaeneun keopireul an masyeoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Mon ami aussi boit du thé."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구도 차를 마셔요.",
+    "Chingudo chareul masyeoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Avec aussi, le petit mot de l'objet disparaît. Je bois aussi du café."
+   ],
+   [
+    "z",
+    "커피도 마셔요.",
+    "Keopido masyeoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "커피도 마셔요.",
+    "Keopido masyeoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je bois aussi du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "차도 마셔요.",
+    "Chado masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Quoi"
+   ],
+   [
+    "f",
+    "Quoi se dit :"
+   ],
+   [
+    "z",
+    "뭐",
+    "mwo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "뭐",
+    "mwo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comme toujours, à la place de la réponse. Tu bois quoi ?"
+   ],
+   [
+    "z",
+    "뭐 마셔요?",
+    "Mwo masyeoyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "뭐 마셔요?",
+    "Mwo masyeoyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "quoi"
+   ],
+   [
+    "z",
+    "뭐",
+    "mwo"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "마셔요",
+    "masyeoyo"
+   ],
+   [
+    "f",
+    "Tu bois quoi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "뭐 마셔요?",
+    "Mwo masyeoyo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je bois du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "차를 마셔요.",
+    "Chareul masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu bois quoi, aujourd'hui ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "오늘은 뭐 마셔요?",
+    "Oneureun mwo masyeoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et pour proposer : on boit un café ensemble ?"
+   ],
+   [
+    "z",
+    "같이 커피 마셔요?",
+    "Gachi keopi masyeoyo?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "같이 커피 마셔요?",
+    "Gachi keopi masyeoyo?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "On boit un café ensemble ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "같이 커피 마셔요?",
+    "Gachi keopi masyeoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "S'il vous plaît"
+   ],
+   [
+    "f",
+    "Pour commander, un mot très utile : donnez-moi, s'il vous plaît."
+   ],
+   [
+    "z",
+    "주세요",
+    "juseyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "주세요",
+    "juseyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ju, sé, yo. On le met après la chose. Un café, s'il vous plaît."
+   ],
+   [
+    "z",
+    "커피 주세요.",
+    "Keopi juseyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "커피 주세요.",
+    "Keopi juseyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "커피",
+    "keopi"
+   ],
+   [
+    "fw",
+    "donnez-moi"
+   ],
+   [
+    "z",
+    "주세요",
+    "juseyo"
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "커피 주세요.",
+    "Keopi juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "De l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "물 주세요.",
+    "Mul juseyo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "차 주세요.",
+    "Cha juseyo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "De l'eau aussi, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "물도 주세요.",
+    "Muldo juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu bois quoi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "뭐 마셔요?",
+    "Mwo masyeoyo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "커피 주세요.",
+    "Keopi juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme ne boit pas de café."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "아내는 커피를 안 마셔요.",
+    "Anaeneun keopireul an masyeoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle boit du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "차를 마셔요.",
+    "Chareul masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "On boit un café ensemble demain ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "내일 같이 커피 마셔요?",
+    "Naeil gachi keopi masyeoyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, je bois de l'eau."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 물 마셔요.",
+    "Ne, mul masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon mari boit aussi du thé."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "제 남편도 차를 마셔요.",
+    "Je nampyeondo chareul masyeoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "안녕하세요. 뭐 마셔요?",
+    "Annyeonghaseyo. mwo masyeoyo?"
+   ],
+   [
+    "z",
+    "커피 주세요.",
+    "Keopi juseyo."
+   ],
+   [
+    "z",
+    "저는 차를 마셔요.",
+    "Jeoneun chareul masyeoyo."
+   ],
+   [
+    "z",
+    "제 아내는 커피를 안 마셔요.",
+    "Je anaeneun keopireul an masyeoyo."
+   ],
+   [
+    "z",
+    "물 주세요.",
+    "Mul juseyo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "안녕하세요. 뭐 마셔요?",
+    "Annyeonghaseyo. mwo masyeoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu bois quoi ?"
+   ],
+   [
+    "z",
+    "커피 주세요.",
+    "Keopi juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "z",
+    "저는 차를 마셔요.",
+    "Jeoneun chareul masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je bois du thé."
+   ],
+   [
+    "z",
+    "제 아내는 커피를 안 마셔요.",
+    "Je anaeneun keopireul an masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme ne boit pas de café."
+   ],
+   [
+    "z",
+    "물 주세요.",
+    "Mul juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "De l'eau, s'il vous plaît."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en coréen."
+   ],
+   [
+    "f",
+    "Je bois du café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피를 마셔요.",
+    "Keopireul masyeoyo."
+   ],
+   [
+    "f",
+    "Tu bois quoi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "뭐 마셔요?",
+    "Mwo masyeoyo?"
+   ],
+   [
+    "f",
+    "De l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "물 주세요.",
+    "Mul juseyo."
+   ],
+   [
+    "f",
+    "Ma femme ne boit pas de café."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "아내는 커피를 안 마셔요.",
+    "Anaeneun keopireul an masyeoyo."
+   ],
+   [
+    "f",
+    "Mon ami aussi boit du thé."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구도 차를 마셔요.",
+    "Chingudo chareul masyeoyo."
+   ],
+   [
+    "f",
+    "On boit un café ensemble ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "같이 커피 마셔요?",
+    "Gachi keopi masyeoyo?"
+   ],
+   [
+    "f",
+    "Je viens avec ma femme."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "아내하고 같이 와요.",
+    "Anaehago gachi wayo."
+   ],
+   [
+    "f",
+    "Je rentre à la maison maintenant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "지금 집에 가요.",
+    "Jigeum jibe gayo."
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "커피 주세요.",
+    "Keopi juseyo."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant boire, commander, et demander quoi. Et tu connais le petit mot de l'objet."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-6": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 7. C'est bon, c'est cher."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire si c'est bon, si c'est cher, et à dire vraiment et un peu."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en coréen avant moi."
+   ],
+   [
+    "f",
+    "Tu bois quoi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "뭐 마셔요?",
+    "Mwo masyeoyo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "커피 주세요.",
+    "Keopi juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme ne boit pas de café."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "아내는 커피를 안 마셔요.",
+    "Anaeneun keopireul an masyeoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Tu bois de l'eau ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "물을 마셔요?",
+    "Mureul masyeoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami ne vient pas aujourd'hui."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 오늘 안 와요.",
+    "Chinguneun oneul an wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je viens avec ma femme."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "아내하고 같이 와요.",
+    "Anaehago gachi wayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les trois consonnes du coréen."
+   ],
+   [
+    "f",
+    "Douce."
+   ],
+   [
+    "z",
+    "가",
+    "ga"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Soufflée."
+   ],
+   [
+    "z",
+    "카",
+    "ka"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Serrée."
+   ],
+   [
+    "z",
+    "까",
+    "kka"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la consonne est douce, soufflée, ou serrée."
+   ],
+   [
+    "z",
+    "돈",
+    "don"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "꽃",
+    "kkot"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "포도",
+    "podo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "빵",
+    "ppang"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "가방",
+    "gabang"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "뜨거워요",
+    "tteugeowoyo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "커피",
+    "keopi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "C'est bon"
+   ],
+   [
+    "f",
+    "Premier mot nouveau. En coréen, c'est bon est un seul mot, et c'est un verbe."
+   ],
+   [
+    "z",
+    "맛있어요",
+    "masisseoyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "맛있어요",
+    "masisseoyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ma, chi, sseo, yo. Mot à mot : il y a du goût."
+   ],
+   [
+    "f",
+    "Et comme tout verbe, il va à la fin. Pas besoin du verbe être. C'est bon ?"
+   ],
+   [
+    "z",
+    "맛있어요?",
+    "Masisseoyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "맛있어요?",
+    "Masisseoyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est bon ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "맛있어요?",
+    "Masisseoyo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et pour dire ce n'est pas bon, on ne met pas ne pas. On change juste le début : il n'y a pas de goût."
+   ],
+   [
+    "z",
+    "맛없어요",
+    "madeopseoyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "맛없어요",
+    "madeopseoyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute les deux à la suite. C'est bon."
+   ],
+   [
+    "z",
+    "맛있어요.",
+    "Masisseoyo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Ce n'est pas bon."
+   ],
+   [
+    "z",
+    "맛없어요.",
+    "Madeopseoyo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Ce n'est pas bon."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "맛없어요.",
+    "Madeopseoyo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est bon ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "맛있어요?",
+    "Masisseoyo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Ce, vraiment"
+   ],
+   [
+    "f",
+    "Pour dire ce, ou cette, un tout petit mot, devant la chose."
+   ],
+   [
+    "z",
+    "이",
+    "i"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "이",
+    "i"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ce café."
+   ],
+   [
+    "z",
+    "이 커피",
+    "I keopi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "이 커피",
+    "I keopi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ce café est bon."
+   ],
+   [
+    "z",
+    "이 커피는 맛있어요.",
+    "I keopineun masisseoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이 커피는 맛있어요.",
+    "I keopineun masisseoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ce"
+   ],
+   [
+    "z",
+    "이",
+    "i"
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "커피는",
+    "keopineun"
+   ],
+   [
+    "fw",
+    "être bon"
+   ],
+   [
+    "z",
+    "맛있어요",
+    "masisseoyo"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : ce café, en parlant de lui, est bon. Le petit mot du thème, et le verbe à la fin."
+   ],
+   [
+    "f",
+    "Ce café est bon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 커피는 맛있어요.",
+    "I keopineun masisseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ce thé n'est pas bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이 차는 맛없어요.",
+    "I chaneun madeopseoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vraiment."
+   ],
+   [
+    "z",
+    "정말",
+    "jeongmal"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "정말",
+    "jeongmal"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il se met juste devant le verbe. C'est vraiment bon !"
+   ],
+   [
+    "z",
+    "정말 맛있어요!",
+    "Jeongmal masisseoyo!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "정말 맛있어요!",
+    "Jeongmal masisseoyo!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est vraiment bon !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "정말 맛있어요!",
+    "Jeongmal masisseoyo!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, c'est vraiment bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "네, 정말 맛있어요.",
+    "Ne, jeongmal masisseoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce café est vraiment bon."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "이 커피는 정말 맛있어요.",
+    "I keopineun jeongmal masisseoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Cher, pas cher"
+   ],
+   [
+    "f",
+    "C'est cher."
+   ],
+   [
+    "z",
+    "비싸요",
+    "bissayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "비싸요",
+    "bissayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le milieu : ssa. Une consonne serrée, sèche, sans souffle."
+   ],
+   [
+    "f",
+    "Et ce n'est pas cher : un autre mot, le même son serré."
+   ],
+   [
+    "z",
+    "싸요",
+    "ssayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "싸요",
+    "ssayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est cher ?"
+   ],
+   [
+    "z",
+    "비싸요?",
+    "Bissayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "비싸요?",
+    "Bissayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est cher ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "비싸요?",
+    "Bissayo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Non, ce n'est pas cher."
+   ],
+   [
+    "z",
+    "아니요, 싸요.",
+    "Aniyo, ssayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "아니요, 싸요.",
+    "Aniyo, ssayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, ce n'est pas cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "아니요, 싸요.",
+    "Aniyo, ssayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "On peut aussi garder cher, et ajouter ne pas. Le café n'est pas cher."
+   ],
+   [
+    "z",
+    "커피는 안 비싸요.",
+    "Keopineun an bissayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피는 안 비싸요.",
+    "Keopineun an bissayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "커피는",
+    "keopineun"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "안",
+    "an"
+   ],
+   [
+    "fw",
+    "être cher"
+   ],
+   [
+    "z",
+    "비싸요",
+    "bissayo"
+   ],
+   [
+    "f",
+    "Le café n'est pas cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피는 안 비싸요.",
+    "Keopineun an bissayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce thé est vraiment cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 차는 정말 비싸요.",
+    "I chaneun jeongmal bissayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Un peu"
+   ],
+   [
+    "f",
+    "Un peu."
+   ],
+   [
+    "z",
+    "좀",
+    "jom"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "좀",
+    "jom"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Lui aussi, juste devant le verbe. Ce thé est un peu cher."
+   ],
+   [
+    "z",
+    "이 차는 좀 비싸요.",
+    "I chaneun jom bissayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이 차는 좀 비싸요.",
+    "I chaneun jom bissayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ce"
+   ],
+   [
+    "z",
+    "이",
+    "i"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "차는",
+    "chaneun"
+   ],
+   [
+    "fw",
+    "un peu"
+   ],
+   [
+    "z",
+    "좀",
+    "jom"
+   ],
+   [
+    "fw",
+    "être cher"
+   ],
+   [
+    "z",
+    "비싸요",
+    "bissayo"
+   ],
+   [
+    "f",
+    "Ce thé est un peu cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이 차는 좀 비싸요.",
+    "I chaneun jom bissayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Séoul, c'est un peu cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "서울은 좀 비싸요.",
+    "Seoureun jom bissayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Paris, c'est vraiment cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "파리는 정말 비싸요.",
+    "Parineun jeongmal bissayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Un peu sert aussi à adoucir une demande. De l'eau, s'il vous plaît, un peu."
+   ],
+   [
+    "z",
+    "물 좀 주세요.",
+    "Mul jom juseyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "물 좀 주세요.",
+    "Mul jom juseyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "De l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "물 좀 주세요.",
+    "Mul jom juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "C'est bon ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "맛있어요?",
+    "Masisseoyo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Oui, c'est vraiment bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "네, 정말 맛있어요.",
+    "Ne, jeongmal masisseoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce café est un peu cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 커피는 좀 비싸요.",
+    "I keopineun jom bissayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ce thé n'est pas bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이 차는 맛없어요.",
+    "I chaneun madeopseoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Séoul, c'est un peu cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "서울은 좀 비싸요.",
+    "Seoureun jom bissayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "아니요, 싸요.",
+    "Aniyo, ssayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "차 좀 주세요.",
+    "Cha jom juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "이 커피 맛있어요?",
+    "I keopi masisseoyo?"
+   ],
+   [
+    "z",
+    "네, 정말 맛있어요!",
+    "Ne, jeongmal masisseoyo!"
+   ],
+   [
+    "z",
+    "비싸요?",
+    "Bissayo?"
+   ],
+   [
+    "z",
+    "아니요, 안 비싸요. 싸요.",
+    "Aniyo, an bissayo. ssayo."
+   ],
+   [
+    "z",
+    "저도 커피 주세요.",
+    "Jeodo keopi juseyo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "이 커피 맛있어요?",
+    "I keopi masisseoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce café est bon ?"
+   ],
+   [
+    "z",
+    "네, 정말 맛있어요!",
+    "Ne, jeongmal masisseoyo!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, c'est vraiment bon !"
+   ],
+   [
+    "z",
+    "비싸요?",
+    "Bissayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est cher ?"
+   ],
+   [
+    "z",
+    "아니요, 안 비싸요. 싸요.",
+    "Aniyo, an bissayo. ssayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas cher. C'est bon marché."
+   ],
+   [
+    "z",
+    "저도 커피 주세요.",
+    "Jeodo keopi juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café pour moi aussi, s'il vous plaît."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en coréen."
+   ],
+   [
+    "f",
+    "Ce café est bon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 커피는 맛있어요.",
+    "I keopineun masisseoyo."
+   ],
+   [
+    "f",
+    "C'est vraiment bon !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "정말 맛있어요!",
+    "Jeongmal masisseoyo!"
+   ],
+   [
+    "f",
+    "Ce thé est un peu cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이 차는 좀 비싸요.",
+    "I chaneun jom bissayo."
+   ],
+   [
+    "f",
+    "C'est cher ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "비싸요?",
+    "Bissayo?"
+   ],
+   [
+    "f",
+    "Le café n'est pas cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피는 안 비싸요.",
+    "Keopineun an bissayo."
+   ],
+   [
+    "f",
+    "Ce thé n'est pas bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이 차는 맛없어요.",
+    "I chaneun madeopseoyo."
+   ],
+   [
+    "f",
+    "Tu bois quoi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "뭐 마셔요?",
+    "Mwo masyeoyo?"
+   ],
+   [
+    "f",
+    "Mon ami ne vient pas aujourd'hui."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "친구는 오늘 안 와요.",
+    "Chinguneun oneul an wayo."
+   ],
+   [
+    "f",
+    "Oui, c'est vraiment bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "네, 정말 맛있어요.",
+    "Ne, jeongmal masisseoyo."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire si c'est bon, si c'est cher, vraiment et un peu. Et sans verbe être : c'est bon est déjà un verbe."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-7": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 8. Au marché."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à acheter, à demander le prix, et à dire c'est, devant un nom."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en coréen avant moi."
+   ],
+   [
+    "f",
+    "Ce café est bon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 커피는 맛있어요.",
+    "I keopineun masisseoyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ce thé est un peu cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이 차는 좀 비싸요.",
+    "I chaneun jom bissayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "아니요, 싸요.",
+    "Aniyo, ssayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est vraiment bon !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "정말 맛있어요!",
+    "Jeongmal masisseoyo!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à Séoul avec mon mari."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "남편하고 같이 서울에 가요.",
+    "Nampyeonhago gachi Seoure gayo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Moi aussi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les trois consonnes du coréen."
+   ],
+   [
+    "f",
+    "Douce."
+   ],
+   [
+    "z",
+    "바",
+    "ba"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Soufflée."
+   ],
+   [
+    "z",
+    "파",
+    "pa"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Serrée."
+   ],
+   [
+    "z",
+    "빠",
+    "ppa"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la consonne est douce, soufflée, ou serrée."
+   ],
+   [
+    "z",
+    "짜요",
+    "jjayo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "바지",
+    "baji"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "탈",
+    "tal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "공",
+    "gong"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "까치",
+    "kkachi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "코",
+    "ko"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "꼬리",
+    "kkori"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Le marché, acheter"
+   ],
+   [
+    "f",
+    "Le marché."
+   ],
+   [
+    "z",
+    "시장",
+    "sijang"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "시장",
+    "sijang"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "z",
+    "시장에 가요.",
+    "Sijange gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "시장에 가요.",
+    "Sijange gayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "시장에 가요.",
+    "Sijange gayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, je vais au marché avec ma femme."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "내일 아내하고 같이 시장에 가요.",
+    "Naeil anaehago gachi sijange gayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Acheter."
+   ],
+   [
+    "z",
+    "사요",
+    "sayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "사요",
+    "sayo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Attention : ce n'est pas cher se dit ssa, yo, avec une consonne serrée. Acheter se dit sa, yo, tout doux. Écoute."
+   ],
+   [
+    "f",
+    "Acheter."
+   ],
+   [
+    "z",
+    "사요.",
+    "Sayo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "z",
+    "싸요.",
+    "Ssayo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "La pomme."
+   ],
+   [
+    "z",
+    "사과",
+    "sagwa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "사과",
+    "sagwa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et le kimchi, le chou pimenté qu'on mange à chaque repas."
+   ],
+   [
+    "z",
+    "김치",
+    "gimchi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "김치",
+    "gimchi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comme pour boire : la chose, le petit mot de l'objet, puis acheter. Et le lieu de l'action avec eseo."
+   ],
+   [
+    "f",
+    "J'achète des pommes au marché."
+   ],
+   [
+    "z",
+    "시장에서 사과를 사요.",
+    "Sijangeseo sagwareul sayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "시장에서 사과를 사요.",
+    "Sijangeseo sagwareul sayo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "au marché"
+   ],
+   [
+    "z",
+    "시장에서",
+    "sijangeseo"
+   ],
+   [
+    "fw",
+    "pommes"
+   ],
+   [
+    "z",
+    "사과를",
+    "sagwareul"
+   ],
+   [
+    "fw",
+    "acheter"
+   ],
+   [
+    "z",
+    "사요",
+    "sayo"
+   ],
+   [
+    "f",
+    "J'achète des pommes au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "시장에서 사과를 사요.",
+    "Sijangeseo sagwareul sayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu achètes du kimchi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "김치를 사요?",
+    "Gimchireul sayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, j'achète du kimchi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "네, 김치 사요.",
+    "Ne, gimchi sayo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je n'achète pas de pommes."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 사과를 안 사요.",
+    "Jeoneun sagwareul an sayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Combien, c'est"
+   ],
+   [
+    "f",
+    "Combien."
+   ],
+   [
+    "z",
+    "얼마",
+    "eolma"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "얼마",
+    "eolma"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire c'est, devant un nom, on ajoute une fin au nom. Après une consonne, c'est i, é, yo."
+   ],
+   [
+    "z",
+    "이에요",
+    "ieyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "이에요",
+    "ieyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Après une voyelle, c'est plus court : yé, yo."
+   ],
+   [
+    "z",
+    "예요",
+    "yeyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "예요",
+    "yeyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Combien finit par une voyelle. C'est combien ?"
+   ],
+   [
+    "z",
+    "얼마예요",
+    "eolmayeyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "얼마예요",
+    "eolmayeyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le kimchi, c'est combien ?"
+   ],
+   [
+    "z",
+    "김치 얼마예요?",
+    "Gimchi eolmayeyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "김치 얼마예요?",
+    "Gimchi eolmayeyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "kimchi"
+   ],
+   [
+    "z",
+    "김치",
+    "gimchi"
+   ],
+   [
+    "fw",
+    "combien être"
+   ],
+   [
+    "z",
+    "얼마예요",
+    "eolmayeyo"
+   ],
+   [
+    "f",
+    "Le kimchi, c'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "김치 얼마예요?",
+    "Gimchi eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Les pommes, c'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "사과는 얼마예요?",
+    "Sagwaneun eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce café, c'est combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 커피는 얼마예요?",
+    "I keopineun eolmayeyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Mille wons"
+   ],
+   [
+    "f",
+    "La monnaie coréenne, le won."
+   ],
+   [
+    "z",
+    "원",
+    "won"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "원",
+    "won"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et mille."
+   ],
+   [
+    "z",
+    "천",
+    "cheon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "천",
+    "cheon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mille wons. Won finit par une consonne : on dit i, é, yo."
+   ],
+   [
+    "z",
+    "천 원이에요.",
+    "Cheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "천 원이에요.",
+    "Cheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "mille"
+   ],
+   [
+    "z",
+    "천",
+    "cheon"
+   ],
+   [
+    "fw",
+    "wons être"
+   ],
+   [
+    "z",
+    "원이에요",
+    "wonieyo"
+   ],
+   [
+    "f",
+    "C'est mille wons."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "천 원이에요.",
+    "Cheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cette pomme coûte mille wons."
+   ],
+   [
+    "z",
+    "이 사과는 천 원이에요.",
+    "I sagwaneun cheon wonieyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 사과는 천 원이에요.",
+    "I sagwaneun cheon wonieyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "cette"
+   ],
+   [
+    "z",
+    "이",
+    "i"
+   ],
+   [
+    "fw",
+    "pomme"
+   ],
+   [
+    "z",
+    "사과는",
+    "sagwaneun"
+   ],
+   [
+    "fw",
+    "mille"
+   ],
+   [
+    "z",
+    "천",
+    "cheon"
+   ],
+   [
+    "fw",
+    "wons être"
+   ],
+   [
+    "z",
+    "원이에요",
+    "wonieyo"
+   ],
+   [
+    "f",
+    "Cette pomme coûte mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 사과는 천 원이에요.",
+    "I sagwaneun cheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le kimchi coûte mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "김치는 천 원이에요.",
+    "Gimchineun cheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ce n'est vraiment pas cher !"
+   ],
+   [
+    "z",
+    "정말 싸요!",
+    "Jeongmal ssayo!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "정말 싸요!",
+    "Jeongmal ssayo!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ce n'est vraiment pas cher !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "정말 싸요!",
+    "Jeongmal ssayo!"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Les pommes, c'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "사과는 얼마예요?",
+    "Sagwaneun eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est mille wons."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "천 원이에요.",
+    "Cheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est vraiment pas cher !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "정말 싸요!",
+    "Jeongmal ssayo!"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "J'achète des pommes au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "시장에서 사과를 사요.",
+    "Sijangeseo sagwareul sayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le kimchi, c'est bon ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "김치 맛있어요?",
+    "Gimchi masisseoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, c'est vraiment bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "네, 정말 맛있어요.",
+    "Ne, jeongmal masisseoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du kimchi, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "김치 주세요.",
+    "Gimchi juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "안녕하세요. 사과 얼마예요?",
+    "Annyeonghaseyo. sagwa eolmayeyo?"
+   ],
+   [
+    "z",
+    "이 사과는 천 원이에요.",
+    "I sagwaneun cheon wonieyo."
+   ],
+   [
+    "z",
+    "정말 싸요! 김치는 얼마예요?",
+    "Jeongmal ssayo! gimchineun eolmayeyo?"
+   ],
+   [
+    "z",
+    "김치도 천 원이에요. 정말 맛있어요.",
+    "Gimchido cheon wonieyo. jeongmal masisseoyo."
+   ],
+   [
+    "z",
+    "사과하고 김치 주세요.",
+    "Sagwahago gimchi juseyo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "안녕하세요. 사과 얼마예요?",
+    "Annyeonghaseyo. sagwa eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Les pommes, c'est combien ?"
+   ],
+   [
+    "z",
+    "이 사과는 천 원이에요.",
+    "I sagwaneun cheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cette pomme coûte mille wons."
+   ],
+   [
+    "z",
+    "정말 싸요! 김치는 얼마예요?",
+    "Jeongmal ssayo! gimchineun eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est vraiment pas cher ! Et le kimchi, c'est combien ?"
+   ],
+   [
+    "z",
+    "김치도 천 원이에요. 정말 맛있어요.",
+    "Gimchido cheon wonieyo. jeongmal masisseoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le kimchi aussi, c'est mille wons. Il est vraiment bon."
+   ],
+   [
+    "z",
+    "사과하고 김치 주세요.",
+    "Sagwahago gimchi juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Des pommes et du kimchi, s'il vous plaît."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en coréen."
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "시장에 가요.",
+    "Sijange gayo."
+   ],
+   [
+    "f",
+    "J'achète des pommes au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "시장에서 사과를 사요.",
+    "Sijangeseo sagwareul sayo."
+   ],
+   [
+    "f",
+    "Le kimchi, c'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "김치 얼마예요?",
+    "Gimchi eolmayeyo?"
+   ],
+   [
+    "f",
+    "C'est mille wons."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "천 원이에요.",
+    "Cheon wonieyo."
+   ],
+   [
+    "f",
+    "Cette pomme coûte mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 사과는 천 원이에요.",
+    "I sagwaneun cheon wonieyo."
+   ],
+   [
+    "f",
+    "Tu achètes du kimchi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "김치를 사요?",
+    "Gimchireul sayo?"
+   ],
+   [
+    "f",
+    "Ce café est bon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 커피는 맛있어요.",
+    "I keopineun masisseoyo."
+   ],
+   [
+    "f",
+    "Moi aussi, je vais à Séoul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "저도 서울에 가요.",
+    "Jeodo Seoure gayo."
+   ],
+   [
+    "f",
+    "Moi, je n'achète pas de pommes."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "저는 사과를 안 사요.",
+    "Jeoneun sagwareul an sayo."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant acheter, demander combien, et dire c'est, après un nom."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-8": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 9. Combien ça coûte ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à compter les prix : deux mille, trois mille, dix mille wons."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en coréen avant moi."
+   ],
+   [
+    "f",
+    "Le kimchi, c'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "김치 얼마예요?",
+    "Gimchi eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est mille wons."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "천 원이에요.",
+    "Cheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'achète des pommes au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "시장에서 사과를 사요.",
+    "Sijangeseo sagwareul sayo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu achètes du kimchi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "김치를 사요?",
+    "Gimchireul sayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je bois du café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피를 마셔요.",
+    "Keopireul masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에서 왔어요?",
+    "Eodieseo wasseoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les trois consonnes du coréen."
+   ],
+   [
+    "f",
+    "Douce."
+   ],
+   [
+    "z",
+    "자",
+    "ja"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Soufflée."
+   ],
+   [
+    "z",
+    "차",
+    "cha"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Serrée."
+   ],
+   [
+    "z",
+    "짜",
+    "jja"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la consonne est douce, soufflée, ou serrée."
+   ],
+   [
+    "z",
+    "가방",
+    "gabang"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "책",
+    "chaek"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "땀",
+    "ttam"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "기차",
+    "gicha"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "뿔",
+    "ppul"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "콩",
+    "kong"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "자요",
+    "jayo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Deux, trois mille"
+   ],
+   [
+    "f",
+    "Pour les prix, le coréen a des nombres à lui. Bonne nouvelle : ils se collent devant mille, comme en français."
+   ],
+   [
+    "f",
+    "Mille, tout seul, tu le connais."
+   ],
+   [
+    "z",
+    "천",
+    "cheon"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Deux, pour les prix."
+   ],
+   [
+    "z",
+    "이",
+    "i"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "이",
+    "i"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est le même son que ce, dans ce café. Le sens se comprend tout seul. Deux mille."
+   ],
+   [
+    "z",
+    "이천",
+    "icheon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "이천",
+    "icheon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est deux mille wons."
+   ],
+   [
+    "z",
+    "이천 원이에요.",
+    "Icheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "이천 원이에요.",
+    "Icheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "deux mille"
+   ],
+   [
+    "z",
+    "이천",
+    "icheon"
+   ],
+   [
+    "fw",
+    "wons être"
+   ],
+   [
+    "z",
+    "원이에요",
+    "wonieyo"
+   ],
+   [
+    "f",
+    "C'est deux mille wons."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이천 원이에요.",
+    "Icheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Trois."
+   ],
+   [
+    "z",
+    "삼",
+    "sam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "삼",
+    "sam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Trois mille."
+   ],
+   [
+    "z",
+    "삼천",
+    "samcheon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "삼천",
+    "samcheon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est trois mille wons."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "삼천 원이에요.",
+    "Samcheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Les pommes coûtent trois mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "사과는 삼천 원이에요.",
+    "Sagwaneun samcheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Quatre, cinq"
+   ],
+   [
+    "f",
+    "Quatre."
+   ],
+   [
+    "z",
+    "사",
+    "sa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "사",
+    "sa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore un son que tu connais : acheter, sans la fin yo. Quatre mille."
+   ],
+   [
+    "z",
+    "사천",
+    "sacheon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "사천",
+    "sacheon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Les pommes coûtent quatre mille wons ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "사과는 사천 원이에요?",
+    "Sagwaneun sacheon wonieyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, trois mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "아니요, 삼천 원이에요.",
+    "Aniyo, samcheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Cinq."
+   ],
+   [
+    "z",
+    "오",
+    "o"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "오",
+    "o"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cinq mille."
+   ],
+   [
+    "z",
+    "오천",
+    "ocheon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "오천",
+    "ocheon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le kimchi coûte cinq mille wons."
+   ],
+   [
+    "z",
+    "김치는 오천 원이에요.",
+    "Gimchineun ocheon wonieyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "김치는 오천 원이에요.",
+    "Gimchineun ocheon wonieyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Le kimchi coûte cinq mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "김치는 오천 원이에요.",
+    "Gimchineun ocheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le café coûte cinq mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "커피는 오천 원이에요.",
+    "Keopineun ocheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Écoute les quatre à la suite. Deux mille, trois mille, quatre mille, cinq mille."
+   ],
+   [
+    "z",
+    "이천, 삼천, 사천, 오천.",
+    "Icheon, samcheon, sacheon, ocheon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "이천, 삼천, 사천, 오천.",
+    "Icheon, samcheon, sacheon, ocheon."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Dix mille"
+   ],
+   [
+    "f",
+    "Maintenant, une chose surprenante. En coréen, on ne compte pas par mille, mais par dix mille. Dix mille a son propre mot."
+   ],
+   [
+    "z",
+    "만",
+    "man"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "만",
+    "man"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Dix mille wons : c'est le prix d'un repas simple. C'est dix mille wons."
+   ],
+   [
+    "z",
+    "만 원이에요.",
+    "Man wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "만 원이에요.",
+    "Man wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est dix mille wons."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "만 원이에요.",
+    "Man wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vingt mille, c'est donc : deux dix mille."
+   ],
+   [
+    "z",
+    "이만",
+    "iman"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "이만",
+    "iman"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ce thé coûte vingt mille wons ?"
+   ],
+   [
+    "z",
+    "이 차는 이만 원이에요?",
+    "I chaneun iman wonieyo?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 차는 이만 원이에요?",
+    "I chaneun iman wonieyo?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ce"
+   ],
+   [
+    "z",
+    "이",
+    "i"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "차는",
+    "chaneun"
+   ],
+   [
+    "fw",
+    "deux dix mille"
+   ],
+   [
+    "z",
+    "이만",
+    "iman"
+   ],
+   [
+    "fw",
+    "wons être"
+   ],
+   [
+    "z",
+    "원이에요",
+    "wonieyo"
+   ],
+   [
+    "f",
+    "Tu entends ? Le premier mot, ce, et le mot deux ont le même son. Le sens fait la différence."
+   ],
+   [
+    "f",
+    "Ce thé coûte vingt mille wons ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 차는 이만 원이에요?",
+    "I chaneun iman wonieyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est vraiment cher !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "정말 비싸요!",
+    "Jeongmal bissayo!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "En tout"
+   ],
+   [
+    "f",
+    "En tout."
+   ],
+   [
+    "z",
+    "모두",
+    "modu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "모두",
+    "modu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est combien, en tout ?"
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "en tout"
+   ],
+   [
+    "z",
+    "모두",
+    "modu"
+   ],
+   [
+    "fw",
+    "combien être"
+   ],
+   [
+    "z",
+    "얼마예요",
+    "eolmayeyo"
+   ],
+   [
+    "f",
+    "C'est combien, en tout ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dix mille wons en tout."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "모두 만 원이에요.",
+    "Modu man wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq mille wons en tout."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "모두 오천 원이에요.",
+    "Modu ocheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vingt mille wons en tout ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "모두 이만 원이에요?",
+    "Modu iman wonieyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Les pommes, c'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "사과는 얼마예요?",
+    "Sagwaneun eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est quatre mille wons."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "사천 원이에요.",
+    "Sacheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est un peu cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "좀 비싸요.",
+    "Jom bissayo."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le kimchi coûte deux mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "김치는 이천 원이에요.",
+    "Gimchineun icheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ce n'est vraiment pas cher !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "정말 싸요!",
+    "Jeongmal ssayo!"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est combien, en tout ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café coûte quatre mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "커피는 사천 원이에요.",
+    "Keopineun sacheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "이 김치 얼마예요?",
+    "I gimchi eolmayeyo?"
+   ],
+   [
+    "z",
+    "이천 원이에요.",
+    "Icheon wonieyo."
+   ],
+   [
+    "z",
+    "사과는 얼마예요?",
+    "Sagwaneun eolmayeyo?"
+   ],
+   [
+    "z",
+    "사과는 삼천 원이에요.",
+    "Sagwaneun samcheon wonieyo."
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "z",
+    "모두 오천 원이에요.",
+    "Modu ocheon wonieyo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "이 김치 얼마예요?",
+    "I gimchi eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce kimchi, c'est combien ?"
+   ],
+   [
+    "z",
+    "이천 원이에요.",
+    "Icheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est deux mille wons."
+   ],
+   [
+    "z",
+    "사과는 얼마예요?",
+    "Sagwaneun eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et les pommes, c'est combien ?"
+   ],
+   [
+    "z",
+    "사과는 삼천 원이에요.",
+    "Sagwaneun samcheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Les pommes coûtent trois mille wons."
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est combien, en tout ?"
+   ],
+   [
+    "z",
+    "모두 오천 원이에요.",
+    "Modu ocheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq mille wons en tout."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en coréen."
+   ],
+   [
+    "f",
+    "C'est deux mille wons."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이천 원이에요.",
+    "Icheon wonieyo."
+   ],
+   [
+    "f",
+    "C'est trois mille wons."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "삼천 원이에요.",
+    "Samcheon wonieyo."
+   ],
+   [
+    "f",
+    "Le kimchi coûte cinq mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "김치는 오천 원이에요.",
+    "Gimchineun ocheon wonieyo."
+   ],
+   [
+    "f",
+    "C'est combien, en tout ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "f",
+    "Dix mille wons en tout."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "모두 만 원이에요.",
+    "Modu man wonieyo."
+   ],
+   [
+    "f",
+    "Ce thé coûte vingt mille wons ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 차는 이만 원이에요?",
+    "I chaneun iman wonieyo?"
+   ],
+   [
+    "f",
+    "C'est vraiment cher !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "정말 비싸요!",
+    "Jeongmal bissayo!"
+   ],
+   [
+    "f",
+    "C'est mille wons."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "천 원이에요.",
+    "Cheon wonieyo."
+   ],
+   [
+    "f",
+    "Tu bois de l'eau ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "물을 마셔요?",
+    "Mureul masyeoyo?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant compter les prix, jusqu'à vingt mille wons, et demander combien en tout."
+   ],
+   [
+    "f",
+    "Demain, la leçon suivante commencera par ces phrases."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-9": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon 10. Au café, à Hongdae."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à commander une, deux ou trois boissons, et à appeler le serveur."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en coréen avant moi."
+   ],
+   [
+    "f",
+    "C'est deux mille wons."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "이천 원이에요.",
+    "Icheon wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est combien, en tout ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dix mille wons en tout."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "모두 만 원이에요.",
+    "Modu man wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café coûte cinq mille wons."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "커피는 오천 원이에요.",
+    "Keopineun ocheon wonieyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est bon ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "맛있어요?",
+    "Masisseoyo?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "어디에 살아요?",
+    "Eodie sarayo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les trois consonnes du coréen."
+   ],
+   [
+    "f",
+    "Douce."
+   ],
+   [
+    "z",
+    "다",
+    "da"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Soufflée."
+   ],
+   [
+    "z",
+    "타",
+    "ta"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Serrée."
+   ],
+   [
+    "z",
+    "따",
+    "tta"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la consonne est douce, soufflée, ou serrée."
+   ],
+   [
+    "z",
+    "두부",
+    "dubu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "코",
+    "ko"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "도시",
+    "dosi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "쪽",
+    "jjok"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "z",
+    "택시",
+    "taeksi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est soufflée."
+   ],
+   [
+    "z",
+    "고기",
+    "gogi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est douce."
+   ],
+   [
+    "z",
+    "빵",
+    "ppang"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est serrée."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Appeler"
+   ],
+   [
+    "f",
+    "Dans un café, pour appeler le serveur, on dit simplement : ici !"
+   ],
+   [
+    "z",
+    "여기요",
+    "yeogiyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "여기요",
+    "yeogiyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Yeo, gi, yo. Avec yo, c'est poli. C'est l'équivalent de s'il vous plaît, quand on appelle."
+   ],
+   [
+    "f",
+    "S'il vous plaît !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "여기요!",
+    "Yeogiyo!"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "S'il vous plaît ! Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "여기요! 커피 주세요.",
+    "Yeogiyo! keopi juseyo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Une tasse"
+   ],
+   [
+    "f",
+    "Pour compter des choses, le coréen utilise une autre série de nombres. Les nombres des prix servent à l'argent ; ceux-ci servent aux choses."
+   ],
+   [
+    "f",
+    "Un, devant une chose qu'on compte."
+   ],
+   [
+    "z",
+    "한",
+    "han"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "한",
+    "han"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et la tasse, ou le verre."
+   ],
+   [
+    "z",
+    "잔",
+    "jan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "잔",
+    "jan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une tasse."
+   ],
+   [
+    "z",
+    "한 잔",
+    "Han jan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "한 잔",
+    "Han jan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "L'ordre est : la boisson, puis le nombre, puis tasse. Une tasse de café, s'il vous plaît."
+   ],
+   [
+    "z",
+    "커피 한 잔 주세요.",
+    "Keopi han jan juseyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피 한 잔 주세요.",
+    "Keopi han jan juseyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "커피",
+    "keopi"
+   ],
+   [
+    "fw",
+    "un"
+   ],
+   [
+    "z",
+    "한",
+    "han"
+   ],
+   [
+    "fw",
+    "tasse"
+   ],
+   [
+    "z",
+    "잔",
+    "jan"
+   ],
+   [
+    "fw",
+    "donnez-moi"
+   ],
+   [
+    "z",
+    "주세요",
+    "juseyo"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : café, une tasse, donnez-moi."
+   ],
+   [
+    "f",
+    "Une tasse de café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피 한 잔 주세요.",
+    "Keopi han jan juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un verre d'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "물 한 잔 주세요.",
+    "Mul han jan juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je bois une tasse de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피 한 잔 마셔요.",
+    "Keopi han jan masyeoyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Deux, trois"
+   ],
+   [
+    "f",
+    "Deux, devant une chose qu'on compte."
+   ],
+   [
+    "z",
+    "두",
+    "du"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "두",
+    "du"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Trois."
+   ],
+   [
+    "z",
+    "세",
+    "se"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "세",
+    "se"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : une tasse, deux tasses, trois tasses."
+   ],
+   [
+    "z",
+    "한 잔, 두 잔, 세 잔.",
+    "Han jan, du jan, se jan."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "한 잔, 두 잔, 세 잔.",
+    "Han jan, du jan, se jan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Trois thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "차 세 잔 주세요.",
+    "Cha se jan juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux cafés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피 두 잔 주세요.",
+    "Keopi du jan juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Les deux séries ne se mélangent pas. Écoute. Deux mille wons."
+   ],
+   [
+    "z",
+    "이천 원",
+    "Icheon won"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Deux tasses."
+   ],
+   [
+    "z",
+    "두 잔",
+    "Du jan"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "sec",
+    "Latte, glacé"
+   ],
+   [
+    "f",
+    "Le café au lait, le latte. Écoute comme il est dit à la coréenne."
+   ],
+   [
+    "z",
+    "라테",
+    "rate"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "라테",
+    "rate"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Glacé. Un mot venu de l'anglais, lui aussi."
+   ],
+   [
+    "z",
+    "아이스",
+    "aiseu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "아이스",
+    "aiseu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il se met devant la boisson, comme en anglais. Un latte glacé."
+   ],
+   [
+    "z",
+    "아이스 라테",
+    "Aiseu rate"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "아이스 라테",
+    "Aiseu rate"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deux lattes, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "라테 두 잔 주세요.",
+    "Rate du jan juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux cafés glacés, s'il vous plaît."
+   ],
+   [
+    "z",
+    "아이스 커피 두 잔 주세요.",
+    "Aiseu keopi du jan juseyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "아이스 커피 두 잔 주세요.",
+    "Aiseu keopi du jan juseyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Deux cafés glacés, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "아이스 커피 두 잔 주세요.",
+    "Aiseu keopi du jan juseyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le latte glacé est bon ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "아이스 라테 맛있어요?",
+    "Aiseu rate masisseoyo?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour un prix, on garde l'ordre : la boisson, le nombre, tasse. Un latte coûte cinq mille wons."
+   ],
+   [
+    "z",
+    "라테 한 잔은 오천 원이에요.",
+    "Rate han janeun ocheon wonieyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "라테 한 잔은 오천 원이에요.",
+    "Rate han janeun ocheon wonieyo."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Un latte coûte cinq mille wons."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "라테 한 잔은 오천 원이에요.",
+    "Rate han janeun ocheon wonieyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Trois cafés, ça fait dix mille wons."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "커피 세 잔은 만 원이에요.",
+    "Keopi se janeun man wonieyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "S'il vous plaît !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "여기요!",
+    "Yeogiyo!"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deux lattes glacés, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "아이스 라테 두 잔 주세요.",
+    "Aiseu rate du jan juseyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "C'est combien, en tout ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dix mille wons en tout."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "모두 만 원이에요.",
+    "Modu man wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un verre d'eau aussi, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "물도 한 잔 주세요.",
+    "Muldo han jan juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce latte est vraiment bon."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "이 라테는 정말 맛있어요.",
+    "I rateneun jeongmal masisseoyo."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Trois thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "차 세 잔 주세요.",
+    "Cha se jan juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "여기요!",
+    "Yeogiyo!"
+   ],
+   [
+    "z",
+    "네. 뭐 마셔요?",
+    "Ne. mwo masyeoyo?"
+   ],
+   [
+    "z",
+    "아이스 라테 두 잔 주세요.",
+    "Aiseu rate du jan juseyo."
+   ],
+   [
+    "z",
+    "물도 한 잔 주세요.",
+    "Muldo han jan juseyo."
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "z",
+    "만 원이에요.",
+    "Man wonieyo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "여기요!",
+    "Yeogiyo!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "S'il vous plaît !"
+   ],
+   [
+    "z",
+    "네. 뭐 마셔요?",
+    "Ne. mwo masyeoyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. Vous buvez quoi ?"
+   ],
+   [
+    "z",
+    "아이스 라테 두 잔 주세요.",
+    "Aiseu rate du jan juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux lattes glacés, s'il vous plaît."
+   ],
+   [
+    "z",
+    "물도 한 잔 주세요.",
+    "Muldo han jan juseyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un verre d'eau aussi, s'il vous plaît."
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est combien, en tout ?"
+   ],
+   [
+    "z",
+    "만 원이에요.",
+    "Man wonieyo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est dix mille wons."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en coréen."
+   ],
+   [
+    "f",
+    "Une tasse de café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "커피 한 잔 주세요.",
+    "Keopi han jan juseyo."
+   ],
+   [
+    "f",
+    "Deux lattes, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "라테 두 잔 주세요.",
+    "Rate du jan juseyo."
+   ],
+   [
+    "f",
+    "S'il vous plaît !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "여기요!",
+    "Yeogiyo!"
+   ],
+   [
+    "f",
+    "Trois thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "차 세 잔 주세요.",
+    "Cha se jan juseyo."
+   ],
+   [
+    "f",
+    "Deux cafés glacés, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "아이스 커피 두 잔 주세요.",
+    "Aiseu keopi du jan juseyo."
+   ],
+   [
+    "f",
+    "Un latte coûte cinq mille wons."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "라테 한 잔은 오천 원이에요.",
+    "Rate han janeun ocheon wonieyo."
+   ],
+   [
+    "f",
+    "C'est combien, en tout ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "모두 얼마예요?",
+    "Modu eolmayeyo?"
+   ],
+   [
+    "f",
+    "Ce café est bon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "이 커피는 맛있어요.",
+    "I keopineun masisseoyo."
+   ],
+   [
+    "f",
+    "Le latte glacé est bon ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "아이스 라테 맛있어요?",
+    "Aiseu rate masisseoyo?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant commander une, deux ou trois boissons, et appeler le serveur."
+   ],
+   [
+    "f",
+    "Dix leçons déjà. Tout de suite après, un petit point pour faire le bilan."
+   ],
+   [
+    "w",
+    3000
+   ]
   ]
  },
  "vocab": {
@@ -18489,6 +24303,166 @@
     "fr": "travailler",
     "tgt": "일해요",
     "ro": "ilhaeyo"
+   }
+  ],
+  "0-0-5": [
+   {
+    "fr": "le café",
+    "tgt": "커피",
+    "ro": "keopi"
+   },
+   {
+    "fr": "le thé",
+    "tgt": "차",
+    "ro": "cha"
+   },
+   {
+    "fr": "l'eau",
+    "tgt": "물",
+    "ro": "mul"
+   },
+   {
+    "fr": "boire",
+    "tgt": "마셔요",
+    "ro": "masyeoyo"
+   },
+   {
+    "fr": "donnez-moi",
+    "tgt": "주세요",
+    "ro": "juseyo"
+   },
+   {
+    "fr": "quoi",
+    "tgt": "뭐",
+    "ro": "mwo"
+   }
+  ],
+  "0-0-6": [
+   {
+    "fr": "c'est bon",
+    "tgt": "맛있어요",
+    "ro": "masisseoyo"
+   },
+   {
+    "fr": "ce n'est pas bon",
+    "tgt": "맛없어요",
+    "ro": "madeopseoyo"
+   },
+   {
+    "fr": "c'est cher",
+    "tgt": "비싸요",
+    "ro": "bissayo"
+   },
+   {
+    "fr": "ce n'est pas cher",
+    "tgt": "싸요",
+    "ro": "ssayo"
+   },
+   {
+    "fr": "ce",
+    "tgt": "이",
+    "ro": "i"
+   },
+   {
+    "fr": "vraiment",
+    "tgt": "정말",
+    "ro": "jeongmal"
+   }
+  ],
+  "0-0-7": [
+   {
+    "fr": "acheter",
+    "tgt": "사요",
+    "ro": "sayo"
+   },
+   {
+    "fr": "le marché",
+    "tgt": "시장",
+    "ro": "sijang"
+   },
+   {
+    "fr": "la pomme",
+    "tgt": "사과",
+    "ro": "sagwa"
+   },
+   {
+    "fr": "le kimchi",
+    "tgt": "김치",
+    "ro": "gimchi"
+   },
+   {
+    "fr": "combien",
+    "tgt": "얼마",
+    "ro": "eolma"
+   },
+   {
+    "fr": "c'est",
+    "tgt": "이에요",
+    "ro": "ieyo"
+   }
+  ],
+  "0-0-8": [
+   {
+    "fr": "deux",
+    "tgt": "이",
+    "ro": "i"
+   },
+   {
+    "fr": "trois",
+    "tgt": "삼",
+    "ro": "sam"
+   },
+   {
+    "fr": "quatre",
+    "tgt": "사",
+    "ro": "sa"
+   },
+   {
+    "fr": "cinq",
+    "tgt": "오",
+    "ro": "o"
+   },
+   {
+    "fr": "dix mille",
+    "tgt": "만",
+    "ro": "man"
+   },
+   {
+    "fr": "en tout",
+    "tgt": "모두",
+    "ro": "modu"
+   }
+  ],
+  "0-0-9": [
+   {
+    "fr": "un",
+    "tgt": "한",
+    "ro": "han"
+   },
+   {
+    "fr": "deux",
+    "tgt": "두",
+    "ro": "du"
+   },
+   {
+    "fr": "trois",
+    "tgt": "세",
+    "ro": "se"
+   },
+   {
+    "fr": "tasse",
+    "tgt": "잔",
+    "ro": "jan"
+   },
+   {
+    "fr": "le café au lait",
+    "tgt": "라테",
+    "ro": "rate"
+   },
+   {
+    "fr": "glacé",
+    "tgt": "아이스",
+    "ro": "aiseu"
    }
   ]
  }

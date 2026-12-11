@@ -1,0 +1,114 @@
+// Leçon 10 — Au café, à Hongdae. Éléments : 한 두 세 잔 라테 아이스 여기요
+# Titre et objectif
+F Leçon 10. Au café, à Hongdae.
+F Aujourd'hui, tu vas apprendre à commander une, deux ou trois boissons, et à appeler le serveur.
+
+# Rappel
+F On commence par quelques phrases que tu connais. Dis-les en coréen avant moi.
+R C'est deux mille wons. | 이천 원이에요.
+R C'est combien, en tout ? | 모두 얼마예요?
+R Dix mille wons en tout. | 모두 만 원이에요.
+R Le café coûte cinq mille wons. | 커피는 오천 원이에요.
+R C'est bon ? | 맛있어요?
+R Tu habites où ? | 어디에 살아요?
+F Très bien.
+
+# Oreille
+
+# Appeler
+F Dans un café, pour appeler le serveur, on dit simplement : ici !
+NEW 여기요
+F Yeo, gi, yo. Avec yo, c'est poli. C'est l'équivalent de s'il vous plaît, quand on appelle.
+ASK S'il vous plaît ! | 여기요!
+ASK S'il vous plaît ! Un café, s'il vous plaît. | 여기요! 커피 주세요.
+
+# Une tasse
+F Pour compter des choses, le coréen utilise une autre série de nombres. Les nombres des prix servent à l'argent ; ceux-ci servent aux choses.
+F Un, devant une chose qu'on compte.
+NEW 한
+F Et la tasse, ou le verre.
+NEW 잔
+F Une tasse.
+NEW 한 잔
+F L'ordre est : la boisson, puis le nombre, puis tasse. Une tasse de café, s'il vous plaît.
+PH 커피 한 잔 주세요.
+LIT café|커피 ; un|한 ; tasse|잔 ; donnez-moi|주세요
+F C'est comme si on disait : café, une tasse, donnez-moi.
+ASK Une tasse de café, s'il vous plaît. | 커피 한 잔 주세요.
+ASK Un verre d'eau, s'il vous plaît. | 물 한 잔 주세요.
+ASK Je bois une tasse de café. | 커피 한 잔 마셔요.
+
+# Deux, trois
+F Deux, devant une chose qu'on compte.
+NEW 두
+F Trois.
+NEW 세
+F Écoute : une tasse, deux tasses, trois tasses.
+K 한 잔, 두 잔, 세 잔.
+W 4
+F À toi.
+W 4.5
+K 한 잔, 두 잔, 세 잔.
+W 3
+ASK Trois thés, s'il vous plaît. | 차 세 잔 주세요.
+ASK Deux cafés, s'il vous plaît. | 커피 두 잔 주세요.
+F Les deux séries ne se mélangent pas. Écoute. Deux mille wons.
+K 이천 원
+W 2
+F Deux tasses.
+K 두 잔
+W 2
+
+# Latte, glacé
+F Le café au lait, le latte. Écoute comme il est dit à la coréenne.
+NEW 라테
+F Glacé. Un mot venu de l'anglais, lui aussi.
+NEW 아이스
+F Il se met devant la boisson, comme en anglais. Un latte glacé.
+NEW 아이스 라테
+ASK Deux lattes, s'il vous plaît. | 라테 두 잔 주세요.
+F Deux cafés glacés, s'il vous plaît.
+PH 아이스 커피 두 잔 주세요.
+ASK Deux cafés glacés, s'il vous plaît. | 아이스 커피 두 잔 주세요.
+ASK Le latte glacé est bon ? | 아이스 라테 맛있어요?
+F Pour un prix, on garde l'ordre : la boisson, le nombre, tasse. Un latte coûte cinq mille wons.
+PH 라테 한 잔은 오천 원이에요.
+ASK Un latte coûte cinq mille wons. | 라테 한 잔은 오천 원이에요.
+ASK Trois cafés, ça fait dix mille wons. | 커피 세 잔은 만 원이에요.
+
+# On mélange
+F Maintenant, on mélange tout.
+ASK S'il vous plaît ! | 여기요!
+ASK Deux lattes glacés, s'il vous plaît. | 아이스 라테 두 잔 주세요.
+ASK C'est combien, en tout ? | 모두 얼마예요?
+ASK Dix mille wons en tout. | 모두 만 원이에요.
+ASK Un verre d'eau aussi, s'il vous plaît. | 물도 한 잔 주세요.
+ASK Ce latte est vraiment bon. | 이 라테는 정말 맛있어요.
+ASK Trois thés, s'il vous plaît. | 차 세 잔 주세요.
+F Très bien.
+
+# Petite conversation
+F Écoute cette petite conversation. Tu connais déjà tous les mots.
+C 여기요! | S'il vous plaît !
+C 네. 뭐 마셔요? | Oui. Vous buvez quoi ?
+C 아이스 라테 두 잔 주세요. | Deux lattes glacés, s'il vous plaît.
+C 물도 한 잔 주세요. | Un verre d'eau aussi, s'il vous plaît.
+C 모두 얼마예요? | C'est combien, en tout ?
+C 만 원이에요. | C'est dix mille wons.
+
+# Test
+F Le test. Je dis une phrase en français, tu la dis en coréen.
+T Une tasse de café, s'il vous plaît. | 커피 한 잔 주세요.
+T Deux lattes, s'il vous plaît. | 라테 두 잔 주세요.
+T S'il vous plaît ! | 여기요!
+T Trois thés, s'il vous plaît. | 차 세 잔 주세요.
+T Deux cafés glacés, s'il vous plaît. | 아이스 커피 두 잔 주세요.
+T Un latte coûte cinq mille wons. | 라테 한 잔은 오천 원이에요.
+T C'est combien, en tout ? | 모두 얼마예요?
+T Ce café est bon. | 이 커피는 맛있어요.
+T Le latte glacé est bon ? | 아이스 라테 맛있어요?
+
+# Clôture
+F Bravo. Tu sais maintenant commander une, deux ou trois boissons, et appeler le serveur.
+F Dix leçons déjà. Tout de suite après, un petit point pour faire le bilan.
+W 3
