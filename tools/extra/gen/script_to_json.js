@@ -6,6 +6,7 @@
 //   - **FR** — mot                  → ["fw", "mot"]         mot dit seul (sans ponctuation finale)
 //   - **中文** — 汉字  *(pinyin)*    → ["z", "汉字", "pinyin"]
 //   - **粵語** — 我嚟。  *(Ngo5 lei4.)* → ["z", "我嚟。", "Ngo5 lei4."]   cantonais (jyutping)
+//   - **日本語** — 私は来ます。  *(Watashi wa kimasu.)* → ["z", "私は来ます。", "Watashi wa kimasu."]   japonais (romaji)
 //   - **VI** — Tôi đến.             → ["z", "Tôi đến."]           vietnamien (langue sans transcription)
 //   - *(silence 2,5 s)*             → ["w", 2500]
 // Une partie dont le titre commence par « Test » est jouée dans le désordre (groupes FR / silence / réponse).
@@ -21,7 +22,7 @@ for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
   let m;
   if ((m = line.match(/^##\s+(?:\d+\.\s*)?(.+?)\s+—\s+≈?.*$/))) steps.push(['sec', m[1].replace(/\s*\(dans l'appli.*?\)/, '').trim()]);
   else if ((m = line.match(/^- \*\*FR\*\* — (.+)$/))) { const t = norm(m[1].trim()); steps.push([(/[.!?:…,]/.test(t) || t.split(/\s+/).length > 6) ? 'f' : 'fw', t]); }
-  else if ((m = line.match(/^- \*\*(?:中文|粵語)\*\* — (.+?)\s+\*\((.+)\)\*\s*$/))) steps.push(['z', m[1].trim(), m[2].trim()]);   // chinois, cantonais
+  else if ((m = line.match(/^- \*\*(?:中文|粵語|日本語)\*\* — (.+?)\s+\*\((.+)\)\*\s*$/))) steps.push(['z', m[1].trim(), m[2].trim()]);   // chinois, cantonais, japonais
   else if ((m = line.match(/^- \*\*VI\*\* — (.+?)\s*$/))) steps.push(['z', m[1].trim()]);   // vietnamien : pas de transcription
   else if ((m = line.match(/^- \*\(silence ([\d,\.]+) s\)\*/))) steps.push(['w', Math.round(parseFloat(m[1].replace(',', '.')) * 1000)]);
   else if (/^- /.test(line)) throw new Error('ligne non comprise : ' + line);

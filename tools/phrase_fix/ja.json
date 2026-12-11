@@ -1,0 +1,317 @@
+{
+ "0-0-0": {
+  "title": "On arrive !"
+ },
+ "0-0-0#0": {
+  "fr": "Je viens.",
+  "tgt": "私は来ます。",
+  "ro": "Watashi wa kimasu.",
+  "lit": "je · petit mot du sujet · venir"
+ },
+ "0-0-0#1": {
+  "fr": "Il vient.",
+  "tgt": "彼は来ます。",
+  "ro": "Kare wa kimasu.",
+  "lit": "il · petit mot du sujet · venir"
+ },
+ "0-0-0#2": {
+  "fr": "Tu viens ?",
+  "tgt": "あなたは来ますか？",
+  "ro": "Anata wa kimasu ka?",
+  "lit": "tu · petit mot du sujet · venir · petit mot de question"
+ },
+ "0-0-0#3": {
+  "fr": "Elle vient ?",
+  "tgt": "彼女は来ますか？",
+  "ro": "Kanojo wa kimasu ka?",
+  "lit": "elle · petit mot du sujet · venir · petit mot de question"
+ },
+ "0-0-0#4": {
+  "fr": "Nous venons.",
+  "tgt": "私たちは来ます。",
+  "ro": "Watashitachi wa kimasu.",
+  "lit": "nous · petit mot du sujet · venir"
+ },
+ "0-0-0#5": {
+  "fr": "Nous venons aussi.",
+  "tgt": "私たちも来ます。",
+  "ro": "Watashitachi mo kimasu.",
+  "lit": "nous · aussi · venir"
+ },
+ "0-0-0#6": {
+  "fr": "Elle vient aussi.",
+  "tgt": "彼女も来ます。",
+  "ro": "Kanojo mo kimasu.",
+  "lit": "elle · aussi · venir"
+ },
+ "0-0-0#7": {
+  "fr": "Il est venu.",
+  "tgt": "彼は来ました。",
+  "ro": "Kare wa kimashita.",
+  "lit": "il · petit mot du sujet · venir au passé"
+ },
+ "0-0-0#8": {
+  "fr": "Elle est venue aussi.",
+  "tgt": "彼女も来ました。",
+  "ro": "Kanojo mo kimashita.",
+  "lit": "elle · aussi · venir au passé"
+ },
+ "0-0-0#9": {
+  "fr": "Tu es venu ?",
+  "tgt": "あなたは来ましたか？",
+  "ro": "Anata wa kimashita ka?",
+  "lit": "tu · petit mot du sujet · venir au passé · petit mot de question"
+ },
+ "0-0-1": {
+  "title": "D'où viens-tu ?"
+ },
+ "0-0-1#0": {
+  "fr": "Bonjour.",
+  "tgt": "こんにちは。",
+  "ro": "Konnichiwa.",
+  "lit": "bonjour"
+ },
+ "0-0-1#1": {
+  "fr": "Je viens de France.",
+  "tgt": "私はフランスから来ました。",
+  "ro": "Watashi wa Furansu kara kimashita.",
+  "lit": "je · petit mot du sujet · France · depuis · venir au passé"
+ },
+ "0-0-1#2": {
+  "fr": "D'où viens-tu ?",
+  "tgt": "あなたはどこから来ましたか？",
+  "ro": "Anata wa doko kara kimashita ka?",
+  "lit": "tu · petit mot du sujet · où · depuis · venir au passé · petit mot de question"
+ },
+ "0-0-1#3": {
+  "fr": "Il vient de Tokyo.",
+  "tgt": "彼は東京から来ました。",
+  "ro": "Kare wa Tōkyō kara kimashita.",
+  "lit": "il · petit mot du sujet · Tokyo · depuis · venir au passé"
+ },
+ "0-0-1#4": {
+  "fr": "Je vais à Tokyo.",
+  "tgt": "私は東京に行きます。",
+  "ro": "Watashi wa Tōkyō ni ikimasu.",
+  "lit": "je · petit mot du sujet · Tokyo · vers · aller"
+ },
+ "0-0-1#5": {
+  "fr": "Tu vas où ?",
+  "tgt": "あなたはどこに行きますか？",
+  "ro": "Anata wa doko ni ikimasu ka?",
+  "lit": "tu · petit mot du sujet · où · vers · aller · petit mot de question"
+ },
+ "0-0-1#6": {
+  "fr": "Elle va aussi à Tokyo.",
+  "tgt": "彼女も東京に行きます。",
+  "ro": "Kanojo mo Tōkyō ni ikimasu.",
+  "lit": "elle · aussi · Tokyo · vers · aller"
+ },
+ "0-0-1#7": {
+  "fr": "Nous allons en France.",
+  "tgt": "私たちはフランスに行きます。",
+  "ro": "Watashitachi wa Furansu ni ikimasu.",
+  "lit": "nous · petit mot du sujet · France · vers · aller"
+ },
+ "0-0-1#8": {
+  "fr": "Tu vas à Tokyo ?",
+  "tgt": "あなたは東京に行きますか？",
+  "ro": "Anata wa Tōkyō ni ikimasu ka?",
+  "lit": "tu · petit mot du sujet · Tokyo · vers · aller · petit mot de question"
+ },
+ "0-0-1#9": {
+  "fr": "Il est allé en France.",
+  "tgt": "彼はフランスに行きました。",
+  "ro": "Kare wa Furansu ni ikimashita.",
+  "lit": "il · petit mot du sujet · France · vers · aller au passé"
+ },
+ "0-0-2": {
+  "title": "Où habites-tu ?"
+ },
+ "0-0-2#0": {
+  "fr": "Il habite à Tokyo.",
+  "tgt": "彼は東京に住んでいます。",
+  "ro": "Kare wa Tōkyō ni sunde imasu.",
+  "lit": "il · petit mot du sujet · Tokyo · à · habiter"
+ },
+ "0-0-2#1": {
+  "fr": "J'habite à Paris.",
+  "tgt": "私はパリに住んでいます。",
+  "ro": "Watashi wa Pari ni sunde imasu.",
+  "lit": "je · petit mot du sujet · Paris · à · habiter"
+ },
+ "0-0-2#2": {
+  "fr": "Tu habites où ?",
+  "tgt": "あなたはどこに住んでいますか？",
+  "ro": "Anata wa doko ni sunde imasu ka?",
+  "lit": "tu · petit mot du sujet · où · à · habiter · petit mot de question"
+ },
+ "0-0-2#3": {
+  "fr": "Elle habite à Shinjuku.",
+  "tgt": "彼女は新宿に住んでいます。",
+  "ro": "Kanojo wa Shinjuku ni sunde imasu.",
+  "lit": "elle · petit mot du sujet · Shinjuku · à · habiter"
+ },
+ "0-0-2#4": {
+  "fr": "Nous habitons en France.",
+  "tgt": "私たちはフランスに住んでいます。",
+  "ro": "Watashitachi wa Furansu ni sunde imasu.",
+  "lit": "nous · petit mot du sujet · France · à · habiter"
+ },
+ "0-0-2#5": {
+  "fr": "Oui, je vais à Asakusa.",
+  "tgt": "はい、浅草に行きます。",
+  "ro": "Hai, Asakusa ni ikimasu.",
+  "lit": "oui · Asakusa · vers · aller"
+ },
+ "0-0-2#6": {
+  "fr": "Non, je vais à Shinjuku.",
+  "tgt": "いいえ、新宿に行きます。",
+  "ro": "Iie, Shinjuku ni ikimasu.",
+  "lit": "non · Shinjuku · vers · aller"
+ },
+ "0-0-2#7": {
+  "fr": "Tu habites à Asakusa ?",
+  "tgt": "あなたは浅草に住んでいますか？",
+  "ro": "Anata wa Asakusa ni sunde imasu ka?",
+  "lit": "tu · petit mot du sujet · Asakusa · à · habiter · petit mot de question"
+ },
+ "0-0-2#8": {
+  "fr": "Il vient de Paris.",
+  "tgt": "彼はパリから来ました。",
+  "ro": "Kare wa Pari kara kimashita.",
+  "lit": "il · petit mot du sujet · Paris · depuis · venir au passé"
+ },
+ "0-0-2#9": {
+  "fr": "Elle habite aussi à Asakusa.",
+  "tgt": "彼女も浅草に住んでいます。",
+  "ro": "Kanojo mo Asakusa ni sunde imasu.",
+  "lit": "elle · aussi · Asakusa · à · habiter"
+ },
+ "0-0-3": {
+  "title": "Taxi, bus ou train ?"
+ },
+ "0-0-3#0": {
+  "fr": "J'y vais en taxi.",
+  "tgt": "タクシーで行きます。",
+  "ro": "Takushī de ikimasu.",
+  "lit": "taxi · en · aller"
+ },
+ "0-0-3#1": {
+  "fr": "Elle y va en bus.",
+  "tgt": "彼女はバスで行きます。",
+  "ro": "Kanojo wa basu de ikimasu.",
+  "lit": "elle · petit mot du sujet · bus · en · aller"
+ },
+ "0-0-3#2": {
+  "fr": "Tu vas à l'hôtel ?",
+  "tgt": "ホテルに行きますか？",
+  "ro": "Hoteru ni ikimasu ka?",
+  "lit": "hôtel · vers · aller · petit mot de question"
+ },
+ "0-0-3#3": {
+  "fr": "Nous allons à l'hôtel.",
+  "tgt": "私たちはホテルに行きます。",
+  "ro": "Watashitachi wa hoteru ni ikimasu.",
+  "lit": "nous · petit mot du sujet · hôtel · vers · aller"
+ },
+ "0-0-3#4": {
+  "fr": "Je n'y vais pas en bus.",
+  "tgt": "バスで行きません。",
+  "ro": "Basu de ikimasen.",
+  "lit": "bus · en · ne pas aller"
+ },
+ "0-0-3#5": {
+  "fr": "Il ne vient pas.",
+  "tgt": "彼は来ません。",
+  "ro": "Kare wa kimasen.",
+  "lit": "il · petit mot du sujet · ne pas venir"
+ },
+ "0-0-3#6": {
+  "fr": "Tu y vas en train ?",
+  "tgt": "電車で行きますか？",
+  "ro": "Densha de ikimasu ka?",
+  "lit": "train · en · aller · petit mot de question"
+ },
+ "0-0-3#7": {
+  "fr": "Nous n'allons pas à Paris.",
+  "tgt": "私たちはパリに行きません。",
+  "ro": "Watashitachi wa Pari ni ikimasen.",
+  "lit": "nous · petit mot du sujet · Paris · vers · ne pas aller"
+ },
+ "0-0-3#8": {
+  "fr": "Je vais à l'hôtel en taxi.",
+  "tgt": "ホテルにタクシーで行きます。",
+  "ro": "Hoteru ni takushī de ikimasu.",
+  "lit": "hôtel · vers · taxi · en · aller"
+ },
+ "0-0-3#9": {
+  "fr": "Elle vient aussi en train.",
+  "tgt": "彼女も電車で来ます。",
+  "ro": "Kanojo mo densha de kimasu.",
+  "lit": "elle · aussi · train · en · venir"
+ },
+ "0-0-4": {
+  "title": "Ma femme, mon ami"
+ },
+ "0-0-4#0": {
+  "fr": "Ma femme vient avec moi.",
+  "tgt": "妻は私と来ます。",
+  "ro": "Tsuma wa watashi to kimasu.",
+  "lit": "ma femme · petit mot du sujet · moi · avec · venir"
+ },
+ "0-0-4#1": {
+  "fr": "Mon ami nous attend.",
+  "tgt": "友達は私たちを待っています。",
+  "ro": "Tomodachi wa watashitachi o matte imasu.",
+  "lit": "ami · petit mot du sujet · nous · petit mot de l'objet · attendre"
+ },
+ "0-0-4#2": {
+  "fr": "Je t'attends.",
+  "tgt": "あなたを待っています。",
+  "ro": "Anata o matte imasu.",
+  "lit": "toi · petit mot de l'objet · attendre"
+ },
+ "0-0-4#3": {
+  "fr": "Tu viens avec nous ?",
+  "tgt": "私たちと一緒に来ますか？",
+  "ro": "Watashitachi to issho ni kimasu ka?",
+  "lit": "nous · avec · ensemble · venir · petit mot de question"
+ },
+ "0-0-4#4": {
+  "fr": "Son ami habite à Tokyo.",
+  "tgt": "彼の友達は東京に住んでいます。",
+  "ro": "Kare no tomodachi wa Tōkyō ni sunde imasu.",
+  "lit": "lui · de · ami · petit mot du sujet · Tokyo · à · habiter"
+ },
+ "0-0-4#5": {
+  "fr": "Ma femme n'y va pas.",
+  "tgt": "妻は行きません。",
+  "ro": "Tsuma wa ikimasen.",
+  "lit": "ma femme · petit mot du sujet · ne pas aller"
+ },
+ "0-0-4#6": {
+  "fr": "Nous y allons ensemble.",
+  "tgt": "私たちは一緒に行きます。",
+  "ro": "Watashitachi wa issho ni ikimasu.",
+  "lit": "nous · petit mot du sujet · ensemble · aller"
+ },
+ "0-0-4#7": {
+  "fr": "Je vais à Tokyo avec mon mari.",
+  "tgt": "夫と東京に行きます。",
+  "ro": "Otto to Tōkyō ni ikimasu.",
+  "lit": "mon mari · avec · Tokyo · vers · aller"
+ },
+ "0-0-4#8": {
+  "fr": "Tu attends un taxi ?",
+  "tgt": "タクシーを待っていますか？",
+  "ro": "Takushī o matte imasu ka?",
+  "lit": "taxi · petit mot de l'objet · attendre · petit mot de question"
+ },
+ "0-0-4#9": {
+  "fr": "Mon ami vient aussi en bus.",
+  "tgt": "私の友達もバスで来ます。",
+  "ro": "Watashi no tomodachi mo basu de kimasu.",
+  "lit": "moi · de · ami · aussi · bus · en · venir"
+ }
+}
