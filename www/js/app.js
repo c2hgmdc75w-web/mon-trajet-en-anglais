@@ -684,6 +684,8 @@ const FR_VOICE = [
   [/mots? à mots?/gi, 'mo ta mo'],
   // « Hong Kong » : la voix dit « hongse kong ». En français, on dit « ongue kongue » (h muet, g final dit).
   [/\b(H|h)ong[- ]?(K|k)ong\b/g, (m, h) => (h === 'H' ? 'O' : 'o') + 'ngue kongue'],
+  // « typique » : la voix dit « kipik » (signalé par Alexis le 11/12/2026). Écrit avec « i », elle dit bien « tipik ».
+  [/\b(T|t)ypique(s?)\b/g, (m, t, pl) => t + 'ipique' + pl],
   // Deux-points suivis d'un mot (« Deuxième mot : il. ») : la voix enchaîne et fait la liaison
   // (« mo-t-il »). Un point marque un vrai temps et coupe la liaison.
   [/\s+:\s+(?=\S)/g, '. '],
