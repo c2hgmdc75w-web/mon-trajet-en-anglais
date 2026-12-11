@@ -756,19 +756,20 @@ function tgtIsolated(word){ const m = TGT_ISOLATED[currentLang]; return (m && m[
 // (demande d'Alexis, 29/11/2026). Vaut pour toutes les langues et toutes les leçons.
 const COLON_PAUSE = 600;
 function S(text, lang, rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra){
+  const src = text; // texte d'origine, avant les corrections de la voix (pour l'Atelier voix)
   let colonParts = null;
   if(lang === 'fr' && /\s:\s+(?=\S)/.test(text)){
     colonParts = text.split(/\s+:\s+(?=\S)/).map((t, k, a)=> frVoice(k < a.length - 1 ? t.replace(/[,;]?\s*$/, '.') : t));
   }
   if(lang === 'fr') text = frVoice(text);
   // le texte complet reste dans text : un chemin qui ne découpe pas dit tout, comme avant
-  if(colonParts) return Object.assign(S(text, 'fr-raw', rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra), { lang: 'fr', colonParts });
+  if(colonParts) return Object.assign(S(text, 'fr-raw', rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra), { lang: 'fr', colonParts, src });
   if(lang === 'fr-raw') lang = 'fr';
   return Object.assign({
     type:'speak', text, lang, rate: rate||1, label,
     ringColor, ringIcon, pulse: !!pulse,
     frDisplay: frDisplay||'', enDisplay: enDisplay||'',
-    estMs: estimateSpeechMs(text, lang, rate||1)
+    estMs: estimateSpeechMs(text, lang, rate||1), src
   }, extra||{});
 }
 function withColonPauses(segs){
@@ -1770,6 +1771,8 @@ function ensureNativeListeners(){
   // en pause et la reprend tout seul à la fin de l'interruption.
   try{ tts.addListener('seqPaused', ev=>applyNativePause(ev, true)); }catch(e){}
   try{ tts.addListener('seqResumed', ev=>applyNativePause(ev, false)); }catch(e){}
+  // Double appui sur les écouteurs pendant la lecture : signalement « ✗ voix » (voicelab.js).
+  try{ tts.addListener('voiceFlag', ev=>{ if(typeof voiceLabNativeFlags === 'function') voiceLabNativeFlags([ev]); }); }catch(e){}
 }
 function applyNativePause(ev, paused){
   const sq = nativeSeq;
@@ -1864,6 +1867,7 @@ async function playFromNative(startIndex, token){
   const id = ++nativeSeqCounter;
   ensureNativeListeners();
   nativeSeq = { id, token, programs, map, curP: 0 };
+  if(typeof voiceLabRemember === 'function') voiceLabRemember(id, programs, map); // Atelier voix (double appui sur les écouteurs)
   try{
     await getTTSPlugin().playSequence({ items, start: 0, seq: id });
   }catch(e){

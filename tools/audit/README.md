@@ -13,6 +13,7 @@ Données (aucune dépendance) :
 Application (Playwright + Chromium, plugin natif simulé par `mock.js`) :
 - `NODE_PATH=$(npm root -g) node tools/audit/app_all_programs.js` — construit toutes les leçons, points de grammaire et évaluations des 22 langues et vérifie chaque segment.
 - `NODE_PATH=$(npm root -g) node tools/audit/app_scenarios.js` — 44 vérifications : intro, enchaînement, pause, ±10 s, suivant/précédent, fin gratuite, fin de module, langue sans voix, appel téléphonique, réveil de la page, nouvelle méthode du chinois.
+- `NODE_PATH=$(npm root -g) node tools/audit/app_voicelab.js` — Atelier voix : bouton « ✗ voix » et double appui sur les écouteurs (simulé), phrase notée avec langue, leçon et partie, écran de choix des variantes, variantes de Claude collées, export.
 - `NODE_PATH=$(npm root -g) node tools/audit/app_layout.js` — boutons toujours visibles sur 6 tailles d'écran (dont iPhone SE, paysage et iPad).
 
 Ces contrôles vérifient l'enchaînement et le texte envoyé aux voix, **pas le son** : la prononciation ne se juge que sur l'iPhone.

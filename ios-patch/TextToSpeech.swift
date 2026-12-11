@@ -1,6 +1,7 @@
 import AVFoundation
 import Capacitor
 import CallKit
+import MediaPlayer
 import UIKit
 
 // Version modifiée de @capacitor-community/text-to-speech 6.1.0 (Mon Trajet).
@@ -75,6 +76,11 @@ final class MTRenderJob {
     // Journal des coupures (appel, reprise…) : affiché dans l'app (écran des voix,
     // « Journal audio ») pour comprendre ce qui se passe quand la reprise échoue.
     private var audioLog: [String] = []
+    // Atelier voix : un double appui sur les écouteurs (commande « piste suivante ») note
+    // l'élément de la séquence en cours. La page lit la liste (getSequenceState → flags)
+    // et reçoit aussi un événement « voiceFlag ». Rien d'autre ne change à la lecture.
+    private var voiceFlags: [[String: Any]] = []
+    private var remoteReady = false
     private func logAudio(_ msg: String) {
         let f = DateFormatter(); f.dateFormat = "HH:mm:ss"
         audioLog.append(f.string(from: Date()) + " " + msg)
@@ -574,8 +580,31 @@ final class MTRenderJob {
             s.seqEnded = false
             s.seqInterrupted = false
             s.touchKeepAlive()
+            s.setupRemoteCommands()
             s.seqRun()
         }
+    }
+
+    // Commande « piste suivante » (double appui sur des AirPods ou des écouteurs filaires,
+    // bouton « suivant » du volant) : on note où en est la leçon, sans rien interrompre.
+    private func setupRemoteCommands() {
+        if remoteReady { return }
+        remoteReady = true
+        let center = MPRemoteCommandCenter.shared()
+        center.nextTrackCommand.isEnabled = true
+        center.nextTrackCommand.addTarget { [weak self] (_: MPRemoteCommandEvent) -> MPRemoteCommandHandlerStatus in
+            guard let s = self else { return .commandFailed }
+            s.recordVoiceFlag()
+            return .success
+        }
+    }
+
+    private func recordVoiceFlag() {
+        guard seqActive || seqEnded else { return }
+        let flag: [String: Any] = ["seq": seqId, "index": seqIndex, "t": Date().timeIntervalSince1970 * 1000.0]
+        voiceFlags.append(flag)
+        if voiceFlags.count > 200 { voiceFlags.removeFirst(voiceFlags.count - 200) }
+        notify?("voiceFlag", flag)
     }
 
     private func seqAdvance(_ id: Int, _ idx: Int) {
@@ -708,7 +737,7 @@ final class MTRenderJob {
     }
 
     @objc public func sequenceState() -> [String: Any] {
-        return ["seq": seqId, "index": seqIndex, "active": seqActive, "paused": seqPaused, "ended": seqEnded, "log": audioLog]
+        return ["seq": seqId, "index": seqIndex, "active": seqActive, "paused": seqPaused, "ended": seqEnded, "log": audioLog, "flags": voiceFlags]
     }
 
     @objc public func getSupportedLanguages() -> [String] {

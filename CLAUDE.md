@@ -23,6 +23,7 @@ l'oreille sur son iPhone, souvent en voiture.
 | `www/index.html`, `www/css/style.css` | L'écran (accueil, lecture, voix, achat) |
 | `www/js/app.js` | Toute la logique : registre `LANGS` (avec `group`, A à F), construction des leçons (`buildLessonSegments`, `buildScriptSegments`), points de grammaire, évaluations, achats RevenueCat, corrections de la voix française (`FR_VOICE`, `frVoice`, `frQuestions`, `frIsolated`) |
 | `www/data/<code>.js` | Le contenu d'une langue : `window.MT_DATA['<code>']` = 3 niveaux × 3 modules × 20 leçons × 10 phrases `{fr, tgt, ro?, lit?, note?}` ; une leçon peut porter `tip`, `tip2`, `vocab`, `series`, `wordlist`, `debut`, `script`. **Fichier généré : ne jamais le modifier à la main.** |
+| `www/js/voicelab.js` | Atelier voix (outil de test d'Alexis, activé dans Choisir les voix › Atelier voix) : bouton « ✗ voix » pendant la lecture et double appui sur les écouteurs (commande « piste suivante », `ios-patch`) qui notent la phrase dite ; écran où l'on écoute des variantes d'un mot ou de la phrase et où l'on choisit la meilleure ; export en texte, à transformer en règle générale dans `FR_VOICE`. Format des variantes à coller : ligne `#numéro`, puis une variante par ligne (phrase entière, ou `mot → variante`). |
 | `tools/build_data.js` | Fabrique `www/data/*.js` en appliquant les corrections ci-dessous |
 | `tools/phrase_fix/<code>.json` | Corrections de phrases et de titres (`"0-0-3#2"` = niveau 1, module 1, leçon 4, phrase 3) |
 | `tools/tips_fix/`, `tools/tips_say/` | Corrections des points de grammaire ; mots à faire lire par la voix native |
@@ -52,6 +53,7 @@ node tools/audit/data_unquoted.js
 NODE_PATH=$(npm root -g) node tools/audit/app_all_programs.js
 NODE_PATH=$(npm root -g) node tools/audit/app_scenarios.js
 NODE_PATH=$(npm root -g) node tools/audit/app_layout.js
+NODE_PATH=$(npm root -g) node tools/audit/app_voicelab.js
 
 # Mot à mot dit (id, pl, tr, vi) et synthèses du module 1 (groupes C à F)
 node tools/extra/gen/lit_to_notes.js && node tools/extra/gen/syntheses_m1_apply.js && node tools/build_data.js
