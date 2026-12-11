@@ -628,5 +628,320 @@
   "tgt": "커피 세 잔은 만 원이에요.",
   "ro": "Keopi se janeun man wonieyo.",
   "lit": "café · trois · tasse · dix mille · wons être"
+ },
+ "0-0-10": {
+  "title": "Je suis Français"
+ },
+ "0-0-10#0": {
+  "fr": "Je suis Français.",
+  "tgt": "저는 프랑스 사람이에요.",
+  "ro": "Jeoneun Peurangseu saramieyo.",
+  "lit": "moi · France · personne être"
+ },
+ "0-0-10#1": {
+  "fr": "Mon ami est Coréen.",
+  "tgt": "제 친구는 한국 사람이에요.",
+  "ro": "Je chinguneun Hanguk saramieyo.",
+  "lit": "mon · ami · Corée · personne être"
+ },
+ "0-0-10#2": {
+  "fr": "Je suis employé de bureau.",
+  "tgt": "저는 회사원이에요.",
+  "ro": "Jeoneun hoesawonieyo.",
+  "lit": "moi · employé être"
+ },
+ "0-0-10#3": {
+  "fr": "Ma femme est étudiante.",
+  "tgt": "제 아내는 학생이에요.",
+  "ro": "Je anaeneun haksaengieyo.",
+  "lit": "ma · épouse · étudiant être"
+ },
+ "0-0-10#4": {
+  "fr": "C'est qui ?",
+  "tgt": "누구예요?",
+  "ro": "Nuguyeyo?",
+  "lit": "qui être"
+ },
+ "0-0-10#5": {
+  "fr": "C'est mon mari.",
+  "tgt": "제 남편이에요.",
+  "ro": "Je nampyeonieyo.",
+  "lit": "mon · mari être"
+ },
+ "0-0-10#6": {
+  "fr": "Tu es Coréen ?",
+  "tgt": "한국 사람이에요?",
+  "ro": "Hanguk saramieyo?",
+  "lit": "Corée · personne être"
+ },
+ "0-0-10#7": {
+  "fr": "Non, je suis Français.",
+  "tgt": "아니요, 프랑스 사람이에요.",
+  "ro": "Aniyo, Peurangseu saramieyo.",
+  "lit": "non · France · personne être"
+ },
+ "0-0-10#8": {
+  "fr": "Mon nom, c'est Minsu.",
+  "tgt": "제 이름은 민수예요.",
+  "ro": "Je ireumeun Minsuyeyo.",
+  "lit": "mon · nom · Minsu être"
+ },
+ "0-0-10#9": {
+  "fr": "Cette personne, c'est qui ?",
+  "tgt": "이 사람은 누구예요?",
+  "ro": "I sarameun nuguyeyo?",
+  "lit": "cette · personne · qui être"
+ },
+ "0-0-11": {
+  "title": "Il y a, il n'y a pas"
+ },
+ "0-0-11#0": {
+  "fr": "Il y a des toilettes ?",
+  "tgt": "화장실 있어요?",
+  "ro": "Hwajangsil isseoyo?",
+  "lit": "toilettes · il y a"
+ },
+ "0-0-11#1": {
+  "fr": "Oui, il y en a.",
+  "tgt": "네, 있어요.",
+  "ro": "Ne, isseoyo.",
+  "lit": "oui · il y a"
+ },
+ "0-0-11#2": {
+  "fr": "Il y a le wifi ?",
+  "tgt": "와이파이가 있어요?",
+  "ro": "Waipaiga isseoyo?",
+  "lit": "wifi · il y a"
+ },
+ "0-0-11#3": {
+  "fr": "Je n'ai pas le temps.",
+  "tgt": "시간이 없어요.",
+  "ro": "Sigani eopseoyo.",
+  "lit": "temps · il n'y a pas"
+ },
+ "0-0-11#4": {
+  "fr": "J'ai une carte bancaire.",
+  "tgt": "저는 카드가 있어요.",
+  "ro": "Jeoneun kadeuga isseoyo.",
+  "lit": "moi · carte · il y a"
+ },
+ "0-0-11#5": {
+  "fr": "Mon ami a le temps.",
+  "tgt": "친구는 시간이 있어요.",
+  "ro": "Chinguneun sigani isseoyo.",
+  "lit": "ami · temps · il y a"
+ },
+ "0-0-11#6": {
+  "fr": "Aujourd'hui, je n'ai pas le temps.",
+  "tgt": "오늘은 시간이 없어요.",
+  "ro": "Oneureun sigani eopseoyo.",
+  "lit": "aujourd'hui · temps · il n'y a pas"
+ },
+ "0-0-11#7": {
+  "fr": "Tu as le temps demain ?",
+  "tgt": "내일 시간 있어요?",
+  "ro": "Naeil sigan isseoyo?",
+  "lit": "demain · temps · il y a"
+ },
+ "0-0-11#8": {
+  "fr": "Tu t'appelles comment ?",
+  "tgt": "이름이 뭐예요?",
+  "ro": "Ireumi mwoyeyo?",
+  "lit": "nom · quoi être"
+ },
+ "0-0-11#9": {
+  "fr": "Il n'y a pas de wifi.",
+  "tgt": "와이파이가 없어요.",
+  "ro": "Waipaiga eopseoyo.",
+  "lit": "wifi · il n'y a pas"
+ },
+ "0-0-12": {
+  "title": "Où est le métro ?"
+ },
+ "0-0-12#0": {
+  "fr": "Où est la station de métro ?",
+  "tgt": "지하철역 어디 있어요?",
+  "ro": "Jihacheollyeok eodi isseoyo?",
+  "lit": "station de métro · où · il y a"
+ },
+ "0-0-12#1": {
+  "fr": "C'est là-bas.",
+  "tgt": "저기 있어요.",
+  "ro": "Jeogi isseoyo.",
+  "lit": "là-bas · il y a"
+ },
+ "0-0-12#2": {
+  "fr": "Les toilettes sont ici.",
+  "tgt": "화장실은 여기 있어요.",
+  "ro": "Hwajangsireun yeogi isseoyo.",
+  "lit": "toilettes · ici · il y a"
+ },
+ "0-0-12#3": {
+  "fr": "La station est juste là-bas.",
+  "tgt": "역은 바로 저기예요.",
+  "ro": "Yeogeun baro jeogiyeyo.",
+  "lit": "station · juste · là-bas être"
+ },
+ "0-0-12#4": {
+  "fr": "C'est près ?",
+  "tgt": "가까워요?",
+  "ro": "Gakkawoyo?",
+  "lit": "être près"
+ },
+ "0-0-12#5": {
+  "fr": "Oui, c'est vraiment près.",
+  "tgt": "네, 정말 가까워요.",
+  "ro": "Ne, jeongmal gakkawoyo.",
+  "lit": "oui · vraiment · être près"
+ },
+ "0-0-12#6": {
+  "fr": "Où est la station Hongdae ?",
+  "tgt": "홍대역 어디예요?",
+  "ro": "Hongdaeyeok eodiyeyo?",
+  "lit": "station Hongdae · où être"
+ },
+ "0-0-12#7": {
+  "fr": "Ici, c'est la station Hongdae.",
+  "tgt": "여기는 홍대역이에요.",
+  "ro": "Yeogineun Hongdaeyeogieyo.",
+  "lit": "ici · station Hongdae être"
+ },
+ "0-0-12#8": {
+  "fr": "Ici, il n'y a pas de marché.",
+  "tgt": "여기는 시장이 없어요.",
+  "ro": "Yeogineun sijangi eopseoyo.",
+  "lit": "ici · marché · il n'y a pas"
+ },
+ "0-0-12#9": {
+  "fr": "La maison est près.",
+  "tgt": "집은 가까워요.",
+  "ro": "Jibeun gakkawoyo.",
+  "lit": "maison · être près"
+ },
+ "0-0-13": {
+  "title": "Bus, taxi ou métro ?"
+ },
+ "0-0-13#0": {
+  "fr": "Je prends le bus.",
+  "tgt": "버스를 타요.",
+  "ro": "Beoseureul tayo.",
+  "lit": "bus · prendre"
+ },
+ "0-0-13#1": {
+  "fr": "Tu prends un taxi ?",
+  "tgt": "택시를 타요?",
+  "ro": "Taeksireul tayo?",
+  "lit": "taxi · prendre"
+ },
+ "0-0-13#2": {
+  "fr": "Je vais en métro.",
+  "tgt": "지하철로 가요.",
+  "ro": "Jihacheollo gayo.",
+  "lit": "en métro · aller"
+ },
+ "0-0-13#3": {
+  "fr": "On y va en taxi.",
+  "tgt": "택시로 가요.",
+  "ro": "Taeksiro gayo.",
+  "lit": "en taxi · aller"
+ },
+ "0-0-13#4": {
+  "fr": "J'y vais à pied.",
+  "tgt": "걸어서 가요.",
+  "ro": "Georeoseo gayo.",
+  "lit": "à pied · aller"
+ },
+ "0-0-13#5": {
+  "fr": "Le bureau est loin.",
+  "tgt": "회사는 멀어요.",
+  "ro": "Hoesaneun meoreoyo.",
+  "lit": "bureau · être loin"
+ },
+ "0-0-13#6": {
+  "fr": "La maison n'est pas loin.",
+  "tgt": "집은 안 멀어요.",
+  "ro": "Jibeun an meoreoyo.",
+  "lit": "maison · ne pas · être loin"
+ },
+ "0-0-13#7": {
+  "fr": "Moi, je prends le métro.",
+  "tgt": "저는 지하철을 타요.",
+  "ro": "Jeoneun jihacheoreul tayo.",
+  "lit": "moi · métro · prendre"
+ },
+ "0-0-13#8": {
+  "fr": "Tu viens en bus ?",
+  "tgt": "버스로 와요?",
+  "ro": "Beoseuro wayo?",
+  "lit": "en bus · venir"
+ },
+ "0-0-13#9": {
+  "fr": "Non, je viens à pied.",
+  "tgt": "아니요, 걸어서 와요.",
+  "ro": "Aniyo, georeoseo wayo.",
+  "lit": "non · à pied · venir"
+ },
+ "0-0-14": {
+  "title": "Au restaurant"
+ },
+ "0-0-14#0": {
+  "fr": "Un bibimbap, s'il vous plaît.",
+  "tgt": "비빔밥 하나 주세요.",
+  "ro": "Bibimbap hana juseyo.",
+  "lit": "bibimbap · un · donnez-moi"
+ },
+ "0-0-14#1": {
+  "fr": "Deux bulgogis, s'il vous plaît.",
+  "tgt": "불고기 둘 주세요.",
+  "ro": "Bulgogi dul juseyo.",
+  "lit": "bulgogi · deux · donnez-moi"
+ },
+ "0-0-14#2": {
+  "fr": "Tu manges quoi ?",
+  "tgt": "뭐 먹어요?",
+  "ro": "Mwo meogeoyo?",
+  "lit": "quoi · manger"
+ },
+ "0-0-14#3": {
+  "fr": "Moi, je mange un bibimbap.",
+  "tgt": "저는 비빔밥을 먹어요.",
+  "ro": "Jeoneun bibimbabeul meogeoyo.",
+  "lit": "moi · bibimbap · manger"
+ },
+ "0-0-14#4": {
+  "fr": "Le kimchi, c'est épicé ?",
+  "tgt": "김치는 매워요?",
+  "ro": "Gimchineun maewoyo?",
+  "lit": "kimchi · être épicé"
+ },
+ "0-0-14#5": {
+  "fr": "Oui, c'est un peu épicé.",
+  "tgt": "네, 좀 매워요.",
+  "ro": "Ne, jom maewoyo.",
+  "lit": "oui · un peu · être épicé"
+ },
+ "0-0-14#6": {
+  "fr": "Le menu, s'il vous plaît.",
+  "tgt": "메뉴 주세요.",
+  "ro": "Menyu juseyo.",
+  "lit": "menu · donnez-moi"
+ },
+ "0-0-14#7": {
+  "fr": "Le bulgogi n'est pas épicé.",
+  "tgt": "불고기는 안 매워요.",
+  "ro": "Bulgogineun an maewoyo.",
+  "lit": "bulgogi · ne pas · être épicé"
+ },
+ "0-0-14#8": {
+  "fr": "On mange ensemble !",
+  "tgt": "같이 먹어요!",
+  "ro": "Gachi meogeoyo!",
+  "lit": "ensemble · manger"
+ },
+ "0-0-14#9": {
+  "fr": "Ce bulgogi est vraiment bon.",
+  "tgt": "이 불고기 정말 맛있어요.",
+  "ro": "I bulgogi jeongmal masisseoyo.",
+  "lit": "ce · bulgogi · vraiment · être bon"
  }
 }

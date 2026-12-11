@@ -112,7 +112,7 @@ const L = [
      ['Un latte coûte cinq mille wons.', '라테 한 잔은 오천 원이에요.', 'latte · un · tasse · cinq mille · wons être'], ['Je bois une tasse de café.', '커피 한 잔 마셔요.', 'café · un · tasse · boire'],
      ['Le latte glacé est bon ?', '아이스 라테 맛있어요?', 'glacé · latte · être bon'], ['Trois cafés, ça fait dix mille wons.', '커피 세 잔은 만 원이에요.', 'café · trois · tasse · dix mille · wons être']] },
 
- { n: 11, title: 'Qui est-ce ?',
+ { n: 11, title: 'Je suis Français',
    ear: 'Rappel des trois séries, puis sept mots à reconnaître.',
    elements: [['personne', '사람'], ['la Corée', '한국'], ['employé de bureau', '회사원'], ['étudiant', '학생'], ['qui', '누구'], ['le nom', '이름'], ['Minsu, un prénom coréen', '민수']],
    phrases: [['Je suis Français.', '저는 프랑스 사람이에요.', 'moi · France · personne être'], ['Mon ami est Coréen.', '제 친구는 한국 사람이에요.', 'mon · ami · Corée · personne être'],

@@ -1,0 +1,118 @@
+// Leçon 12 — Il y a, il n'y a pas. Éléments : 있어요 없어요 가/이 화장실 시간 카드 와이파이
+# Titre et objectif
+F Leçon 12. Il y a, il n'y a pas.
+F Aujourd'hui, tu vas apprendre à dire il y a, j'ai, et leur contraire. Et un nouveau petit mot : celui du sujet.
+
+# Rappel
+F On commence par quelques phrases que tu connais. Dis-les en coréen avant moi.
+R Je suis Français. | 저는 프랑스 사람이에요.
+R Mon nom, c'est Minsu. | 제 이름은 민수예요.
+R Cette personne, c'est qui ? | 이 사람은 누구예요?
+R Ma femme est étudiante. | 제 아내는 학생이에요.
+R C'est combien, en tout ? | 모두 얼마예요?
+R Mon mari travaille au bureau. | 제 남편은 회사에서 일해요.
+F Très bien.
+
+# Oreille
+
+# Il y a
+F Un verbe très utile. Il veut dire il y a, et aussi j'ai.
+NEW 있어요
+F I, sseo, yo. Tu l'as déjà entendu dans c'est bon : il y a du goût.
+F Les toilettes.
+NEW 화장실
+F Il y a des toilettes ?
+PH 화장실 있어요?
+LIT toilettes|화장실 ; il y a|있어요
+F C'est comme si on disait : des toilettes, il y en a ? Le verbe, toujours à la fin.
+ASK Il y a des toilettes ? | 화장실 있어요?
+ASK Oui, il y en a. | 네, 있어요.
+F Le wifi, dit à la coréenne.
+NEW 와이파이
+ASK Il y a le wifi ? | 와이파이 있어요?
+ASK Il y a du kimchi ? | 김치 있어요?
+
+# Il n'y a pas
+F Le contraire, comme pour c'est bon et ce n'est pas bon, est un autre mot.
+NEW 없어요
+F Eop, sseo, yo. Il n'y a pas, ou je n'ai pas.
+F Écoute les deux à la suite. Il y a.
+K 있어요.
+W 2
+F Il n'y a pas.
+K 없어요.
+W 2
+ASK Il n'y a pas de wifi. | 와이파이 없어요.
+ASK Non, il n'y en a pas. | 아니요, 없어요.
+ASK Il n'y a pas de toilettes ? | 화장실 없어요?
+
+# Le petit mot du sujet
+F Avec il y a, on ajoute souvent un petit mot après la chose : le petit mot du sujet. Après une voyelle, il se dit ga.
+NEW 가
+F Il y a le wifi ?
+PH 와이파이가 있어요?
+LIT wifi|와이파이가 ; il y a|있어요
+ASK Il y a le wifi ? | 와이파이가 있어요?
+ASK Il n'y a pas de wifi. | 와이파이가 없어요.
+F La carte bancaire.
+NEW 카드
+F J'ai une carte bancaire.
+PH 저는 카드가 있어요.
+LIT moi|저는 ; carte|카드가 ; il y a|있어요
+F C'est comme si on disait : moi, une carte, il y a. Pour dire j'ai, le coréen dit : chez moi, il y a.
+ASK J'ai une carte bancaire. | 저는 카드가 있어요.
+ASK Tu as une carte bancaire ? | 카드 있어요?
+
+# Le temps
+F Le temps, celui qu'on a ou qu'on n'a pas.
+NEW 시간
+F Après une consonne, le petit mot du sujet se dit i.
+NEW 이
+F Je n'ai pas le temps.
+PH 시간이 없어요.
+LIT temps|시간이 ; il n'y a pas|없어요
+ASK Je n'ai pas le temps. | 시간이 없어요.
+ASK Aujourd'hui, je n'ai pas le temps. | 오늘은 시간이 없어요.
+ASK Mon ami a le temps. | 친구는 시간이 있어요.
+ASK Tu as le temps demain ? | 내일 시간 있어요?
+F Et une phrase très utile, avec le nom. Tu t'appelles comment ? Mot à mot : le nom, c'est quoi ?
+PH 이름이 뭐예요?
+LIT nom|이름이 ; quoi être|뭐예요
+ASK Tu t'appelles comment ? | 이름이 뭐예요?
+ASK Mon nom, c'est Minsu. | 제 이름은 민수예요.
+
+# On mélange
+F Maintenant, on mélange tout.
+ASK Il y a des toilettes ? | 화장실 있어요?
+ASK Oui, il y en a. | 네, 있어요.
+ASK Il y a le wifi ? | 와이파이가 있어요?
+ASK Non, il n'y en a pas. | 아니요, 없어요.
+ASK Tu as le temps aujourd'hui ? | 오늘 시간 있어요?
+ASK Aujourd'hui, je n'ai pas le temps. Demain, oui. | 오늘은 시간이 없어요. 내일은 있어요.
+ASK Tu t'appelles comment ? | 이름이 뭐예요?
+F Très bien.
+
+# Petite conversation
+F Écoute cette petite conversation. Tu connais déjà tous les mots.
+C 여기요! 와이파이 있어요? | S'il vous plaît ! Il y a le wifi ?
+C 아니요, 와이파이가 없어요. | Non, il n'y a pas de wifi.
+C 화장실은 있어요? | Et les toilettes, il y en a ?
+C 네, 있어요. | Oui, il y en a.
+C 커피 한 잔 주세요. | Un café, s'il vous plaît.
+
+# Test
+F Le test. Je dis une phrase en français, tu la dis en coréen.
+T Il y a des toilettes ? | 화장실 있어요?
+T Oui, il y en a. | 네, 있어요.
+T Il y a le wifi ? | 와이파이가 있어요?
+T Je n'ai pas le temps. | 시간이 없어요.
+T J'ai une carte bancaire. | 저는 카드가 있어요.
+T Tu t'appelles comment ? | 이름이 뭐예요?
+T Je suis employé de bureau. | 저는 회사원이에요.
+T Le kimchi coûte cinq mille wons. | 김치는 오천 원이에요.
+T Il n'y a pas de wifi. | 와이파이가 없어요.
+
+# Clôture
+F Bravo. Tu sais maintenant dire il y a, il n'y a pas, j'ai, et demander le nom de quelqu'un.
+F Demain, la leçon suivante commencera par ces phrases.
+W 3

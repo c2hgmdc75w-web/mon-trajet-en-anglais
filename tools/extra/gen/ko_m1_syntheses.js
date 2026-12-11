@@ -18,6 +18,11 @@ const S = {
   example: ["Deux lattes, s'il vous plaît.", '라테 <b>두 잔</b> 주세요.'], lit: 'latte · deux · tasse · donnez-moi',
   body: "Tu as fait dix leçons. Voici ce que tu as compris depuis la leçon six. Premièrement, après la chose qu'on boit ou qu'on achète, on peut ajouter le petit mot de l'objet. Je bois du café se dit [커피를 마셔요]. À l'oral, on l'oublie souvent. Deuxièmement, c'est bon et c'est cher sont des verbes. Pas de verbe être : ils vont à la fin, comme tous les verbes. C'est vraiment bon se dit [정말 맛있어요]. Troisièmement, devant un nom, c'est se dit avec une fin collée au nom. C'est mille wons se dit [천 원이에요]. Après une voyelle, cette fin est plus courte. C'est combien se dit [얼마예요]. Quatrièmement, il y a deux séries de nombres. Pour les prix, on compte par dix mille. Vingt mille wons se dit [이만 원]. Pour les choses, on dit la chose, puis le nombre, puis tasse. Deux cafés se dit [커피 두 잔]. Enfin, pour commander, on finit par donnez-moi. Un verre d'eau, s'il vous plaît, se dit [물 한 잔 주세요].",
  },
+ '0-0-14': {
+  title: 'Être, avoir, être quelque part',
+  example: ["Un bibimbap, s'il vous plaît.", '비빔밥 <b>하나</b> 주세요.'], lit: 'bibimbap · un · donnez-moi',
+  body: "Tu as fait quinze leçons. Voici ce que tu as compris depuis la leçon onze. Premièrement, pour dire je suis, devant un nom, on reprend la fin qui veut dire c'est. Je suis Français se dit [저는 프랑스 사람이에요]. Deuxièmement, il y a et j'ai sont le même verbe. Il y a des toilettes se dit [화장실 있어요]. Le contraire est un autre mot, comme pour c'est bon. Je n'ai pas le temps se dit [시간이 없어요]. Troisièmement, avec ces verbes, on colle souvent après la chose le petit mot du sujet. Il y a le wifi se dit [와이파이가 있어요]. Quatrièmement, pour demander où est une chose, on dit : où, il y a ? Où est la station de métro se dit [지하철역 어디 있어요]. Cinquièmement, pour dire en bus ou en taxi, un petit mot se colle après. En taxi se dit [택시로]. Enfin, au restaurant, on compte les plats avec un, deux, tout seuls. Deux bulgogis se dit [불고기 둘].",
+ },
 };
 const file = path.join(__dirname, 'syntheses_m1.json');
 const all = JSON.parse(fs.readFileSync(file, 'utf8'));
