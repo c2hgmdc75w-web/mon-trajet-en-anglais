@@ -1,0 +1,107 @@
+// Leçon 15 — Au restaurant. Éléments : 먹어요 비빔밥 불고기 하나 둘 매워요 메뉴
+# Titre et objectif
+F Leçon 15. Au restaurant.
+F Aujourd'hui, tu vas apprendre à manger, à commander des plats, et à dire si c'est épicé.
+
+# Rappel
+F On commence par quelques phrases que tu connais. Dis-les en coréen avant moi.
+R Je prends le bus. | 버스를 타요.
+R Je vais en métro. | 지하철로 가요.
+R J'y vais à pied. | 걸어서 가요.
+R Le bureau est loin. | 회사는 멀어요.
+R Il y a le wifi ? | 와이파이가 있어요?
+R J'achète des pommes au marché. | 시장에서 사과를 사요.
+F Très bien.
+
+# Oreille
+
+# Manger
+F Manger.
+NEW 먹어요
+F Tu manges quoi ?
+PH 뭐 먹어요?
+LIT quoi|뭐 ; manger|먹어요
+ASK Tu manges quoi ? | 뭐 먹어요?
+F Deux plats coréens très connus. Le bibimbap, du riz mélangé avec des légumes.
+NEW 비빔밥
+F Et le bulgogi, du bœuf mariné et grillé.
+NEW 불고기
+F Moi, je mange un bibimbap.
+PH 저는 비빔밥을 먹어요.
+LIT moi|저는 ; bibimbap|비빔밥을 ; manger|먹어요
+ASK Moi, je mange un bibimbap. | 저는 비빔밥을 먹어요.
+ASK Ma femme mange du bulgogi. | 제 아내는 불고기를 먹어요.
+F Et pour proposer : on mange ensemble !
+PH 같이 먹어요!
+ASK On mange ensemble ! | 같이 먹어요!
+ASK On mange ensemble demain ? | 내일 같이 먹어요?
+
+# Le menu, commander
+F Le menu.
+NEW 메뉴
+ASK Le menu, s'il vous plaît. | 메뉴 주세요.
+F Pour commander des plats, on compte avec un autre mot : un, tout seul, sans tasse.
+NEW 하나
+F Un bibimbap, s'il vous plaît.
+PH 비빔밥 하나 주세요.
+LIT bibimbap|비빔밥 ; un|하나 ; donnez-moi|주세요
+ASK Un bibimbap, s'il vous plaît. | 비빔밥 하나 주세요.
+F Et deux, tout seul.
+NEW 둘
+F Tu entends ? Devant tasse, deux est court. Tout seul, il finit par un l.
+K 두 잔
+W 2
+K 둘
+W 2
+ASK Deux bulgogis, s'il vous plaît. | 불고기 둘 주세요.
+ASK Un bulgogi et un bibimbap, s'il vous plaît. | 불고기 하나, 비빔밥 하나 주세요.
+ASK Deux bibimbaps, s'il vous plaît. | 비빔밥 둘 주세요.
+
+# C'est épicé
+F C'est épicé. Encore un verbe, à la fin.
+NEW 매워요
+F Le kimchi, c'est épicé ?
+PH 김치는 매워요?
+ASK Le kimchi, c'est épicé ? | 김치는 매워요?
+ASK Oui, c'est un peu épicé. | 네, 좀 매워요.
+ASK Le bulgogi n'est pas épicé. | 불고기는 안 매워요.
+ASK C'est vraiment épicé ! | 정말 매워요!
+F Ce bulgogi est vraiment bon. À l'oral, on oublie souvent le petit mot du thème.
+PH 이 불고기 정말 맛있어요.
+ASK Ce bulgogi est vraiment bon. | 이 불고기 정말 맛있어요.
+
+# On mélange
+F Maintenant, on mélange tout.
+ASK S'il vous plaît ! Le menu, s'il vous plaît. | 여기요! 메뉴 주세요.
+ASK Tu manges quoi ? | 뭐 먹어요?
+ASK Un bibimbap, s'il vous plaît. | 비빔밥 하나 주세요.
+ASK Le bibimbap, c'est épicé ? | 비빔밥은 매워요?
+ASK C'est un peu épicé. C'est vraiment bon. | 좀 매워요. 정말 맛있어요.
+ASK Deux verres d'eau, s'il vous plaît. | 물 두 잔 주세요.
+ASK C'est combien, en tout ? | 모두 얼마예요?
+F Très bien.
+
+# Petite conversation
+F Écoute cette petite conversation. Tu connais déjà tous les mots.
+C 뭐 먹어요? | Tu manges quoi ?
+C 저는 비빔밥을 먹어요. | Moi, je mange un bibimbap.
+C 저는 불고기를 먹어요. 김치는 매워요? | Moi, je mange du bulgogi. Le kimchi, c'est épicé ?
+C 네, 좀 매워요. 정말 맛있어요. | Oui, c'est un peu épicé. C'est vraiment bon.
+C 여기요! 비빔밥 하나, 불고기 하나 주세요. | S'il vous plaît ! Un bibimbap et un bulgogi, s'il vous plaît.
+
+# Test
+F Le test. Je dis une phrase en français, tu la dis en coréen.
+T Un bibimbap, s'il vous plaît. | 비빔밥 하나 주세요.
+T Deux bulgogis, s'il vous plaît. | 불고기 둘 주세요.
+T Tu manges quoi ? | 뭐 먹어요?
+T Le kimchi, c'est épicé ? | 김치는 매워요?
+T Oui, c'est un peu épicé. | 네, 좀 매워요.
+T Le menu, s'il vous plaît. | 메뉴 주세요.
+T On mange ensemble ! | 같이 먹어요!
+T Je prends le bus. | 버스를 타요.
+T Il y a des toilettes ? | 화장실 있어요?
+
+# Clôture
+F Bravo. Tu sais maintenant commander au restaurant, dire ce que tu manges, et si c'est épicé.
+F Quinze leçons déjà. Tout de suite après, un petit point pour faire le bilan.
+W 3

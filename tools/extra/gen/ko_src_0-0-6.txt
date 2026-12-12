@@ -1,0 +1,120 @@
+// Leçon 7 — C'est bon, c'est cher. Éléments : 맛있어요 맛없어요 비싸요 싸요 이 정말 좀
+# Titre et objectif
+F Leçon 7. C'est bon, c'est cher.
+F Aujourd'hui, tu vas apprendre à dire si c'est bon, si c'est cher, et à dire vraiment et un peu.
+
+# Rappel
+F On commence par quelques phrases que tu connais. Dis-les en coréen avant moi.
+R Tu bois quoi ? | 뭐 마셔요?
+R Un café, s'il vous plaît. | 커피 주세요.
+R Ma femme ne boit pas de café. | 아내는 커피를 안 마셔요.
+R Tu bois de l'eau ? | 물을 마셔요?
+R Mon ami ne vient pas aujourd'hui. | 친구는 오늘 안 와요.
+R Je viens avec ma femme. | 아내하고 같이 와요.
+F Très bien.
+
+# Oreille
+
+# C'est bon
+F Premier mot nouveau. En coréen, c'est bon est un seul mot, et c'est un verbe.
+NEW 맛있어요
+F Mot à mot : il y a du goût.
+F Et comme tout verbe, il va à la fin. Pas besoin du verbe être. C'est bon ?
+PH 맛있어요?
+ASK C'est bon ? | 맛있어요?
+F Et pour dire ce n'est pas bon, on ne met pas ne pas. On change juste le début : il n'y a pas de goût.
+NEW 맛없어요
+F Écoute les deux à la suite. C'est bon.
+K 맛있어요.
+W 2
+F Ce n'est pas bon.
+K 맛없어요.
+W 2
+ASK Ce n'est pas bon. | 맛없어요.
+ASK C'est bon ? | 맛있어요?
+
+# Ce, vraiment
+F Pour dire ce, ou cette, un tout petit mot, devant la chose.
+NEW 이
+F Ce café.
+NEW 이 커피
+F Ce café est bon.
+PH 이 커피는 맛있어요.
+LIT ce|이 ; café|커피는 ; être bon|맛있어요
+F C'est comme si on disait : ce café, en parlant de lui, est bon. Le petit mot du thème, et le verbe à la fin.
+ASK Ce café est bon. | 이 커피는 맛있어요.
+ASK Ce thé n'est pas bon. | 이 차는 맛없어요.
+F Vraiment.
+NEW 정말
+F Il se met juste devant le verbe. C'est vraiment bon !
+PH 정말 맛있어요!
+ASK C'est vraiment bon ! | 정말 맛있어요!
+ASK Oui, c'est vraiment bon. | 네, 정말 맛있어요.
+ASK Ce café est vraiment bon. | 이 커피는 정말 맛있어요.
+
+# Cher, pas cher
+F C'est cher.
+NEW 비싸요
+F Écoute le milieu. Une consonne serrée, sèche, sans souffle.
+F Et ce n'est pas cher : un autre mot, le même son serré.
+NEW 싸요
+F C'est cher ?
+PH 비싸요?
+ASK C'est cher ? | 비싸요?
+F Non, ce n'est pas cher.
+PH 아니요, 싸요.
+ASK Non, ce n'est pas cher. | 아니요, 싸요.
+F On peut aussi garder cher, et ajouter ne pas. Le café n'est pas cher.
+PH 커피는 안 비싸요.
+LIT café|커피는 ; ne pas|안 ; être cher|비싸요
+ASK Le café n'est pas cher. | 커피는 안 비싸요.
+ASK Ce thé est vraiment cher. | 이 차는 정말 비싸요.
+
+# Un peu
+F Un peu.
+NEW 좀
+F Lui aussi, juste devant le verbe. Ce thé est un peu cher.
+PH 이 차는 좀 비싸요.
+LIT ce|이 ; thé|차는 ; un peu|좀 ; être cher|비싸요
+ASK Ce thé est un peu cher. | 이 차는 좀 비싸요.
+ASK Séoul, c'est un peu cher. | 서울은 좀 비싸요.
+ASK Paris, c'est vraiment cher. | 파리는 정말 비싸요.
+F Un peu sert aussi à adoucir une demande. De l'eau, s'il vous plaît, un peu.
+PH 물 좀 주세요.
+ASK De l'eau, s'il vous plaît. | 물 좀 주세요.
+
+# On mélange
+F Maintenant, on mélange tout.
+ASK C'est bon ? | 맛있어요?
+ASK Oui, c'est vraiment bon. | 네, 정말 맛있어요.
+ASK Ce café est un peu cher. | 이 커피는 좀 비싸요.
+ASK Ce thé n'est pas bon. | 이 차는 맛없어요.
+ASK Séoul, c'est un peu cher. | 서울은 좀 비싸요.
+ASK Non, ce n'est pas cher. | 아니요, 싸요.
+ASK Du thé, s'il vous plaît. | 차 좀 주세요.
+F Très bien.
+
+# Petite conversation
+F Écoute cette petite conversation. Tu connais déjà tous les mots.
+C 이 커피 맛있어요? | Ce café est bon ?
+C 네, 정말 맛있어요! | Oui, c'est vraiment bon !
+C 비싸요? | C'est cher ?
+C 아니요, 안 비싸요. 싸요. | Non, ce n'est pas cher. C'est bon marché.
+C 저도 커피 주세요. | Un café pour moi aussi, s'il vous plaît.
+
+# Test
+F Le test. Je dis une phrase en français, tu la dis en coréen.
+T Ce café est bon. | 이 커피는 맛있어요.
+T C'est vraiment bon ! | 정말 맛있어요!
+T Ce thé est un peu cher. | 이 차는 좀 비싸요.
+T C'est cher ? | 비싸요?
+T Le café n'est pas cher. | 커피는 안 비싸요.
+T Ce thé n'est pas bon. | 이 차는 맛없어요.
+T Tu bois quoi ? | 뭐 마셔요?
+T Mon ami ne vient pas aujourd'hui. | 친구는 오늘 안 와요.
+T Oui, c'est vraiment bon. | 네, 정말 맛있어요.
+
+# Clôture
+F Bravo. Tu sais maintenant dire si c'est bon, si c'est cher, vraiment et un peu. Et sans verbe être : c'est bon est déjà un verbe.
+F Demain, la leçon suivante commencera par ces phrases.
+W 3
