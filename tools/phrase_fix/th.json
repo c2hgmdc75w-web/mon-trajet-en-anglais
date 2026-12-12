@@ -1,0 +1,1262 @@
+{
+ "0-0-0": {
+  "title": "Bonjour !"
+ },
+ "0-0-0#0": {
+  "fr": "Bonjour.",
+  "tgt": "สวัสดีครับ",
+  "ro": "Sà-wàt-dii khráp.",
+  "lit": "bonjour · petit mot poli"
+ },
+ "0-0-0#1": {
+  "fr": "Une femme : bonjour.",
+  "tgt": "สวัสดีค่ะ",
+  "ro": "Sà-wàt-dii khâ.",
+  "lit": "bonjour · petit mot poli"
+ },
+ "0-0-0#2": {
+  "fr": "Je viens.",
+  "tgt": "ผมมาครับ",
+  "ro": "Phǒm maa khráp.",
+  "lit": "je · venir · petit mot poli"
+ },
+ "0-0-0#3": {
+  "fr": "Une femme : je viens.",
+  "tgt": "ฉันมาค่ะ",
+  "ro": "Chǎn maa khâ.",
+  "lit": "je · venir · petit mot poli"
+ },
+ "0-0-0#4": {
+  "fr": "Il vient.",
+  "tgt": "เขามาครับ",
+  "ro": "Khǎo maa khráp.",
+  "lit": "il · venir · petit mot poli"
+ },
+ "0-0-0#5": {
+  "fr": "Tu viens ?",
+  "tgt": "คุณมาไหมครับ",
+  "ro": "Khun maa mái khráp?",
+  "lit": "tu · venir · petit mot de question · petit mot poli"
+ },
+ "0-0-0#6": {
+  "fr": "Une femme : tu viens ?",
+  "tgt": "คุณมาไหมคะ",
+  "ro": "Khun maa mái khá?",
+  "lit": "tu · venir · petit mot de question · petit mot poli"
+ },
+ "0-0-0#7": {
+  "fr": "Il vient ?",
+  "tgt": "เขามาไหมครับ",
+  "ro": "Khǎo maa mái khráp?",
+  "lit": "il · venir · petit mot de question · petit mot poli"
+ },
+ "0-0-0#8": {
+  "fr": "Une femme : elle vient.",
+  "tgt": "เขามาค่ะ",
+  "ro": "Khǎo maa khâ.",
+  "lit": "il · venir · petit mot poli"
+ },
+ "0-0-0#9": {
+  "fr": "Bonjour. Tu viens ?",
+  "tgt": "สวัสดีครับ คุณมาไหมครับ",
+  "ro": "Sà-wàt-dii khráp. Khun maa mái khráp?",
+  "lit": "bonjour · petit mot poli · tu · venir · petit mot de question · petit mot poli"
+ },
+ "0-0-1": {
+  "title": "D'où viens-tu ?"
+ },
+ "0-0-1#0": {
+  "fr": "Nous venons.",
+  "tgt": "เรามาครับ",
+  "ro": "Rao maa khráp.",
+  "lit": "nous · venir · petit mot poli"
+ },
+ "0-0-1#1": {
+  "fr": "Je viens de France.",
+  "tgt": "ผมมาจากฝรั่งเศสครับ",
+  "ro": "Phǒm maa jàak Fà-ràng-sèet khráp.",
+  "lit": "je · venir · de · France · petit mot poli"
+ },
+ "0-0-1#2": {
+  "fr": "Il vient de Bangkok.",
+  "tgt": "เขามาจากกรุงเทพครับ",
+  "ro": "Khǎo maa jàak Krung-thêep khráp.",
+  "lit": "il · venir · de · Bangkok · petit mot poli"
+ },
+ "0-0-1#3": {
+  "fr": "D'où viens-tu ?",
+  "tgt": "คุณมาจากที่ไหนครับ",
+  "ro": "Khun maa jàak thîi-nǎi khráp?",
+  "lit": "tu · venir · de · où · petit mot poli"
+ },
+ "0-0-1#4": {
+  "fr": "Nous allons à Bangkok.",
+  "tgt": "เราไปกรุงเทพครับ",
+  "ro": "Rao pai Krung-thêep khráp.",
+  "lit": "nous · aller · Bangkok · petit mot poli"
+ },
+ "0-0-1#5": {
+  "fr": "Tu vas à Bangkok ?",
+  "tgt": "คุณไปกรุงเทพไหมครับ",
+  "ro": "Khun pai Krung-thêep mái khráp?",
+  "lit": "tu · aller · Bangkok · petit mot de question · petit mot poli"
+ },
+ "0-0-1#6": {
+  "fr": "Tu vas où ?",
+  "tgt": "คุณไปที่ไหนครับ",
+  "ro": "Khun pai thîi-nǎi khráp?",
+  "lit": "tu · aller · où · petit mot poli"
+ },
+ "0-0-1#7": {
+  "fr": "Une femme : je vais à Bangkok.",
+  "tgt": "ฉันไปกรุงเทพค่ะ",
+  "ro": "Chǎn pai Krung-thêep khâ.",
+  "lit": "je · aller · Bangkok · petit mot poli"
+ },
+ "0-0-1#8": {
+  "fr": "Une femme : d'où viens-tu ?",
+  "tgt": "คุณมาจากที่ไหนคะ",
+  "ro": "Khun maa jàak thîi-nǎi khá?",
+  "lit": "tu · venir · de · où · petit mot poli"
+ },
+ "0-0-1#9": {
+  "fr": "Nous venons de France.",
+  "tgt": "เรามาจากฝรั่งเศสครับ",
+  "ro": "Rao maa jàak Fà-ràng-sèet khráp.",
+  "lit": "nous · venir · de · France · petit mot poli"
+ },
+ "0-0-2": {
+  "title": "Où habites-tu ?"
+ },
+ "0-0-2#0": {
+  "fr": "Il habite à Bangkok.",
+  "tgt": "เขาอยู่ที่กรุงเทพครับ",
+  "ro": "Khǎo yùu thîi Krung-thêep khráp.",
+  "lit": "il · habiter · à · Bangkok · petit mot poli"
+ },
+ "0-0-2#1": {
+  "fr": "J'habite en France.",
+  "tgt": "ผมอยู่ที่ฝรั่งเศสครับ",
+  "ro": "Phǒm yùu thîi Fà-ràng-sèet khráp.",
+  "lit": "je · habiter · à · France · petit mot poli"
+ },
+ "0-0-2#2": {
+  "fr": "Tu habites où ?",
+  "tgt": "คุณอยู่ที่ไหนครับ",
+  "ro": "Khun yùu thîi-nǎi khráp?",
+  "lit": "tu · habiter · où · petit mot poli"
+ },
+ "0-0-2#3": {
+  "fr": "Ils habitent à Chiang Mai.",
+  "tgt": "พวกเขาอยู่ที่เชียงใหม่ครับ",
+  "ro": "Phûak-khǎo yùu thîi Chiang-mài khráp.",
+  "lit": "ils · habiter · à · Chiang Mai · petit mot poli"
+ },
+ "0-0-2#4": {
+  "fr": "Nous allons à Phuket.",
+  "tgt": "เราไปภูเก็ตครับ",
+  "ro": "Rao pai Phuu-kèt khráp.",
+  "lit": "nous · aller · Phuket · petit mot poli"
+ },
+ "0-0-2#5": {
+  "fr": "Je vais aussi à Phuket.",
+  "tgt": "ผมไปภูเก็ตด้วยครับ",
+  "ro": "Phǒm pai Phuu-kèt dûay khráp.",
+  "lit": "je · aller · Phuket · aussi · petit mot poli"
+ },
+ "0-0-2#6": {
+  "fr": "Ils viennent aussi.",
+  "tgt": "พวกเขามาด้วยครับ",
+  "ro": "Phûak-khǎo maa dûay khráp.",
+  "lit": "ils · venir · aussi · petit mot poli"
+ },
+ "0-0-2#7": {
+  "fr": "Une femme : j'habite à Bangkok.",
+  "tgt": "ฉันอยู่ที่กรุงเทพค่ะ",
+  "ro": "Chǎn yùu thîi Krung-thêep khâ.",
+  "lit": "je · habiter · à · Bangkok · petit mot poli"
+ },
+ "0-0-2#8": {
+  "fr": "Tu habites à Chiang Mai ?",
+  "tgt": "คุณอยู่ที่เชียงใหม่ไหมครับ",
+  "ro": "Khun yùu thîi Chiang-mài mái khráp?",
+  "lit": "tu · habiter · à · Chiang Mai · petit mot de question · petit mot poli"
+ },
+ "0-0-2#9": {
+  "fr": "Ils vont à Chiang Mai.",
+  "tgt": "พวกเขาไปเชียงใหม่ครับ",
+  "ro": "Phûak-khǎo pai Chiang-mài khráp.",
+  "lit": "ils · aller · Chiang Mai · petit mot poli"
+ },
+ "0-0-3": {
+  "title": "Taxi, bus ou métro ?"
+ },
+ "0-0-3#0": {
+  "fr": "Je prends un taxi.",
+  "tgt": "ผมนั่งแท็กซี่ครับ",
+  "ro": "Phǒm nâng tháek-sîi khráp.",
+  "lit": "je · prendre · taxi · petit mot poli"
+ },
+ "0-0-3#1": {
+  "fr": "Elle prend le bus.",
+  "tgt": "เขานั่งรถเมล์ครับ",
+  "ro": "Khǎo nâng rót-mee khráp.",
+  "lit": "il · prendre · bus · petit mot poli"
+ },
+ "0-0-3#2": {
+  "fr": "Tu prends le métro aérien ?",
+  "tgt": "คุณนั่งรถไฟฟ้าไหมครับ",
+  "ro": "Khun nâng rót-fai-fáa mái khráp?",
+  "lit": "tu · prendre · métro aérien · petit mot de question · petit mot poli"
+ },
+ "0-0-3#3": {
+  "fr": "Nous allons à l'hôtel.",
+  "tgt": "เราไปโรงแรมครับ",
+  "ro": "Rao pai roong-raem khráp.",
+  "lit": "nous · aller · hôtel · petit mot poli"
+ },
+ "0-0-3#4": {
+  "fr": "Je vais à l'hôtel en taxi.",
+  "tgt": "ผมนั่งแท็กซี่ไปโรงแรมครับ",
+  "ro": "Phǒm nâng tháek-sîi pai roong-raem khráp.",
+  "lit": "je · prendre · taxi · aller · hôtel · petit mot poli"
+ },
+ "0-0-3#5": {
+  "fr": "Je ne prends pas le bus.",
+  "tgt": "ผมไม่นั่งรถเมล์ครับ",
+  "ro": "Phǒm mâi nâng rót-mee khráp.",
+  "lit": "je · ne pas · prendre · bus · petit mot poli"
+ },
+ "0-0-3#6": {
+  "fr": "Il ne vient pas.",
+  "tgt": "เขาไม่มาครับ",
+  "ro": "Khǎo mâi maa khráp.",
+  "lit": "il · ne pas · venir · petit mot poli"
+ },
+ "0-0-3#7": {
+  "fr": "Une femme : je ne vais pas à l'hôtel.",
+  "tgt": "ฉันไม่ไปโรงแรมค่ะ",
+  "ro": "Chǎn mâi pai roong-raem khâ.",
+  "lit": "je · ne pas · aller · hôtel · petit mot poli"
+ },
+ "0-0-3#8": {
+  "fr": "Ils prennent aussi le métro aérien.",
+  "tgt": "พวกเขานั่งรถไฟฟ้าด้วยครับ",
+  "ro": "Phûak-khǎo nâng rót-fai-fáa dûay khráp.",
+  "lit": "ils · prendre · métro aérien · aussi · petit mot poli"
+ },
+ "0-0-3#9": {
+  "fr": "Tu vas à l'hôtel ?",
+  "tgt": "คุณไปโรงแรมไหมครับ",
+  "ro": "Khun pai roong-raem mái khráp?",
+  "lit": "tu · aller · hôtel · petit mot de question · petit mot poli"
+ },
+ "0-0-4": {
+  "title": "Mon ami, ma copine"
+ },
+ "0-0-4#0": {
+  "fr": "Ma copine vient avec moi.",
+  "tgt": "แฟนผมมากับผมครับ",
+  "ro": "Faen phǒm maa kàp phǒm khráp.",
+  "lit": "copain · je · venir · avec · je · petit mot poli"
+ },
+ "0-0-4#1": {
+  "fr": "Mon ami nous attend.",
+  "tgt": "เพื่อนผมรอเราครับ",
+  "ro": "Phûean phǒm raw rao khráp.",
+  "lit": "ami · je · attendre · nous · petit mot poli"
+ },
+ "0-0-4#2": {
+  "fr": "Je t'attends.",
+  "tgt": "ผมรอคุณครับ",
+  "ro": "Phǒm raw khun khráp.",
+  "lit": "je · attendre · tu · petit mot poli"
+ },
+ "0-0-4#3": {
+  "fr": "Nous y allons ensemble.",
+  "tgt": "เราไปด้วยกันครับ",
+  "ro": "Rao pai dûay-kan khráp.",
+  "lit": "nous · aller · ensemble · petit mot poli"
+ },
+ "0-0-4#4": {
+  "fr": "Son ami habite à Bangkok.",
+  "tgt": "เพื่อนเขาอยู่ที่กรุงเทพครับ",
+  "ro": "Phûean khǎo yùu thîi Krung-thêep khráp.",
+  "lit": "ami · il · habiter · à · Bangkok · petit mot poli"
+ },
+ "0-0-4#5": {
+  "fr": "Ma copine n'y va pas.",
+  "tgt": "แฟนผมไม่ไปครับ",
+  "ro": "Faen phǒm mâi pai khráp.",
+  "lit": "copain · je · ne pas · aller · petit mot poli"
+ },
+ "0-0-4#6": {
+  "fr": "Tu viens avec nous ?",
+  "tgt": "คุณไปกับเราไหมครับ",
+  "ro": "Khun pai kàp rao mái khráp?",
+  "lit": "tu · aller · avec · nous · petit mot de question · petit mot poli"
+ },
+ "0-0-4#7": {
+  "fr": "Une femme : je vais à Phuket avec mon copain.",
+  "tgt": "ฉันไปภูเก็ตกับแฟนค่ะ",
+  "ro": "Chǎn pai Phuu-kèt kàp faen khâ.",
+  "lit": "je · aller · Phuket · avec · copain · petit mot poli"
+ },
+ "0-0-4#8": {
+  "fr": "Vous attendez un taxi ?",
+  "tgt": "คุณรอแท็กซี่ไหมครับ",
+  "ro": "Khun raw tháek-sîi mái khráp?",
+  "lit": "tu · attendre · taxi · petit mot de question · petit mot poli"
+ },
+ "0-0-4#9": {
+  "fr": "Mon ami prend aussi le bus.",
+  "tgt": "เพื่อนผมนั่งรถเมล์ด้วยครับ",
+  "ro": "Phûean phǒm nâng rót-mee dûay khráp.",
+  "lit": "ami · je · prendre · bus · aussi · petit mot poli"
+ },
+ "0-0-5": {
+  "title": "Du thé ou du café ?"
+ },
+ "0-0-5#0": {
+  "fr": "Je veux boire du thé.",
+  "tgt": "ผมอยากดื่มชาครับ",
+  "ro": "Phǒm yàak dùem chaa khráp.",
+  "lit": "je · avoir envie · boire · thé · petit mot poli"
+ },
+ "0-0-5#1": {
+  "fr": "Tu veux boire de l'eau ?",
+  "tgt": "คุณอยากดื่มน้ำไหมครับ",
+  "ro": "Khun yàak dùem náam mái khráp?",
+  "lit": "tu · avoir envie · boire · eau · petit mot de question · petit mot poli"
+ },
+ "0-0-5#2": {
+  "fr": "Merci.",
+  "tgt": "ขอบคุณครับ",
+  "ro": "Khàwp-khun khráp.",
+  "lit": "merci · petit mot poli"
+ },
+ "0-0-5#3": {
+  "fr": "Une femme : merci.",
+  "tgt": "ขอบคุณค่ะ",
+  "ro": "Khàwp-khun khâ.",
+  "lit": "merci · petit mot poli"
+ },
+ "0-0-5#4": {
+  "fr": "Je bois du café.",
+  "tgt": "ผมดื่มกาแฟครับ",
+  "ro": "Phǒm dùem kaa-fae khráp.",
+  "lit": "je · boire · café · petit mot poli"
+ },
+ "0-0-5#5": {
+  "fr": "Elle ne boit pas de café.",
+  "tgt": "เขาไม่ดื่มกาแฟครับ",
+  "ro": "Khǎo mâi dùem kaa-fae khráp.",
+  "lit": "il · ne pas · boire · café · petit mot poli"
+ },
+ "0-0-5#6": {
+  "fr": "Vous buvez du thé ?",
+  "tgt": "คุณดื่มชาไหมครับ",
+  "ro": "Khun dùem chaa mái khráp?",
+  "lit": "tu · boire · thé · petit mot de question · petit mot poli"
+ },
+ "0-0-5#7": {
+  "fr": "Mon ami veut un café.",
+  "tgt": "เพื่อนผมอยากดื่มกาแฟครับ",
+  "ro": "Phûean phǒm yàak dùem kaa-fae khráp.",
+  "lit": "ami · je · avoir envie · boire · café · petit mot poli"
+ },
+ "0-0-5#8": {
+  "fr": "Nous buvons aussi du café.",
+  "tgt": "เราดื่มกาแฟด้วยครับ",
+  "ro": "Rao dùem kaa-fae dûay khráp.",
+  "lit": "nous · boire · café · aussi · petit mot poli"
+ },
+ "0-0-5#9": {
+  "fr": "Je ne veux pas d'eau, merci.",
+  "tgt": "ผมไม่อยากดื่มน้ำครับ ขอบคุณครับ",
+  "ro": "Phǒm mâi yàak dùem náam khráp. Khàwp-khun khráp.",
+  "lit": "je · ne pas · avoir envie · boire · eau · petit mot poli · merci · petit mot poli"
+ },
+ "0-0-6": {
+  "title": "C'est bon, c'est cher"
+ },
+ "0-0-6#0": {
+  "fr": "Le thé est très bon.",
+  "tgt": "ชาอร่อยมากครับ",
+  "ro": "Chaa à-ròi mâak khráp.",
+  "lit": "thé · délicieux · très · petit mot poli"
+ },
+ "0-0-6#1": {
+  "fr": "Le café est cher.",
+  "tgt": "กาแฟแพงครับ",
+  "ro": "Kaa-fae phaeng khráp.",
+  "lit": "café · cher · petit mot poli"
+ },
+ "0-0-6#2": {
+  "fr": "L'hôtel est très grand.",
+  "tgt": "โรงแรมใหญ่มากครับ",
+  "ro": "Roong-raem yài mâak khráp.",
+  "lit": "hôtel · grand · très · petit mot poli"
+ },
+ "0-0-6#3": {
+  "fr": "Bangkok est très grand.",
+  "tgt": "กรุงเทพใหญ่มากครับ",
+  "ro": "Krung-thêep yài mâak khráp.",
+  "lit": "Bangkok · grand · très · petit mot poli"
+ },
+ "0-0-6#4": {
+  "fr": "Je suis fatigué.",
+  "tgt": "ผมเหนื่อยครับ",
+  "ro": "Phǒm nùeay khráp.",
+  "lit": "je · fatigué · petit mot poli"
+ },
+ "0-0-6#5": {
+  "fr": "Tu es fatigué ?",
+  "tgt": "คุณเหนื่อยไหมครับ",
+  "ro": "Khun nùeay mái khráp?",
+  "lit": "tu · fatigué · petit mot de question · petit mot poli"
+ },
+ "0-0-6#6": {
+  "fr": "Le taxi n'est pas cher.",
+  "tgt": "แท็กซี่ไม่แพงครับ",
+  "ro": "Tháek-sîi mâi phaeng khráp.",
+  "lit": "taxi · ne pas · cher · petit mot poli"
+ },
+ "0-0-6#7": {
+  "fr": "Une femme : je suis très fatiguée.",
+  "tgt": "ฉันเหนื่อยมากค่ะ",
+  "ro": "Chǎn nùeay mâak khâ.",
+  "lit": "je · fatigué · très · petit mot poli"
+ },
+ "0-0-6#8": {
+  "fr": "Le bus est bon marché.",
+  "tgt": "รถเมล์ถูกครับ",
+  "ro": "Rót-mee thùuk khráp.",
+  "lit": "bus · bon marché · petit mot poli"
+ },
+ "0-0-6#9": {
+  "fr": "L'hôtel n'est pas grand.",
+  "tgt": "โรงแรมไม่ใหญ่ครับ",
+  "ro": "Roong-raem mâi yài khráp.",
+  "lit": "hôtel · ne pas · grand · petit mot poli"
+ },
+ "0-0-7": {
+  "title": "Acheter du thé"
+ },
+ "0-0-7#0": {
+  "fr": "Vous vendez du thé ?",
+  "tgt": "คุณขายชาไหมครับ",
+  "ro": "Khun khǎay chaa mái khráp?",
+  "lit": "tu · vendre · thé · petit mot de question · petit mot poli"
+ },
+ "0-0-7#1": {
+  "fr": "Je veux acheter du thé.",
+  "tgt": "ผมอยากซื้อชาครับ",
+  "ro": "Phǒm yàak súe chaa khráp.",
+  "lit": "je · avoir envie · acheter · thé · petit mot poli"
+ },
+ "0-0-7#2": {
+  "fr": "C'est combien ?",
+  "tgt": "เท่าไรครับ",
+  "ro": "Thâo-rai khráp?",
+  "lit": "combien · petit mot poli"
+ },
+ "0-0-7#3": {
+  "fr": "Dix bahts.",
+  "tgt": "สิบบาทครับ",
+  "ro": "Sìp bàat khráp.",
+  "lit": "dix · baht · petit mot poli"
+ },
+ "0-0-7#4": {
+  "fr": "Le thé, c'est combien ?",
+  "tgt": "ชาเท่าไรครับ",
+  "ro": "Chaa thâo-rai khráp?",
+  "lit": "thé · combien · petit mot poli"
+ },
+ "0-0-7#5": {
+  "fr": "Cent bahts.",
+  "tgt": "ร้อยบาทครับ",
+  "ro": "Ráwy bàat khráp.",
+  "lit": "cent · baht · petit mot poli"
+ },
+ "0-0-7#6": {
+  "fr": "Il ne vend pas d'eau.",
+  "tgt": "เขาไม่ขายน้ำครับ",
+  "ro": "Khǎo mâi khǎay náam khráp.",
+  "lit": "il · ne pas · vendre · eau · petit mot poli"
+ },
+ "0-0-7#7": {
+  "fr": "Une femme : je veux acheter du café.",
+  "tgt": "ฉันอยากซื้อกาแฟค่ะ",
+  "ro": "Chǎn yàak súe kaa-fae khâ.",
+  "lit": "je · avoir envie · acheter · café · petit mot poli"
+ },
+ "0-0-7#8": {
+  "fr": "Cent bahts, ce n'est pas cher.",
+  "tgt": "ร้อยบาทไม่แพงครับ",
+  "ro": "Ráwy bàat mâi phaeng khráp.",
+  "lit": "cent · baht · ne pas · cher · petit mot poli"
+ },
+ "0-0-7#9": {
+  "fr": "Le taxi, c'est combien ?",
+  "tgt": "แท็กซี่เท่าไรครับ",
+  "ro": "Tháek-sîi thâo-rai khráp?",
+  "lit": "taxi · combien · petit mot poli"
+ },
+ "0-0-8": {
+  "title": "Compter les verres"
+ },
+ "0-0-8#0": {
+  "fr": "Je veux un thé.",
+  "tgt": "ผมอยากดื่มชาหนึ่งแก้วครับ",
+  "ro": "Phǒm yàak dùem chaa nùeng kâew khráp.",
+  "lit": "je · avoir envie · boire · thé · un · verre · petit mot poli"
+ },
+ "0-0-8#1": {
+  "fr": "Deux cafés.",
+  "tgt": "กาแฟสองแก้วครับ",
+  "ro": "Kaa-fae sǎwng kâew khráp.",
+  "lit": "café · deux · verre · petit mot poli"
+ },
+ "0-0-8#2": {
+  "fr": "Trois verres d'eau.",
+  "tgt": "น้ำสามแก้วครับ",
+  "ro": "Náam sǎam kâew khráp.",
+  "lit": "eau · trois · verre · petit mot poli"
+ },
+ "0-0-8#3": {
+  "fr": "Trente bahts.",
+  "tgt": "สามสิบบาทครับ",
+  "ro": "Sǎam sìp bàat khráp.",
+  "lit": "trois · dix · baht · petit mot poli"
+ },
+ "0-0-8#4": {
+  "fr": "Cinq bahts.",
+  "tgt": "ห้าบาทครับ",
+  "ro": "Hâa bàat khráp.",
+  "lit": "cinq · baht · petit mot poli"
+ },
+ "0-0-8#5": {
+  "fr": "Un thé, c'est combien ?",
+  "tgt": "ชาหนึ่งแก้วเท่าไรครับ",
+  "ro": "Chaa nùeng kâew thâo-rai khráp?",
+  "lit": "thé · un · verre · combien · petit mot poli"
+ },
+ "0-0-8#6": {
+  "fr": "Nous voulons quatre cafés.",
+  "tgt": "เราอยากดื่มกาแฟสี่แก้วครับ",
+  "ro": "Rao yàak dùem kaa-fae sìi kâew khráp.",
+  "lit": "nous · avoir envie · boire · café · quatre · verre · petit mot poli"
+ },
+ "0-0-8#7": {
+  "fr": "Quarante bahts, c'est très cher.",
+  "tgt": "สี่สิบบาทแพงมากครับ",
+  "ro": "Sìi sìp bàat phaeng mâak khráp.",
+  "lit": "quatre · dix · baht · cher · très · petit mot poli"
+ },
+ "0-0-8#8": {
+  "fr": "Une femme : deux thés.",
+  "tgt": "ชาสองแก้วค่ะ",
+  "ro": "Chaa sǎwng kâew khâ.",
+  "lit": "thé · deux · verre · petit mot poli"
+ },
+ "0-0-8#9": {
+  "fr": "Cinquante bahts.",
+  "tgt": "ห้าสิบบาทครับ",
+  "ro": "Hâa sìp bàat khráp.",
+  "lit": "cinq · dix · baht · petit mot poli"
+ },
+ "0-0-9": {
+  "title": "Au café"
+ },
+ "0-0-9#0": {
+  "fr": "Un thé glacé, s'il vous plaît.",
+  "tgt": "ขอชาเย็นหนึ่งแก้วครับ",
+  "ro": "Khǎw chaa yen nùeng kâew khráp.",
+  "lit": "demander · thé · frais · un · verre · petit mot poli"
+ },
+ "0-0-9#1": {
+  "fr": "C'est un peu cher.",
+  "tgt": "แพงนิดหน่อยครับ",
+  "ro": "Phaeng nít-nàwy khráp.",
+  "lit": "cher · un peu · petit mot poli"
+ },
+ "0-0-9#2": {
+  "fr": "Deux cafés chauds, s'il vous plaît.",
+  "tgt": "ขอกาแฟร้อนสองแก้วครับ",
+  "ro": "Khǎw kaa-fae ráwn sǎwng kâew khráp.",
+  "lit": "demander · café · chaud · deux · verre · petit mot poli"
+ },
+ "0-0-9#3": {
+  "fr": "De la glace, s'il vous plaît.",
+  "tgt": "ขอน้ำแข็งครับ",
+  "ro": "Khǎw nám-khǎeng khráp.",
+  "lit": "demander · glace · petit mot poli"
+ },
+ "0-0-9#4": {
+  "fr": "Je suis un peu fatigué.",
+  "tgt": "ผมเหนื่อยนิดหน่อยครับ",
+  "ro": "Phǒm nùeay nít-nàwy khráp.",
+  "lit": "je · fatigué · un peu · petit mot poli"
+ },
+ "0-0-9#5": {
+  "fr": "Le thé glacé est très sucré.",
+  "tgt": "ชาเย็นหวานมากครับ",
+  "ro": "Chaa yen wǎan mâak khráp.",
+  "lit": "thé · frais · sucré · très · petit mot poli"
+ },
+ "0-0-9#6": {
+  "fr": "Une femme : un café glacé, s'il vous plaît.",
+  "tgt": "ขอกาแฟเย็นหนึ่งแก้วค่ะ",
+  "ro": "Khǎw kaa-fae yen nùeng kâew khâ.",
+  "lit": "demander · café · frais · un · verre · petit mot poli"
+ },
+ "0-0-9#7": {
+  "fr": "De l'eau chaude, s'il vous plaît.",
+  "tgt": "ขอน้ำร้อนครับ",
+  "ro": "Khǎw náam ráwn khráp.",
+  "lit": "demander · eau · chaud · petit mot poli"
+ },
+ "0-0-9#8": {
+  "fr": "Le café est un peu sucré.",
+  "tgt": "กาแฟหวานนิดหน่อยครับ",
+  "ro": "Kaa-fae wǎan nít-nàwy khráp.",
+  "lit": "café · sucré · un peu · petit mot poli"
+ },
+ "0-0-9#9": {
+  "fr": "Le thé chaud est très bon.",
+  "tgt": "ชาร้อนอร่อยมากครับ",
+  "ro": "Chaa ráwn à-ròi mâak khráp.",
+  "lit": "thé · chaud · délicieux · très · petit mot poli"
+ },
+ "0-0-10": {
+  "title": "Je suis touriste"
+ },
+ "0-0-10#0": {
+  "fr": "Je suis touriste.",
+  "tgt": "ผมเป็นนักท่องเที่ยวครับ",
+  "ro": "Phǒm pen nák-thâwng-thîao khráp.",
+  "lit": "je · être · touriste · petit mot poli"
+ },
+ "0-0-10#1": {
+  "fr": "Elle est étudiante.",
+  "tgt": "เขาเป็นนักเรียนครับ",
+  "ro": "Khǎo pen nák-rian khráp.",
+  "lit": "il · être · étudiant · petit mot poli"
+ },
+ "0-0-10#2": {
+  "fr": "Tu es français ?",
+  "tgt": "คุณเป็นคนฝรั่งเศสใช่ไหมครับ",
+  "ro": "Khun pen khon Fà-ràng-sèet châi mái khráp?",
+  "lit": "tu · être · personne · France · oui · petit mot de question · petit mot poli"
+ },
+ "0-0-10#3": {
+  "fr": "Oui, je suis français.",
+  "tgt": "ใช่ครับ ผมเป็นคนฝรั่งเศสครับ",
+  "ro": "Châi khráp. Phǒm pen khon Fà-ràng-sèet khráp.",
+  "lit": "oui · petit mot poli · je · être · personne · France · petit mot poli"
+ },
+ "0-0-10#4": {
+  "fr": "C'est du thé glacé.",
+  "tgt": "นี่คือชาเย็นครับ",
+  "ro": "Nîi khue chaa yen khráp.",
+  "lit": "ceci · c'est · thé · frais · petit mot poli"
+ },
+ "0-0-10#5": {
+  "fr": "Il est de Bangkok.",
+  "tgt": "เขาเป็นคนกรุงเทพครับ",
+  "ro": "Khǎo pen khon Krung-thêep khráp.",
+  "lit": "il · être · personne · Bangkok · petit mot poli"
+ },
+ "0-0-10#6": {
+  "fr": "Je ne suis pas étudiant.",
+  "tgt": "ผมไม่ใช่นักเรียนครับ",
+  "ro": "Phǒm mâi châi nák-rian khráp.",
+  "lit": "je · ne pas · oui · étudiant · petit mot poli"
+ },
+ "0-0-10#7": {
+  "fr": "C'est mon ami.",
+  "tgt": "นี่คือเพื่อนผมครับ",
+  "ro": "Nîi khue phûean phǒm khráp.",
+  "lit": "ceci · c'est · ami · je · petit mot poli"
+ },
+ "0-0-10#8": {
+  "fr": "Une femme : je suis touriste.",
+  "tgt": "ฉันเป็นนักท่องเที่ยวค่ะ",
+  "ro": "Chǎn pen nák-thâwng-thîao khâ.",
+  "lit": "je · être · touriste · petit mot poli"
+ },
+ "0-0-10#9": {
+  "fr": "Vous êtes touristes ?",
+  "tgt": "คุณเป็นนักท่องเที่ยวไหมครับ",
+  "ro": "Khun pen nák-thâwng-thîao mái khráp?",
+  "lit": "tu · être · touriste · petit mot de question · petit mot poli"
+ },
+ "0-0-11": {
+  "title": "À la mer"
+ },
+ "0-0-11#0": {
+  "fr": "La mer est très belle.",
+  "tgt": "ทะเลสวยมากครับ",
+  "ro": "Thá-lee sǔay mâak khráp.",
+  "lit": "mer · beau · très · petit mot poli"
+ },
+ "0-0-11#1": {
+  "fr": "J'ai un billet.",
+  "tgt": "ผมมีตั๋วครับ",
+  "ro": "Phǒm mii tǔa khráp.",
+  "lit": "je · avoir · billet · petit mot poli"
+ },
+ "0-0-11#2": {
+  "fr": "Tu as un billet ?",
+  "tgt": "คุณมีตั๋วไหมครับ",
+  "ro": "Khun mii tǔa mái khráp?",
+  "lit": "tu · avoir · billet · petit mot de question · petit mot poli"
+ },
+ "0-0-11#3": {
+  "fr": "Je n'ai pas de billet.",
+  "tgt": "ผมไม่มีตั๋วครับ",
+  "ro": "Phǒm mâi mii tǔa khráp.",
+  "lit": "je · ne pas · avoir · billet · petit mot poli"
+ },
+ "0-0-11#4": {
+  "fr": "Nous avons un plan.",
+  "tgt": "เรามีแผนที่ครับ",
+  "ro": "Rao mii phǎen-thîi khráp.",
+  "lit": "nous · avoir · plan · petit mot poli"
+ },
+ "0-0-11#5": {
+  "fr": "Il n'a pas de plan.",
+  "tgt": "เขาไม่มีแผนที่ครับ",
+  "ro": "Khǎo mâi mii phǎen-thîi khráp.",
+  "lit": "il · ne pas · avoir · plan · petit mot poli"
+ },
+ "0-0-11#6": {
+  "fr": "L'île est très belle.",
+  "tgt": "เกาะสวยมากครับ",
+  "ro": "Kàw sǔay mâak khráp.",
+  "lit": "île · beau · très · petit mot poli"
+ },
+ "0-0-11#7": {
+  "fr": "Une femme : je veux aller sur l'île.",
+  "tgt": "ฉันอยากไปเกาะค่ะ",
+  "ro": "Chǎn yàak pai kàw khâ.",
+  "lit": "je · avoir envie · aller · île · petit mot poli"
+ },
+ "0-0-11#8": {
+  "fr": "Le billet, c'est combien ?",
+  "tgt": "ตั๋วเท่าไรครับ",
+  "ro": "Tǔa thâo-rai khráp?",
+  "lit": "billet · combien · petit mot poli"
+ },
+ "0-0-11#9": {
+  "fr": "Elle a aussi un plan.",
+  "tgt": "เขามีแผนที่ด้วยครับ",
+  "ro": "Khǎo mii phǎen-thîi dûay khráp.",
+  "lit": "il · avoir · plan · aussi · petit mot poli"
+ },
+ "0-0-12": {
+  "title": "Il y a des toilettes ?"
+ },
+ "0-0-12#0": {
+  "fr": "Il y a des toilettes ici ?",
+  "tgt": "ที่นี่มีห้องน้ำไหมครับ",
+  "ro": "Thîi-nîi mii hâwng-náam mái khráp?",
+  "lit": "ici · avoir · toilettes · petit mot de question · petit mot poli"
+ },
+ "0-0-12#1": {
+  "fr": "Où sont les toilettes ?",
+  "tgt": "ห้องน้ำอยู่ที่ไหนครับ",
+  "ro": "Hâwng-náam yùu thîi-nǎi khráp?",
+  "lit": "toilettes · habiter · où · petit mot poli"
+ },
+ "0-0-12#2": {
+  "fr": "Là-bas.",
+  "tgt": "ที่นั่นครับ",
+  "ro": "Thîi-nân khráp.",
+  "lit": "là-bas · petit mot poli"
+ },
+ "0-0-12#3": {
+  "fr": "C'est loin ?",
+  "tgt": "ไกลไหมครับ",
+  "ro": "Klai mái khráp?",
+  "lit": "loin · petit mot de question · petit mot poli"
+ },
+ "0-0-12#4": {
+  "fr": "Ce n'est pas loin.",
+  "tgt": "ไม่ไกลครับ",
+  "ro": "Mâi klai khráp.",
+  "lit": "ne pas · loin · petit mot poli"
+ },
+ "0-0-12#5": {
+  "fr": "L'hôtel est tout près.",
+  "tgt": "โรงแรมใกล้มากครับ",
+  "ro": "Roong-raem klâi mâak khráp.",
+  "lit": "hôtel · près · très · petit mot poli"
+ },
+ "0-0-12#6": {
+  "fr": "L'île, c'est loin ?",
+  "tgt": "เกาะไกลไหมครับ",
+  "ro": "Kàw klai mái khráp?",
+  "lit": "île · loin · petit mot de question · petit mot poli"
+ },
+ "0-0-12#7": {
+  "fr": "Où est la station ?",
+  "tgt": "สถานีอยู่ที่ไหนครับ",
+  "ro": "Sà-thǎa-nii yùu thîi-nǎi khráp?",
+  "lit": "station · habiter · où · petit mot poli"
+ },
+ "0-0-12#8": {
+  "fr": "Une femme : la station est très loin.",
+  "tgt": "สถานีไกลมากค่ะ",
+  "ro": "Sà-thǎa-nii klai mâak khâ.",
+  "lit": "station · loin · très · petit mot poli"
+ },
+ "0-0-12#9": {
+  "fr": "Il y a un hôtel ici ?",
+  "tgt": "ที่นี่มีโรงแรมไหมครับ",
+  "ro": "Thîi-nîi mii roong-raem mái khráp?",
+  "lit": "ici · avoir · hôtel · petit mot de question · petit mot poli"
+ },
+ "0-0-13": {
+  "title": "Pause au parc"
+ },
+ "0-0-13#0": {
+  "fr": "Nous allons au parc à pied.",
+  "tgt": "เราเดินไปสวนครับ",
+  "ro": "Rao doen pai sǔan khráp.",
+  "lit": "nous · marcher · aller · parc · petit mot poli"
+ },
+ "0-0-13#1": {
+  "fr": "On se repose un moment.",
+  "tgt": "เราพักสักครู่ครับ",
+  "ro": "Rao phák sàk-khrûu khráp.",
+  "lit": "nous · se reposer · un moment · petit mot poli"
+ },
+ "0-0-13#2": {
+  "fr": "Je veux m'asseoir un moment.",
+  "tgt": "ผมอยากนั่งสักครู่ครับ",
+  "ro": "Phǒm yàak nâng sàk-khrûu khráp.",
+  "lit": "je · avoir envie · prendre · un moment · petit mot poli"
+ },
+ "0-0-13#3": {
+  "fr": "Le parc est très beau.",
+  "tgt": "สวนสวยมากครับ",
+  "ro": "Sǔan sǔay mâak khráp.",
+  "lit": "parc · beau · très · petit mot poli"
+ },
+ "0-0-13#4": {
+  "fr": "Je veux me reposer.",
+  "tgt": "ผมอยากพักครับ",
+  "ro": "Phǒm yàak phák khráp.",
+  "lit": "je · avoir envie · se reposer · petit mot poli"
+ },
+ "0-0-13#5": {
+  "fr": "Le parc, c'est loin ?",
+  "tgt": "สวนไกลไหมครับ",
+  "ro": "Sǔan klai mái khráp?",
+  "lit": "parc · loin · petit mot de question · petit mot poli"
+ },
+ "0-0-13#6": {
+  "fr": "Asseyez-vous, je vous en prie.",
+  "tgt": "เชิญนั่งครับ",
+  "ro": "Choen nâng khráp.",
+  "lit": "je vous en prie · prendre · petit mot poli"
+ },
+ "0-0-13#7": {
+  "fr": "Il marche.",
+  "tgt": "เขาเดินครับ",
+  "ro": "Khǎo doen khráp.",
+  "lit": "il · marcher · petit mot poli"
+ },
+ "0-0-13#8": {
+  "fr": "Une femme : asseyez-vous, je vous en prie.",
+  "tgt": "เชิญนั่งค่ะ",
+  "ro": "Choen nâng khâ.",
+  "lit": "je vous en prie · prendre · petit mot poli"
+ },
+ "0-0-13#9": {
+  "fr": "Nous nous asseyons ici.",
+  "tgt": "เรานั่งที่นี่ครับ",
+  "ro": "Rao nâng thîi-nîi khráp.",
+  "lit": "nous · prendre · ici · petit mot poli"
+ },
+ "0-0-14": {
+  "title": "Pad thaï et nouilles"
+ },
+ "0-0-14#0": {
+  "fr": "Je ne mange pas épicé.",
+  "tgt": "ผมไม่กินเผ็ดครับ",
+  "ro": "Phǒm mâi kin phèt khráp.",
+  "lit": "je · ne pas · manger · épicé · petit mot poli"
+ },
+ "0-0-14#1": {
+  "fr": "Le pad thaï est délicieux.",
+  "tgt": "ผัดไทยอร่อยมากครับ",
+  "ro": "Phàt-thai à-ròi mâak khráp.",
+  "lit": "pad thaï · délicieux · très · petit mot poli"
+ },
+ "0-0-14#2": {
+  "fr": "Je veux manger du riz.",
+  "tgt": "ผมอยากกินข้าวครับ",
+  "ro": "Phǒm yàak kin khâaw khráp.",
+  "lit": "je · avoir envie · manger · riz · petit mot poli"
+ },
+ "0-0-14#3": {
+  "fr": "Tu manges des nouilles ?",
+  "tgt": "คุณกินก๋วยเตี๋ยวไหมครับ",
+  "ro": "Khun kin kǔay-tǐao mái khráp?",
+  "lit": "tu · manger · nouilles · petit mot de question · petit mot poli"
+ },
+ "0-0-14#4": {
+  "fr": "Je veux manger un pad thaï.",
+  "tgt": "ผมอยากกินผัดไทยครับ",
+  "ro": "Phǒm yàak kin phàt-thai khráp.",
+  "lit": "je · avoir envie · manger · pad thaï · petit mot poli"
+ },
+ "0-0-14#5": {
+  "fr": "Les nouilles sont un peu épicées.",
+  "tgt": "ก๋วยเตี๋ยวเผ็ดนิดหน่อยครับ",
+  "ro": "Kǔay-tǐao phèt nít-nàwy khráp.",
+  "lit": "nouilles · épicé · un peu · petit mot poli"
+ },
+ "0-0-14#6": {
+  "fr": "Nous mangeons ensemble.",
+  "tgt": "เรากินข้าวด้วยกันครับ",
+  "ro": "Rao kin khâaw dûay-kan khráp.",
+  "lit": "nous · manger · riz · ensemble · petit mot poli"
+ },
+ "0-0-14#7": {
+  "fr": "C'est épicé ?",
+  "tgt": "เผ็ดไหมครับ",
+  "ro": "Phèt mái khráp?",
+  "lit": "épicé · petit mot de question · petit mot poli"
+ },
+ "0-0-14#8": {
+  "fr": "Ce n'est pas épicé.",
+  "tgt": "ไม่เผ็ดครับ",
+  "ro": "Mâi phèt khráp.",
+  "lit": "ne pas · épicé · petit mot poli"
+ },
+ "0-0-14#9": {
+  "fr": "Une femme : mon ami veut manger épicé.",
+  "tgt": "เพื่อนฉันอยากกินเผ็ดค่ะ",
+  "ro": "Phûean chǎn yàak kin phèt khâ.",
+  "lit": "ami · je · avoir envie · manger · épicé · petit mot poli"
+ },
+ "0-0-15": {
+  "title": "Trop épicé !"
+ },
+ "0-0-15#0": {
+  "fr": "Merci, je ne bois pas d'alcool.",
+  "tgt": "ขอบคุณครับ ผมไม่ดื่มเหล้าครับ",
+  "ro": "Khàwp-khun khráp. Phǒm mâi dùem lâo khráp.",
+  "lit": "merci · petit mot poli · je · ne pas · boire · alcool · petit mot poli"
+ },
+ "0-0-15#1": {
+  "fr": "Le thé glacé n'est pas très sucré.",
+  "tgt": "ชาเย็นไม่ค่อยหวานครับ",
+  "ro": "Chaa yen mâi-khâwy wǎan khráp.",
+  "lit": "thé · frais · pas très · sucré · petit mot poli"
+ },
+ "0-0-15#2": {
+  "fr": "Je ne suis pas pressé.",
+  "tgt": "ผมไม่รีบครับ",
+  "ro": "Phǒm mâi rîip khráp.",
+  "lit": "je · ne pas · être pressé · petit mot poli"
+ },
+ "0-0-15#3": {
+  "fr": "C'est trop cher !",
+  "tgt": "แพงเกินไปครับ",
+  "ro": "Phaeng koen-pai khráp!",
+  "lit": "cher · trop · petit mot poli"
+ },
+ "0-0-15#4": {
+  "fr": "Une bière, s'il vous plaît.",
+  "tgt": "ขอเบียร์หนึ่งแก้วครับ",
+  "ro": "Khǎw bia nùeng kâew khráp.",
+  "lit": "demander · bière · un · verre · petit mot poli"
+ },
+ "0-0-15#5": {
+  "fr": "C'est trop épicé !",
+  "tgt": "เผ็ดเกินไปครับ",
+  "ro": "Phèt koen-pai khráp!",
+  "lit": "épicé · trop · petit mot poli"
+ },
+ "0-0-15#6": {
+  "fr": "Tu bois de l'alcool ?",
+  "tgt": "คุณดื่มเหล้าไหมครับ",
+  "ro": "Khun dùem lâo mái khráp?",
+  "lit": "tu · boire · alcool · petit mot de question · petit mot poli"
+ },
+ "0-0-15#7": {
+  "fr": "La bière n'est pas très chère.",
+  "tgt": "เบียร์ไม่ค่อยแพงครับ",
+  "ro": "Bia mâi-khâwy phaeng khráp.",
+  "lit": "bière · pas très · cher · petit mot poli"
+ },
+ "0-0-15#8": {
+  "fr": "Une femme : je suis pressée.",
+  "tgt": "ฉันรีบค่ะ",
+  "ro": "Chǎn rîip khâ.",
+  "lit": "je · être pressé · petit mot poli"
+ },
+ "0-0-15#9": {
+  "fr": "Nous voulons deux bières.",
+  "tgt": "เราอยากดื่มเบียร์สองแก้วครับ",
+  "ro": "Rao yàak dùem bia sǎwng kâew khráp.",
+  "lit": "nous · avoir envie · boire · bière · deux · verre · petit mot poli"
+ },
+ "0-0-16": {
+  "title": "Celui-ci ou celui-là ?"
+ },
+ "0-0-16#0": {
+  "fr": "C'est combien, celui-ci ?",
+  "tgt": "อันนี้เท่าไรครับ",
+  "ro": "An-níi thâo-rai khráp?",
+  "lit": "celui-ci · combien · petit mot poli"
+ },
+ "0-0-16#1": {
+  "fr": "Et celui-là ?",
+  "tgt": "อันนั้นล่ะครับ",
+  "ro": "An-nán lâ khráp?",
+  "lit": "celui-là · et · petit mot poli"
+ },
+ "0-0-16#2": {
+  "fr": "Je prends celui-ci.",
+  "tgt": "เอาอันนี้ครับ",
+  "ro": "Ao an-níi khráp.",
+  "lit": "prendre · celui-ci · petit mot poli"
+ },
+ "0-0-16#3": {
+  "fr": "Qu'est-ce que c'est ?",
+  "tgt": "นี่คืออะไรครับ",
+  "ro": "Nîi khue à-rai khráp?",
+  "lit": "ceci · c'est · quoi · petit mot poli"
+ },
+ "0-0-16#4": {
+  "fr": "C'est une mangue.",
+  "tgt": "นี่คือมะม่วงครับ",
+  "ro": "Nîi khue má-mûang khráp.",
+  "lit": "ceci · c'est · mangue · petit mot poli"
+ },
+ "0-0-16#5": {
+  "fr": "Je ne prends pas celui-là.",
+  "tgt": "ไม่เอาอันนั้นครับ",
+  "ro": "Mâi ao an-nán khráp.",
+  "lit": "ne pas · prendre · celui-là · petit mot poli"
+ },
+ "0-0-16#6": {
+  "fr": "Tu veux manger quoi ?",
+  "tgt": "คุณอยากกินอะไรครับ",
+  "ro": "Khun yàak kin à-rai khráp?",
+  "lit": "tu · avoir envie · manger · quoi · petit mot poli"
+ },
+ "0-0-16#7": {
+  "fr": "Celui-là est très cher.",
+  "tgt": "อันนั้นแพงมากครับ",
+  "ro": "An-nán phaeng mâak khráp.",
+  "lit": "celui-là · cher · très · petit mot poli"
+ },
+ "0-0-16#8": {
+  "fr": "Une femme : je veux acheter des fruits.",
+  "tgt": "ฉันอยากซื้อผลไม้ค่ะ",
+  "ro": "Chǎn yàak súe phǒn-lá-mái khâ.",
+  "lit": "je · avoir envie · acheter · fruit · petit mot poli"
+ },
+ "0-0-16#9": {
+  "fr": "Les mangues sont délicieuses.",
+  "tgt": "มะม่วงอร่อยมากครับ",
+  "ro": "Má-mûang à-ròi mâak khráp.",
+  "lit": "mangue · délicieux · très · petit mot poli"
+ },
+ "0-0-17": {
+  "title": "Chercher un logement"
+ },
+ "0-0-17#0": {
+  "fr": "Nous cherchons un logement.",
+  "tgt": "เราหาบ้านครับ",
+  "ro": "Rao hǎa bâan khráp.",
+  "lit": "nous · chercher · maison · petit mot poli"
+ },
+ "0-0-17#1": {
+  "fr": "Cette maison te plaît ?",
+  "tgt": "คุณชอบบ้านนี้ไหมครับ",
+  "ro": "Khun châwp bâan níi mái khráp?",
+  "lit": "tu · aimer · maison · ce · petit mot de question · petit mot poli"
+ },
+ "0-0-17#2": {
+  "fr": "Elle me plaît beaucoup.",
+  "tgt": "ผมชอบมากครับ",
+  "ro": "Phǒm châwp mâak khráp.",
+  "lit": "je · aimer · très · petit mot poli"
+ },
+ "0-0-17#3": {
+  "fr": "Voici ma chambre.",
+  "tgt": "นี่คือห้องของผมครับ",
+  "ro": "Nîi khue hâwng khǎwng phǒm khráp.",
+  "lit": "ceci · c'est · chambre · de · je · petit mot poli"
+ },
+ "0-0-17#4": {
+  "fr": "La chambre est petite.",
+  "tgt": "ห้องเล็กครับ",
+  "ro": "Hâwng lék khráp.",
+  "lit": "chambre · petit · petit mot poli"
+ },
+ "0-0-17#5": {
+  "fr": "Elle n'aime pas le café.",
+  "tgt": "เขาไม่ชอบกาแฟครับ",
+  "ro": "Khǎo mâi châwp kaa-fae khráp.",
+  "lit": "il · ne pas · aimer · café · petit mot poli"
+ },
+ "0-0-17#6": {
+  "fr": "Cette chambre est confortable.",
+  "tgt": "ห้องนี้สบายมากครับ",
+  "ro": "Hâwng níi sà-baay mâak khráp.",
+  "lit": "chambre · ce · confortable · très · petit mot poli"
+ },
+ "0-0-17#7": {
+  "fr": "J'aime beaucoup Bangkok.",
+  "tgt": "ผมชอบกรุงเทพมากครับ",
+  "ro": "Phǒm châwp Krung-thêep mâak khráp.",
+  "lit": "je · aimer · Bangkok · très · petit mot poli"
+ },
+ "0-0-17#8": {
+  "fr": "Tu cherches quoi ?",
+  "tgt": "คุณหาอะไรครับ",
+  "ro": "Khun hǎa à-rai khráp?",
+  "lit": "tu · chercher · quoi · petit mot poli"
+ },
+ "0-0-17#9": {
+  "fr": "Une femme : notre maison n'est pas grande.",
+  "tgt": "บ้านของเราไม่ใหญ่ค่ะ",
+  "ro": "Bâan khǎwng rao mâi yài khâ.",
+  "lit": "maison · de · nous · ne pas · grand · petit mot poli"
+ },
+ "0-0-18": {
+  "title": "Le temps qu'il fait"
+ },
+ "0-0-18#0": {
+  "fr": "Aujourd'hui, il fait très chaud.",
+  "tgt": "วันนี้ร้อนมากครับ",
+  "ro": "Wan-níi ráwn mâak khráp.",
+  "lit": "aujourd'hui · chaud · très · petit mot poli"
+ },
+ "0-0-18#1": {
+  "fr": "Demain, il fera froid à Chiang Mai.",
+  "tgt": "พรุ่งนี้เชียงใหม่หนาวครับ",
+  "ro": "Phrûng-níi Chiang-mài nǎaw khráp.",
+  "lit": "demain · Chiang Mai · froid · petit mot poli"
+ },
+ "0-0-18#2": {
+  "fr": "Il fait beau ?",
+  "tgt": "อากาศดีไหมครับ",
+  "ro": "Aa-kàat dii mái khráp?",
+  "lit": "temps · bien · petit mot de question · petit mot poli"
+ },
+ "0-0-18#3": {
+  "fr": "Mon ami vient ce soir.",
+  "tgt": "เพื่อนผมมาคืนนี้ครับ",
+  "ro": "Phûean phǒm maa khuen-níi khráp.",
+  "lit": "ami · je · venir · ce soir · petit mot poli"
+ },
+ "0-0-18#4": {
+  "fr": "Demain, nous allons sur l'île.",
+  "tgt": "พรุ่งนี้เราไปเกาะครับ",
+  "ro": "Phrûng-níi rao pai kàw khráp.",
+  "lit": "demain · nous · aller · île · petit mot poli"
+ },
+ "0-0-18#5": {
+  "fr": "Il ne fait pas froid aujourd'hui.",
+  "tgt": "วันนี้ไม่หนาวครับ",
+  "ro": "Wan-níi mâi nǎaw khráp.",
+  "lit": "aujourd'hui · ne pas · froid · petit mot poli"
+ },
+ "0-0-18#6": {
+  "fr": "Tu viens demain ?",
+  "tgt": "พรุ่งนี้คุณมาไหมครับ",
+  "ro": "Phrûng-níi khun maa mái khráp?",
+  "lit": "demain · tu · venir · petit mot de question · petit mot poli"
+ },
+ "0-0-18#7": {
+  "fr": "L'eau est très froide.",
+  "tgt": "น้ำเย็นมากครับ",
+  "ro": "Náam yen mâak khráp.",
+  "lit": "eau · frais · très · petit mot poli"
+ },
+ "0-0-18#8": {
+  "fr": "Ce soir, nous mangeons des nouilles.",
+  "tgt": "คืนนี้เรากินก๋วยเตี๋ยวครับ",
+  "ro": "Khuen-níi rao kin kǔay-tǐao khráp.",
+  "lit": "ce soir · nous · manger · nouilles · petit mot poli"
+ },
+ "0-0-18#9": {
+  "fr": "Une femme : il fait très beau aujourd'hui.",
+  "tgt": "วันนี้อากาศดีมากค่ะ",
+  "ro": "Wan-níi aa-kàat dii mâak khâ.",
+  "lit": "aujourd'hui · temps · bien · très · petit mot poli"
+ },
+ "0-0-19": {
+  "title": "Je parle un peu thaï"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu thaï.",
+  "tgt": "ผมพูดภาษาไทยได้นิดหน่อยครับ",
+  "ro": "Phǒm phûut phaa-sǎa-thai dâay nít-nàwy khráp.",
+  "lit": "je · parler · thaï · pouvoir · un peu · petit mot poli"
+ },
+ "0-0-19#1": {
+  "fr": "Tu parles thaï ?",
+  "tgt": "คุณพูดภาษาไทยได้ไหมครับ",
+  "ro": "Khun phûut phaa-sǎa-thai dâay mái khráp?",
+  "lit": "tu · parler · thaï · pouvoir · petit mot de question · petit mot poli"
+ },
+ "0-0-19#2": {
+  "fr": "J'apprends le thaï.",
+  "tgt": "ผมเรียนภาษาไทยครับ",
+  "ro": "Phǒm rian phaa-sǎa-thai khráp.",
+  "lit": "je · apprendre · thaï · petit mot poli"
+ },
+ "0-0-19#3": {
+  "fr": "Il ne parle pas thaï.",
+  "tgt": "เขาพูดภาษาไทยไม่ได้ครับ",
+  "ro": "Khǎo phûut phaa-sǎa-thai mâi dâay khráp.",
+  "lit": "il · parler · thaï · ne pas · pouvoir · petit mot poli"
+ },
+ "0-0-19#4": {
+  "fr": "J'aime beaucoup le thaï.",
+  "tgt": "ผมชอบภาษาไทยมากครับ",
+  "ro": "Phǒm châwp phaa-sǎa-thai mâak khráp.",
+  "lit": "je · aimer · thaï · très · petit mot poli"
+ },
+ "0-0-19#5": {
+  "fr": "Ma copine apprend aussi le thaï.",
+  "tgt": "แฟนผมเรียนภาษาไทยด้วยครับ",
+  "ro": "Faen phǒm rian phaa-sǎa-thai dûay khráp.",
+  "lit": "copain · je · apprendre · thaï · aussi · petit mot poli"
+ },
+ "0-0-19#6": {
+  "fr": "Nous apprenons le thaï ensemble.",
+  "tgt": "เราเรียนภาษาไทยด้วยกันครับ",
+  "ro": "Rao rian phaa-sǎa-thai dûay-kan khráp.",
+  "lit": "nous · apprendre · thaï · ensemble · petit mot poli"
+ },
+ "0-0-19#7": {
+  "fr": "Tu parles très bien !",
+  "tgt": "คุณพูดเก่งมากครับ",
+  "ro": "Khun phûut kèng mâak khráp!",
+  "lit": "tu · parler · doué · très · petit mot poli"
+ },
+ "0-0-19#8": {
+  "fr": "Une femme : un petit peu.",
+  "tgt": "นิดหน่อยค่ะ",
+  "ro": "Nít-nàwy khâ.",
+  "lit": "un peu · petit mot poli"
+ },
+ "0-0-19#9": {
+  "fr": "Demain, je vais à Bangkok.",
+  "tgt": "พรุ่งนี้ผมไปกรุงเทพครับ",
+  "ro": "Phrûng-níi phǒm pai Krung-thêep khráp.",
+  "lit": "demain · je · aller · Bangkok · petit mot poli"
+ }
+}

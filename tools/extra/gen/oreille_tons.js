@@ -82,6 +82,31 @@ const LANG = {
       '6': [['賣', 'maai6'], ['大', 'daai6'], ['飯', 'faan6'], ['麵', 'min6'], ['住', 'zyu6'], ['地', 'dei6'], ['夜', 'je6'], ['路', 'lou6'], ['二', 'ji6'], ['外', 'ngoi6'], ['用', 'jung6']],
     },
   },
+  th: {
+    // Thaï (ajouté le 11/12/2026, chantier thai-m1) : cinq tons, présentés sur maa (มา, หม่า, ม่า,
+    // ม้า, หมา). Le ton se lit sur l'accent de la transcription : sans accent moyen, à bas,
+    // â descendant, á haut, ǎ montant. Usage : node oreille_tons.js th (pas dans la liste par défaut).
+    label: 'ไทย', name: 'le thaï', recall: 'Pour rappel, les cinq tons du thaï.', count: 'cinq tons', minTones: 5, han: true,
+    line: (w) => `- **ไทย** — ${w.w}  *(${w.py})*`,
+    tones: [
+      { id: 'moyen', show: ['มา', 'maa'], intro: 'Premier ton, le ton moyen : la voix reste droite, au milieu.', short: 'Ton moyen : la voix reste droite, au milieu.', answer: 'Elle reste au milieu. Ton moyen.' },
+      { id: 'bas', show: ['หม่า', 'màa'], intro: 'Deuxième ton, le ton bas : la voix reste droite, mais basse.', short: 'Ton bas : la voix reste droite, mais basse.', answer: 'Elle reste basse. Ton bas.' },
+      { id: 'descendant', show: ['ม่า', 'mâa'], intro: 'Troisième ton, le ton descendant : la voix monte un peu, puis tombe.', short: 'Ton descendant : la voix tombe.', answer: 'Elle tombe. Ton descendant.' },
+      { id: 'haut', show: ['ม้า', 'máa'], intro: 'Quatrième ton, le ton haut : la voix est haute, et monte encore un peu.', short: 'Ton haut : la voix est haute, et monte.', answer: 'Elle est haute. Ton haut.' },
+      { id: 'montant', show: ['หมา', 'mǎa'], intro: "Cinquième ton, le ton montant : la voix descend d'abord, puis remonte bien.", short: 'Ton montant : la voix descend, puis remonte.', answer: 'Elle descend, puis remonte. Ton montant.' },
+    ],
+    choices: 'si la voix reste au milieu, reste basse, tombe, est haute, ou descend puis remonte',
+    toneOf: (ro) => { const d = ro.normalize('NFD');
+      if (/̀/.test(d)) return 'bas'; if (/̂/.test(d)) return 'descendant'; if (/́/.test(d)) return 'haut'; if (/̌/.test(d)) return 'montant'; return 'moyen'; },
+    // mots d'une syllabe, de préférence sans finale p, t, k
+    pool: {
+      moyen: [['มา', 'maa'], ['ไป', 'pai'], ['ชา', 'chaa'], ['ดี', 'dii'], ['กิน', 'kin'], ['มี', 'mii'], ['คน', 'khon'], ['ปลา', 'plaa'], ['งาน', 'ngaan'], ['ตา', 'taa'], ['ยา', 'yaa'], ['ลม', 'lom']],
+      bas: [['ไก่', 'kài'], ['สี่', 'sìi'], ['ไข่', 'khài'], ['แก่', 'kàe'], ['ป่า', 'pàa'], ['เก่า', 'kào'], ['อ่าน', 'àan'], ['ใหญ่', 'yài'], ['ต่ำ', 'tàm'], ['บ่าย', 'bàay']],
+      descendant: [['ไม่', 'mâi'], ['ห้า', 'hâa'], ['ข้าว', 'khâaw'], ['แม่', 'mâe'], ['ใช่', 'châi'], ['ห้อง', 'hâwng'], ['บ้าน', 'bâan'], ['พี่', 'phîi'], ['ใกล้', 'klâi'], ['ได้', 'dâay'], ['เก้า', 'kâo'], ['พ่อ', 'phâw']],
+      haut: [['ม้า', 'máa'], ['น้ำ', 'náam'], ['ร้อน', 'ráwn'], ['ซื้อ', 'súe'], ['ร้าน', 'ráan'], ['ช้าง', 'cháang'], ['น้อง', 'náwng'], ['ร้อย', 'ráwy'], ['ไม้', 'mái'], ['ซ้าย', 'sáay']],
+      montant: [['หมา', 'mǎa'], ['ผม', 'phǒm'], ['เขา', 'khǎo'], ['ขาว', 'khǎaw'], ['หนาว', 'nǎaw'], ['สาม', 'sǎam'], ['สอง', 'sǎwng'], ['หู', 'hǔu'], ['ขา', 'khǎa'], ['สวย', 'sǔay'], ['หมู', 'mǔu'], ['ฉัน', 'chǎn']],
+    },
+  },
 };
 
 // petit générateur pseudo-aléatoire, fixé par la langue et la leçon (même résultat à chaque fois)
