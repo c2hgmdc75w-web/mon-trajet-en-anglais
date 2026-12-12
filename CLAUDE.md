@@ -27,7 +27,7 @@ l'oreille sur son iPhone, souvent en voiture.
 | `tools/phrase_fix/<code>.json` | Corrections de phrases et de titres (`"0-0-3#2"` = niveau 1, module 1, leçon 4, phrase 3) |
 | `tools/tips_fix/`, `tools/tips_say/` | Corrections des points de grammaire ; mots à faire lire par la voix native |
 | `tools/extra/<code>.json` | Compléments : `vocab`, `series`, `notes`, `words`, `cats`, `debut`, `tips2`, `scripts`, `tipsReplace` |
-| `tools/extra/gen/` | Chaîne de production du contenu (consignes, plans, scripts, contrôles). Chinois module 1 : `zh_m1_plan.js` → `zh_m1_prompt.md` → `zh_script_0-0-N.md` → `zh_m1_check_script.js` → `zh_m1_apply.js`. Vietnamien module 1 (même méthode) : `vi_m1_plan.js` (+ `vi_m1_check_plan.js`) → `vi_script_0-0-N.md` → `vi_m1_check_script.js` → `vi_m1_apply.js`, qui n'installe que les leçons dont le script existe. Cantonais module 1 (même méthode, lignes `**粵語** — 字  *(jyutping)*`) : `yue_m1_plan.js` (+ `yue_m1_check_plan.js`) → `yue_script_0-0-N.md` → `yue_m1_check_script.js` → `yue_m1_apply.js`. Partie « Oreille » des langues à tons (zh, vi, yue) : `oreille_tons.js` réécrit la partie 3 des scripts (tous les tons présentés, puis 7 mots à deviner, ton déduit de l'écriture ou du chiffre du jyutping). Mot à mot dit (id, pl, tr, vi) : `lit_to_notes.js` (+ `lit_words_manual.json`). Points de grammaire regroupés : `syntheses_m1.json` (groupes C à F, 4 synthèses dans le module 1) et `grammaire_groupe_b.json` (indonésien, 5 par module) → `syntheses_m1_apply.js` |
+| `tools/extra/gen/` | Chaîne de production du contenu (consignes, plans, scripts, contrôles). Chinois module 1 : `zh_m1_plan.js` → `zh_m1_prompt.md` → `zh_script_0-0-N.md` → `zh_m1_check_script.js` → `zh_m1_apply.js`. Vietnamien module 1 (même méthode) : `vi_m1_plan.js` (+ `vi_m1_check_plan.js`) → `vi_script_0-0-N.md` → `vi_m1_check_script.js` → `vi_m1_apply.js`, qui n'installe que les leçons dont le script existe. Cantonais module 1 (même méthode, lignes `**粵語** — 字  *(jyutping)*`) : `yue_m1_plan.js` (+ `yue_m1_check_plan.js`) → `yue_script_0-0-N.md` → `yue_m1_check_script.js` → `yue_m1_apply.js`. Thaï module 1 : `th_m1_plan.js` (thaï écrit mot par mot, transcription et mot à mot calculés ; + `th_m1_check_plan.js`) → `th_m1_make_scripts.js` (écrit les 20 `th_script_0-0-N.md`, lignes `**ไทย**` ; **ne pas retoucher les `.md` à la main**) → `th_m1_check_script.js` → `th_m1_apply.js` ; synthèses : `th_m1_syntheses.js`. Coréen module 1 : `ko_m1_plan.js` (+ `ko_m1_check_plan.js`, `ko_romaja.js`, `ko_m1_lib.js`) ; **on corrige dans `ko_src_0-0-N.txt`**, puis `ko_m1_expand.js` écrit les `ko_script_0-0-N.md` (lignes `**한국어**`) → `ko_m1_check_script.js` → `ko_m1_apply.js` ; synthèses : `ko_m1_syntheses.js`. Japonais module 1 : `ja_m1_plan.js` (+ `ja_m1_check_plan.js`, `ja_m1_lib.js`) → `ja_script_0-0-N.md` (lignes `**日本語**`, retouchables à la main ; `ja_m1_lecons.js` + `ja_m1_gen.js` pour repartir de la description d'une leçon) → `ja_m1_check_script.js` → `ja_m1_apply.js`. Comptes rendus de chantier : `<code>_m1_RAPPORT.md`. Partie « Oreille » : langues à tons (zh, vi, yue, th) avec `oreille_tons.js` (tous les tons présentés, puis 7 mots à deviner, ton déduit de l'écriture, du chiffre du jyutping ou de l'accent de la transcription thaïe ; le thaï se lance à part : `node oreille_tons.js th`) ; coréen avec `oreille_ko.js` (trois séries de consonnes : douce, soufflée, serrée) ; japonais avec `oreille_ja.js` (voyelles longues, sons doublés, hauteur de la voix). Mot à mot dit (id, pl, tr, vi) : `lit_to_notes.js` (+ `lit_words_manual.json`). Points de grammaire regroupés : `syntheses_m1.json` (groupes C à F, 4 synthèses dans le module 1) et `grammaire_groupe_b.json` (indonésien, 5 par module) → `syntheses_m1_apply.js` |
 | `tools/audit/` | Contrôles avant chaque build (voir `tools/audit/README.md`) |
 | `ios-patch/*.swift` | Remplace le code iOS du plugin de synthèse vocale : lecture en séquence, écran verrouillé, CarPlay/Bluetooth, reprise après un appel (même avec un GPS au premier plan). Copié pendant le build. **Ne peut pas être compilé ici** : seul le build Codemagic le vérifie. |
 | `codemagic.yaml` | Le build iOS (le dossier `ios/` est regénéré à chaque build, il n'est pas dans le dépôt) |
@@ -65,8 +65,24 @@ node tools/extra/gen/yue_m1_check_plan.js
 node tools/extra/gen/yue_m1_check_script.js <n>
 node tools/extra/gen/yue_m1_apply.js && node tools/extra/gen/syntheses_m1_apply.js && node tools/build_data.js
 
+# Thaï, module 1 (on modifie le plan, puis on régénère les scripts)
+node tools/extra/gen/th_m1_check_plan.js && node tools/extra/gen/th_m1_make_scripts.js
+for i in $(seq 1 20); do node tools/extra/gen/th_m1_check_script.js $i; done
+node tools/extra/gen/th_m1_apply.js && node tools/extra/gen/th_m1_syntheses.js && node tools/extra/gen/syntheses_m1_apply.js && node tools/build_data.js th
+
+# Coréen, module 1 (on corrige dans ko_src_0-0-N.txt, puis on régénère)
+cd tools/extra/gen && node ko_m1_check_plan.js && node ko_m1_expand.js && for i in $(seq 1 20); do node ko_m1_check_script.js $i; done && node ko_m1_syntheses.js && cd ../../..
+node tools/extra/gen/ko_m1_apply.js && node tools/extra/gen/syntheses_m1_apply.js && node tools/build_data.js ko
+
+# Japonais, module 1
+node tools/extra/gen/ja_m1_check_plan.js
+node tools/extra/gen/ja_m1_check_script.js <n>
+node tools/extra/gen/oreille_ja.js      # après avoir modifié ou ajouté un script
+node tools/extra/gen/ja_m1_apply.js && node tools/extra/gen/syntheses_m1_apply.js && node tools/build_data.js ja
+
 # Partie « Oreille » des langues à tons (après avoir ajouté ou modifié un script)
-node tools/extra/gen/oreille_tons.js    # puis les apply du chinois, du vietnamien et du cantonais
+node tools/extra/gen/oreille_tons.js    # zh, vi, yue ; puis leurs apply
+node tools/extra/gen/oreille_tons.js th # thaï (relancé aussi par th_m1_make_scripts.js)
 
 # Chinois, module 1 (nouvelle méthode)
 node tools/extra/gen/zh_m1_check_script.js <n>   # depuis tools/extra/gen
