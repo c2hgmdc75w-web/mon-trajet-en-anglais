@@ -11,6 +11,7 @@
 //   - **العربية** — أَنَا مِنْ فَرَنْسَا.  *(Anā min Faransā.)* → ["z", "أَنَا مِنْ فَرَنْسَا.", "Anā min Faransā."]   arabe (transcription)
 //   - **Русский** — Я здесь.  *(Ya zdes'.)* → ["z", "Я здесь.", "Ya zdes'."]   russe (transcription)
 //   - **VI** — Tôi đến.             → ["z", "Tôi đến."]           vietnamien (langue sans transcription)
+//   - **PL** — Jestem tutaj.        → ["z", "Jestem tutaj."]      polonais (sans transcription)
 //   - *(silence 2,5 s)*             → ["w", 2500]
 // Une partie dont le titre commence par « Test » est jouée dans le désordre (groupes FR / silence / réponse).
 // Le français est enregistré en orthographe normale : les graphies « pour l'oreille » du script
@@ -26,7 +27,7 @@ for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
   if ((m = line.match(/^##\s+(?:\d+\.\s*)?(.+?)\s+—\s+≈?.*$/))) steps.push(['sec', m[1].replace(/\s*\(dans l'appli.*?\)/, '').trim()]);
   else if ((m = line.match(/^- \*\*FR\*\* — (.+)$/))) { const t = norm(m[1].trim()); steps.push([(/[.!?:…,]/.test(t) || t.split(/\s+/).length > 6) ? 'f' : 'fw', t]); }
   else if ((m = line.match(/^- \*\*(?:中文|粵語|한국어|日本語|العربية|Русский)\*\* — (.+?)\s+\*\((.+)\)\*\s*$/))) steps.push(['z', m[1].trim(), m[2].trim()]);   // chinois, cantonais, coréen (romanisation), japonais (romaji), arabe et russe (transcription)
-  else if ((m = line.match(/^- \*\*VI\*\* — (.+?)\s*$/))) steps.push(['z', m[1].trim()]);   // vietnamien : pas de transcription
+  else if ((m = line.match(/^- \*\*(?:VI|PL)\*\* — (.+?)\s*$/))) steps.push(['z', m[1].trim()]);   // vietnamien, polonais : pas de transcription
   else if ((m = line.match(/^- \*\(silence ([\d,\.]+) s\)\*/))) steps.push(['w', Math.round(parseFloat(m[1].replace(',', '.')) * 1000)]);
   else if (/^- /.test(line)) throw new Error('ligne non comprise : ' + line);
 }

@@ -1,0 +1,1062 @@
+{
+ "0-0-0": {
+  "title": "On arrive !"
+ },
+ "0-0-0#0": {
+  "fr": "Bonjour.",
+  "tgt": "Dzień dobry.",
+  "lit": "bonjour"
+ },
+ "0-0-0#1": {
+  "fr": "Je suis ici.",
+  "tgt": "Jestem tutaj.",
+  "lit": "je suis · ici"
+ },
+ "0-0-0#2": {
+  "fr": "Tu es ici ?",
+  "tgt": "Czy jesteś tutaj?",
+  "lit": "petit mot de question · tu es · ici"
+ },
+ "0-0-0#3": {
+  "fr": "Il est ici.",
+  "tgt": "On jest tutaj.",
+  "lit": "il · être · ici"
+ },
+ "0-0-0#4": {
+  "fr": "Elle est ici.",
+  "tgt": "Ona jest tutaj.",
+  "lit": "elle · être · ici"
+ },
+ "0-0-0#5": {
+  "fr": "Elle est ici ?",
+  "tgt": "Czy ona jest tutaj?",
+  "lit": "petit mot de question · elle · être · ici"
+ },
+ "0-0-0#6": {
+  "fr": "Oui, je suis ici.",
+  "tgt": "Tak, jestem tutaj.",
+  "lit": "oui · je suis · ici"
+ },
+ "0-0-0#7": {
+  "fr": "Il est ici aussi.",
+  "tgt": "On też jest tutaj.",
+  "lit": "il · aussi · être · ici"
+ },
+ "0-0-0#8": {
+  "fr": "Il est ici aussi ?",
+  "tgt": "Czy on też jest tutaj?",
+  "lit": "petit mot de question · il · aussi · être · ici"
+ },
+ "0-0-0#9": {
+  "fr": "Oui, elle aussi est ici.",
+  "tgt": "Tak, ona też jest tutaj.",
+  "lit": "oui · elle · aussi · être · ici"
+ },
+ "0-0-1": {
+  "title": "D'où viens-tu ?"
+ },
+ "0-0-1#0": {
+  "fr": "Salut !",
+  "tgt": "Cześć!",
+  "lit": "salut"
+ },
+ "0-0-1#1": {
+  "fr": "Je viens de France.",
+  "tgt": "Jestem z Francji.",
+  "lit": "je suis · de France"
+ },
+ "0-0-1#2": {
+  "fr": "Tu viens d'où ?",
+  "tgt": "Skąd jesteś?",
+  "lit": "d'où · tu es"
+ },
+ "0-0-1#3": {
+  "fr": "Il vient de Pologne.",
+  "tgt": "On jest z Polski.",
+  "lit": "il · être · de Pologne"
+ },
+ "0-0-1#4": {
+  "fr": "Elle vient de Paris.",
+  "tgt": "Ona jest z Paryża.",
+  "lit": "elle · être · de Paris"
+ },
+ "0-0-1#5": {
+  "fr": "Moi, je viens de Paris.",
+  "tgt": "Ja jestem z Paryża.",
+  "lit": "moi · je suis · de Paris"
+ },
+ "0-0-1#6": {
+  "fr": "Et toi ?",
+  "tgt": "A ty?",
+  "lit": "et · toi"
+ },
+ "0-0-1#7": {
+  "fr": "Moi aussi, je viens de France.",
+  "tgt": "Ja też jestem z Francji.",
+  "lit": "moi · aussi · je suis · de France"
+ },
+ "0-0-1#8": {
+  "fr": "Elle vient de Pologne ?",
+  "tgt": "Czy ona jest z Polski?",
+  "lit": "petit mot de question · elle · être · de Pologne"
+ },
+ "0-0-1#9": {
+  "fr": "Au revoir !",
+  "tgt": "Do widzenia!",
+  "lit": "au revoir"
+ },
+ "0-0-2": {
+  "title": "Où habites-tu ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Varsovie.",
+  "tgt": "Mieszkam w Warszawie.",
+  "lit": "j'habite · à Varsovie"
+ },
+ "0-0-2#1": {
+  "fr": "Tu habites où ?",
+  "tgt": "Gdzie mieszkasz?",
+  "lit": "où · tu habites"
+ },
+ "0-0-2#2": {
+  "fr": "Il habite à Paris.",
+  "tgt": "On mieszka w Paryżu.",
+  "lit": "il · habite · à Paris"
+ },
+ "0-0-2#3": {
+  "fr": "Elle habite à Cracovie.",
+  "tgt": "Ona mieszka w Krakowie.",
+  "lit": "elle · habite · à Cracovie"
+ },
+ "0-0-2#4": {
+  "fr": "Tu habites dans le centre ?",
+  "tgt": "Czy mieszkasz w centrum?",
+  "lit": "petit mot de question · tu habites · dans le centre"
+ },
+ "0-0-2#5": {
+  "fr": "Oui, j'habite dans le centre.",
+  "tgt": "Tak, mieszkam w centrum.",
+  "lit": "oui · j'habite · dans le centre"
+ },
+ "0-0-2#6": {
+  "fr": "Il habite où ?",
+  "tgt": "Gdzie on mieszka?",
+  "lit": "où · il · habite"
+ },
+ "0-0-2#7": {
+  "fr": "Elle aussi habite à Varsovie.",
+  "tgt": "Ona też mieszka w Warszawie.",
+  "lit": "elle · aussi · habite · à Varsovie"
+ },
+ "0-0-2#8": {
+  "fr": "J'habite tout près.",
+  "tgt": "Mieszkam blisko.",
+  "lit": "j'habite · tout près"
+ },
+ "0-0-2#9": {
+  "fr": "Moi, j'habite à Paris, et toi ?",
+  "tgt": "Ja mieszkam w Paryżu, a ty?",
+  "lit": "moi · j'habite · à Paris · et · toi"
+ },
+ "0-0-3": {
+  "title": "Je ne comprends pas"
+ },
+ "0-0-3#0": {
+  "fr": "Pardon, je ne comprends pas.",
+  "tgt": "Przepraszam, nie rozumiem.",
+  "lit": "pardon · ne pas · je comprends"
+ },
+ "0-0-3#1": {
+  "fr": "Tu comprends le polonais ?",
+  "tgt": "Czy rozumiesz po polsku?",
+  "lit": "petit mot de question · tu comprends · en polonais"
+ },
+ "0-0-3#2": {
+  "fr": "Oui, je comprends un peu.",
+  "tgt": "Tak, trochę rozumiem.",
+  "lit": "oui · un peu · je comprends"
+ },
+ "0-0-3#3": {
+  "fr": "Je parle français.",
+  "tgt": "Mówię po francusku.",
+  "lit": "je parle · en français"
+ },
+ "0-0-3#4": {
+  "fr": "Tu parles français ?",
+  "tgt": "Czy mówisz po francusku?",
+  "lit": "petit mot de question · tu parles · en français"
+ },
+ "0-0-3#5": {
+  "fr": "Non, je ne parle pas français.",
+  "tgt": "Nie, nie mówię po francusku.",
+  "lit": "non · ne pas · je parle · en français"
+ },
+ "0-0-3#6": {
+  "fr": "Je parle un peu polonais.",
+  "tgt": "Mówię trochę po polsku.",
+  "lit": "je parle · un peu · en polonais"
+ },
+ "0-0-3#7": {
+  "fr": "Il ne vient pas de Pologne.",
+  "tgt": "On nie jest z Polski.",
+  "lit": "il · ne pas · être · de Pologne"
+ },
+ "0-0-3#8": {
+  "fr": "Elle n'habite pas à Varsovie.",
+  "tgt": "Ona nie mieszka w Warszawie.",
+  "lit": "elle · ne pas · habite · à Varsovie"
+ },
+ "0-0-3#9": {
+  "fr": "Elle parle polonais.",
+  "tgt": "Ona mówi po polsku.",
+  "lit": "elle · parle · en polonais"
+ },
+ "0-0-4": {
+  "title": "La famille"
+ },
+ "0-0-4#0": {
+  "fr": "C'est mon frère.",
+  "tgt": "To jest mój brat.",
+  "lit": "ça · être · mon frère"
+ },
+ "0-0-4#1": {
+  "fr": "C'est ma sœur.",
+  "tgt": "To jest moja siostra.",
+  "lit": "ça · être · ma sœur"
+ },
+ "0-0-4#2": {
+  "fr": "C'est qui ?",
+  "tgt": "Kto to jest?",
+  "lit": "qui · ça · être"
+ },
+ "0-0-4#3": {
+  "fr": "C'est ma mère.",
+  "tgt": "To jest moja mama.",
+  "lit": "ça · être · ma mère"
+ },
+ "0-0-4#4": {
+  "fr": "Mon père habite à Paris.",
+  "tgt": "Mój tata mieszka w Paryżu.",
+  "lit": "mon père · habite · à Paris"
+ },
+ "0-0-4#5": {
+  "fr": "Ma sœur habite à Varsovie.",
+  "tgt": "Moja siostra mieszka w Warszawie.",
+  "lit": "ma sœur · habite · à Varsovie"
+ },
+ "0-0-4#6": {
+  "fr": "Mon frère ne parle pas polonais.",
+  "tgt": "Mój brat nie mówi po polsku.",
+  "lit": "mon frère · ne pas · parle · en polonais"
+ },
+ "0-0-4#7": {
+  "fr": "C'est ma femme.",
+  "tgt": "To jest moja żona.",
+  "lit": "ça · être · ma femme"
+ },
+ "0-0-4#8": {
+  "fr": "C'est mon mari.",
+  "tgt": "To jest mój mąż.",
+  "lit": "ça · être · mon mari"
+ },
+ "0-0-4#9": {
+  "fr": "Mon mari est ici aussi.",
+  "tgt": "Mój mąż też jest tutaj.",
+  "lit": "mon mari · aussi · être · ici"
+ },
+ "0-0-5": {
+  "title": "Un café, s'il vous plaît"
+ },
+ "0-0-5#0": {
+  "fr": "Un café, s'il vous plaît.",
+  "tgt": "Poproszę kawę.",
+  "lit": "je voudrais · du café"
+ },
+ "0-0-5#1": {
+  "fr": "Un thé, s'il vous plaît.",
+  "tgt": "Poproszę herbatę.",
+  "lit": "je voudrais · du thé"
+ },
+ "0-0-5#2": {
+  "fr": "Tu veux un café ?",
+  "tgt": "Czy chcesz kawę?",
+  "lit": "petit mot de question · tu veux · du café"
+ },
+ "0-0-5#3": {
+  "fr": "Oui, je veux un café.",
+  "tgt": "Tak, chcę kawę.",
+  "lit": "oui · je veux · du café"
+ },
+ "0-0-5#4": {
+  "fr": "Je bois de l'eau.",
+  "tgt": "Piję wodę.",
+  "lit": "je bois · de l'eau"
+ },
+ "0-0-5#5": {
+  "fr": "Tu bois de la bière ?",
+  "tgt": "Czy pijesz piwo?",
+  "lit": "petit mot de question · tu bois · une bière"
+ },
+ "0-0-5#6": {
+  "fr": "Non, je bois du thé.",
+  "tgt": "Nie, piję herbatę.",
+  "lit": "non · je bois · du thé"
+ },
+ "0-0-5#7": {
+  "fr": "Il boit du café.",
+  "tgt": "On pije kawę.",
+  "lit": "il · boit · du café"
+ },
+ "0-0-5#8": {
+  "fr": "De l'eau, s'il vous plaît.",
+  "tgt": "Poproszę wodę.",
+  "lit": "je voudrais · de l'eau"
+ },
+ "0-0-5#9": {
+  "fr": "Je veux une bière.",
+  "tgt": "Chcę piwo.",
+  "lit": "je veux · une bière"
+ },
+ "0-0-6": {
+  "title": "C'est bon !"
+ },
+ "0-0-6#0": {
+  "fr": "Le café est bon.",
+  "tgt": "Kawa jest dobra.",
+  "lit": "le café · être · bon"
+ },
+ "0-0-6#1": {
+  "fr": "La soupe est chaude.",
+  "tgt": "Zupa jest gorąca.",
+  "lit": "la soupe · être · chaude"
+ },
+ "0-0-6#2": {
+  "fr": "L'eau est froide.",
+  "tgt": "Woda jest zimna.",
+  "lit": "l'eau · être · froide"
+ },
+ "0-0-6#3": {
+  "fr": "Le thé est très bon.",
+  "tgt": "Herbata jest bardzo dobra.",
+  "lit": "le thé · être · très · bon"
+ },
+ "0-0-6#4": {
+  "fr": "La soupe est bonne ?",
+  "tgt": "Czy zupa jest dobra?",
+  "lit": "petit mot de question · la soupe · être · bonne"
+ },
+ "0-0-6#5": {
+  "fr": "Le café est cher.",
+  "tgt": "Kawa jest droga.",
+  "lit": "le café · être · cher"
+ },
+ "0-0-6#6": {
+  "fr": "Le thé n'est pas cher.",
+  "tgt": "Herbata jest tania.",
+  "lit": "le thé · être · pas cher"
+ },
+ "0-0-6#7": {
+  "fr": "La soupe n'est pas chère.",
+  "tgt": "Zupa nie jest droga.",
+  "lit": "la soupe · ne pas · être · chère"
+ },
+ "0-0-6#8": {
+  "fr": "Le café est très chaud.",
+  "tgt": "Kawa jest bardzo gorąca.",
+  "lit": "le café · être · très · chaud"
+ },
+ "0-0-6#9": {
+  "fr": "Une soupe, s'il vous plaît.",
+  "tgt": "Poproszę zupę.",
+  "lit": "je voudrais · une soupe"
+ },
+ "0-0-7": {
+  "title": "Au marché"
+ },
+ "0-0-7#0": {
+  "fr": "J'achète du pain.",
+  "tgt": "Kupuję chleb.",
+  "lit": "j'achète · du pain"
+ },
+ "0-0-7#1": {
+  "fr": "Le pain, c'est combien ?",
+  "tgt": "Ile kosztuje chleb?",
+  "lit": "combien · coûte · le pain"
+ },
+ "0-0-7#2": {
+  "fr": "Tu achètes du fromage ?",
+  "tgt": "Czy kupujesz ser?",
+  "lit": "petit mot de question · tu achètes · du fromage"
+ },
+ "0-0-7#3": {
+  "fr": "Oui, j'achète du fromage et du lait.",
+  "tgt": "Tak, kupuję ser i mleko.",
+  "lit": "oui · j'achète · du fromage · et · du lait"
+ },
+ "0-0-7#4": {
+  "fr": "Du pain, s'il vous plaît.",
+  "tgt": "Poproszę chleb.",
+  "lit": "je voudrais · du pain"
+ },
+ "0-0-7#5": {
+  "fr": "Le fromage, c'est combien ?",
+  "tgt": "Ile kosztuje ser?",
+  "lit": "combien · coûte · le fromage"
+ },
+ "0-0-7#6": {
+  "fr": "Le lait n'est pas cher.",
+  "tgt": "Mleko jest tanie.",
+  "lit": "le lait · être · pas cher"
+ },
+ "0-0-7#7": {
+  "fr": "Elle achète des pommes.",
+  "tgt": "Ona kupuje jabłka.",
+  "lit": "elle · achète · des pommes"
+ },
+ "0-0-7#8": {
+  "fr": "Voilà, du pain et du fromage.",
+  "tgt": "Proszę, chleb i ser.",
+  "lit": "voilà · du pain · et · du fromage"
+ },
+ "0-0-7#9": {
+  "fr": "Le café, c'est combien ?",
+  "tgt": "Ile kosztuje kawa?",
+  "lit": "combien · coûte · le café"
+ },
+ "0-0-8": {
+  "title": "Compter jusqu'à dix"
+ },
+ "0-0-8#0": {
+  "fr": "Un, deux, trois.",
+  "tgt": "Jeden, dwa, trzy.",
+  "lit": "un · deux · trois"
+ },
+ "0-0-8#1": {
+  "fr": "Quatre, cinq.",
+  "tgt": "Cztery, pięć.",
+  "lit": "quatre · cinq"
+ },
+ "0-0-8#2": {
+  "fr": "Le pain coûte trois zlotys.",
+  "tgt": "Chleb kosztuje trzy złote.",
+  "lit": "le pain · coûte · trois · zlotys"
+ },
+ "0-0-8#3": {
+  "fr": "Le café coûte dix zlotys.",
+  "tgt": "Kawa kosztuje dziesięć złotych.",
+  "lit": "le café · coûte · dix · zlotys"
+ },
+ "0-0-8#4": {
+  "fr": "Le fromage coûte cinq zlotys.",
+  "tgt": "Ser kosztuje pięć złotych.",
+  "lit": "le fromage · coûte · cinq · zlotys"
+ },
+ "0-0-8#5": {
+  "fr": "Le thé coûte quatre zlotys.",
+  "tgt": "Herbata kosztuje cztery złote.",
+  "lit": "le thé · coûte · quatre · zlotys"
+ },
+ "0-0-8#6": {
+  "fr": "L'eau coûte deux zlotys.",
+  "tgt": "Woda kosztuje dwa złote.",
+  "lit": "l'eau · coûte · deux · zlotys"
+ },
+ "0-0-8#7": {
+  "fr": "Ça coûte un zloty.",
+  "tgt": "To kosztuje jeden złoty.",
+  "lit": "ça · coûte · un · zloty"
+ },
+ "0-0-8#8": {
+  "fr": "La bière coûte dix zlotys.",
+  "tgt": "Piwo kosztuje dziesięć złotych.",
+  "lit": "la bière · coûte · dix · zlotys"
+ },
+ "0-0-8#9": {
+  "fr": "Deux zlotys, voilà.",
+  "tgt": "Dwa złote, proszę.",
+  "lit": "deux · zlotys · voilà"
+ },
+ "0-0-9": {
+  "title": "Au café"
+ },
+ "0-0-9#0": {
+  "fr": "Un café au lait, s'il vous plaît.",
+  "tgt": "Poproszę kawę z mlekiem.",
+  "lit": "je voudrais · du café · au lait"
+ },
+ "0-0-9#1": {
+  "fr": "Un thé sans sucre, s'il vous plaît.",
+  "tgt": "Poproszę herbatę bez cukru.",
+  "lit": "je voudrais · du thé · sans sucre"
+ },
+ "0-0-9#2": {
+  "fr": "Merci !",
+  "tgt": "Dziękuję!",
+  "lit": "merci"
+ },
+ "0-0-9#3": {
+  "fr": "Encore de l'eau, s'il vous plaît.",
+  "tgt": "Poproszę jeszcze wodę.",
+  "lit": "je voudrais · encore · de l'eau"
+ },
+ "0-0-9#4": {
+  "fr": "L'addition, s'il vous plaît.",
+  "tgt": "Poproszę rachunek.",
+  "lit": "je voudrais · l'addition"
+ },
+ "0-0-9#5": {
+  "fr": "Bon appétit !",
+  "tgt": "Smacznego!",
+  "lit": "bon appétit"
+ },
+ "0-0-9#6": {
+  "fr": "Santé !",
+  "tgt": "Na zdrowie!",
+  "lit": "santé"
+ },
+ "0-0-9#7": {
+  "fr": "Tu veux un café au lait ?",
+  "tgt": "Czy chcesz kawę z mlekiem?",
+  "lit": "petit mot de question · tu veux · du café · au lait"
+ },
+ "0-0-9#8": {
+  "fr": "Merci, je n'en veux pas.",
+  "tgt": "Dziękuję, nie chcę.",
+  "lit": "merci · ne pas · je veux"
+ },
+ "0-0-9#9": {
+  "fr": "Je bois mon café sans sucre.",
+  "tgt": "Piję kawę bez cukru.",
+  "lit": "je bois · du café · sans sucre"
+ },
+ "0-0-10": {
+  "title": "Où est le métro ?"
+ },
+ "0-0-10#0": {
+  "fr": "Où est le métro ?",
+  "tgt": "Gdzie jest metro?",
+  "lit": "où · être · le métro"
+ },
+ "0-0-10#1": {
+  "fr": "Le métro est là-bas.",
+  "tgt": "Metro jest tam.",
+  "lit": "le métro · être · là-bas"
+ },
+ "0-0-10#2": {
+  "fr": "Pardon, où est l'arrêt ?",
+  "tgt": "Przepraszam, gdzie jest przystanek?",
+  "lit": "pardon · où · être · l'arrêt"
+ },
+ "0-0-10#3": {
+  "fr": "L'arrêt est ici.",
+  "tgt": "Przystanek jest tutaj.",
+  "lit": "l'arrêt · être · ici"
+ },
+ "0-0-10#4": {
+  "fr": "Tout droit, et à gauche.",
+  "tgt": "Prosto i na lewo.",
+  "lit": "tout droit · et · à gauche"
+ },
+ "0-0-10#5": {
+  "fr": "L'arrêt est à droite.",
+  "tgt": "Przystanek jest na prawo.",
+  "lit": "l'arrêt · être · à droite"
+ },
+ "0-0-10#6": {
+  "fr": "Le tram est là-bas.",
+  "tgt": "Tramwaj jest tam.",
+  "lit": "le tram · être · là-bas"
+ },
+ "0-0-10#7": {
+  "fr": "La gare, c'est près ?",
+  "tgt": "Czy dworzec jest blisko?",
+  "lit": "petit mot de question · la gare · être · tout près"
+ },
+ "0-0-10#8": {
+  "fr": "Oui, la gare est tout près.",
+  "tgt": "Tak, dworzec jest blisko.",
+  "lit": "oui · la gare · être · tout près"
+ },
+ "0-0-10#9": {
+  "fr": "Le métro est à gauche ?",
+  "tgt": "Czy metro jest na lewo?",
+  "lit": "petit mot de question · le métro · être · à gauche"
+ },
+ "0-0-11": {
+  "title": "En tram, en métro"
+ },
+ "0-0-11#0": {
+  "fr": "Je vais au centre.",
+  "tgt": "Jadę do centrum.",
+  "lit": "je vais · au centre"
+ },
+ "0-0-11#1": {
+  "fr": "J'y vais en tram.",
+  "tgt": "Jadę tramwajem.",
+  "lit": "je vais · en tram"
+ },
+ "0-0-11#2": {
+  "fr": "Tu vas où ?",
+  "tgt": "Dokąd jedziesz?",
+  "lit": "vers où · tu vas"
+ },
+ "0-0-11#3": {
+  "fr": "Je vais à la gare.",
+  "tgt": "Jadę na dworzec.",
+  "lit": "je vais · à la gare"
+ },
+ "0-0-11#4": {
+  "fr": "Tu y vas en métro ?",
+  "tgt": "Czy jedziesz metrem?",
+  "lit": "petit mot de question · tu vas · en métro"
+ },
+ "0-0-11#5": {
+  "fr": "Non, j'y vais en bus.",
+  "tgt": "Nie, jadę autobusem.",
+  "lit": "non · je vais · en bus"
+ },
+ "0-0-11#6": {
+  "fr": "Elle rentre à la maison.",
+  "tgt": "Ona jedzie do domu.",
+  "lit": "elle · va · à la maison"
+ },
+ "0-0-11#7": {
+  "fr": "Aujourd'hui, je vais au centre en tram.",
+  "tgt": "Dzisiaj jadę do centrum tramwajem.",
+  "lit": "aujourd'hui · je vais · au centre · en tram"
+ },
+ "0-0-11#8": {
+  "fr": "Il y va en métro.",
+  "tgt": "On jedzie metrem.",
+  "lit": "il · va · en métro"
+ },
+ "0-0-11#9": {
+  "fr": "Elle va où ?",
+  "tgt": "Dokąd ona jedzie?",
+  "lit": "vers où · elle · va"
+ },
+ "0-0-12": {
+  "title": "Au bar à lait"
+ },
+ "0-0-12#0": {
+  "fr": "Je mange des pierogi.",
+  "tgt": "Jem pierogi.",
+  "lit": "je mange · des pierogi"
+ },
+ "0-0-12#1": {
+  "fr": "J'aime les pierogi.",
+  "tgt": "Lubię pierogi.",
+  "lit": "j'aime · des pierogi"
+ },
+ "0-0-12#2": {
+  "fr": "Tu aimes la soupe au seigle ?",
+  "tgt": "Czy lubisz żurek?",
+  "lit": "petit mot de question · tu aimes · la soupe au seigle"
+ },
+ "0-0-12#3": {
+  "fr": "Au déjeuner, je mange une soupe.",
+  "tgt": "Na obiad jem zupę.",
+  "lit": "au déjeuner · je mange · une soupe"
+ },
+ "0-0-12#4": {
+  "fr": "Tu manges quoi ?",
+  "tgt": "Co jesz?",
+  "lit": "quoi · tu manges"
+ },
+ "0-0-12#5": {
+  "fr": "Je mange une soupe au seigle.",
+  "tgt": "Jem żurek.",
+  "lit": "je mange · la soupe au seigle"
+ },
+ "0-0-12#6": {
+  "fr": "Elle mange des pierogi.",
+  "tgt": "Ona je pierogi.",
+  "lit": "elle · mange · des pierogi"
+ },
+ "0-0-12#7": {
+  "fr": "J'aime le bar à lait.",
+  "tgt": "Lubię bar mleczny.",
+  "lit": "j'aime · le bar à lait"
+ },
+ "0-0-12#8": {
+  "fr": "Le bar à lait n'est pas cher.",
+  "tgt": "Bar mleczny jest tani.",
+  "lit": "le bar à lait · être · pas cher"
+ },
+ "0-0-12#9": {
+  "fr": "Tu aimes les pierogi ?",
+  "tgt": "Czy lubisz pierogi?",
+  "lit": "petit mot de question · tu aimes · des pierogi"
+ },
+ "0-0-13": {
+  "title": "Une promenade au parc"
+ },
+ "0-0-13#0": {
+  "fr": "Je vais au parc.",
+  "tgt": "Idę do parku.",
+  "lit": "je vais · au parc"
+ },
+ "0-0-13#1": {
+  "fr": "Maintenant, je vais me promener.",
+  "tgt": "Teraz idę na spacer.",
+  "lit": "maintenant · je vais · en promenade"
+ },
+ "0-0-13#2": {
+  "fr": "Tu vas te promener ?",
+  "tgt": "Czy idziesz na spacer?",
+  "lit": "petit mot de question · tu vas · en promenade"
+ },
+ "0-0-13#3": {
+  "fr": "Allons-y ensemble !",
+  "tgt": "Chodźmy razem!",
+  "lit": "allons-y · ensemble"
+ },
+ "0-0-13#4": {
+  "fr": "Demain, je vais au parc.",
+  "tgt": "Jutro idę do parku.",
+  "lit": "demain · je vais · au parc"
+ },
+ "0-0-13#5": {
+  "fr": "Elle va au parc.",
+  "tgt": "Ona idzie do parku.",
+  "lit": "elle · va · au parc"
+ },
+ "0-0-13#6": {
+  "fr": "Tu vas où, à pied ?",
+  "tgt": "Dokąd idziesz?",
+  "lit": "vers où · tu vas"
+ },
+ "0-0-13#7": {
+  "fr": "Je rentre à la maison, à pied.",
+  "tgt": "Idę do domu.",
+  "lit": "je vais · à la maison"
+ },
+ "0-0-13#8": {
+  "fr": "Allons au parc !",
+  "tgt": "Chodźmy do parku!",
+  "lit": "allons-y · au parc"
+ },
+ "0-0-13#9": {
+  "fr": "Pas maintenant, demain.",
+  "tgt": "Nie teraz, jutro.",
+  "lit": "ne pas · maintenant · demain"
+ },
+ "0-0-14": {
+  "title": "Le temps qu'il fait"
+ },
+ "0-0-14#0": {
+  "fr": "Quel temps fait-il ?",
+  "tgt": "Jaka jest pogoda?",
+  "lit": "quel · être · le temps qu'il fait"
+ },
+ "0-0-14#1": {
+  "fr": "Aujourd'hui, il fait beau.",
+  "tgt": "Dzisiaj jest ładna pogoda.",
+  "lit": "aujourd'hui · être · beau · le temps qu'il fait"
+ },
+ "0-0-14#2": {
+  "fr": "Il fait chaud.",
+  "tgt": "Jest ciepło.",
+  "lit": "être · chaud"
+ },
+ "0-0-14#3": {
+  "fr": "Il fait froid.",
+  "tgt": "Jest zimno.",
+  "lit": "être · froid"
+ },
+ "0-0-14#4": {
+  "fr": "Il pleut.",
+  "tgt": "Pada deszcz.",
+  "lit": "tombe · la pluie"
+ },
+ "0-0-14#5": {
+  "fr": "Il y a du soleil.",
+  "tgt": "Świeci słońce.",
+  "lit": "brille · le soleil"
+ },
+ "0-0-14#6": {
+  "fr": "Aujourd'hui, il fait très froid.",
+  "tgt": "Dzisiaj jest bardzo zimno.",
+  "lit": "aujourd'hui · être · très · froid"
+ },
+ "0-0-14#7": {
+  "fr": "Il pleut ?",
+  "tgt": "Czy pada deszcz?",
+  "lit": "petit mot de question · tombe · la pluie"
+ },
+ "0-0-14#8": {
+  "fr": "Non, il ne pleut pas.",
+  "tgt": "Nie, nie pada.",
+  "lit": "non · ne pas · tombe"
+ },
+ "0-0-14#9": {
+  "fr": "Il fait chaud, allons nous promener !",
+  "tgt": "Jest ciepło, chodźmy na spacer!",
+  "lit": "être · chaud · allons-y · en promenade"
+ },
+ "0-0-15": {
+  "title": "Ce que j'ai"
+ },
+ "0-0-15#0": {
+  "fr": "J'ai un appartement à Varsovie.",
+  "tgt": "Mam mieszkanie w Warszawie.",
+  "lit": "j'ai · l'appartement · à Varsovie"
+ },
+ "0-0-15#1": {
+  "fr": "Tu as une voiture ?",
+  "tgt": "Czy masz samochód?",
+  "lit": "petit mot de question · tu as · la voiture"
+ },
+ "0-0-15#2": {
+  "fr": "Non, j'ai un vélo.",
+  "tgt": "Nie, mam rower.",
+  "lit": "non · j'ai · le vélo"
+ },
+ "0-0-15#3": {
+  "fr": "L'appartement est petit.",
+  "tgt": "Mieszkanie jest małe.",
+  "lit": "l'appartement · être · petit"
+ },
+ "0-0-15#4": {
+  "fr": "J'ai le temps.",
+  "tgt": "Mam czas.",
+  "lit": "j'ai · le temps"
+ },
+ "0-0-15#5": {
+  "fr": "Pardon, je n'ai pas le temps.",
+  "tgt": "Przepraszam, nie mam czasu.",
+  "lit": "pardon · je n'ai pas le temps"
+ },
+ "0-0-15#6": {
+  "fr": "Elle a un grand appartement.",
+  "tgt": "Ona ma duże mieszkanie.",
+  "lit": "elle · a · grand · l'appartement"
+ },
+ "0-0-15#7": {
+  "fr": "Tu as le temps aujourd'hui ?",
+  "tgt": "Czy masz dzisiaj czas?",
+  "lit": "petit mot de question · tu as · aujourd'hui · le temps"
+ },
+ "0-0-15#8": {
+  "fr": "Mon frère a une voiture.",
+  "tgt": "Mój brat ma samochód.",
+  "lit": "mon frère · a · la voiture"
+ },
+ "0-0-15#9": {
+  "fr": "Demain, je n'ai pas le temps.",
+  "tgt": "Jutro nie mam czasu.",
+  "lit": "demain · je n'ai pas le temps"
+ },
+ "0-0-16": {
+  "title": "Quand ?"
+ },
+ "0-0-16#0": {
+  "fr": "Tu as le temps quand ?",
+  "tgt": "Kiedy masz czas?",
+  "lit": "quand · tu as · le temps"
+ },
+ "0-0-16#1": {
+  "fr": "J'ai le temps samedi.",
+  "tgt": "Mam czas w sobotę.",
+  "lit": "j'ai · le temps · samedi"
+ },
+ "0-0-16#2": {
+  "fr": "Dimanche, je vais au parc.",
+  "tgt": "W niedzielę idę do parku.",
+  "lit": "dimanche · je vais · au parc"
+ },
+ "0-0-16#3": {
+  "fr": "Tu rentres à la maison quand ?",
+  "tgt": "Kiedy jedziesz do domu?",
+  "lit": "quand · tu vas · à la maison"
+ },
+ "0-0-16#4": {
+  "fr": "J'y vais vendredi.",
+  "tgt": "Jadę w piątek.",
+  "lit": "je vais · vendredi"
+ },
+ "0-0-16#5": {
+  "fr": "Le matin, je bois du café.",
+  "tgt": "Rano piję kawę.",
+  "lit": "le matin · je bois · du café"
+ },
+ "0-0-16#6": {
+  "fr": "Le soir, je mange des pierogi.",
+  "tgt": "Wieczorem jem pierogi.",
+  "lit": "le soir · je mange · des pierogi"
+ },
+ "0-0-16#7": {
+  "fr": "Ce soir, je n'ai pas le temps.",
+  "tgt": "Dzisiaj wieczorem nie mam czasu.",
+  "lit": "aujourd'hui · le soir · je n'ai pas le temps"
+ },
+ "0-0-16#8": {
+  "fr": "À samedi !",
+  "tgt": "Do zobaczenia w sobotę!",
+  "lit": "à bientôt · samedi"
+ },
+ "0-0-16#9": {
+  "fr": "Quand ? Dimanche matin.",
+  "tgt": "Kiedy? W niedzielę rano.",
+  "lit": "quand · dimanche · le matin"
+ },
+ "0-0-17": {
+  "title": "Visiter Varsovie"
+ },
+ "0-0-17#0": {
+  "fr": "Je veux voir la vieille ville.",
+  "tgt": "Chcę zobaczyć Stare Miasto.",
+  "lit": "je veux · voir · la vieille ville"
+ },
+ "0-0-17#1": {
+  "fr": "La vieille ville est belle.",
+  "tgt": "Stare Miasto jest piękne.",
+  "lit": "la vieille ville · être · belle"
+ },
+ "0-0-17#2": {
+  "fr": "Tu veux voir la Vistule ?",
+  "tgt": "Czy chcesz zobaczyć Wisłę?",
+  "lit": "petit mot de question · tu veux · voir · la Vistule"
+ },
+ "0-0-17#3": {
+  "fr": "Demain, je veux voir le musée.",
+  "tgt": "Jutro chcę zobaczyć muzeum.",
+  "lit": "demain · je veux · voir · le musée"
+ },
+ "0-0-17#4": {
+  "fr": "Le musée est très beau.",
+  "tgt": "Muzeum jest bardzo piękne.",
+  "lit": "le musée · être · très · beau"
+ },
+ "0-0-17#5": {
+  "fr": "Je veux aller à Cracovie.",
+  "tgt": "Chcę jechać do Krakowa.",
+  "lit": "je veux · aller · à Cracovie"
+ },
+ "0-0-17#6": {
+  "fr": "Samedi, je vais à Cracovie.",
+  "tgt": "W sobotę jadę do Krakowa.",
+  "lit": "samedi · je vais · à Cracovie"
+ },
+ "0-0-17#7": {
+  "fr": "Tu veux aller à Cracovie ?",
+  "tgt": "Czy chcesz jechać do Krakowa?",
+  "lit": "petit mot de question · tu veux · aller · à Cracovie"
+ },
+ "0-0-17#8": {
+  "fr": "La vieille ville est tout près.",
+  "tgt": "Stare Miasto jest blisko.",
+  "lit": "la vieille ville · être · tout près"
+ },
+ "0-0-17#9": {
+  "fr": "Cracovie est belle.",
+  "tgt": "Kraków jest piękny.",
+  "lit": "Cracovie · être · beau"
+ },
+ "0-0-18": {
+  "title": "Hier"
+ },
+ "0-0-18#0": {
+  "fr": "Hier, j'étais à Cracovie.",
+  "tgt": "Wczoraj byłem w Krakowie.",
+  "lit": "hier · j'étais · à Cracovie"
+ },
+ "0-0-18#1": {
+  "fr": "Une femme dit : hier, j'étais à Cracovie.",
+  "tgt": "Wczoraj byłam w Krakowie.",
+  "lit": "hier · j'étais · à Cracovie"
+ },
+ "0-0-18#2": {
+  "fr": "Il était où ?",
+  "tgt": "Gdzie on był?",
+  "lit": "où · il · était"
+ },
+ "0-0-18#3": {
+  "fr": "Il était au musée.",
+  "tgt": "On był w muzeum.",
+  "lit": "il · était · au musée"
+ },
+ "0-0-18#4": {
+  "fr": "Elle était dans la vieille ville.",
+  "tgt": "Ona była na Starym Mieście.",
+  "lit": "elle · était · dans la vieille ville"
+ },
+ "0-0-18#5": {
+  "fr": "Hier, il faisait beau.",
+  "tgt": "Wczoraj była ładna pogoda.",
+  "lit": "hier · était · beau · le temps qu'il fait"
+ },
+ "0-0-18#6": {
+  "fr": "Hier, il faisait froid.",
+  "tgt": "Wczoraj było zimno.",
+  "lit": "hier · était · froid"
+ },
+ "0-0-18#7": {
+  "fr": "J'étais à Paris.",
+  "tgt": "Byłem w Paryżu.",
+  "lit": "j'étais · à Paris"
+ },
+ "0-0-18#8": {
+  "fr": "Une femme dit : j'étais au musée.",
+  "tgt": "Byłam w muzeum.",
+  "lit": "j'étais · au musée"
+ },
+ "0-0-18#9": {
+  "fr": "Elle était à Varsovie ?",
+  "tgt": "Czy ona była w Warszawie?",
+  "lit": "petit mot de question · elle · était · à Varsovie"
+ },
+ "0-0-19": {
+  "title": "Je parle polonais !"
+ },
+ "0-0-19#0": {
+  "fr": "J'apprends le polonais.",
+  "tgt": "Uczę się polskiego.",
+  "lit": "j'apprends · le polonais"
+ },
+ "0-0-19#1": {
+  "fr": "Je parle déjà un peu polonais.",
+  "tgt": "Już trochę mówię po polsku.",
+  "lit": "déjà · un peu · je parle · en polonais"
+ },
+ "0-0-19#2": {
+  "fr": "Tu parles très bien polonais !",
+  "tgt": "Mówisz bardzo dobrze po polsku!",
+  "lit": "tu parles · très · bien · en polonais"
+ },
+ "0-0-19#3": {
+  "fr": "Répète, s'il te plaît.",
+  "tgt": "Powtórz, proszę.",
+  "lit": "répète · s'il te plaît"
+ },
+ "0-0-19#4": {
+  "fr": "Plus lentement, s'il te plaît.",
+  "tgt": "Wolniej, proszę.",
+  "lit": "plus lentement · s'il te plaît"
+ },
+ "0-0-19#5": {
+  "fr": "Oui, maintenant je comprends.",
+  "tgt": "Tak, już rozumiem.",
+  "lit": "oui · déjà · je comprends"
+ },
+ "0-0-19#6": {
+  "fr": "Elle apprend le polonais.",
+  "tgt": "Ona uczy się polskiego.",
+  "lit": "elle · apprend · le polonais"
+ },
+ "0-0-19#7": {
+  "fr": "Tu apprends le polonais ?",
+  "tgt": "Czy uczysz się polskiego?",
+  "lit": "petit mot de question · tu apprends · le polonais"
+ },
+ "0-0-19#8": {
+  "fr": "À bientôt à Cracovie !",
+  "tgt": "Do zobaczenia w Krakowie!",
+  "lit": "à bientôt · à Cracovie"
+ },
+ "0-0-19#9": {
+  "fr": "Merci, au revoir !",
+  "tgt": "Dziękuję, do widzenia!",
+  "lit": "merci · au revoir"
+ }
+}
