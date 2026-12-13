@@ -628,5 +628,320 @@
   "tgt": "Мне тоже кофе с молоком.",
   "ro": "Mne tózhe kófe s malakóm.",
   "lit": "pour moi · aussi · café · avec du lait"
+ },
+ "0-0-10": {
+  "title": "Je suis touriste"
+ },
+ "0-0-10#0": {
+  "fr": "Je suis touriste.",
+  "tgt": "Я турист.",
+  "ro": "Ya turíst.",
+  "lit": "je · touriste"
+ },
+ "0-0-10#1": {
+  "fr": "Elle est étudiante.",
+  "tgt": "Она студентка.",
+  "ro": "Aná studéntka.",
+  "lit": "elle · étudiante"
+ },
+ "0-0-10#2": {
+  "fr": "Qui c'est ?",
+  "tgt": "Кто это?",
+  "ro": "Kto éta?",
+  "lit": "qui · c'est"
+ },
+ "0-0-10#3": {
+  "fr": "C'est mon ami, il est médecin.",
+  "tgt": "Это мой друг, он врач.",
+  "ro": "Éta moy drug, on vrach.",
+  "lit": "c'est · mon ami · il · médecin"
+ },
+ "0-0-10#4": {
+  "fr": "Tu es étudiant ?",
+  "tgt": "Ты студент?",
+  "ro": "Ty studént?",
+  "lit": "tu · étudiant"
+ },
+ "0-0-10#5": {
+  "fr": "Non, je ne suis pas touriste.",
+  "tgt": "Нет, я не турист.",
+  "ro": "Net, ya ne turíst.",
+  "lit": "non · je · ne pas · touriste"
+ },
+ "0-0-10#6": {
+  "fr": "Je travaille à Moscou.",
+  "tgt": "Я работаю в Москве.",
+  "ro": "Ya rabótayu v Maskvé.",
+  "lit": "je · travailler · à Moscou"
+ },
+ "0-0-10#7": {
+  "fr": "Tu travailles où ?",
+  "tgt": "Где ты работаешь?",
+  "ro": "Gde ty rabótayesh?",
+  "lit": "où · tu · travailler"
+ },
+ "0-0-10#8": {
+  "fr": "Ma femme travaille dans une banque.",
+  "tgt": "Моя жена работает в банке.",
+  "ro": "Mayá zhená rabótayet v bánke.",
+  "lit": "ma femme · travailler · dans une banque"
+ },
+ "0-0-10#9": {
+  "fr": "Il travaille dans un café.",
+  "tgt": "Он работает в кафе.",
+  "ro": "On rabótayet f kafé.",
+  "lit": "il · travailler · dans un café"
+ },
+ "0-0-11": {
+  "title": "Il y a un café ?"
+ },
+ "0-0-11#0": {
+  "fr": "Il y a un café ici ?",
+  "tgt": "Здесь есть кафе?",
+  "ro": "Zdes' yest' kafé?",
+  "lit": "ici · il y a · café"
+ },
+ "0-0-11#1": {
+  "fr": "Oui, il y a un café à côté.",
+  "tgt": "Да, рядом есть кафе.",
+  "ro": "Da, ryádam yest' kafé.",
+  "lit": "oui · à côté · il y a · café"
+ },
+ "0-0-11#2": {
+  "fr": "Il n'y a pas de métro ici.",
+  "tgt": "Здесь нет метро.",
+  "ro": "Zdes' net metró.",
+  "lit": "ici · il n'y a pas · métro"
+ },
+ "0-0-11#3": {
+  "fr": "Il y a une pharmacie à côté ?",
+  "tgt": "Рядом есть аптека?",
+  "ro": "Ryádam yest' aptéka?",
+  "lit": "à côté · il y a · pharmacie"
+ },
+ "0-0-11#4": {
+  "fr": "Il y a des toilettes ici ?",
+  "tgt": "Здесь есть туалет?",
+  "ro": "Zdes' yest' tualét?",
+  "lit": "ici · il y a · toilettes"
+ },
+ "0-0-11#5": {
+  "fr": "J'ai un billet.",
+  "tgt": "У меня есть билет.",
+  "ro": "U menyá yest' bilét.",
+  "lit": "j'ai · billet"
+ },
+ "0-0-11#6": {
+  "fr": "Tu as une voiture ?",
+  "tgt": "У тебя есть машина?",
+  "ro": "U tebyá yest' mashína?",
+  "lit": "tu as · voiture"
+ },
+ "0-0-11#7": {
+  "fr": "Il y a un magasin à côté.",
+  "tgt": "Рядом есть магазин.",
+  "ro": "Ryádam yest' magazín.",
+  "lit": "à côté · il y a · magasin"
+ },
+ "0-0-11#8": {
+  "fr": "J'ai une voiture.",
+  "tgt": "У меня есть машина.",
+  "ro": "U menyá yest' mashína.",
+  "lit": "j'ai · voiture"
+ },
+ "0-0-11#9": {
+  "fr": "Il n'y a pas de taxi ici ?",
+  "tgt": "Здесь нет такси?",
+  "ro": "Zdes' net taksí?",
+  "lit": "ici · il n'y a pas · taxi"
+ },
+ "0-0-12": {
+  "title": "Où est la place Rouge ?"
+ },
+ "0-0-12#0": {
+  "fr": "Où est la gare ?",
+  "tgt": "Где вокзал?",
+  "ro": "Gde vagzál?",
+  "lit": "où · gare"
+ },
+ "0-0-12#1": {
+  "fr": "Le métro, c'est loin ?",
+  "tgt": "Метро далеко?",
+  "ro": "Metró dalekó?",
+  "lit": "métro · loin"
+ },
+ "0-0-12#2": {
+  "fr": "Non, c'est tout près.",
+  "tgt": "Нет, близко.",
+  "ro": "Net, blízka.",
+  "lit": "non · près"
+ },
+ "0-0-12#3": {
+  "fr": "Tout droit, et à droite.",
+  "tgt": "Прямо и направо.",
+  "ro": "Pryáma i napráva.",
+  "lit": "tout droit · et · à droite"
+ },
+ "0-0-12#4": {
+  "fr": "Les toilettes sont à gauche.",
+  "tgt": "Туалет налево.",
+  "ro": "Tualét naléva.",
+  "lit": "toilettes · à gauche"
+ },
+ "0-0-12#5": {
+  "fr": "Le musée est là-bas.",
+  "tgt": "Музей там.",
+  "ro": "Muzéy tam.",
+  "lit": "musée · là-bas"
+ },
+ "0-0-12#6": {
+  "fr": "Où est la place Rouge ?",
+  "tgt": "Где Красная площадь?",
+  "ro": "Gde Krásnaya plóshchad'?",
+  "lit": "où · place Rouge"
+ },
+ "0-0-12#7": {
+  "fr": "Le Kremlin est tout près.",
+  "tgt": "Кремль близко.",
+  "ro": "Kreml' blízka.",
+  "lit": "Kremlin · près"
+ },
+ "0-0-12#8": {
+  "fr": "Le café est là-bas, à gauche.",
+  "tgt": "Кафе там, налево.",
+  "ro": "Kafé tam, naléva.",
+  "lit": "café · là-bas · à gauche"
+ },
+ "0-0-12#9": {
+  "fr": "La pharmacie est à droite.",
+  "tgt": "Аптека направо.",
+  "ro": "Aptéka napráva.",
+  "lit": "pharmacie · à droite"
+ },
+ "0-0-13": {
+  "title": "Allons au parc !"
+ },
+ "0-0-13#0": {
+  "fr": "Allons au parc !",
+  "tgt": "Пойдём в парк!",
+  "ro": "Paydyóm f park!",
+  "lit": "allons · au parc"
+ },
+ "0-0-13#1": {
+  "fr": "Allons-y ensemble.",
+  "tgt": "Пойдём вместе.",
+  "ro": "Paydyóm vméste.",
+  "lit": "allons · ensemble"
+ },
+ "0-0-13#2": {
+  "fr": "Allons nous promener !",
+  "tgt": "Пойдём погулять!",
+  "ro": "Paydyóm pagulyát'!",
+  "lit": "allons · se promener"
+ },
+ "0-0-13#3": {
+  "fr": "Demain, allons au musée.",
+  "tgt": "Завтра пойдём в музей.",
+  "ro": "Záftra paydyóm v muzéy.",
+  "lit": "demain · allons · au musée"
+ },
+ "0-0-13#4": {
+  "fr": "Oui, bien sûr.",
+  "tgt": "Да, конечно.",
+  "ro": "Da, kanéshna.",
+  "lit": "oui · bien sûr"
+ },
+ "0-0-13#5": {
+  "fr": "D'accord, allons-y.",
+  "tgt": "Хорошо, пойдём.",
+  "ro": "Kharashó, paydyóm.",
+  "lit": "bien · allons"
+ },
+ "0-0-13#6": {
+  "fr": "Tu veux te promener ?",
+  "tgt": "Ты хочешь погулять?",
+  "ro": "Ty khóchesh pagulyát'?",
+  "lit": "tu · vouloir · se promener"
+ },
+ "0-0-13#7": {
+  "fr": "Aujourd'hui, allons au parc.",
+  "tgt": "Сегодня пойдём в парк.",
+  "ro": "Sevódnya paydyóm f park.",
+  "lit": "aujourd'hui · allons · au parc"
+ },
+ "0-0-13#8": {
+  "fr": "Allez, allons ensemble au musée.",
+  "tgt": "Давай пойдём вместе в музей.",
+  "ro": "Daváy paydyóm vméste v muzéy.",
+  "lit": "allez · allons · ensemble · au musée"
+ },
+ "0-0-13#9": {
+  "fr": "Demain ? Bien sûr !",
+  "tgt": "Завтра? Конечно!",
+  "ro": "Záftra? Kanéshna!",
+  "lit": "demain · bien sûr"
+ },
+ "0-0-14": {
+  "title": "Bon appétit !"
+ },
+ "0-0-14#0": {
+  "fr": "J'ai faim.",
+  "tgt": "Я хочу есть.",
+  "ro": "Ya khachú yest'.",
+  "lit": "je · vouloir · manger"
+ },
+ "0-0-14#1": {
+  "fr": "Je mange du bortsch.",
+  "tgt": "Я ем борщ.",
+  "ro": "Ya yem borshch.",
+  "lit": "je · manger · bortsch"
+ },
+ "0-0-14#2": {
+  "fr": "Tu manges des blinis ?",
+  "tgt": "Ты ешь блины?",
+  "ro": "Ty yesh bliný?",
+  "lit": "tu · manger · blinis"
+ },
+ "0-0-14#3": {
+  "fr": "Bon appétit !",
+  "tgt": "Приятного аппетита!",
+  "ro": "Priyátnava appetíta!",
+  "lit": "bon appétit"
+ },
+ "0-0-14#4": {
+  "fr": "Au déjeuner, je mange des pelmeni.",
+  "tgt": "На обед я ем пельмени.",
+  "ro": "Na abéd ya yem pel'méni.",
+  "lit": "au déjeuner · je · manger · pelmeni"
+ },
+ "0-0-14#5": {
+  "fr": "Je ne mange pas de viande.",
+  "tgt": "Я не ем мясо.",
+  "ro": "Ya ne yem myása.",
+  "lit": "je · ne pas · manger · viande"
+ },
+ "0-0-14#6": {
+  "fr": "Les pelmeni, c'est très bon.",
+  "tgt": "Пельмени — это очень вкусно.",
+  "ro": "Pel'méni — éta óchen' fkúsna.",
+  "lit": "pelmeni · c'est · très · bon"
+ },
+ "0-0-14#7": {
+  "fr": "Tu veux du bortsch ?",
+  "tgt": "Ты хочешь борщ?",
+  "ro": "Ty khóchesh borshch?",
+  "lit": "tu · vouloir · bortsch"
+ },
+ "0-0-14#8": {
+  "fr": "Au déjeuner, nous mangeons du bortsch.",
+  "tgt": "На обед мы едим борщ.",
+  "ro": "Na abéd my yedím borshch.",
+  "lit": "au déjeuner · nous · manger · bortsch"
+ },
+ "0-0-14#9": {
+  "fr": "C'est bon, merci.",
+  "tgt": "Вкусно, спасибо.",
+  "ro": "Fkúsna, spasíba.",
+  "lit": "bon · merci"
  }
 }

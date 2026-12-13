@@ -171,7 +171,7 @@ module.exports = [
      ['travailler, avec il ou elle', 'работает', 'rabótayet'], ['dans une banque', 'в банке', 'v bánke', 'un bloc'], ['dans un café', 'в кафе', 'f kafé']],
    forms: [],
    phrases: [['Je suis touriste.', 'Я турист.', 'je|я · touriste|турист'], ['Elle est étudiante.', 'Она студентка.', 'elle|она · étudiante|студентка'],
-     ['Qui est-ce ?', 'Кто это?', "qui|кто · c'est|это"], ["C'est mon ami, il est médecin.", 'Это мой друг, он врач.', "c'est|это · mon ami|мой друг · il|он · médecin|врач"],
+     ['Qui c\'est ?', 'Кто это?', "qui|кто · c'est|это"], ["C'est mon ami, il est médecin.", 'Это мой друг, он врач.', "c'est|это · mon ami|мой друг · il|он · médecin|врач"],
      ['Tu es étudiant ?', 'Ты студент?', 'tu|ты · étudiant|студент'], ['Non, je ne suis pas touriste.', 'Нет, я не турист.', 'non|нет · je|я · ne pas|не · touriste|турист'],
      ['Je travaille à Moscou.', 'Я работаю в Москве.', 'je|я · travailler|работаю · à Moscou|в Москве'], ['Tu travailles où ?', 'Где ты работаешь?', 'où|где · tu|ты · travailler|работаешь'],
      ['Ma femme travaille dans une banque.', 'Моя жена работает в банке.', 'ma femme|моя жена · travailler|работает · dans une banque|в банке'],
