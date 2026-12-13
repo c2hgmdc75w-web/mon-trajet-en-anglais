@@ -313,5 +313,320 @@
   "tgt": "نَحْنُ لَا نَذْهَبْ إِلَى الْفُنْدُقْ.",
   "ro": "Naḥnu lā nadhhab ilā l-funduq.",
   "lit": "nous · ne pas · nous allons · vers · l'hôtel"
+ },
+ "0-0-5": {
+  "title": "Mon frère, ma sœur"
+ },
+ "0-0-5#0": {
+  "fr": "Voici mon ami.",
+  "tgt": "هَذَا صَدِيقِي.",
+  "ro": "Hādhā ṣadīqī.",
+  "lit": "voici · mon ami"
+ },
+ "0-0-5#1": {
+  "fr": "Voici ma femme.",
+  "tgt": "هَذِهِ زَوْجَتِي.",
+  "ro": "Hādhihi zawjatī.",
+  "lit": "voici, au féminin · ma femme"
+ },
+ "0-0-5#2": {
+  "fr": "Une femme dit : voici mon mari.",
+  "tgt": "هَذَا زَوْجِي.",
+  "ro": "Hādhā zawjī.",
+  "lit": "voici · mon mari"
+ },
+ "0-0-5#3": {
+  "fr": "Mon frère habite à Paris.",
+  "tgt": "أَخِي يَسْكُنْ فِي بَارِيسْ.",
+  "ro": "Akhī yaskun fī Bārīs.",
+  "lit": "mon frère · il habite · à · Paris"
+ },
+ "0-0-5#4": {
+  "fr": "Je vais au souk avec ma sœur.",
+  "tgt": "أَذْهَبْ إِلَى السُّوقْ مَعَ أُخْتِي.",
+  "ro": "Adhhab ilā s-sūq maʿa ukhtī.",
+  "lit": "je vais · vers · le souk · avec · ma sœur"
+ },
+ "0-0-5#5": {
+  "fr": "Ma femme est jordanienne.",
+  "tgt": "زَوْجَتِي أُرْدُنِيَّة.",
+  "ro": "Zawjatī urduniyya.",
+  "lit": "ma femme · jordanienne"
+ },
+ "0-0-5#6": {
+  "fr": "Mon amie est française.",
+  "tgt": "صَدِيقَتِي فَرَنْسِيَّة.",
+  "ro": "Ṣadīqatī faransiyya.",
+  "lit": "mon amie · française"
+ },
+ "0-0-5#7": {
+  "fr": "Voici ma sœur, elle habite au Caire.",
+  "tgt": "هَذِهِ أُخْتِي، تَسْكُنْ فِي الْقَاهِرَة.",
+  "ro": "Hādhihi ukhtī, taskun fī l-Qāhira.",
+  "lit": "voici, au féminin · ma sœur · elle habite · à · Le Caire"
+ },
+ "0-0-5#8": {
+  "fr": "Une femme dit : mon mari va à l'aéroport.",
+  "tgt": "زَوْجِي يَذْهَبْ إِلَى الْمَطَارْ.",
+  "ro": "Zawjī yadhhab ilā l-maṭār.",
+  "lit": "mon mari · il va · vers · l'aéroport"
+ },
+ "0-0-5#9": {
+  "fr": "Nous allons à Amman avec mon frère.",
+  "tgt": "نَحْنُ نَذْهَبْ إِلَى عَمَّانْ مَعَ أَخِي.",
+  "ro": "Naḥnu nadhhab ilā ʿAmmān maʿa akhī.",
+  "lit": "nous · nous allons · vers · Amman · avec · mon frère"
+ },
+ "0-0-6": {
+  "title": "Un thé, s'il vous plaît"
+ },
+ "0-0-6#0": {
+  "fr": "Je veux du thé.",
+  "tgt": "أُرِيدْ شَايْ.",
+  "ro": "Urīd shāy.",
+  "lit": "je veux · du thé"
+ },
+ "0-0-6#1": {
+  "fr": "Un café, s'il vous plaît.",
+  "tgt": "قَهْوَة، مِنْ فَضْلِكَ.",
+  "ro": "Qahwa, min faḍlika.",
+  "lit": "du café · de · ta bonté"
+ },
+ "0-0-6#2": {
+  "fr": "Tu veux du thé ?",
+  "tgt": "هَلْ تُرِيدْ شَايْ؟",
+  "ro": "Hal turīd shāy?",
+  "lit": "petit mot de question · tu veux · du thé"
+ },
+ "0-0-6#3": {
+  "fr": "À une femme : tu veux du café ?",
+  "tgt": "هَلْ تُرِيدِينْ قَهْوَة؟",
+  "ro": "Hal turīdīn qahwa?",
+  "lit": "petit mot de question · tu veux, à une femme · du café"
+ },
+ "0-0-6#4": {
+  "fr": "Je bois de l'eau.",
+  "tgt": "أَشْرَبْ مَاءْ.",
+  "ro": "Ashrab māʾ.",
+  "lit": "je bois · de l'eau"
+ },
+ "0-0-6#5": {
+  "fr": "Non, merci.",
+  "tgt": "لَا، شُكْرًا.",
+  "ro": "Lā, shukran.",
+  "lit": "non · merci"
+ },
+ "0-0-6#6": {
+  "fr": "Je veux du jus, s'il vous plaît.",
+  "tgt": "أُرِيدْ عَصِيرْ، مِنْ فَضْلِكَ.",
+  "ro": "Urīd ʿaṣīr, min faḍlika.",
+  "lit": "je veux · du jus · de · ta bonté"
+ },
+ "0-0-6#7": {
+  "fr": "Je ne bois pas de café.",
+  "tgt": "لَا أَشْرَبْ قَهْوَة.",
+  "ro": "Lā ashrab qahwa.",
+  "lit": "ne pas · je bois · du café"
+ },
+ "0-0-6#8": {
+  "fr": "Tu veux de l'eau ou du jus ?",
+  "tgt": "هَلْ تُرِيدْ مَاءْ أَوْ عَصِيرْ؟",
+  "ro": "Hal turīd māʾ aw ʿaṣīr?",
+  "lit": "petit mot de question · tu veux · de l'eau · ou · du jus"
+ },
+ "0-0-6#9": {
+  "fr": "Oui, du thé, merci.",
+  "tgt": "نَعَمْ، شَايْ، شُكْرًا.",
+  "ro": "Naʿam, shāy, shukran.",
+  "lit": "oui · du thé · merci"
+ },
+ "0-0-7": {
+  "title": "C'est très bon !"
+ },
+ "0-0-7#0": {
+  "fr": "Le thé est chaud.",
+  "tgt": "الشَّايْ سَاخِنْ.",
+  "ro": "Ash-shāy sākhin.",
+  "lit": "le thé · chaud"
+ },
+ "0-0-7#1": {
+  "fr": "Le café est très chaud.",
+  "tgt": "الْقَهْوَة سَاخِنَة جِدًّا.",
+  "ro": "Al-qahwa sākhina jiddan.",
+  "lit": "le café · chaude · très"
+ },
+ "0-0-7#2": {
+  "fr": "L'eau est froide.",
+  "tgt": "الْمَاءْ بَارِدْ.",
+  "ro": "Al-māʾ bārid.",
+  "lit": "l'eau · froid"
+ },
+ "0-0-7#3": {
+  "fr": "La ville est très belle.",
+  "tgt": "الْمَدِينَة جَمِيلَة جِدًّا.",
+  "ro": "Al-madīna jamīla jiddan.",
+  "lit": "la ville · belle · très"
+ },
+ "0-0-7#4": {
+  "fr": "La maison est petite.",
+  "tgt": "الْبَيْتْ صَغِيرْ.",
+  "ro": "Al-bayt ṣaghīr.",
+  "lit": "la maison · petit"
+ },
+ "0-0-7#5": {
+  "fr": "L'hôtel est grand.",
+  "tgt": "الْفُنْدُقْ كَبِيرْ.",
+  "ro": "Al-funduq kabīr.",
+  "lit": "l'hôtel · grand"
+ },
+ "0-0-7#6": {
+  "fr": "Le thé est délicieux.",
+  "tgt": "الشَّايْ لَذِيذْ.",
+  "ro": "Ash-shāy ladhīdh.",
+  "lit": "le thé · délicieux"
+ },
+ "0-0-7#7": {
+  "fr": "Le café est délicieux ?",
+  "tgt": "هَلِ الْقَهْوَة لَذِيذَة؟",
+  "ro": "Hali l-qahwa ladhīdha?",
+  "lit": "petit mot de question · le café · délicieuse"
+ },
+ "0-0-7#8": {
+  "fr": "Amman est une grande ville.",
+  "tgt": "عَمَّانْ مَدِينَة كَبِيرَة.",
+  "ro": "ʿAmmān madīna kabīra.",
+  "lit": "Amman · une ville · grande"
+ },
+ "0-0-7#9": {
+  "fr": "Le souk est très beau.",
+  "tgt": "السُّوقْ جَمِيلْ جِدًّا.",
+  "ro": "As-sūq jamīl jiddan.",
+  "lit": "le souk · beau · très"
+ },
+ "0-0-8": {
+  "title": "C'est combien ?"
+ },
+ "0-0-8#0": {
+  "fr": "C'est combien ?",
+  "tgt": "بِكَمْ هَذَا؟",
+  "ro": "Bikam hādhā?",
+  "lit": "combien · ceci"
+ },
+ "0-0-8#1": {
+  "fr": "Cinq dinars.",
+  "tgt": "خَمْسَة دَنَانِيرْ.",
+  "ro": "Khamsa danānīr.",
+  "lit": "cinq · des dinars"
+ },
+ "0-0-8#2": {
+  "fr": "Un dinar.",
+  "tgt": "دِينَارْ وَاحِدْ.",
+  "ro": "Dīnār wāḥid.",
+  "lit": "un dinar · un"
+ },
+ "0-0-8#3": {
+  "fr": "C'est cher.",
+  "tgt": "هَذَا غَالِي.",
+  "ro": "Hādhā ghālī.",
+  "lit": "ceci · cher"
+ },
+ "0-0-8#4": {
+  "fr": "Ce n'est pas cher.",
+  "tgt": "هَذَا رَخِيصْ.",
+  "ro": "Hādhā rakhīṣ.",
+  "lit": "ceci · pas cher"
+ },
+ "0-0-8#5": {
+  "fr": "C'est très cher.",
+  "tgt": "هَذَا غَالِي جِدًّا.",
+  "ro": "Hādhā ghālī jiddan.",
+  "lit": "ceci · cher · très"
+ },
+ "0-0-8#6": {
+  "fr": "Quatre dinars.",
+  "tgt": "أَرْبَعَة دَنَانِيرْ.",
+  "ro": "Arbaʿa danānīr.",
+  "lit": "quatre · des dinars"
+ },
+ "0-0-8#7": {
+  "fr": "Un, deux, trois.",
+  "tgt": "وَاحِدْ، اِثْنَانْ، ثَلَاثَة.",
+  "ro": "Wāḥid, ithnān, thalātha.",
+  "lit": "un · deux · trois"
+ },
+ "0-0-8#8": {
+  "fr": "Le thé est cher ?",
+  "tgt": "هَلِ الشَّايْ غَالِي؟",
+  "ro": "Hali sh-shāy ghālī?",
+  "lit": "petit mot de question · le thé · cher"
+ },
+ "0-0-8#9": {
+  "fr": "Non, trois dinars.",
+  "tgt": "لَا، ثَلَاثَة دَنَانِيرْ.",
+  "ro": "Lā, thalātha danānīr.",
+  "lit": "non · trois · des dinars"
+ },
+ "0-0-9": {
+  "title": "Au café"
+ },
+ "0-0-9#0": {
+  "fr": "Un verre de thé, s'il vous plaît.",
+  "tgt": "كُوبْ شَايْ، مِنْ فَضْلِكَ.",
+  "ro": "Kūb shāy, min faḍlika.",
+  "lit": "un verre · du thé · de · ta bonté"
+ },
+ "0-0-9#1": {
+  "fr": "Du café avec du lait.",
+  "tgt": "قَهْوَة مَعَ حَلِيبْ.",
+  "ro": "Qahwa maʿa ḥalīb.",
+  "lit": "du café · avec · du lait"
+ },
+ "0-0-9#2": {
+  "fr": "Un thé sans sucre.",
+  "tgt": "شَايْ بِدُونْ سُكَّرْ.",
+  "ro": "Shāy bidūn sukkar.",
+  "lit": "du thé · sans · du sucre"
+ },
+ "0-0-9#3": {
+  "fr": "Tu veux du sucre ?",
+  "tgt": "هَلْ تُرِيدْ سُكَّرْ؟",
+  "ro": "Hal turīd sukkar?",
+  "lit": "petit mot de question · tu veux · du sucre"
+ },
+ "0-0-9#4": {
+  "fr": "Tenez.",
+  "tgt": "تَفَضَّلْ.",
+  "ro": "Tafaḍḍal.",
+  "lit": "tenez"
+ },
+ "0-0-9#5": {
+  "fr": "De rien.",
+  "tgt": "عَفْوًا.",
+  "ro": "ʿAfwan.",
+  "lit": "de rien"
+ },
+ "0-0-9#6": {
+  "fr": "L'addition, s'il vous plaît.",
+  "tgt": "الْحِسَابْ، مِنْ فَضْلِكَ.",
+  "ro": "Al-ḥisāb, min faḍlika.",
+  "lit": "l'addition · de · ta bonté"
+ },
+ "0-0-9#7": {
+  "fr": "Un autre verre, s'il vous plaît.",
+  "tgt": "كُوبْ آخَرْ، مِنْ فَضْلِكَ.",
+  "ro": "Kūb ākhar, min faḍlika.",
+  "lit": "un verre · un autre · de · ta bonté"
+ },
+ "0-0-9#8": {
+  "fr": "À une femme : tenez.",
+  "tgt": "تَفَضَّلِي.",
+  "ro": "Tafaḍḍalī.",
+  "lit": "tenez, à une femme"
+ },
+ "0-0-9#9": {
+  "fr": "Je veux du café sans sucre.",
+  "tgt": "أُرِيدْ قَهْوَة بِدُونْ سُكَّرْ.",
+  "ro": "Urīd qahwa bidūn sukkar.",
+  "lit": "je veux · du café · sans · du sucre"
  }
 }

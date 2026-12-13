@@ -113,7 +113,7 @@ module.exports = [
    ear: 'Le son serré de la gorge : sept mots à reconnaître.',
    elements: [['je veux', 'أُرِيدْ', 'urīd'], ['tu veux', 'تُرِيدْ', 'turīd'], ['du thé', 'شَايْ', 'shāy'], ['du café', 'قَهْوَة', 'qahwa'], ["de l'eau", 'مَاءْ', 'māʾ'],
      ['du jus', 'عَصِيرْ', 'ʿaṣīr'], ['je bois', 'أَشْرَبْ', 'ashrab'], ['ta bonté', 'فَضْلِكَ', 'faḍlika', "s'il te plaît se dit : de ta bonté"], ['merci', 'شُكْرًا', 'shukran']],
-   forms: [['tu veux, à une femme', 'تُرِيدِينْ', 'turīdīn']],
+   forms: [['tu veux, à une femme', 'تُرِيدِينْ', 'turīdīn'], ['ta bonté, à une femme', 'فَضْلِكِ', 'faḍliki']],
    phrases: [['Je veux du thé.', 'je veux|أُرِيدْ · du thé|شَايْ'], ["Un café, s'il vous plaît.", 'du café|قَهْوَة, · de|مِنْ · ta bonté|فَضْلِكَ'],
      ['Tu veux du thé ?', `${Q}|هَلْ · tu veux|تُرِيدْ · du thé|شَايْ`], ['À une femme : tu veux du café ?', `${Q}|هَلْ · tu veux, à une femme|تُرِيدِينْ · du café|قَهْوَة`],
      ["Je bois de l'eau.", "je bois|أَشْرَبْ · de l'eau|مَاءْ"], ['Non, merci.', 'non|لَا, · merci|شُكْرًا'],

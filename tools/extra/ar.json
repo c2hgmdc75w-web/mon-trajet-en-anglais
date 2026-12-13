@@ -1,995 +1,5 @@
 {
  "notes": {
-  "0-0-5": [
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "هَلْ"
-     ],
-     [
-      "tu",
-      "أَنْتَ"
-     ],
-     [
-      "fatigué",
-      "مُتْعَبٌ"
-     ]
-    ],
-    "note": "Pour une question à laquelle on répond par oui ou non, on met un petit mot au début. Ce mot se dit « hal ».",
-    "say": {
-     "hal": "هَلْ"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "هَلْ"
-     ],
-     [
-      "tu",
-      "أَنْتَ"
-     ],
-     [
-      "jordanien",
-      "أُرْدُنِيٌّ"
-     ]
-    ],
-    "note": "Après le mot de question, l'ordre des mots ne change pas. Tu es se dit simplement « anta ».",
-    "say": {
-     "anta": "أَنْتَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "نَعَمْ"
-     ],
-     [
-      "je",
-      "أَنَا"
-     ],
-     [
-      "de",
-      "مِنْ"
-     ],
-     [
-      "Amman",
-      "عَمَّانَ"
-     ]
-    ],
-    "note": "Pour répondre oui, on dit « naʿam ». C'est la forme polie et standard.",
-    "say": {
-     "naʿam": "نَعَمْ"
-    }
-   },
-   {
-    "words": [
-     [
-      "thé",
-      "شَايٌ"
-     ],
-     [
-      "à la menthe",
-      "بِالنَّعْنَاعِ"
-     ]
-    ],
-    "note": "On peut poser une question juste avec la voix qui monte. À la menthe se dit « bi-n-naʿnāʿi ».",
-    "say": {
-     "bi-n-naʿnāʿi": "بِالنَّعْنَاعِ"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "نَعَمْ"
-     ],
-     [
-      "de",
-      "مِنْ"
-     ],
-     [
-      "ta faveur",
-      "فَضْلِكَ"
-     ]
-    ],
-    "note": "S'il te plaît se dit littéralement de ta faveur. On dit « min faḍlika ».",
-    "say": {
-     "min faḍlika": "مِنْ فَضْلِكَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "هَلْ"
-     ],
-     [
-      "il",
-      "هُوَ"
-     ],
-     [
-      "loin",
-      "بَعِيدٌ"
-     ]
-    ],
-    "note": "Pour demander si c'est loin, on dit est-ce que il loin. Loin se dit « baʿīdun ».",
-    "say": {
-     "baʿīdun": "بَعِيدٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "لَا"
-     ],
-     [
-      "il",
-      "هُوَ"
-     ],
-     [
-      "proche",
-      "قَرِيبٌ"
-     ],
-     [
-      "très",
-      "جِدًّا"
-     ]
-    ],
-    "note": "Non se dit « lā ». C'est un mot court et très fréquent.",
-    "say": {
-     "lā": "لَا"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "أَنْتَ"
-     ],
-     [
-      "étudiant",
-      "طَالِبٌ"
-     ]
-    ],
-    "note": "Sans le mot de question, seule la voix qui monte indique la question. Étudiant se dit « ṭālibun ».",
-    "say": {
-     "ṭālibun": "طَالِبٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "هَلْ"
-     ],
-     [
-      "tu",
-      "أَنْتِ"
-     ],
-     [
-      "prête",
-      "جَاهِزَةٌ"
-     ],
-     [
-      "petit mot d'appel",
-      "يَا"
-     ],
-     [
-      "Leïla",
-      "لَيْلَى"
-     ]
-    ],
-    "note": "À une femme, prête prend la finale a. Prête se dit « jāhizatun ».",
-    "say": {
-     "jāhizatun": "جَاهِزَةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "هَلِ"
-     ],
-     [
-      "la knafeh",
-      "الْكُنَافَةُ"
-     ],
-     [
-      "chaude",
-      "سَاخِنَةٌ"
-     ]
-    ],
-    "note": "Devant l'article, le mot de question prend un petit i pour bien enchaîner. On dit « hali al-kunāfatu ».",
-    "say": {
-     "hali al-kunāfatu": "هَلِ الْكُنَافَةُ"
-    }
-   }
-  ],
-  "0-0-6": [
-   {
-    "words": [
-     [
-      "celle-ci",
-      "هَذِهِ"
-     ],
-     [
-      "citadelle",
-      "قَلْعَةُ"
-     ],
-     [
-      "d'Amman",
-      "عَمَّانَ"
-     ]
-    ],
-    "note": "Citadelle est féminin, donc on utilise la forme féminine de ceci. Elle se dit « hādhihi ».",
-    "say": {
-     "hādhihi": "هَذِهِ"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "هَذَا"
-     ],
-     [
-      "monument",
-      "مَعْلَمٌ"
-     ],
-     [
-      "ancien",
-      "قَدِيمٌ"
-     ]
-    ],
-    "note": "Pour un mot masculin, ceci se dit « hādhā ». On l'emploie pour présenter une chose.",
-    "say": {
-     "hādhā": "هَذَا"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "هَذَا"
-     ],
-     [
-      "le guide",
-      "الْمُرْشِدُ"
-     ],
-     [
-      "jordanien",
-      "أُرْدُنِيٌّ"
-     ]
-    ],
-    "note": "Pour dire ce guide, on met ceci devant le nom avec l'article. Le guide se dit « al-murshidu ».",
-    "say": {
-     "al-murshidu": "الْمُرْشِدُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "هَذَا"
-     ],
-     [
-      "la vue",
-      "الْمَنْظَرُ"
-     ],
-     [
-      "magnifique",
-      "رَائِعٌ"
-     ]
-    ],
-    "note": "Vue est masculin en arabe, d'où la forme masculine. Magnifique se dit « rāʾiʿun ».",
-    "say": {
-     "rāʾiʿun": "رَائِعٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "celle-ci",
-      "هَذِهِ"
-     ],
-     [
-      "Leïla",
-      "لَيْلَى"
-     ]
-    ],
-    "note": "Pour présenter une femme, on dit simplement celle-ci, puis son prénom. Celle-ci se dit « hādhihi ».",
-    "say": {
-     "hādhihi": "هَذِهِ"
-    }
-   },
-   {
-    "words": [
-     [
-      "celui-ci",
-      "هَذَا"
-     ],
-     [
-      "Karim",
-      "كَرِيمٌ"
-     ]
-    ],
-    "note": "Pour présenter un homme, on utilise la forme masculine. Celui-ci se dit « hādhā ».",
-    "say": {
-     "hādhā": "هَذَا"
-    }
-   },
-   {
-    "words": [
-     [
-      "cette",
-      "هَذِهِ"
-     ],
-     [
-      "la ville",
-      "الْمَدِينَةُ"
-     ],
-     [
-      "ancienne",
-      "قَدِيمَةٌ"
-     ]
-    ],
-    "note": "Ville est féminin, donc ancienne prend la finale a. Ancienne se dit « qadīmatun ».",
-    "say": {
-     "qadīmatun": "قَدِيمَةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "هَذِهِ"
-     ],
-     [
-      "billet",
-      "تَذْكِرَةُ"
-     ],
-     [
-      "d'entrée",
-      "دُخُولٍ"
-     ]
-    ],
-    "note": "Billet se dit « tadhkiratu ». C'est un mot féminin, d'où la forme féminine de ceci.",
-    "say": {
-     "tadhkiratu": "تَذْكِرَةُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "هَذَا"
-     ],
-     [
-      "le musée",
-      "الْمَتْحَفُ"
-     ],
-     [
-      "petit",
-      "صَغِيرٌ"
-     ]
-    ],
-    "note": "Ceci suivi d'un nom avec article veut dire ce. Le musée se dit « al-matḥafu ».",
-    "say": {
-     "al-matḥafu": "الْمَتْحَفُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "cette",
-      "هَذِهِ"
-     ],
-     [
-      "la photo",
-      "الصُّورَةُ"
-     ],
-     [
-      "belle",
-      "جَمِيلَةٌ"
-     ]
-    ],
-    "note": "Photo est féminin, et le son s de l'article se fond. La photo se dit « aṣ-ṣūratu ».",
-    "say": {
-     "aṣ-ṣūratu": "الصُّورَةُ"
-    }
-   }
-  ],
-  "0-0-7": [
-   {
-    "words": [
-     [
-      "je ne suis pas",
-      "لَسْتُ"
-     ],
-     [
-      "fatigué",
-      "مُتْعَبًا"
-     ]
-    ],
-    "note": "Pour je ne suis pas, on dit un seul mot. Il se dit « lastu ».",
-    "say": {
-     "lastu": "لَسْتُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le repas",
-      "الطَّعَامُ"
-     ],
-     [
-      "n'est pas",
-      "لَيْسَ"
-     ],
-     [
-      "cher",
-      "غَالِيًا"
-     ]
-    ],
-    "note": "Pour il n'est pas, on dit « laysa ». Après lui, l'adjectif finit par un son an.",
-    "say": {
-     "laysa": "لَيْسَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le restaurant",
-      "الْمَطْعَمُ"
-     ],
-     [
-      "n'est pas",
-      "لَيْسَ"
-     ],
-     [
-      "loin",
-      "بَعِيدًا"
-     ]
-    ],
-    "note": "Après la négation, loin devient « baʿīdan ». Le son final passe de oune à ane.",
-    "say": {
-     "baʿīdan": "بَعِيدًا"
-    }
-   },
-   {
-    "words": [
-     [
-      "je ne suis pas",
-      "لَسْتُ"
-     ],
-     [
-      "jordanien",
-      "أُرْدُنِيًّا"
-     ],
-     [
-      "je",
-      "أَنَا"
-     ],
-     [
-      "français",
-      "فَرَنْسِيٌّ"
-     ]
-    ],
-    "note": "Pour corriger, on enchaîne la négation puis l'affirmation. Je suis français se dit « anā faransiyyun ».",
-    "say": {
-     "anā faransiyyun": "أَنَا فَرَنْسِيٌّ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le houmous",
-      "الْحُمُّصُ"
-     ],
-     [
-      "n'est pas",
-      "لَيْسَ"
-     ],
-     [
-      "froid",
-      "بَارِدًا"
-     ]
-    ],
-    "note": "Froid se dit ici « bāridan ». C'est la forme qu'il prend après la négation.",
-    "say": {
-     "bāridan": "بَارِدًا"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu n'es pas",
-      "لَسْتَ"
-     ],
-     [
-      "en retard",
-      "مُتَأَخِّرًا"
-     ]
-    ],
-    "note": "La négation change selon la personne. Tu n'es pas se dit « lasta ».",
-    "say": {
-     "lasta": "لَسْتَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "هِيَ"
-     ],
-     [
-      "n'est pas",
-      "لَيْسَتْ"
-     ],
-     [
-      "ici",
-      "هُنَا"
-     ]
-    ],
-    "note": "Pour elle, la négation prend un son t à la fin. Elle n'est pas se dit « laysat ».",
-    "say": {
-     "laysat": "لَيْسَتْ"
-    }
-   },
-   {
-    "words": [
-     [
-      "la table",
-      "الطَّاوِلَةُ"
-     ],
-     [
-      "n'est pas",
-      "لَيْسَتْ"
-     ],
-     [
-      "libre",
-      "فَارِغَةً"
-     ]
-    ],
-    "note": "Table est féminin, donc la négation est au féminin. Libre se dit ici « fārighatan ».",
-    "say": {
-     "fārighatan": "فَارِغَةً"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "هَذَا"
-     ],
-     [
-      "n'est pas",
-      "لَيْسَ"
-     ],
-     [
-      "épicé",
-      "حَارًّا"
-     ]
-    ],
-    "note": "Le même mot veut dire épicé et chaud, pour la météo. Ici, on dit « ḥārran ».",
-    "say": {
-     "ḥārran": "حَارًّا"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu n'es pas",
-      "لَسْتِ"
-     ],
-     [
-      "affamée",
-      "جَائِعَةً"
-     ],
-     [
-      "petit mot d'appel",
-      "يَا"
-     ],
-     [
-      "Leïla",
-      "لَيْلَى"
-     ]
-    ],
-    "note": "Pour avoir faim, l'arabe dit être affamé. Affamée se dit « jāʾiʿatan ».",
-    "say": {
-     "jāʾiʿatan": "جَائِعَةً"
-    }
-   }
-  ],
-  "0-0-8": [
-   {
-    "words": [
-     [
-      "ceci",
-      "هَذِهِ"
-     ],
-     [
-      "mon appartement",
-      "شَقَّتِي"
-     ]
-    ],
-    "note": "Mon se colle à la fin du nom avec un son i. Mon appartement se dit « shaqqatī ».",
-    "say": {
-     "shaqqatī": "شَقَّتِي"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "هَذَا"
-     ],
-     [
-      "mon livre",
-      "كِتَابِي"
-     ]
-    ],
-    "note": "Le son i final suffit pour dire mon. Mon livre se dit « kitābī ».",
-    "say": {
-     "kitābī": "كِتَابِي"
-    }
-   },
-   {
-    "words": [
-     [
-      "ton livre",
-      "كِتَابُكَ"
-     ],
-     [
-      "sur",
-      "عَلَى"
-     ],
-     [
-      "la table",
-      "الطَّاوِلَةِ"
-     ]
-    ],
-    "note": "Pour ton, quand on parle à un homme, on ajoute le son ka. Ton livre se dit « kitābuka ».",
-    "say": {
-     "kitābuka": "كِتَابُكَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma chambre",
-      "غُرْفَتِي"
-     ],
-     [
-      "petite",
-      "صَغِيرَةٌ"
-     ],
-     [
-      "très",
-      "جِدًّا"
-     ]
-    ],
-    "note": "Devant le possessif, chambre fait entendre un son t. Ma chambre se dit « ghurfatī ».",
-    "say": {
-     "ghurfatī": "غُرْفَتِي"
-    }
-   },
-   {
-    "words": [
-     [
-      "ta chambre",
-      "غُرْفَتُكَ"
-     ],
-     [
-      "grande",
-      "كَبِيرَةٌ"
-     ]
-    ],
-    "note": "Mon et ton ne changent pas selon le genre du nom. Ta chambre se dit « ghurfatuka ».",
-    "say": {
-     "ghurfatuka": "غُرْفَتُكَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "sa maison",
-      "بَيْتُهُ"
-     ],
-     [
-      "à",
-      "فِي"
-     ],
-     [
-      "Amman",
-      "عَمَّانَ"
-     ]
-    ],
-    "note": "Quand c'est à lui, on ajoute le son hou. Sa maison se dit « baytuhu ».",
-    "say": {
-     "baytuhu": "بَيْتُهُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "sa cuisine",
-      "مَطْبَخُهَا"
-     ],
-     [
-      "moderne",
-      "حَدِيثٌ"
-     ]
-    ],
-    "note": "Quand c'est à elle, on ajoute le son ha. Sa cuisine se dit « maṭbakhuhā ».",
-    "say": {
-     "maṭbakhuhā": "مَطْبَخُهَا"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon voisin",
-      "جَارِي"
-     ],
-     [
-      "sympathique",
-      "لَطِيفٌ"
-     ]
-    ],
-    "note": "Mon voisin se dit « jārī ». Le possessif est collé au nom, comme toujours.",
-    "say": {
-     "jārī": "جَارِي"
-    }
-   },
-   {
-    "words": [
-     [
-      "ta fenêtre",
-      "نَافِذَتُكِ"
-     ],
-     [
-      "ouverte",
-      "مَفْتُوحَةٌ"
-     ],
-     [
-      "petit mot d'appel",
-      "يَا"
-     ],
-     [
-      "Leïla",
-      "لَيْلَى"
-     ]
-    ],
-    "note": "À une femme, ton se dit avec le son ki. Ta fenêtre se dit « nāfidhatuki ».",
-    "say": {
-     "nāfidhatuki": "نَافِذَتُكِ"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon balcon",
-      "شُرْفَتِي"
-     ],
-     [
-      "ensoleillé",
-      "مُشْمِسَةٌ"
-     ]
-    ],
-    "note": "Ensoleillé vient du mot soleil. Il se dit ici « mushmisatun ».",
-    "say": {
-     "mushmisatun": "مُشْمِسَةٌ"
-    }
-   }
-  ],
-  "0-0-9": [
-   {
-    "words": [
-     [
-      "ceci",
-      "هَذَا"
-     ],
-     [
-      "livre",
-      "كِتَابُ"
-     ],
-     [
-      "de l'étudiant",
-      "الطَّالِبِ"
-     ]
-    ],
-    "note": "Pour le livre de l'étudiant, on colle les deux noms, sans mot pour de. Le premier nom ne prend pas d'article. On dit « kitābu aṭ-ṭālibi ».",
-    "say": {
-     "kitābu aṭ-ṭālibi": "كِتَابُ الطَّالِبِ"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "هَذَا"
-     ],
-     [
-      "clé",
-      "مِفْتَاحُ"
-     ],
-     [
-      "de l'appartement",
-      "الشَّقَّةِ"
-     ]
-    ],
-    "note": "Clé se dit « miftāḥu ». Le mot vient du verbe ouvrir.",
-    "say": {
-     "miftāḥu": "مِفْتَاحُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "porte",
-      "بَابُ"
-     ],
-     [
-      "de la maison",
-      "الْبَيْتِ"
-     ],
-     [
-      "verte",
-      "أَخْضَرُ"
-     ]
-    ],
-    "note": "Porte est masculin en arabe. Vert se dit « akhḍaru ».",
-    "say": {
-     "akhḍaru": "أَخْضَرُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "propriétaire",
-      "صَاحِبُ"
-     ],
-     [
-      "de l'appartement",
-      "الشَّقَّةِ"
-     ],
-     [
-      "gentil",
-      "لَطِيفٌ"
-     ]
-    ],
-    "note": "Le propriétaire se dit littéralement le compagnon de l'appartement. Ce mot se dit « ṣāḥibu ».",
-    "say": {
-     "ṣāḥibu": "صَاحِبُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "loyer",
-      "إِيجَارُ"
-     ],
-     [
-      "de l'appartement",
-      "الشَّقَّةِ"
-     ],
-     [
-      "raisonnable",
-      "مُنَاسِبٌ"
-     ]
-    ],
-    "note": "Raisonnable se dit « munāsibun ». Il veut aussi dire convenable.",
-    "say": {
-     "munāsibun": "مُنَاسِبٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "fenêtre",
-      "نَافِذَةُ"
-     ],
-     [
-      "de la cuisine",
-      "الْمَطْبَخِ"
-     ],
-     [
-      "petite",
-      "صَغِيرَةٌ"
-     ]
-    ],
-    "note": "Le premier nom fait entendre son t devant le second. On dit « nāfidhatu al-maṭbakhi ».",
-    "say": {
-     "nāfidhatu al-maṭbakhi": "نَافِذَةُ الْمَطْبَخِ"
-    }
-   },
-   {
-    "words": [
-     [
-      "nom",
-      "اِسْمُ"
-     ],
-     [
-      "de la rue",
-      "الشَّارِعِ"
-     ],
-     [
-      "difficile",
-      "صَعْبٌ"
-     ]
-    ],
-    "note": "Difficile se dit « ṣaʿbun ». Le mot commence par un s très appuyé.",
-    "say": {
-     "ṣaʿbun": "صَعْبٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "toit",
-      "سَطْحُ"
-     ],
-     [
-      "de l'immeuble",
-      "الْعِمَارَةِ"
-     ],
-     [
-      "grand",
-      "كَبِيرٌ"
-     ]
-    ],
-    "note": "Grand s'accorde avec le premier nom, le toit, qui est masculin. Grand se dit « kabīrun ».",
-    "say": {
-     "kabīrun": "كَبِيرٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "salon",
-      "صَالَةُ"
-     ],
-     [
-      "de Karim",
-      "كَرِيمٍ"
-     ],
-     [
-      "confortable",
-      "مُرِيحَةٌ"
-     ]
-    ],
-    "note": "Avec un prénom, on colle aussi les deux noms. Le salon de Karim se dit « ṣālatu Karīmin ».",
-    "say": {
-     "ṣālatu Karīmin": "صَالَةُ كَرِيمٍ"
-    }
-   },
-   {
-    "words": [
-     [
-      "chambre",
-      "غُرْفَةُ"
-     ],
-     [
-      "de Leïla",
-      "لَيْلَى"
-     ],
-     [
-      "calme",
-      "هَادِئَةٌ"
-     ]
-    ],
-    "note": "Au féminin, pour s'accorder avec chambre, calme se dit « hādiʾatun ». C'est un mot utile pour un lieu tranquille.",
-    "say": {
-     "hādiʾatun": "هَادِئَةٌ"
-    }
-   }
-  ],
   "0-0-10": [
    {
     "words": [
@@ -12320,11 +11330,11 @@
   "0-0-7": null,
   "0-0-8": null,
   "0-0-9": {
-   "title": "Ce que tu sais déjà : leçons 6 à 10",
-   "example": "C'est le livre de l'étudiant. — هَذَا <b>كِتَابُ الطَّالِبِ</b>.",
-   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, pour poser une question, on ajoute « hal » au début : « hal anta mutabun », es-tu fatigué ? Deuxièmement, « hadha » veut dire ceci, pour un nom masculin, et « hadhihi » pour un nom féminin : « hadhihi al-madinatu qadimatun », cette ville est ancienne. Troisièmement, pour dire ne pas être, on emploie « laysa » : « at-taamu laysa ghaliyan », la nourriture n'est pas chère. Quatrièmement, mon et ton se collent à la fin du nom : « kitab », le livre, « kitabi », mon livre, « kitabuka », ton livre. Enfin, pour dire de, on met simplement les deux noms côte à côte : « kitabu at-talibi », le livre de l'étudiant.",
-   "exampleRo": "Hādhā kitābu aṭ-ṭālibi.",
-   "lit": "ceci · livre · [de l']étudiant"
+   "title": "Mon, voici, chaud, combien",
+   "example": "Je veux du café sans sucre. — أُرِيدْ قَهْوَة <b>بِدُونْ</b> سُكَّرْ.",
+   "body": "Tu as fait dix leçons. Voici ce que tu as compris depuis la leçon six. Premièrement, un petit son i à la fin du nom veut dire mon : « ṣadīqī », mon ami, « ukhtī », ma sœur. Deuxièmement, voici se dit « hādhā » pour un homme ou une chose au masculin, et « hādhihi » au féminin. Troisièmement, le féminin se reconnaît souvent à un petit a à la fin, et le mot qui décrit se met après le nom : « al-qahwa sākhina », le café est chaud. Attention, un mot peut être féminin en arabe et masculin en français, ou l'inverse. Quatrièmement, pas de mot pour du ou un : « urīd shāy », je veux du thé. Pour dire très, on ajoute « jiddan » après le mot. Enfin, pour un prix, on demande « bikam hādhā ? », c'est combien ? Et on compte : « wāḥid, ithnān, thalātha, arbaʿa, khamsa ».",
+   "exampleRo": "Urīd qahwa bidūn sukkar.",
+   "lit": "je veux · du café · sans · du sucre"
   },
   "0-0-10": null,
   "0-0-11": null,
@@ -19407,6 +18417,7295 @@
     "w",
     3000
    ]
+  ],
+  "0-0-5": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon six. Mon frère, ma sœur."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas présenter tes proches : ton ami, ta femme, ton frère, ta sœur."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en arabe avant moi."
+   ],
+   [
+    "f",
+    "Je ne vais pas en train."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ بِالْقِطَارْ.",
+    "Lā adhhab bil-qiṭār."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَحْنُ لَا نَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Naḥnu lā nadhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas en bus ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ بِالْبَاصْ؟",
+    "Hal tadhhab bil-bāṣ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Marrakech ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ يَسْكُنْ فِي مَرَّاكُشْ؟",
+    "Hal yaskun fī Marrākush?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au souk."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ.",
+    "Adhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَذْهَبْ إِلَى الْمَحَطَّة بِالْبَاصْ.",
+    "Nadhhab ilā l-maḥaṭṭa bil-bāṣ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons au souk en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نَذْهَبْ إِلَى السُّوقْ بِالتَّاكْسِي.",
+    "Nadhhab ilā s-sūq bit-tāksī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le h serré et le h léger."
+   ],
+   [
+    "f",
+    "L'aube, avec le h serré."
+   ],
+   [
+    "z",
+    "سَحَرْ",
+    "saḥar"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La veillée, avec le h léger."
+   ],
+   [
+    "z",
+    "سَهَرْ",
+    "sahar"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le h serré, ou le h léger."
+   ],
+   [
+    "z",
+    "حِصَانْ",
+    "ḥiṣān"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "حَالْ",
+    "ḥāl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "مُهِمّ",
+    "muhimm"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "لَحْمْ",
+    "laḥm"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "سَهْلْ",
+    "sahl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "حَلِيبْ",
+    "ḥalīb"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "نَهْرْ",
+    "nahr"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Voici mon ami"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : voici."
+   ],
+   [
+    "z",
+    "هَذَا",
+    "hādhā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "هَذَا",
+    "hādhā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il sert aussi à dire ceci, ou c'est."
+   ],
+   [
+    "f",
+    "Mon ami."
+   ],
+   [
+    "z",
+    "صَدِيقِي",
+    "ṣadīqī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "صَدِيقِي",
+    "ṣadīqī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin : un petit son i. Il veut dire mon."
+   ],
+   [
+    "f",
+    "Voici mon ami."
+   ],
+   [
+    "z",
+    "هَذَا صَدِيقِي.",
+    "Hādhā ṣadīqī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذَا صَدِيقِي.",
+    "Hādhā ṣadīqī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "voici"
+   ],
+   [
+    "z",
+    "هَذَا",
+    "hādhā"
+   ],
+   [
+    "fw",
+    "mon ami"
+   ],
+   [
+    "z",
+    "صَدِيقِي",
+    "ṣadīqī"
+   ],
+   [
+    "f",
+    "Mon amie : on ajoute un petit son a, juste avant la fin."
+   ],
+   [
+    "z",
+    "صَدِيقَتِي",
+    "ṣadīqatī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "صَدِيقَتِي",
+    "ṣadīqatī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour présenter une femme, voici change aussi :"
+   ],
+   [
+    "z",
+    "هَذِهِ",
+    "hādhihi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "هَذِهِ",
+    "hādhihi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Voici mon amie."
+   ],
+   [
+    "z",
+    "هَذِهِ صَدِيقَتِي.",
+    "Hādhihi ṣadīqatī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذِهِ صَدِيقَتِي.",
+    "Hādhihi ṣadīqatī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Voici mon ami."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذَا صَدِيقِي.",
+    "Hādhā ṣadīqī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Voici mon amie."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذِهِ صَدِيقَتِي.",
+    "Hādhihi ṣadīqatī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon amie est française."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "صَدِيقَتِي فَرَنْسِيَّة.",
+    "Ṣadīqatī faransiyya."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Ma femme, mon mari"
+   ],
+   [
+    "f",
+    "Ma femme."
+   ],
+   [
+    "z",
+    "زَوْجَتِي",
+    "zawjatī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "زَوْجَتِي",
+    "zawjatī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Voici ma femme."
+   ],
+   [
+    "z",
+    "هَذِهِ زَوْجَتِي.",
+    "Hādhihi zawjatī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَذِهِ زَوْجَتِي.",
+    "Hādhihi zawjatī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "f",
+    "voici, au féminin"
+   ],
+   [
+    "z",
+    "هَذِهِ",
+    "hādhihi"
+   ],
+   [
+    "fw",
+    "ma femme"
+   ],
+   [
+    "z",
+    "زَوْجَتِي",
+    "zawjatī"
+   ],
+   [
+    "f",
+    "Et une femme dit : mon mari."
+   ],
+   [
+    "z",
+    "زَوْجِي",
+    "zawjī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "زَوْجِي",
+    "zawjī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une femme dit : voici mon mari."
+   ],
+   [
+    "z",
+    "هَذَا زَوْجِي.",
+    "Hādhā zawjī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَذَا زَوْجِي.",
+    "Hādhā zawjī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Voici ma femme."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذِهِ زَوْجَتِي.",
+    "Hādhihi zawjatī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : voici mon mari."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذَا زَوْجِي.",
+    "Hādhā zawjī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme est jordanienne."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "زَوْجَتِي أُرْدُنِيَّة.",
+    "Zawjatī urduniyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Mon frère, ma sœur"
+   ],
+   [
+    "f",
+    "Mon frère."
+   ],
+   [
+    "z",
+    "أَخِي",
+    "akhī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَخِي",
+    "akhī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le son du milieu : il se racle au fond de la gorge."
+   ],
+   [
+    "f",
+    "Ma sœur."
+   ],
+   [
+    "z",
+    "أُخْتِي",
+    "ukhtī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أُخْتِي",
+    "ukhtī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon frère habite à Paris."
+   ],
+   [
+    "z",
+    "أَخِي يَسْكُنْ فِي بَارِيسْ.",
+    "Akhī yaskun fī Bārīs."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَخِي يَسْكُنْ فِي بَارِيسْ.",
+    "Akhī yaskun fī Bārīs."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "mon frère"
+   ],
+   [
+    "z",
+    "أَخِي",
+    "akhī"
+   ],
+   [
+    "fw",
+    "il habite"
+   ],
+   [
+    "z",
+    "يَسْكُنْ",
+    "yaskun"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "فِي",
+    "fī"
+   ],
+   [
+    "fw",
+    "Paris"
+   ],
+   [
+    "z",
+    "بَارِيسْ",
+    "Bārīs"
+   ],
+   [
+    "f",
+    "Tu remarques ? On a dit mon frère, et le verbe dit encore il."
+   ],
+   [
+    "f",
+    "Voici ma sœur, elle habite au Caire."
+   ],
+   [
+    "z",
+    "هَذِهِ أُخْتِي، تَسْكُنْ فِي الْقَاهِرَة.",
+    "Hādhihi ukhtī, taskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذِهِ أُخْتِي، تَسْكُنْ فِي الْقَاهِرَة.",
+    "Hādhihi ukhtī, taskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Mon frère habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَخِي يَسْكُنْ فِي بَارِيسْ.",
+    "Akhī yaskun fī Bārīs."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Voici ma sœur, elle habite au Caire."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "هَذِهِ أُخْتِي، تَسْكُنْ فِي الْقَاهِرَة.",
+    "Hādhihi ukhtī, taskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ma sœur habite à Marrakech."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أُخْتِي تَسْكُنْ فِي مَرَّاكُشْ.",
+    "Ukhtī taskun fī Marrākush."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Avec"
+   ],
+   [
+    "f",
+    "Pour dire avec :"
+   ],
+   [
+    "z",
+    "مَعَ",
+    "maʿa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "مَعَ",
+    "maʿa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au milieu, le son serré de la gorge."
+   ],
+   [
+    "f",
+    "Je vais au souk avec ma sœur."
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ مَعَ أُخْتِي.",
+    "Adhhab ilā s-sūq maʿa ukhtī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ مَعَ أُخْتِي.",
+    "Adhhab ilā s-sūq maʿa ukhtī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je vais"
+   ],
+   [
+    "z",
+    "أَذْهَبْ",
+    "adhhab"
+   ],
+   [
+    "fw",
+    "vers"
+   ],
+   [
+    "z",
+    "إِلَى",
+    "ilā"
+   ],
+   [
+    "fw",
+    "le souk"
+   ],
+   [
+    "z",
+    "السُّوقْ",
+    "as-sūq"
+   ],
+   [
+    "fw",
+    "avec"
+   ],
+   [
+    "z",
+    "مَعَ",
+    "maʿa"
+   ],
+   [
+    "fw",
+    "ma sœur"
+   ],
+   [
+    "z",
+    "أُخْتِي",
+    "ukhtī"
+   ],
+   [
+    "f",
+    "Nous allons à Amman avec mon frère."
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى عَمَّانْ مَعَ أَخِي.",
+    "Naḥnu nadhhab ilā ʿAmmān maʿa akhī."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى عَمَّانْ مَعَ أَخِي.",
+    "Naḥnu nadhhab ilā ʿAmmān maʿa akhī."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Une femme dit : mon mari va à l'aéroport."
+   ],
+   [
+    "z",
+    "زَوْجِي يَذْهَبْ إِلَى الْمَطَارْ.",
+    "Zawjī yadhhab ilā l-maṭār."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "زَوْجِي يَذْهَبْ إِلَى الْمَطَارْ.",
+    "Zawjī yadhhab ilā l-maṭār."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je vais au souk avec ma sœur."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ مَعَ أُخْتِي.",
+    "Adhhab ilā s-sūq maʿa ukhtī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à Amman avec mon frère."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى عَمَّانْ مَعَ أَخِي.",
+    "Naḥnu nadhhab ilā ʿAmmān maʿa akhī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Une femme dit : mon mari va à l'aéroport."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "زَوْجِي يَذْهَبْ إِلَى الْمَطَارْ.",
+    "Zawjī yadhhab ilā l-maṭār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais au restaurant avec mon ami."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى الْمَطْعَمْ مَعَ صَدِيقِي.",
+    "Adhhab ilā l-maṭʿam maʿa ṣadīqī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Voici mon frère."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذَا أَخِي.",
+    "Hādhā akhī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon amie est française."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "صَدِيقَتِي فَرَنْسِيَّة.",
+    "Ṣadīqatī faransiyya."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "En taxi ou en bus ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بِالتَّاكْسِي أَوْ بِالْبَاصْ؟",
+    "Bit-tāksī aw bil-bāṣ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami va à l'hôtel en taxi."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "صَدِيقِي يَذْهَبْ إِلَى الْفُنْدُقْ بِالتَّاكْسِي.",
+    "Ṣadīqī yadhhab ilā l-funduq bit-tāksī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ma femme est jordanienne."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "زَوْجَتِي أُرْدُنِيَّة.",
+    "Zawjatī urduniyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : voici mon mari, il est jordanien."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هَذَا زَوْجِي، هُوَ أُرْدُنِيّ.",
+    "Hādhā zawjī, huwa urdunī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "تَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Tadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à Amman avec mon frère."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى عَمَّانْ مَعَ أَخِي.",
+    "Naḥnu nadhhab ilā ʿAmmān maʿa akhī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. هَذَا زَوْجِي.",
+    "Marḥaban. Hādhā zawjī."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. هَذِهِ أُخْتِي.",
+    "Marḥaban. Hādhihi ukhtī."
+   ],
+   [
+    "z",
+    "هَلْ هِيَ أُرْدُنِيَّة؟",
+    "Hal hiya urduniyya?"
+   ],
+   [
+    "z",
+    "لَا، هِيَ فَرَنْسِيَّة. تَسْكُنْ فِي بَارِيسْ.",
+    "Lā, hiya faransiyya. Taskun fī Bārīs."
+   ],
+   [
+    "z",
+    "هَلْ نَذْهَبْ إِلَى السُّوقْ؟",
+    "Hal nadhhab ilā s-sūq?"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. هَذَا زَوْجِي.",
+    "Marḥaban. Hādhā zawjī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Voici mon mari."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. هَذِهِ أُخْتِي.",
+    "Marḥaban. Hādhihi ukhtī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Voici ma sœur."
+   ],
+   [
+    "z",
+    "هَلْ هِيَ أُرْدُنِيَّة؟",
+    "Hal hiya urduniyya?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est jordanienne ?"
+   ],
+   [
+    "z",
+    "لَا، هِيَ فَرَنْسِيَّة. تَسْكُنْ فِي بَارِيسْ.",
+    "Lā, hiya faransiyya. Taskun fī Bārīs."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, elle est française. Elle habite à Paris."
+   ],
+   [
+    "z",
+    "هَلْ نَذْهَبْ إِلَى السُّوقْ؟",
+    "Hal nadhhab ilā s-sūq?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons au souk ?"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en arabe."
+   ],
+   [
+    "f",
+    "Voici mon ami."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هَذَا صَدِيقِي.",
+    "Hādhā ṣadīqī."
+   ],
+   [
+    "f",
+    "Une femme dit : voici mon mari."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذَا زَوْجِي.",
+    "Hādhā zawjī."
+   ],
+   [
+    "f",
+    "Je vais au souk avec ma sœur."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ مَعَ أُخْتِي.",
+    "Adhhab ilā s-sūq maʿa ukhtī."
+   ],
+   [
+    "f",
+    "Mon amie est française."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "صَدِيقَتِي فَرَنْسِيَّة.",
+    "Ṣadīqatī faransiyya."
+   ],
+   [
+    "f",
+    "Une femme dit : mon mari va à l'aéroport."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "زَوْجِي يَذْهَبْ إِلَى الْمَطَارْ.",
+    "Zawjī yadhhab ilā l-maṭār."
+   ],
+   [
+    "f",
+    "Nous allons à Amman avec mon frère."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى عَمَّانْ مَعَ أَخِي.",
+    "Naḥnu nadhhab ilā ʿAmmān maʿa akhī."
+   ],
+   [
+    "f",
+    "Nous allons à l'aéroport."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى الْمَطَارْ.",
+    "Naḥnu nadhhab ilā l-maṭār."
+   ],
+   [
+    "f",
+    "Il va à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "يَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Yadhhab ilā l-funduq."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon six."
+   ],
+   [
+    "f",
+    "Demain, la leçon sept commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-6": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon sept. Un thé, s'il vous plaît."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas commander à boire, et dire merci."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en arabe avant moi."
+   ],
+   [
+    "f",
+    "Voici ma sœur, elle habite au Caire."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "هَذِهِ أُخْتِي، تَسْكُنْ فِي الْقَاهِرَة.",
+    "Hādhihi ukhtī, taskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici mon ami."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذَا صَدِيقِي.",
+    "Hādhā ṣadīqī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon frère habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَخِي يَسْكُنْ فِي بَارِيسْ.",
+    "Akhī yaskun fī Bārīs."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا يَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Lā yadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à l'aéroport."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى الْمَطَارْ.",
+    "Naḥnu nadhhab ilā l-maṭār."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme est jordanienne."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "زَوْجَتِي أُرْدُنِيَّة.",
+    "Zawjatī urduniyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : mon mari va à l'aéroport."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "زَوْجِي يَذْهَبْ إِلَى الْمَطَارْ.",
+    "Zawjī yadhhab ilā l-maṭār."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son serré de la gorge."
+   ],
+   [
+    "f",
+    "Il a toussé, avec le son serré."
+   ],
+   [
+    "z",
+    "سَعَلَ",
+    "saʿala"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Il a demandé, avec un simple petit arrêt."
+   ],
+   [
+    "z",
+    "سَأَلَ",
+    "saʾala"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le son serré de la gorge."
+   ],
+   [
+    "z",
+    "أَرْضْ",
+    "arḍ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son serré."
+   ],
+   [
+    "z",
+    "مَلْعَبْ",
+    "malʿab"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son serré."
+   ],
+   [
+    "z",
+    "مَاءْ",
+    "māʾ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son serré."
+   ],
+   [
+    "z",
+    "عَسَلْ",
+    "ʿasal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son serré."
+   ],
+   [
+    "z",
+    "رَبِيعْ",
+    "rabīʿ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son serré."
+   ],
+   [
+    "z",
+    "أَمَلْ",
+    "amal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son serré."
+   ],
+   [
+    "z",
+    "جَامِعَة",
+    "jāmiʿa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son serré."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Je veux du thé"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : je veux."
+   ],
+   [
+    "z",
+    "أُرِيدْ",
+    "urīd"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أُرِيدْ",
+    "urīd"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cette fois, le verbe commence par un petit son ou. Il veut quand même dire je."
+   ],
+   [
+    "f",
+    "Du thé."
+   ],
+   [
+    "z",
+    "شَايْ",
+    "shāy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "شَايْ",
+    "shāy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je veux du thé."
+   ],
+   [
+    "z",
+    "أُرِيدْ شَايْ.",
+    "Urīd shāy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أُرِيدْ شَايْ.",
+    "Urīd shāy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je veux"
+   ],
+   [
+    "z",
+    "أُرِيدْ",
+    "urīd"
+   ],
+   [
+    "fw",
+    "du thé"
+   ],
+   [
+    "z",
+    "شَايْ",
+    "shāy"
+   ],
+   [
+    "f",
+    "Pas de mot pour du : on dit simplement je veux, thé."
+   ],
+   [
+    "f",
+    "Du café."
+   ],
+   [
+    "z",
+    "قَهْوَة",
+    "qahwa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "قَهْوَة",
+    "qahwa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le premier son : le k du fond de la gorge."
+   ],
+   [
+    "f",
+    "À toi. Je veux du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أُرِيدْ شَايْ.",
+    "Urīd shāy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux du café."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أُرِيدْ قَهْوَة.",
+    "Urīd qahwa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux, à un homme :"
+   ],
+   [
+    "z",
+    "تُرِيدْ",
+    "turīd"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "تُرِيدْ",
+    "turīd"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu veux du thé ?"
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ شَايْ؟",
+    "Hal turīd shāy?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ شَايْ؟",
+    "Hal turīd shāy?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Tu veux du thé ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ شَايْ؟",
+    "Hal turīd shāy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux du café ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ قَهْوَة؟",
+    "Hal turīd qahwa?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Pour boire"
+   ],
+   [
+    "f",
+    "De l'eau."
+   ],
+   [
+    "z",
+    "مَاءْ",
+    "māʾ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "مَاءْ",
+    "māʾ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À la fin, la voix s'arrête net, comme un petit hoquet."
+   ],
+   [
+    "f",
+    "Du jus."
+   ],
+   [
+    "z",
+    "عَصِيرْ",
+    "ʿaṣīr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "عَصِيرْ",
+    "ʿaṣīr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il commence par le son serré de la gorge."
+   ],
+   [
+    "f",
+    "Je bois."
+   ],
+   [
+    "z",
+    "أَشْرَبْ",
+    "ashrab"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَشْرَبْ",
+    "ashrab"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je bois de l'eau."
+   ],
+   [
+    "z",
+    "أَشْرَبْ مَاءْ.",
+    "Ashrab māʾ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَشْرَبْ مَاءْ.",
+    "Ashrab māʾ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je bois"
+   ],
+   [
+    "z",
+    "أَشْرَبْ",
+    "ashrab"
+   ],
+   [
+    "fw",
+    "de l'eau"
+   ],
+   [
+    "z",
+    "مَاءْ",
+    "māʾ"
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "z",
+    "لَا أَشْرَبْ قَهْوَة.",
+    "Lā ashrab qahwa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "لَا أَشْرَبْ قَهْوَة.",
+    "Lā ashrab qahwa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ne pas, devant le verbe, comme toujours."
+   ],
+   [
+    "f",
+    "À toi. Je bois de l'eau."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَشْرَبْ مَاءْ.",
+    "Ashrab māʾ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "لَا أَشْرَبْ قَهْوَة.",
+    "Lā ashrab qahwa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je bois du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَشْرَبْ شَايْ.",
+    "Ashrab shāy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "S'il vous plaît, merci"
+   ],
+   [
+    "f",
+    "Pour dire s'il vous plaît, on dit mot à mot : de ta bonté. Ta bonté se dit :"
+   ],
+   [
+    "z",
+    "فَضْلِكَ",
+    "faḍlika"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "فَضْلِكَ",
+    "faḍlika"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le dit au serveur. C'est un homme, alors la fin est un petit a."
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "z",
+    "قَهْوَة، مِنْ فَضْلِكَ.",
+    "Qahwa, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "قَهْوَة، مِنْ فَضْلِكَ.",
+    "Qahwa, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "du café"
+   ],
+   [
+    "z",
+    "قَهْوَة",
+    "qahwa"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "fw",
+    "ta bonté"
+   ],
+   [
+    "z",
+    "فَضْلِكَ",
+    "faḍlika"
+   ],
+   [
+    "f",
+    "Je veux du jus, s'il vous plaît."
+   ],
+   [
+    "z",
+    "أُرِيدْ عَصِيرْ، مِنْ فَضْلِكَ.",
+    "Urīd ʿaṣīr, min faḍlika."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أُرِيدْ عَصِيرْ، مِنْ فَضْلِكَ.",
+    "Urīd ʿaṣīr, min faḍlika."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À une serveuse, la fin devient un petit i :"
+   ],
+   [
+    "z",
+    "فَضْلِكِ",
+    "faḍliki"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "فَضْلِكِ",
+    "faḍliki"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un café, s'il te plaît."
+   ],
+   [
+    "z",
+    "قَهْوَة، مِنْ فَضْلِكِ.",
+    "Qahwa, min faḍliki."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "قَهْوَة، مِنْ فَضْلِكِ.",
+    "Qahwa, min faḍliki."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour dire merci :"
+   ],
+   [
+    "z",
+    "شُكْرًا",
+    "shukran"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "شُكْرًا",
+    "shukran"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Non, merci."
+   ],
+   [
+    "z",
+    "لَا، شُكْرًا.",
+    "Lā, shukran."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "لَا، شُكْرًا.",
+    "Lā, shukran."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, du thé, merci."
+   ],
+   [
+    "z",
+    "نَعَمْ، شَايْ، شُكْرًا.",
+    "Naʿam, shāy, shukran."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "نَعَمْ، شَايْ، شُكْرًا.",
+    "Naʿam, shāy, shukran."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "قَهْوَة، مِنْ فَضْلِكَ.",
+    "Qahwa, min faḍlika."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux du jus, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أُرِيدْ عَصِيرْ، مِنْ فَضْلِكَ.",
+    "Urīd ʿaṣīr, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, merci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "لَا، شُكْرًا.",
+    "Lā, shukran."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, du thé, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "نَعَمْ، شَايْ، شُكْرًا.",
+    "Naʿam, shāy, shukran."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "À une femme, ou"
+   ],
+   [
+    "f",
+    "À une femme, tu veux s'allonge à la fin :"
+   ],
+   [
+    "z",
+    "تُرِيدِينْ",
+    "turīdīn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "تُرِيدِينْ",
+    "turīdīn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À une femme : tu veux du café ?"
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدِينْ قَهْوَة؟",
+    "Hal turīdīn qahwa?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدِينْ قَهْوَة؟",
+    "Hal turīdīn qahwa?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. À une femme : tu veux du café ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدِينْ قَهْوَة؟",
+    "Hal turīdīn qahwa?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et pour dire ou, tu connais déjà le petit mot."
+   ],
+   [
+    "z",
+    "أَوْ",
+    "aw"
+   ],
+   [
+    "f",
+    "Tu veux de l'eau ou du jus ?"
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ مَاءْ أَوْ عَصِيرْ؟",
+    "Hal turīd māʾ aw ʿaṣīr?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ مَاءْ أَوْ عَصِيرْ؟",
+    "Hal turīd māʾ aw ʿaṣīr?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Tu veux de l'eau ou du jus ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ مَاءْ أَوْ عَصِيرْ؟",
+    "Hal turīd māʾ aw ʿaṣīr?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu veux du thé ou du café ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ شَايْ أَوْ قَهْوَة؟",
+    "Hal turīd shāy aw qahwa?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Je veux du jus, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أُرِيدْ عَصِيرْ، مِنْ فَضْلِكَ.",
+    "Urīd ʿaṣīr, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais au souk avec ma sœur."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ مَعَ أُخْتِي.",
+    "Adhhab ilā s-sūq maʿa ukhtī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne veux pas de thé, merci."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا أُرِيدْ شَايْ، شُكْرًا.",
+    "Lā urīd shāy, shukran."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À une femme : tu veux du café ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدِينْ قَهْوَة؟",
+    "Hal turīdīn qahwa?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux de l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أُرِيدْ مَاءْ، مِنْ فَضْلِكَ.",
+    "Urīd māʾ, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu veux de l'eau ou du jus ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ مَاءْ أَوْ عَصِيرْ؟",
+    "Hal turīd māʾ aw ʿaṣīr?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais en taxi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَذْهَبْ بِالتَّاكْسِي.",
+    "Adhhab bit-tāksī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "لَا أَشْرَبْ قَهْوَة.",
+    "Lā ashrab qahwa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ شَايْ؟",
+    "Hal turīd shāy?"
+   ],
+   [
+    "z",
+    "لَا، شُكْرًا. قَهْوَة، مِنْ فَضْلِكِ.",
+    "Lā, shukran. Qahwa, min faḍliki."
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ مَاءْ؟",
+    "Hal turīd māʾ?"
+   ],
+   [
+    "z",
+    "نَعَمْ، شُكْرًا.",
+    "Naʿam, shukran."
+   ],
+   [
+    "z",
+    "قَهْوَة وَمَاءْ.",
+    "Qahwa wa-māʾ."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ شَايْ؟",
+    "Hal turīd shāy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux du thé ?"
+   ],
+   [
+    "z",
+    "لَا، شُكْرًا. قَهْوَة، مِنْ فَضْلِكِ.",
+    "Lā, shukran. Qahwa, min faḍliki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, merci. Un café, s'il te plaît."
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ مَاءْ؟",
+    "Hal turīd māʾ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux de l'eau ?"
+   ],
+   [
+    "z",
+    "نَعَمْ، شُكْرًا.",
+    "Naʿam, shukran."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, merci."
+   ],
+   [
+    "z",
+    "قَهْوَة وَمَاءْ.",
+    "Qahwa wa-māʾ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café et de l'eau."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en arabe."
+   ],
+   [
+    "f",
+    "Je veux du thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أُرِيدْ شَايْ.",
+    "Urīd shāy."
+   ],
+   [
+    "f",
+    "Tu veux du thé ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ شَايْ؟",
+    "Hal turīd shāy?"
+   ],
+   [
+    "f",
+    "Je bois de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَشْرَبْ مَاءْ.",
+    "Ashrab māʾ."
+   ],
+   [
+    "f",
+    "Je veux du jus, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "أُرِيدْ عَصِيرْ، مِنْ فَضْلِكَ.",
+    "Urīd ʿaṣīr, min faḍlika."
+   ],
+   [
+    "f",
+    "Tu veux de l'eau ou du jus ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ مَاءْ أَوْ عَصِيرْ؟",
+    "Hal turīd māʾ aw ʿaṣīr?"
+   ],
+   [
+    "f",
+    "Oui, du thé, merci."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَعَمْ، شَايْ، شُكْرًا.",
+    "Naʿam, shāy, shukran."
+   ],
+   [
+    "f",
+    "Une femme dit : voici mon mari."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذَا زَوْجِي.",
+    "Hādhā zawjī."
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نَذْهَبْ إِلَى الْمَحَطَّة بِالْبَاصْ.",
+    "Nadhhab ilā l-maḥaṭṭa bil-bāṣ."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon sept."
+   ],
+   [
+    "f",
+    "Demain, la leçon huit commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-7": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon huit. C'est très bon !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas dire comment sont les choses : grand, petit, chaud, froid, délicieux."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en arabe avant moi."
+   ],
+   [
+    "f",
+    "Tu veux de l'eau ou du jus ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ مَاءْ أَوْ عَصِيرْ؟",
+    "Hal turīd māʾ aw ʿaṣīr?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "قَهْوَة، مِنْ فَضْلِكَ.",
+    "Qahwa, min faḍlika."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je bois de l'eau."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَشْرَبْ مَاءْ.",
+    "Ashrab māʾ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَحْنُ لَا نَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Naḥnu lā nadhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مَرْحَبًا.",
+    "Marḥaban."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : voici mon mari."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذَا زَوْجِي.",
+    "Hādhā zawjī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux du jus, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أُرِيدْ عَصِيرْ، مِنْ فَضْلِكَ.",
+    "Urīd ʿaṣīr, min faḍlika."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, les sons épais."
+   ],
+   [
+    "f",
+    "Le rempart, avec un son clair."
+   ],
+   [
+    "z",
+    "سُورْ",
+    "sūr"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Les images, avec un son épais."
+   ],
+   [
+    "z",
+    "صُورْ",
+    "ṣūr"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends un son épais."
+   ],
+   [
+    "z",
+    "تَمْرْ",
+    "tamr"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Que des sons clairs."
+   ],
+   [
+    "z",
+    "ظُهْرْ",
+    "ẓuhr"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son épais."
+   ],
+   [
+    "z",
+    "صَغِيرْ",
+    "ṣaghīr"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son épais."
+   ],
+   [
+    "z",
+    "جَدِيدْ",
+    "jadīd"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Que des sons clairs."
+   ],
+   [
+    "z",
+    "بَيْضْ",
+    "bayḍ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son épais."
+   ],
+   [
+    "z",
+    "قِطَارْ",
+    "qiṭār"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son épais."
+   ],
+   [
+    "z",
+    "بَيْتْ",
+    "bayt"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Que des sons clairs."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Le thé est chaud"
+   ],
+   [
+    "f",
+    "Pour dire le thé, on ajoute au mot le petit son qui veut dire le. Écoute : du thé, le thé."
+   ],
+   [
+    "z",
+    "شَايْ",
+    "shāy"
+   ],
+   [
+    "z",
+    "الشَّايْ",
+    "ash-shāy"
+   ],
+   [
+    "f",
+    "Devant le son ch, le petit mot le se fond, comme pour le souk."
+   ],
+   [
+    "f",
+    "Premier mot nouveau : chaud."
+   ],
+   [
+    "z",
+    "سَاخِنْ",
+    "sākhin"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "سَاخِنْ",
+    "sākhin"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le thé est chaud."
+   ],
+   [
+    "z",
+    "الشَّايْ سَاخِنْ.",
+    "Ash-shāy sākhin."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "الشَّايْ سَاخِنْ.",
+    "Ash-shāy sākhin."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "le thé"
+   ],
+   [
+    "z",
+    "الشَّايْ",
+    "ash-shāy"
+   ],
+   [
+    "fw",
+    "chaud"
+   ],
+   [
+    "z",
+    "سَاخِنْ",
+    "sākhin"
+   ],
+   [
+    "f",
+    "Toujours pas de verbe être : le thé, chaud."
+   ],
+   [
+    "f",
+    "Et froid :"
+   ],
+   [
+    "z",
+    "بَارِدْ",
+    "bārid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "بَارِدْ",
+    "bārid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "L'eau est froide."
+   ],
+   [
+    "z",
+    "الْمَاءْ بَارِدْ.",
+    "Al-māʾ bārid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "الْمَاءْ بَارِدْ.",
+    "Al-māʾ bārid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "En arabe, l'eau est un mot masculin. Alors on dit froid, comme pour un homme."
+   ],
+   [
+    "f",
+    "À toi. Le thé est chaud."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الشَّايْ سَاخِنْ.",
+    "Ash-shāy sākhin."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'eau est froide."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْمَاءْ بَارِدْ.",
+    "Al-māʾ bārid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé est froid."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الشَّايْ بَارِدْ.",
+    "Ash-shāy bārid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Le café est chaud"
+   ],
+   [
+    "f",
+    "Le café, lui, est féminin en arabe. Écoute : chaud prend le petit a des mots féminins."
+   ],
+   [
+    "z",
+    "الْقَهْوَة",
+    "al-qahwa"
+   ],
+   [
+    "z",
+    "سَاخِنَة",
+    "sākhina"
+   ],
+   [
+    "f",
+    "Pour dire très, après le mot :"
+   ],
+   [
+    "z",
+    "جِدًّا",
+    "jiddan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "جِدًّا",
+    "jiddan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le café est très chaud."
+   ],
+   [
+    "z",
+    "الْقَهْوَة سَاخِنَة جِدًّا.",
+    "Al-qahwa sākhina jiddan."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْقَهْوَة سَاخِنَة جِدًّا.",
+    "Al-qahwa sākhina jiddan."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "le café"
+   ],
+   [
+    "z",
+    "الْقَهْوَة",
+    "al-qahwa"
+   ],
+   [
+    "fw",
+    "chaude"
+   ],
+   [
+    "z",
+    "سَاخِنَة",
+    "sākhina"
+   ],
+   [
+    "fw",
+    "très"
+   ],
+   [
+    "z",
+    "جِدًّا",
+    "jiddan"
+   ],
+   [
+    "f",
+    "À toi. Le café est très chaud."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الْقَهْوَة سَاخِنَة جِدًّا.",
+    "Al-qahwa sākhina jiddan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le café est froid."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْقَهْوَة بَارِدَة.",
+    "Al-qahwa bārida."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Grand, petit"
+   ],
+   [
+    "f",
+    "Grand :"
+   ],
+   [
+    "z",
+    "كَبِيرْ",
+    "kabīr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "كَبِيرْ",
+    "kabīr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "L'hôtel est grand."
+   ],
+   [
+    "z",
+    "الْفُنْدُقْ كَبِيرْ.",
+    "Al-funduq kabīr."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "الْفُنْدُقْ كَبِيرْ.",
+    "Al-funduq kabīr."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Petit :"
+   ],
+   [
+    "z",
+    "صَغِيرْ",
+    "ṣaghīr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "صَغِيرْ",
+    "ṣaghīr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il commence par un son épais."
+   ],
+   [
+    "f",
+    "La maison."
+   ],
+   [
+    "z",
+    "الْبَيْتْ",
+    "al-bayt"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْبَيْتْ",
+    "al-bayt"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La maison est petite."
+   ],
+   [
+    "z",
+    "الْبَيْتْ صَغِيرْ.",
+    "Al-bayt ṣaghīr."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "الْبَيْتْ صَغِيرْ.",
+    "Al-bayt ṣaghīr."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. L'hôtel est grand."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْفُنْدُقْ كَبِيرْ.",
+    "Al-funduq kabīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La maison est petite."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "الْبَيْتْ صَغِيرْ.",
+    "Al-bayt ṣaghīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le souk est petit."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "السُّوقْ صَغِيرْ.",
+    "As-sūq ṣaghīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Une belle ville"
+   ],
+   [
+    "f",
+    "Beau :"
+   ],
+   [
+    "z",
+    "جَمِيلْ",
+    "jamīl"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "جَمِيلْ",
+    "jamīl"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La ville."
+   ],
+   [
+    "z",
+    "الْمَدِينَة",
+    "al-madīna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْمَدِينَة",
+    "al-madīna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La ville est très belle."
+   ],
+   [
+    "z",
+    "الْمَدِينَة جَمِيلَة جِدًّا.",
+    "Al-madīna jamīla jiddan."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْمَدِينَة جَمِيلَة جِدًّا.",
+    "Al-madīna jamīla jiddan."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "La ville est féminine : on dit belle, avec le petit a à la fin."
+   ],
+   [
+    "f",
+    "Le souk est très beau."
+   ],
+   [
+    "z",
+    "السُّوقْ جَمِيلْ جِدًّا.",
+    "As-sūq jamīl jiddan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "السُّوقْ جَمِيلْ جِدًّا.",
+    "As-sūq jamīl jiddan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Amman est une grande ville."
+   ],
+   [
+    "z",
+    "عَمَّانْ مَدِينَة كَبِيرَة.",
+    "ʿAmmān madīna kabīra."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "عَمَّانْ مَدِينَة كَبِيرَة.",
+    "ʿAmmān madīna kabīra."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Sans le petit mot le, on dit simplement : ville, grande."
+   ],
+   [
+    "f",
+    "À toi. La ville est très belle."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الْمَدِينَة جَمِيلَة جِدًّا.",
+    "Al-madīna jamīla jiddan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le souk est très beau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "السُّوقْ جَمِيلْ جِدًّا.",
+    "As-sūq jamīl jiddan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Amman est une grande ville."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "عَمَّانْ مَدِينَة كَبِيرَة.",
+    "ʿAmmān madīna kabīra."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Délicieux"
+   ],
+   [
+    "f",
+    "Délicieux :"
+   ],
+   [
+    "z",
+    "لَذِيذْ",
+    "ladhīdh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "لَذِيذْ",
+    "ladhīdh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le thé est délicieux."
+   ],
+   [
+    "z",
+    "الشَّايْ لَذِيذْ.",
+    "Ash-shāy ladhīdh."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "الشَّايْ لَذِيذْ.",
+    "Ash-shāy ladhīdh."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour une question, devant le petit mot le, le petit mot de question prend un i à la fin. Il lie les deux mots."
+   ],
+   [
+    "z",
+    "هَلِ",
+    "hali"
+   ],
+   [
+    "f",
+    "Le café est délicieux ?"
+   ],
+   [
+    "z",
+    "هَلِ الْقَهْوَة لَذِيذَة؟",
+    "Hali l-qahwa ladhīdha?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَلِ الْقَهْوَة لَذِيذَة؟",
+    "Hali l-qahwa ladhīdha?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "هَلِ",
+    "hali"
+   ],
+   [
+    "fw",
+    "le café"
+   ],
+   [
+    "z",
+    "الْقَهْوَة",
+    "al-qahwa"
+   ],
+   [
+    "fw",
+    "délicieuse"
+   ],
+   [
+    "z",
+    "لَذِيذَة",
+    "ladhīdha"
+   ],
+   [
+    "f",
+    "À toi. Le thé est délicieux."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الشَّايْ لَذِيذْ.",
+    "Ash-shāy ladhīdh."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café est délicieux ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلِ الْقَهْوَة لَذِيذَة؟",
+    "Hali l-qahwa ladhīdha?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé est délicieux ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلِ الشَّايْ لَذِيذْ؟",
+    "Hali sh-shāy ladhīdh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Le jus est froid."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْعَصِيرْ بَارِدْ.",
+    "Al-ʿaṣīr bārid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'hôtel est grand."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْفُنْدُقْ كَبِيرْ.",
+    "Al-funduq kabīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La maison est très grande."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْبَيْتْ كَبِيرْ جِدًّا.",
+    "Al-bayt kabīr jiddan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أُرِيدْ شَايْ.",
+    "Urīd shāy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café est très chaud."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الْقَهْوَة سَاخِنَة جِدًّا.",
+    "Al-qahwa sākhina jiddan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Paris est une belle ville."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "بَارِيسْ مَدِينَة جَمِيلَة.",
+    "Bārīs madīna jamīla."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La maison est petite."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "الْبَيْتْ صَغِيرْ.",
+    "Al-bayt ṣaghīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici mon ami."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذَا صَدِيقِي.",
+    "Hādhā ṣadīqī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "هَلِ الْقَهْوَة لَذِيذَة؟",
+    "Hali l-qahwa ladhīdha?"
+   ],
+   [
+    "z",
+    "نَعَمْ، لَذِيذَة جِدًّا. وَالشَّايْ؟",
+    "Naʿam, ladhīdha jiddan. Wash-shāy?"
+   ],
+   [
+    "z",
+    "الشَّايْ سَاخِنْ.",
+    "Ash-shāy sākhin."
+   ],
+   [
+    "z",
+    "الْمَدِينَة جَمِيلَة جِدًّا.",
+    "Al-madīna jamīla jiddan."
+   ],
+   [
+    "z",
+    "وَالسُّوقْ جَمِيلْ جِدًّا.",
+    "Was-sūq jamīl jiddan."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "هَلِ الْقَهْوَة لَذِيذَة؟",
+    "Hali l-qahwa ladhīdha?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café est délicieux ?"
+   ],
+   [
+    "z",
+    "نَعَمْ، لَذِيذَة جِدًّا. وَالشَّايْ؟",
+    "Naʿam, ladhīdha jiddan. Wash-shāy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est très bon. Et le thé ?"
+   ],
+   [
+    "z",
+    "الشَّايْ سَاخِنْ.",
+    "Ash-shāy sākhin."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé est chaud."
+   ],
+   [
+    "z",
+    "الْمَدِينَة جَمِيلَة جِدًّا.",
+    "Al-madīna jamīla jiddan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La ville est très belle."
+   ],
+   [
+    "z",
+    "وَالسُّوقْ جَمِيلْ جِدًّا.",
+    "Was-sūq jamīl jiddan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et le souk est très beau."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en arabe."
+   ],
+   [
+    "f",
+    "Le thé est chaud."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الشَّايْ سَاخِنْ.",
+    "Ash-shāy sākhin."
+   ],
+   [
+    "f",
+    "L'eau est froide."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الْمَاءْ بَارِدْ.",
+    "Al-māʾ bārid."
+   ],
+   [
+    "f",
+    "La maison est petite."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْبَيْتْ صَغِيرْ.",
+    "Al-bayt ṣaghīr."
+   ],
+   [
+    "f",
+    "Le thé est délicieux."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الشَّايْ لَذِيذْ.",
+    "Ash-shāy ladhīdh."
+   ],
+   [
+    "f",
+    "Amman est une grande ville."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "عَمَّانْ مَدِينَة كَبِيرَة.",
+    "ʿAmmān madīna kabīra."
+   ],
+   [
+    "f",
+    "Le souk est très beau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "السُّوقْ جَمِيلْ جِدًّا.",
+    "As-sūq jamīl jiddan."
+   ],
+   [
+    "f",
+    "À une femme : tu veux du café ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدِينْ قَهْوَة؟",
+    "Hal turīdīn qahwa?"
+   ],
+   [
+    "f",
+    "Ma femme est jordanienne."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "زَوْجَتِي أُرْدُنِيَّة.",
+    "Zawjatī urduniyya."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon huit."
+   ],
+   [
+    "f",
+    "Demain, la leçon neuf commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-8": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon neuf. C'est combien ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas compter jusqu'à cinq, et demander un prix au souk."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en arabe avant moi."
+   ],
+   [
+    "f",
+    "Le souk est très beau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "السُّوقْ جَمِيلْ جِدًّا.",
+    "As-sūq jamīl jiddan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'eau est froide."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْمَاءْ بَارِدْ.",
+    "Al-māʾ bārid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'hôtel est grand."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْفُنْدُقْ كَبِيرْ.",
+    "Al-funduq kabīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici mon ami."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذَا صَدِيقِي.",
+    "Hādhā ṣadīqī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيَّة.",
+    "Anā faransiyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu veux du café ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدِينْ قَهْوَة؟",
+    "Hal turīdīn qahwa?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café est délicieux ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلِ الْقَهْوَة لَذِيذَة؟",
+    "Hali l-qahwa ladhīdha?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le k du fond de la gorge."
+   ],
+   [
+    "f",
+    "Il a dit, avec le k du fond."
+   ],
+   [
+    "z",
+    "قَالَ",
+    "qāla"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Il a mesuré, avec le k ordinaire."
+   ],
+   [
+    "z",
+    "كَالَ",
+    "kāla"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le k du fond, ou le k ordinaire."
+   ],
+   [
+    "z",
+    "كُرْسِي",
+    "kursī"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k ordinaire."
+   ],
+   [
+    "z",
+    "سُكَّرْ",
+    "sukkar"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k ordinaire."
+   ],
+   [
+    "z",
+    "صَدِيقْ",
+    "ṣadīq"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k du fond."
+   ],
+   [
+    "z",
+    "شُبَّاكْ",
+    "shubbāk"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k ordinaire."
+   ],
+   [
+    "z",
+    "قِطَارْ",
+    "qiṭār"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k du fond."
+   ],
+   [
+    "z",
+    "قَلَمْ",
+    "qalam"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k du fond."
+   ],
+   [
+    "z",
+    "كَبِيرْ",
+    "kabīr"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k ordinaire."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Compter"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : un."
+   ],
+   [
+    "z",
+    "وَاحِدْ",
+    "wāḥid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "وَاحِدْ",
+    "wāḥid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deux :"
+   ],
+   [
+    "z",
+    "اِثْنَانْ",
+    "ithnān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "اِثْنَانْ",
+    "ithnān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Trois :"
+   ],
+   [
+    "z",
+    "ثَلَاثَة",
+    "thalātha"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ثَلَاثَة",
+    "thalātha"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le premier son : la langue passe entre les dents, comme le th anglais."
+   ],
+   [
+    "f",
+    "Un, deux, trois."
+   ],
+   [
+    "z",
+    "وَاحِدْ، اِثْنَانْ، ثَلَاثَة.",
+    "Wāḥid, ithnān, thalātha."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "وَاحِدْ، اِثْنَانْ، ثَلَاثَة.",
+    "Wāḥid, ithnān, thalātha."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Quatre :"
+   ],
+   [
+    "z",
+    "أَرْبَعَة",
+    "arbaʿa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَرْبَعَة",
+    "arbaʿa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au milieu, le son serré de la gorge."
+   ],
+   [
+    "f",
+    "Cinq :"
+   ],
+   [
+    "z",
+    "خَمْسَة",
+    "khamsa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "خَمْسَة",
+    "khamsa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le premier son se racle au fond de la gorge."
+   ],
+   [
+    "f",
+    "Encore une fois, de un à cinq."
+   ],
+   [
+    "z",
+    "وَاحِدْ",
+    "wāḥid"
+   ],
+   [
+    "z",
+    "اِثْنَانْ",
+    "ithnān"
+   ],
+   [
+    "z",
+    "ثَلَاثَة",
+    "thalātha"
+   ],
+   [
+    "z",
+    "أَرْبَعَة",
+    "arbaʿa"
+   ],
+   [
+    "z",
+    "خَمْسَة",
+    "khamsa"
+   ],
+   [
+    "f",
+    "À toi. Trois."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ثَلَاثَة.",
+    "Thalātha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "خَمْسَة.",
+    "Khamsa."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "وَاحِدْ.",
+    "Wāḥid."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Quatre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَرْبَعَة.",
+    "Arbaʿa."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اِثْنَانْ.",
+    "Ithnān."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Combien ?"
+   ],
+   [
+    "f",
+    "Pour demander un prix :"
+   ],
+   [
+    "z",
+    "بِكَمْ",
+    "bikam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "بِكَمْ",
+    "bikam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : à combien."
+   ],
+   [
+    "f",
+    "Et pour dire ceci, on reprend le mot que tu connais pour voici."
+   ],
+   [
+    "f",
+    "C'est combien ?"
+   ],
+   [
+    "z",
+    "بِكَمْ هَذَا؟",
+    "Bikam hādhā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "بِكَمْ هَذَا؟",
+    "Bikam hādhā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "combien"
+   ],
+   [
+    "z",
+    "بِكَمْ",
+    "bikam"
+   ],
+   [
+    "fw",
+    "ceci"
+   ],
+   [
+    "z",
+    "هَذَا",
+    "hādhā"
+   ],
+   [
+    "f",
+    "À toi. C'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بِكَمْ هَذَا؟",
+    "Bikam hādhā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Les dinars"
+   ],
+   [
+    "f",
+    "Un dinar, la monnaie de la Jordanie."
+   ],
+   [
+    "z",
+    "دِينَارْ",
+    "dīnār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "دِينَارْ",
+    "dīnār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un dinar."
+   ],
+   [
+    "z",
+    "دِينَارْ وَاحِدْ.",
+    "Dīnār wāḥid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "دِينَارْ وَاحِدْ.",
+    "Dīnār wāḥid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Un se dit après le mot : dinar, un."
+   ],
+   [
+    "f",
+    "Pour plusieurs dinars, le mot change tout entier :"
+   ],
+   [
+    "z",
+    "دَنَانِيرْ",
+    "danānīr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "دَنَانِيرْ",
+    "danānīr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cinq dinars."
+   ],
+   [
+    "z",
+    "خَمْسَة دَنَانِيرْ.",
+    "Khamsa danānīr."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "خَمْسَة دَنَانِيرْ.",
+    "Khamsa danānīr."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Cinq dinars."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "خَمْسَة دَنَانِيرْ.",
+    "Khamsa danānīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quatre dinars."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَرْبَعَة دَنَانِيرْ.",
+    "Arbaʿa danānīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, trois dinars."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا، ثَلَاثَة دَنَانِيرْ.",
+    "Lā, thalātha danānīr."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Un dinar."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "دِينَارْ وَاحِدْ.",
+    "Dīnār wāḥid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Cher, pas cher"
+   ],
+   [
+    "f",
+    "Cher :"
+   ],
+   [
+    "z",
+    "غَالِي",
+    "ghālī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "غَالِي",
+    "ghālī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le premier son : un r qui gratte au fond de la gorge."
+   ],
+   [
+    "f",
+    "C'est cher."
+   ],
+   [
+    "z",
+    "هَذَا غَالِي.",
+    "Hādhā ghālī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَذَا غَالِي.",
+    "Hādhā ghālī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "z",
+    "هَذَا غَالِي جِدًّا.",
+    "Hādhā ghālī jiddan."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذَا غَالِي جِدًّا.",
+    "Hādhā ghālī jiddan."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Pas cher :"
+   ],
+   [
+    "z",
+    "رَخِيصْ",
+    "rakhīṣ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "رَخِيصْ",
+    "rakhīṣ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : bon marché."
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "z",
+    "هَذَا رَخِيصْ.",
+    "Hādhā rakhīṣ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَذَا رَخِيصْ.",
+    "Hādhā rakhīṣ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le thé est cher ?"
+   ],
+   [
+    "z",
+    "هَلِ الشَّايْ غَالِي؟",
+    "Hali sh-shāy ghālī?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَلِ الشَّايْ غَالِي؟",
+    "Hali sh-shāy ghālī?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. C'est cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذَا غَالِي.",
+    "Hādhā ghālī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذَا رَخِيصْ.",
+    "Hādhā rakhīṣ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذَا غَالِي جِدًّا.",
+    "Hādhā ghālī jiddan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le thé est cher ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلِ الشَّايْ غَالِي؟",
+    "Hali sh-shāy ghālī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Trois dinars."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ثَلَاثَة دَنَانِيرْ.",
+    "Thalātha danānīr."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بِكَمْ هَذَا؟",
+    "Bikam hādhā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le jus est cher ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلِ الْعَصِيرْ غَالِي؟",
+    "Hali l-ʿaṣīr ghālī?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذَا رَخِيصْ.",
+    "Hādhā rakhīṣ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé n'est pas cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الشَّايْ رَخِيصْ.",
+    "Ash-shāy rakhīṣ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quatre dinars."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَرْبَعَة دَنَانِيرْ.",
+    "Arbaʿa danānīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le souk est très beau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "السُّوقْ جَمِيلْ جِدًّا.",
+    "As-sūq jamīl jiddan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذَا غَالِي جِدًّا.",
+    "Hādhā ghālī jiddan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "بِكَمْ هَذَا؟",
+    "Bikam hādhā?"
+   ],
+   [
+    "z",
+    "خَمْسَة دَنَانِيرْ.",
+    "Khamsa danānīr."
+   ],
+   [
+    "z",
+    "هَذَا غَالِي جِدًّا.",
+    "Hādhā ghālī jiddan."
+   ],
+   [
+    "z",
+    "لَا، هَذَا رَخِيصْ. أَرْبَعَة دَنَانِيرْ.",
+    "Lā, hādhā rakhīṣ. Arbaʿa danānīr."
+   ],
+   [
+    "z",
+    "ثَلَاثَة دَنَانِيرْ؟",
+    "Thalātha danānīr?"
+   ],
+   [
+    "z",
+    "نَعَمْ، ثَلَاثَة دَنَانِيرْ.",
+    "Naʿam, thalātha danānīr."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "بِكَمْ هَذَا؟",
+    "Bikam hādhā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est combien ?"
+   ],
+   [
+    "z",
+    "خَمْسَة دَنَانِيرْ.",
+    "Khamsa danānīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq dinars."
+   ],
+   [
+    "z",
+    "هَذَا غَالِي جِدًّا.",
+    "Hādhā ghālī jiddan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "z",
+    "لَا، هَذَا رَخِيصْ. أَرْبَعَة دَنَانِيرْ.",
+    "Lā, hādhā rakhīṣ. Arbaʿa danānīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas cher. Quatre dinars."
+   ],
+   [
+    "z",
+    "ثَلَاثَة دَنَانِيرْ؟",
+    "Thalātha danānīr?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Trois dinars ?"
+   ],
+   [
+    "z",
+    "نَعَمْ، ثَلَاثَة دَنَانِيرْ.",
+    "Naʿam, thalātha danānīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, trois dinars."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en arabe."
+   ],
+   [
+    "f",
+    "C'est combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بِكَمْ هَذَا؟",
+    "Bikam hādhā?"
+   ],
+   [
+    "f",
+    "Un dinar."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "دِينَارْ وَاحِدْ.",
+    "Dīnār wāḥid."
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَذَا رَخِيصْ.",
+    "Hādhā rakhīṣ."
+   ],
+   [
+    "f",
+    "Quatre dinars."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَرْبَعَة دَنَانِيرْ.",
+    "Arbaʿa danānīr."
+   ],
+   [
+    "f",
+    "Le thé est cher ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلِ الشَّايْ غَالِي؟",
+    "Hali sh-shāy ghālī?"
+   ],
+   [
+    "f",
+    "Non, trois dinars."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "لَا، ثَلَاثَة دَنَانِيرْ.",
+    "Lā, thalātha danānīr."
+   ],
+   [
+    "f",
+    "La maison est petite."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْبَيْتْ صَغِيرْ.",
+    "Al-bayt ṣaghīr."
+   ],
+   [
+    "f",
+    "Je veux du jus, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "أُرِيدْ عَصِيرْ، مِنْ فَضْلِكَ.",
+    "Urīd ʿaṣīr, min faḍlika."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon neuf."
+   ],
+   [
+    "f",
+    "Demain, la leçon dix commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-9": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon dix. Au café."
+   ],
+   [
+    "f",
+    "Aujourd'hui, au café : un verre de thé, avec ou sans sucre, et l'addition."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en arabe avant moi."
+   ],
+   [
+    "f",
+    "C'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بِكَمْ هَذَا؟",
+    "Bikam hādhā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَذَا غَالِي.",
+    "Hādhā ghālī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quatre dinars."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَرْبَعَة دَنَانِيرْ.",
+    "Arbaʿa danānīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "قَهْوَة، مِنْ فَضْلِكَ.",
+    "Qahwa, min faḍlika."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنِينْ؟",
+    "Ayna taskunīn?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La maison est petite."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "الْبَيْتْ صَغِيرْ.",
+    "Al-bayt ṣaghīr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé est cher ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلِ الشَّايْ غَالِي؟",
+    "Hali sh-shāy ghālī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le h serré et le h léger."
+   ],
+   [
+    "f",
+    "L'état, avec le h serré."
+   ],
+   [
+    "z",
+    "حَالْ",
+    "ḥāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La cardamome, avec le h léger."
+   ],
+   [
+    "z",
+    "هَالْ",
+    "hāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le h serré, ou le h léger."
+   ],
+   [
+    "z",
+    "سَهْلْ",
+    "sahl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "مِلْحْ",
+    "milḥ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "رِيحْ",
+    "rīḥ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "شَهْرْ",
+    "shahr"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "هَوَاءْ",
+    "hawāʾ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "لَحْمْ",
+    "laḥm"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "هَدِيَّة",
+    "hadiyya"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Un verre de thé"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : un verre, ou une tasse."
+   ],
+   [
+    "z",
+    "كُوبْ",
+    "kūb"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "كُوبْ",
+    "kūb"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un verre de thé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "كُوبْ شَايْ، مِنْ فَضْلِكَ.",
+    "Kūb shāy, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "كُوبْ شَايْ، مِنْ فَضْلِكَ.",
+    "Kūb shāy, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "un verre"
+   ],
+   [
+    "z",
+    "كُوبْ",
+    "kūb"
+   ],
+   [
+    "fw",
+    "du thé"
+   ],
+   [
+    "z",
+    "شَايْ",
+    "shāy"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "fw",
+    "ta bonté"
+   ],
+   [
+    "z",
+    "فَضْلِكَ",
+    "faḍlika"
+   ],
+   [
+    "f",
+    "Pour dire un verre de thé, on met les deux mots côte à côte : verre, thé."
+   ],
+   [
+    "f",
+    "Un autre :"
+   ],
+   [
+    "z",
+    "آخَرْ",
+    "ākhar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "آخَرْ",
+    "ākhar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il se dit après le mot."
+   ],
+   [
+    "f",
+    "Un autre verre, s'il vous plaît."
+   ],
+   [
+    "z",
+    "كُوبْ آخَرْ، مِنْ فَضْلِكَ.",
+    "Kūb ākhar, min faḍlika."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "كُوبْ آخَرْ، مِنْ فَضْلِكَ.",
+    "Kūb ākhar, min faḍlika."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Un verre de thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "كُوبْ شَايْ، مِنْ فَضْلِكَ.",
+    "Kūb shāy, min faḍlika."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un autre verre, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "كُوبْ آخَرْ، مِنْ فَضْلِكَ.",
+    "Kūb ākhar, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Un verre d'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "كُوبْ مَاءْ، مِنْ فَضْلِكَ.",
+    "Kūb māʾ, min faḍlika."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Avec ou sans"
+   ],
+   [
+    "f",
+    "Du lait."
+   ],
+   [
+    "z",
+    "حَلِيبْ",
+    "ḥalīb"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "حَلِيبْ",
+    "ḥalīb"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le premier son : le h serré."
+   ],
+   [
+    "f",
+    "Du café avec du lait."
+   ],
+   [
+    "z",
+    "قَهْوَة مَعَ حَلِيبْ.",
+    "Qahwa maʿa ḥalīb."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "قَهْوَة مَعَ حَلِيبْ.",
+    "Qahwa maʿa ḥalīb."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Du sucre."
+   ],
+   [
+    "z",
+    "سُكَّرْ",
+    "sukkar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "سُكَّرْ",
+    "sukkar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Sans :"
+   ],
+   [
+    "z",
+    "بِدُونْ",
+    "bidūn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "بِدُونْ",
+    "bidūn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un thé sans sucre."
+   ],
+   [
+    "z",
+    "شَايْ بِدُونْ سُكَّرْ.",
+    "Shāy bidūn sukkar."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "شَايْ بِدُونْ سُكَّرْ.",
+    "Shāy bidūn sukkar."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "du thé"
+   ],
+   [
+    "z",
+    "شَايْ",
+    "shāy"
+   ],
+   [
+    "fw",
+    "sans"
+   ],
+   [
+    "z",
+    "بِدُونْ",
+    "bidūn"
+   ],
+   [
+    "fw",
+    "du sucre"
+   ],
+   [
+    "z",
+    "سُكَّرْ",
+    "sukkar"
+   ],
+   [
+    "f",
+    "Je veux du café sans sucre."
+   ],
+   [
+    "z",
+    "أُرِيدْ قَهْوَة بِدُونْ سُكَّرْ.",
+    "Urīd qahwa bidūn sukkar."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أُرِيدْ قَهْوَة بِدُونْ سُكَّرْ.",
+    "Urīd qahwa bidūn sukkar."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Tu veux du sucre ?"
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ سُكَّرْ؟",
+    "Hal turīd sukkar?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ سُكَّرْ؟",
+    "Hal turīd sukkar?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Du café avec du lait."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "قَهْوَة مَعَ حَلِيبْ.",
+    "Qahwa maʿa ḥalīb."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un thé sans sucre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "شَايْ بِدُونْ سُكَّرْ.",
+    "Shāy bidūn sukkar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux du café sans sucre."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أُرِيدْ قَهْوَة بِدُونْ سُكَّرْ.",
+    "Urīd qahwa bidūn sukkar."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu veux du sucre ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ سُكَّرْ؟",
+    "Hal turīd sukkar?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du thé avec du sucre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "شَايْ مَعَ سُكَّرْ.",
+    "Shāy maʿa sukkar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Tenez, de rien"
+   ],
+   [
+    "f",
+    "Pour tendre quelque chose à un homme, on dit : tenez, je vous en prie."
+   ],
+   [
+    "z",
+    "تَفَضَّلْ",
+    "tafaḍḍal"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "تَفَضَّلْ",
+    "tafaḍḍal"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tenez."
+   ],
+   [
+    "z",
+    "تَفَضَّلْ.",
+    "Tafaḍḍal."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "تَفَضَّلْ.",
+    "Tafaḍḍal."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme, on ajoute un petit i à la fin :"
+   ],
+   [
+    "z",
+    "تَفَضَّلِي",
+    "tafaḍḍalī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "تَفَضَّلِي",
+    "tafaḍḍalī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À une femme : tenez."
+   ],
+   [
+    "z",
+    "تَفَضَّلِي.",
+    "Tafaḍḍalī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "تَفَضَّلِي.",
+    "Tafaḍḍalī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour répondre à merci : de rien."
+   ],
+   [
+    "z",
+    "عَفْوًا",
+    "ʿafwan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "عَفْوًا",
+    "ʿafwan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il sert aussi à dire pardon."
+   ],
+   [
+    "f",
+    "De rien."
+   ],
+   [
+    "z",
+    "عَفْوًا.",
+    "ʿAfwan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "عَفْوًا.",
+    "ʿAfwan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À toi. Tenez."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "تَفَضَّلْ.",
+    "Tafaḍḍal."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À une femme : tenez."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "تَفَضَّلِي.",
+    "Tafaḍḍalī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "De rien."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "عَفْوًا.",
+    "ʿAfwan."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Merci."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "شُكْرًا.",
+    "Shukran."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "L'addition"
+   ],
+   [
+    "f",
+    "L'addition :"
+   ],
+   [
+    "z",
+    "الْحِسَابْ",
+    "al-ḥisāb"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْحِسَابْ",
+    "al-ḥisāb"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin : le h serré."
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "z",
+    "الْحِسَابْ، مِنْ فَضْلِكَ.",
+    "Al-ḥisāb, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "الْحِسَابْ، مِنْ فَضْلِكَ.",
+    "Al-ḥisāb, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْحِسَابْ، مِنْ فَضْلِكَ.",
+    "Al-ḥisāb, min faḍlika."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, merci. L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "لَا، شُكْرًا. الْحِسَابْ، مِنْ فَضْلِكَ.",
+    "Lā, shukran. Al-ḥisāb, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Un café sans sucre, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "قَهْوَة بِدُونْ سُكَّرْ، مِنْ فَضْلِكَ.",
+    "Qahwa bidūn sukkar, min faḍlika."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Du café avec du lait."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "قَهْوَة مَعَ حَلِيبْ.",
+    "Qahwa maʿa ḥalīb."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux un autre verre ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تُرِيدْ كُوبْ آخَرْ؟",
+    "Hal turīd kūb ākhar?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À une femme : tenez."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "تَفَضَّلِي.",
+    "Tafaḍḍalī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بِكَمْ هَذَا؟",
+    "Bikam hādhā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "قَهْوَة، مِنْ فَضْلِكَ.",
+    "Qahwa, min faḍlika."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un verre de lait."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "كُوبْ حَلِيبْ.",
+    "Kūb ḥalīb."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْحِسَابْ، مِنْ فَضْلِكَ.",
+    "Al-ḥisāb, min faḍlika."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. هَلْ تُرِيدْ شَايْ؟",
+    "Marḥaban. Hal turīd shāy?"
+   ],
+   [
+    "z",
+    "نَعَمْ، كُوبْ شَايْ بِدُونْ سُكَّرْ، مِنْ فَضْلِكِ.",
+    "Naʿam, kūb shāy bidūn sukkar, min faḍliki."
+   ],
+   [
+    "z",
+    "تَفَضَّلْ.",
+    "Tafaḍḍal."
+   ],
+   [
+    "z",
+    "شُكْرًا.",
+    "Shukran."
+   ],
+   [
+    "z",
+    "عَفْوًا.",
+    "ʿAfwan."
+   ],
+   [
+    "z",
+    "الْحِسَابْ، مِنْ فَضْلِكِ.",
+    "Al-ḥisāb, min faḍliki."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. هَلْ تُرِيدْ شَايْ؟",
+    "Marḥaban. Hal turīd shāy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu veux du thé ?"
+   ],
+   [
+    "z",
+    "نَعَمْ، كُوبْ شَايْ بِدُونْ سُكَّرْ، مِنْ فَضْلِكِ.",
+    "Naʿam, kūb shāy bidūn sukkar, min faḍliki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, un verre de thé sans sucre, s'il te plaît."
+   ],
+   [
+    "z",
+    "تَفَضَّلْ.",
+    "Tafaḍḍal."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tenez."
+   ],
+   [
+    "z",
+    "شُكْرًا.",
+    "Shukran."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci."
+   ],
+   [
+    "z",
+    "عَفْوًا.",
+    "ʿAfwan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "De rien."
+   ],
+   [
+    "z",
+    "الْحِسَابْ، مِنْ فَضْلِكِ.",
+    "Al-ḥisāb, min faḍliki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'addition, s'il te plaît."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en arabe."
+   ],
+   [
+    "f",
+    "Un verre de thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "كُوبْ شَايْ، مِنْ فَضْلِكَ.",
+    "Kūb shāy, min faḍlika."
+   ],
+   [
+    "f",
+    "Un thé sans sucre."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شَايْ بِدُونْ سُكَّرْ.",
+    "Shāy bidūn sukkar."
+   ],
+   [
+    "f",
+    "Tenez."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "تَفَضَّلْ.",
+    "Tafaḍḍal."
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الْحِسَابْ، مِنْ فَضْلِكَ.",
+    "Al-ḥisāb, min faḍlika."
+   ],
+   [
+    "f",
+    "À une femme : tenez."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "تَفَضَّلِي.",
+    "Tafaḍḍalī."
+   ],
+   [
+    "f",
+    "Je veux du café sans sucre."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "أُرِيدْ قَهْوَة بِدُونْ سُكَّرْ.",
+    "Urīd qahwa bidūn sukkar."
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هَذَا غَالِي جِدًّا.",
+    "Hādhā ghālī jiddan."
+   ],
+   [
+    "f",
+    "Le café est délicieux ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلِ الْقَهْوَة لَذِيذَة؟",
+    "Hali l-qahwa ladhīdha?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon dix."
+   ],
+   [
+    "f",
+    "Demain, la leçon onze commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
   ]
  },
  "vocab": {
@@ -19568,6 +25867,166 @@
     "fr": "la gare",
     "tgt": "الْمَحَطَّة",
     "ro": "al-maḥaṭṭa"
+   }
+  ],
+  "0-0-5": [
+   {
+    "fr": "voici",
+    "tgt": "هَذَا",
+    "ro": "hādhā"
+   },
+   {
+    "fr": "voici",
+    "tgt": "هَذِهِ",
+    "ro": "hādhihi"
+   },
+   {
+    "fr": "mon mari",
+    "tgt": "زَوْجِي",
+    "ro": "zawjī"
+   },
+   {
+    "fr": "ma femme",
+    "tgt": "زَوْجَتِي",
+    "ro": "zawjatī"
+   },
+   {
+    "fr": "mon ami",
+    "tgt": "صَدِيقِي",
+    "ro": "ṣadīqī"
+   },
+   {
+    "fr": "mon amie",
+    "tgt": "صَدِيقَتِي",
+    "ro": "ṣadīqatī"
+   }
+  ],
+  "0-0-6": [
+   {
+    "fr": "je veux",
+    "tgt": "أُرِيدْ",
+    "ro": "urīd"
+   },
+   {
+    "fr": "tu veux",
+    "tgt": "تُرِيدْ",
+    "ro": "turīd"
+   },
+   {
+    "fr": "du thé",
+    "tgt": "شَايْ",
+    "ro": "shāy"
+   },
+   {
+    "fr": "du café",
+    "tgt": "قَهْوَة",
+    "ro": "qahwa"
+   },
+   {
+    "fr": "de l'eau",
+    "tgt": "مَاءْ",
+    "ro": "māʾ"
+   },
+   {
+    "fr": "du jus",
+    "tgt": "عَصِيرْ",
+    "ro": "ʿaṣīr"
+   }
+  ],
+  "0-0-7": [
+   {
+    "fr": "grand",
+    "tgt": "كَبِيرْ",
+    "ro": "kabīr"
+   },
+   {
+    "fr": "petit",
+    "tgt": "صَغِيرْ",
+    "ro": "ṣaghīr"
+   },
+   {
+    "fr": "beau",
+    "tgt": "جَمِيلْ",
+    "ro": "jamīl"
+   },
+   {
+    "fr": "chaud",
+    "tgt": "سَاخِنْ",
+    "ro": "sākhin"
+   },
+   {
+    "fr": "froid",
+    "tgt": "بَارِدْ",
+    "ro": "bārid"
+   },
+   {
+    "fr": "délicieux",
+    "tgt": "لَذِيذْ",
+    "ro": "ladhīdh"
+   }
+  ],
+  "0-0-8": [
+   {
+    "fr": "combien",
+    "tgt": "بِكَمْ",
+    "ro": "bikam"
+   },
+   {
+    "fr": "un dinar",
+    "tgt": "دِينَارْ",
+    "ro": "dīnār"
+   },
+   {
+    "fr": "des dinars",
+    "tgt": "دَنَانِيرْ",
+    "ro": "danānīr"
+   },
+   {
+    "fr": "un",
+    "tgt": "وَاحِدْ",
+    "ro": "wāḥid"
+   },
+   {
+    "fr": "deux",
+    "tgt": "اِثْنَانْ",
+    "ro": "ithnān"
+   },
+   {
+    "fr": "trois",
+    "tgt": "ثَلَاثَة",
+    "ro": "thalātha"
+   }
+  ],
+  "0-0-9": [
+   {
+    "fr": "un verre",
+    "tgt": "كُوبْ",
+    "ro": "kūb"
+   },
+   {
+    "fr": "du sucre",
+    "tgt": "سُكَّرْ",
+    "ro": "sukkar"
+   },
+   {
+    "fr": "du lait",
+    "tgt": "حَلِيبْ",
+    "ro": "ḥalīb"
+   },
+   {
+    "fr": "sans",
+    "tgt": "بِدُونْ",
+    "ro": "bidūn"
+   },
+   {
+    "fr": "l'addition",
+    "tgt": "الْحِسَابْ",
+    "ro": "al-ḥisāb"
+   },
+   {
+    "fr": "de rien",
+    "tgt": "عَفْوًا",
+    "ro": "ʿafwan"
    }
   ]
  }

@@ -750,23 +750,21 @@
    }
   },
   "0-0-9": {
-   "title": "Ce que tu sais déjà : leçons 6 à 10",
-   "example": "C'est le livre de l'étudiant. — هَذَا <b>كِتَابُ الطَّالِبِ</b>.",
-   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, pour poser une question, on ajoute « hal » au début : « hal anta mutabun », es-tu fatigué ? Deuxièmement, « hadha » veut dire ceci, pour un nom masculin, et « hadhihi » pour un nom féminin : « hadhihi al-madinatu qadimatun », cette ville est ancienne. Troisièmement, pour dire ne pas être, on emploie « laysa » : « at-taamu laysa ghaliyan », la nourriture n'est pas chère. Quatrièmement, mon et ton se collent à la fin du nom : « kitab », le livre, « kitabi », mon livre, « kitabuka », ton livre. Enfin, pour dire de, on met simplement les deux noms côte à côte : « kitabu at-talibi », le livre de l'étudiant.",
-   "exampleRo": "Hādhā kitābu aṭ-ṭālibi.",
-   "lit": "ceci · livre · [de l']étudiant",
+   "title": "Mon, voici, chaud, combien",
+   "example": "Je veux du café sans sucre. — أُرِيدْ قَهْوَة <b>بِدُونْ</b> سُكَّرْ.",
+   "body": "Tu as fait dix leçons. Voici ce que tu as compris depuis la leçon six. Premièrement, un petit son i à la fin du nom veut dire mon : « ṣadīqī », mon ami, « ukhtī », ma sœur. Deuxièmement, voici se dit « hādhā » pour un homme ou une chose au masculin, et « hādhihi » au féminin. Troisièmement, le féminin se reconnaît souvent à un petit a à la fin, et le mot qui décrit se met après le nom : « al-qahwa sākhina », le café est chaud. Attention, un mot peut être féminin en arabe et masculin en français, ou l'inverse. Quatrièmement, pas de mot pour du ou un : « urīd shāy », je veux du thé. Pour dire très, on ajoute « jiddan » après le mot. Enfin, pour un prix, on demande « bikam hādhā ? », c'est combien ? Et on compte : « wāḥid, ithnān, thalātha, arbaʿa, khamsa ».",
+   "exampleRo": "Urīd qahwa bidūn sukkar.",
+   "lit": "je veux · du café · sans · du sucre",
    "say": {
-    "hal": "هَلْ",
-    "hal anta mutabun": "هَلْ أَنْتَ مُتْعَبٌ",
-    "hadha": "هَذَا",
-    "hadhihi": "هَذِهِ",
-    "hadhihi al-madinatu qadimatun": "هَذِهِ الْمَدِينَةُ قَدِيمَةٌ",
-    "laysa": "لَيْسَ",
-    "at-taamu laysa ghaliyan": "الطَّعَامُ لَيْسَ غَالِيًا",
-    "kitab": "كِتَاب",
-    "kitabi": "كِتَابِي",
-    "kitabuka": "كِتَابُكَ",
-    "kitabu at-talibi": "كِتَابُ الطَّالِبِ"
+    "ṣadīqī": "صَدِيقِي",
+    "ukhtī": "أُخْتِي",
+    "hādhā": "هَذَا",
+    "hādhihi": "هَذِهِ",
+    "al-qahwa sākhina": "الْقَهْوَة سَاخِنَة",
+    "urīd shāy": "أُرِيدْ شَايْ",
+    "jiddan": "جِدًّا",
+    "bikam hādhā ?": "بِكَمْ هَذَا",
+    "wāḥid, ithnān, thalātha, arbaʿa, khamsa": "وَاحِدْ، اِثْنَانْ، ثَلَاثَة، أَرْبَعَة، خَمْسَة"
    }
   },
   "0-0-14": {
