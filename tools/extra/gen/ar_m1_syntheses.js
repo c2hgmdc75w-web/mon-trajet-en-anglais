@@ -22,6 +22,11 @@ const SYN = {
    say: { 'kitāb': 'كِتَابْ', 'kātib': 'كَاتِبْ', aktub: 'أَكْتُبْ', adrus: 'أَدْرُسْ', mudarris: 'مُدَرِّسْ', maktaba: 'مَكْتَبَة', madrasa: 'مَدْرَسَة', 'hunāka': 'هُنَاكَ',
      'laysa hunāka': 'pas|لَيْسَ · il y a|هُنَاكَ', 'ʿalā l-yamīn': 'sur|عَلَى · la droite|الْيَمِينْ', 'ʿalā l-yasār': 'sur|عَلَى · la gauche|الْيَسَارْ', 'ilā l-amām': "vers|إِلَى · l'avant|الْأَمَامْ",
      'ākul': 'آكُلْ', 'taʾkul': 'تَأْكُلْ', 'naʾkul': 'نَأْكُلْ', 'taʾkulīn': 'تَأْكُلِينْ' } },
+ '0-0-19': { title: 'Le passé, le futur, avoir, choisir', ex: [20, 0, 'قَلِيلًا'],
+   body: "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, pour le passé, c'est la fin du verbe qui change : « dhahabtu », je suis allé, « dhahabta », tu es allé, « dhahabti », tu es allée, « dhahaba », il est allé, « dhahabat », elle est allée. Deuxièmement, pour le futur, on colle un petit son devant le verbe : « sa-adhhab », j'irai. Troisièmement, j'ai se dit mot à mot chez moi : « ʿindī ḥajz », j'ai une réservation. Tu as se dit « ʿindaka » à un homme, et « ʿindaki » à une femme. Quatrièmement, pour choisir : « hādhā am dhālika ? », ceci ou cela ? Enfin, devant le petit mot le, le mot d'avant prend une petite voyelle pour se lier : « uḥibbu sh-shāy », j'aime le thé, « atakallamu l-ʿarabiyya », je parle arabe. Tu as maintenant de quoi te débrouiller en arabe, au quotidien.",
+   say: { dhahabtu: 'ذَهَبْتُ', dhahabta: 'ذَهَبْتَ', dhahabti: 'ذَهَبْتِ', dhahaba: 'ذَهَبَ', dhahabat: 'ذَهَبَتْ', 'sa-adhhab': 'petit mot du futur|سَ · je vais|أَذْهَبْ',
+     'ʿindī ḥajz': "j'ai|عِنْدِي · une réservation|حَجْزْ", 'ʿindaka': 'عِنْدَكَ', 'ʿindaki': 'عِنْدَكِ', 'hādhā am dhālika ?': 'ceci|هَذَا · ou|أَمْ · cela|ذَلِكَ',
+     'uḥibbu sh-shāy': "j'aime|أُحِبُّ · le thé|الشَّايْ", 'atakallamu l-ʿarabiyya': "je parle|أَتَكَلَّمُ · l'arabe|الْعَرَبِيَّة" } },
 };
 const file = path.join(__dirname, 'syntheses_m1.json');
 const all = JSON.parse(fs.readFileSync(file, 'utf8'));

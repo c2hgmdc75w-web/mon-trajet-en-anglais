@@ -97,7 +97,7 @@ Script écrit par `ar_m1_gen.js` à partir de `ar_m1_plan.js` et `ar_m1_lecons.j
 - *(silence 2,5 s)*
 - **العربية** — ثَلَاثَة  *(thalātha)*
 - *(silence 2,5 s)*
-- **FR** — Écoute le premier son : la langue passe entre les dents, comme le th anglais.
+- **FR** — Écoute le premier son : le bout de la langue passe entre les dents, comme quand on zozote.
 - **FR** — Un, deux, trois.
 - **العربية** — وَاحِدْ، اِثْنَانْ، ثَلَاثَة.  *(Wāḥid, ithnān, thalātha.)*
 - *(silence 4,0 s)*

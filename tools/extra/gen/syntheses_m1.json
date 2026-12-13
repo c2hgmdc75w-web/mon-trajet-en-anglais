@@ -793,26 +793,24 @@
    }
   },
   "0-0-19": {
-   "title": "Ce que tu sais déjà : leçons 16 à 20",
-   "example": "Un thé à la menthe, s'il vous plaît. — شَايٌ بِالنَّعْنَاعِ <b>مِنْ فَضْلِكَ</b>.",
-   "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, compter : « wahid », un, « ithnan », deux, « thalatha », trois, jusqu'à « ashara », dix. Deuxièmement, l'adjectif se place après le nom et s'accorde avec lui : « qamisun abyadu », une chemise blanche, « as-sutratu al-khadrau », la veste verte. Troisièmement, il y a se dit « hunaka » : « hunaka suqun qaribun min huna », il y a un marché près d'ici. Quatrièmement, pour dire non devant un verbe au présent, on met « la » : « la afhamu », je ne comprends pas. Enfin, les mots de politesse : « min fadlik », s'il te plaît, « shukran », merci, « afwan », de rien, et « ahlan wa sahlan », bienvenue. Tu as maintenant de quoi te débrouiller dans les situations de tous les jours.",
-   "exampleRo": "Shāyun bi-n-naʿnāʿi min faḍlika.",
-   "lit": "thé · avec · [la] menthe · de · faveur-de-toi",
+   "title": "Le passé, le futur, avoir, choisir",
+   "example": "Je parle un peu arabe. — أَتَكَلَّمُ الْعَرَبِيَّة <b>قَلِيلًا</b>.",
+   "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, pour le passé, c'est la fin du verbe qui change : « dhahabtu », je suis allé, « dhahabta », tu es allé, « dhahabti », tu es allée, « dhahaba », il est allé, « dhahabat », elle est allée. Deuxièmement, pour le futur, on colle un petit son devant le verbe : « sa-adhhab », j'irai. Troisièmement, j'ai se dit mot à mot chez moi : « ʿindī ḥajz », j'ai une réservation. Tu as se dit « ʿindaka » à un homme, et « ʿindaki » à une femme. Quatrièmement, pour choisir : « hādhā am dhālika ? », ceci ou cela ? Enfin, devant le petit mot le, le mot d'avant prend une petite voyelle pour se lier : « uḥibbu sh-shāy », j'aime le thé, « atakallamu l-ʿarabiyya », je parle arabe. Tu as maintenant de quoi te débrouiller en arabe, au quotidien.",
+   "exampleRo": "Atakallamu l-ʿarabiyya qalīlan.",
+   "lit": "je parle · l'arabe · un peu",
    "say": {
-    "wahid": "وَاحِد",
-    "ithnan": "اِثْنَان",
-    "thalatha": "ثَلَاثَة",
-    "ashara": "عَشَرَة",
-    "qamisun abyadu": "قَمِيصٌ أَبْيَضُ",
-    "as-sutratu al-khadrau": "السُّتْرَةُ الْخَضْرَاءُ",
-    "hunaka": "هُنَاكَ",
-    "hunaka suqun qaribun min huna": "هُنَاكَ سُوقٌ قَرِيبٌ مِنْ هُنَا",
-    "la": "لَا",
-    "la afhamu": "لَا أَفْهَمُ",
-    "min fadlik": "مِنْ فَضْلِك",
-    "shukran": "شُكْرًا",
-    "afwan": "عَفْوًا",
-    "ahlan wa sahlan": "أَهْلًا وَسَهْلًا"
+    "dhahabtu": "ذَهَبْتُ",
+    "dhahabta": "ذَهَبْتَ",
+    "dhahabti": "ذَهَبْتِ",
+    "dhahaba": "ذَهَبَ",
+    "dhahabat": "ذَهَبَتْ",
+    "sa-adhhab": "سَأَذْهَبْ",
+    "ʿindī ḥajz": "عِنْدِي حَجْزْ",
+    "ʿindaka": "عِنْدَكَ",
+    "ʿindaki": "عِنْدَكِ",
+    "hādhā am dhālika ?": "هَذَا أَمْ ذَلِكَ",
+    "uḥibbu sh-shāy": "أُحِبُّ الشَّايْ",
+    "atakallamu l-ʿarabiyya": "أَتَكَلَّمُ الْعَرَبِيَّة"
    }
   }
  },
