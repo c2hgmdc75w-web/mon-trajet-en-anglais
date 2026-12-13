@@ -40,7 +40,7 @@ const THEMES = {
   },
   gh: {
     name: 'le son de gorge et le son de gare',
-    explain: "Le son de gorge se fait tout au fond, là où le français fait son r, avec un petit blocage, comme un r très appuyé. Le son de gare, c'est le son du début du mot gare, comme en français.",
+    explain: "Le son de gorge se fait tout au fond, comme le début du mot rue, mais plus profond, avec un petit blocage. Le son de gare, c'est le son du début du mot gare, comme en français.",
     ask: 'Dis seulement si tu entends le son de gorge, ou le son de gare.',
     short: 'À toi : pour chaque mot, dis si tu entends le son de gorge, ou le son de gare.',
     yes: 'Le son de gorge.', no: 'Le son de gare.',

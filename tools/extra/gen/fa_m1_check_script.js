@@ -86,7 +86,7 @@ for (const f of steps.filter(s => s[0] === 'f')) {
   if (f[1].length > 190) err.push(`ligne ${f[2]} : phrase française trop longue (${f[1].length} caractères) : la couper en deux lignes`);
   if (/\b(jeu|elleu|mo ta mo|tu va|tu a)\b/.test(f[1])) err.push(`ligne ${f[2]} : écrire le français normalement (je, elle, mot à mot, tu vas) : l'appli corrige la prononciation toute seule`);
   if (/(^|\s)[èéê](?=\s|[.,]|$)/.test(f[1])) err.push(`ligne ${f[2]} : lettre accentuée seule (la voix la lirait comme une lettre)`);
-  if (/(^|\s)(le|un|du) [hg](?=[\s.,]|$)/i.test(f[1])) err.push(`ligne ${f[2]} : lettre seule (la voix française dirait ache, jé) : décrire le son`);
+  if (/(^|\s)(le|un|du|son) [hgrjkq](?=[\s.,]|$)/i.test(f[1])) err.push(`ligne ${f[2]} : lettre seule (la voix française dirait ache, jé) : décrire le son`);
 }
 steps.forEach(s => { if (s[0] === 'w' && (s[1] < 1500 || s[1] > 6000)) err.push(`ligne ${s[2]} : silence de ${s[1] / 1000} s (entre 1,5 et 6 s)`); });
 let ms = 0; steps.forEach(s => { if (s[0] === 'f') ms += 700 + s[1].length / 15 * 1000; else if (s[0] === 'z') ms += 650 + syl(s[3]) * 170 / 0.85; else if (s[0] === 'w') ms += s[1]; });

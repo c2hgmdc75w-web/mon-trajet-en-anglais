@@ -50,7 +50,7 @@ Script écrit par `fa_m1_gen.js` à partir de `fa_m1_plan.js` et `fa_m1_lecons.j
 ## 3. Oreille — ≈ 1 min 40 s
 
 - **FR** — On entraîne ton oreille. Aujourd'hui, le son de gorge et le son de gare.
-- **FR** — Le son de gorge se fait tout au fond, là où le français fait son r, avec un petit blocage, comme un r très appuyé. Le son de gare, c'est le son du début du mot gare, comme en français.
+- **FR** — Le son de gorge se fait tout au fond, comme le début du mot rue, mais plus profond, avec un petit blocage. Le son de gare, c'est le son du début du mot gare, comme en français.
 - **FR** — L'oie, avec le son de gorge.
 - **فارسی** — قاز  *(ghâz)*
 - *(silence 1,5 s)*
