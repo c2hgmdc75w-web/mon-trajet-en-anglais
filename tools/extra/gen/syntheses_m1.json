@@ -100,25 +100,18 @@
    }
   },
   "0-0-9": {
-   "title": "Ce que tu sais déjà : leçons 6 à 10",
-   "example": "La soupe du jour est bonne. — Zupa dnia jest <b>dobra</b>.",
-   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, les pronoms : « ja », je, « ty », tu, « on », il, « ona », elle, « my », nous. On les dit seulement pour insister. Deuxièmement, le verbe être au présent : « jestem, jesteś, jest », je suis, tu es, il est, et « są », ils sont. Troisièmement, chaque nom est masculin, féminin ou neutre, et cela s'entend à la fin : « ser », le fromage, est masculin, « zupa », la soupe, est féminin, « mleko », le lait, est neutre. Quatrièmement, « to jest » veut dire c'est ou voici : « To jest moja żona », c'est ma femme. Enfin, l'adjectif prend la même fin que le nom : « Zupa jest dobra », la soupe est bonne, mais « Danie jest dobre », le plat est bon.",
-   "lit": "soupe [fém.] · du-jour · est · bonne",
+   "title": "Ce que tu sais déjà pour commander et acheter",
+   "example": "Un café au lait, s'il vous plaît. — Poproszę <b>kawę</b> z mlekiem.",
+   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, après je voudrais, je veux ou je bois, certains mots changent de fin. Le café se dit « kawa ». Un café, s'il vous plaît, se dit « poproszę kawę ». Deuxièmement, en polonais, le café, le thé, l'eau et la soupe sont féminins. Alors bon, chaud ou cher finissent aussi par un a. Le café est bon se dit « kawa jest dobra ». Troisièmement, pour demander un prix, on dit combien, puis coûte, puis la chose. Le pain, c'est combien ? se dit « ile kosztuje chleb ». Quatrièmement, le mot zloty change selon le nombre. Après deux, trois et quatre, on dit « złote ». Après cinq et plus, on dit « złotych ». Enfin, un petit mot sert à tout : voilà, s'il te plaît, je t'en prie. Il se dit « proszę ».",
+   "lit": "je voudrais · du café · au lait",
    "say": {
-    "ja": "ja",
-    "ty": "ty",
-    "on": "on",
-    "ona": "ona",
-    "my": "my",
-    "jestem, jesteś, jest": "jestem, jesteś, jest",
-    "są": "są",
-    "ser": "ser",
-    "zupa": "zupa",
-    "mleko": "mleko",
-    "to jest": "to jest",
-    "To jest moja żona": "To jest moja żona",
-    "Zupa jest dobra": "Zupa jest dobra",
-    "Danie jest dobre": "Danie jest dobre"
+    "kawa": "kawa",
+    "poproszę kawę": "poproszę kawę",
+    "kawa jest dobra": "kawa jest dobra",
+    "ile kosztuje chleb": "ile kosztuje chleb",
+    "złote": "złote",
+    "złotych": "złotych",
+    "proszę": "proszę"
    }
   },
   "0-0-14": {

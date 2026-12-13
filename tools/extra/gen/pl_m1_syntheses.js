@@ -14,6 +14,11 @@ const S = {
    example: 'Mon frère ne parle pas polonais. — Mój brat <b>nie</b> mówi po polsku.',
    body: "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, la fin du verbe dit qui parle. Je suis se dit « jestem », tu es se dit « jesteś », il est se dit « jest ». Pas besoin de dire je. Deuxièmement, pour poser une question, on garde la phrase et on ajoute un petit mot au début. Tu es ici ? se dit « czy jesteś tutaj ». Troisièmement, pour dire ne pas, on met un petit mot juste devant le verbe. Je ne comprends pas se dit « nie rozumiem ». Quatrièmement, la fin de certains mots change selon ce qui vient avant. On les apprend en blocs tout faits. À Varsovie se dit « w Warszawie ». De France se dit « z Francji ». Enfin, mon change pour une femme. Mon frère se dit « mój brat ». Ma sœur se dit « moja siostra ». Tout le reste, ce sont des mots à assembler.",
    lit: 'mon frère · ne pas · parle · en polonais' },
+ '0-0-9': {
+   title: 'Ce que tu sais déjà pour commander et acheter',
+   example: "Un café au lait, s'il vous plaît. — Poproszę <b>kawę</b> z mlekiem.",
+   body: "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, après je voudrais, je veux ou je bois, certains mots changent de fin. Le café se dit « kawa ». Un café, s'il vous plaît, se dit « poproszę kawę ». Deuxièmement, en polonais, le café, le thé, l'eau et la soupe sont féminins. Alors bon, chaud ou cher finissent aussi par un a. Le café est bon se dit « kawa jest dobra ». Troisièmement, pour demander un prix, on dit combien, puis coûte, puis la chose. Le pain, c'est combien ? se dit « ile kosztuje chleb ». Quatrièmement, le mot zloty change selon le nombre. Après deux, trois et quatre, on dit « złote ». Après cinq et plus, on dit « złotych ». Enfin, un petit mot sert à tout : voilà, s'il te plaît, je t'en prie. Il se dit « proszę ».",
+   lit: 'je voudrais · du café · au lait' },
 };
 // les passages entre « » sont dits tels quels par la voix polonaise
 for (const t of Object.values(S)) { t.say = {}; for (const m of t.body.matchAll(/«\s*([^»]+?)\s*»/g)) t.say[m[1]] = m[1]; }
