@@ -777,10 +777,10 @@
   "lit": "petit mot de question · loin · il est"
  },
  "0-0-12#3": {
-  "fr": "Non, ce n'est pas loin.",
-  "tgt": "نه، دور نیست.",
-  "ro": "Na, dur nist.",
-  "lit": "non · loin · n'est pas"
+  "fr": "Non, c'est près.",
+  "tgt": "نه، نزدیک است.",
+  "ro": "Na, nazdik ast.",
+  "lit": "non · près · il est"
  },
  "0-0-12#4": {
   "fr": "Il y a une pharmacie ici ?",
@@ -943,5 +943,320 @@
   "tgt": "کباب خیلی خوب است.",
   "ro": "Kabâb kheyli khub ast.",
   "lit": "du kebab · très · bon · il est"
+ },
+ "0-0-15": {
+  "title": "Hier, aujourd'hui, demain"
+ },
+ "0-0-15#0": {
+  "fr": "Hier, je suis allé au bazar.",
+  "tgt": "دیروز به بازار رفتم.",
+  "ro": "Diruz be bâzâr raftam.",
+  "lit": "hier · à · le bazar · je suis allé"
+ },
+ "0-0-15#1": {
+  "fr": "Vous êtes allé où hier ?",
+  "tgt": "دیروز کجا رفتید؟",
+  "ro": "Diruz kojâ raftid?",
+  "lit": "hier · où · vous êtes allé"
+ },
+ "0-0-15#2": {
+  "fr": "Il est allé à Chiraz.",
+  "tgt": "او به شیراز رفت.",
+  "ro": "U be Shirâz raft.",
+  "lit": "il ou elle · à · Chiraz · il est allé"
+ },
+ "0-0-15#3": {
+  "fr": "Demain, je vais à Ispahan.",
+  "tgt": "فردا به اصفهان می‌روم.",
+  "ro": "Fardâ be Esfahân miravam.",
+  "lit": "demain · à · Ispahan · je vais"
+ },
+ "0-0-15#4": {
+  "fr": "Aujourd'hui, nous allons au restaurant.",
+  "tgt": "امروز به رستوران می‌رویم.",
+  "ro": "Emruz be resturân miravim.",
+  "lit": "aujourd'hui · à · le restaurant · nous allons"
+ },
+ "0-0-15#5": {
+  "fr": "Hier, j'étais à Chiraz.",
+  "tgt": "دیروز در شیراز بودم.",
+  "ro": "Diruz dar Shirâz budam.",
+  "lit": "hier · à · Chiraz · j'étais"
+ },
+ "0-0-15#6": {
+  "fr": "Je ne suis pas allé au bazar.",
+  "tgt": "من به بازار نرفتم.",
+  "ro": "Man be bâzâr naraftam.",
+  "lit": "je · à · le bazar · je ne suis pas allé"
+ },
+ "0-0-15#7": {
+  "fr": "Demain, vous allez où ?",
+  "tgt": "فردا کجا می‌روید؟",
+  "ro": "Fardâ kojâ miravid?",
+  "lit": "demain · où · vous allez"
+ },
+ "0-0-15#8": {
+  "fr": "Elle est allée à l'aéroport.",
+  "tgt": "او به فرودگاه رفت.",
+  "ro": "U be forudgâh raft.",
+  "lit": "il ou elle · à · l'aéroport · il est allé"
+ },
+ "0-0-15#9": {
+  "fr": "Aujourd'hui, je travaille.",
+  "tgt": "امروز کار می‌کنم.",
+  "ro": "Emruz kâr mikonam.",
+  "lit": "aujourd'hui · le travail · je fais"
+ },
+ "0-0-16": {
+  "title": "Comment allez-vous ?"
+ },
+ "0-0-16#0": {
+  "fr": "Comment allez-vous ?",
+  "tgt": "حالتان چطور است؟",
+  "ro": "Hâletân chetor ast?",
+  "lit": "votre état · comment · il est"
+ },
+ "0-0-16#1": {
+  "fr": "Je vais bien, merci.",
+  "tgt": "خوبم، ممنون.",
+  "ro": "Khubam, mamnun.",
+  "lit": "je vais bien · merci"
+ },
+ "0-0-16#2": {
+  "fr": "Il fait beau aujourd'hui.",
+  "tgt": "امروز هوا خوب است.",
+  "ro": "Emruz havâ khub ast.",
+  "lit": "aujourd'hui · le temps · bon · il est"
+ },
+ "0-0-16#3": {
+  "fr": "Il fait très chaud.",
+  "tgt": "هوا خیلی گرم است.",
+  "ro": "Havâ kheyli garm ast.",
+  "lit": "le temps · très · chaud · il est"
+ },
+ "0-0-16#4": {
+  "fr": "Hier, il faisait froid.",
+  "tgt": "دیروز هوا سرد بود.",
+  "ro": "Diruz havâ sard bud.",
+  "lit": "hier · le temps · froid · était"
+ },
+ "0-0-16#5": {
+  "fr": "Demain, il va pleuvoir ?",
+  "tgt": "آیا فردا هوا بارانی است؟",
+  "ro": "Âyâ fardâ havâ bârâni ast?",
+  "lit": "petit mot de question · demain · le temps · pluvieux · il est"
+ },
+ "0-0-16#6": {
+  "fr": "Aujourd'hui, il y a du soleil.",
+  "tgt": "امروز هوا آفتابی است.",
+  "ro": "Emruz havâ âftâbi ast.",
+  "lit": "aujourd'hui · le temps · ensoleillé · il est"
+ },
+ "0-0-16#7": {
+  "fr": "Je suis fatigué.",
+  "tgt": "من خسته هستم.",
+  "ro": "Man khaste hastam.",
+  "lit": "je · fatigué · je suis"
+ },
+ "0-0-16#8": {
+  "fr": "Comment va votre mère ?",
+  "tgt": "حالِ مادرتان چطور است؟",
+  "ro": "Hâl-e mâdaretân chetor ast?",
+  "lit": "l'état de · votre mère · comment · il est"
+ },
+ "0-0-16#9": {
+  "fr": "Elle va bien.",
+  "tgt": "او خوب است.",
+  "ro": "U khub ast.",
+  "lit": "il ou elle · bon · il est"
+ },
+ "0-0-17": {
+  "title": "J'aime l'Iran"
+ },
+ "0-0-17#0": {
+  "fr": "J'aime le thé.",
+  "tgt": "من چای دوست دارم.",
+  "ro": "Man chây dust dâram.",
+  "lit": "je · du thé · ami · j'ai"
+ },
+ "0-0-17#1": {
+  "fr": "Vous aimez le kebab ?",
+  "tgt": "آیا شما کباب دوست دارید؟",
+  "ro": "Âyâ shomâ kabâb dust dârid?",
+  "lit": "petit mot de question · vous · du kebab · ami · vous avez"
+ },
+ "0-0-17#2": {
+  "fr": "J'aime beaucoup Ispahan.",
+  "tgt": "من اصفهان را خیلی دوست دارم.",
+  "ro": "Man Esfahân râ kheyli dust dâram.",
+  "lit": "je · Ispahan · petit mot de l'objet · très · ami · j'ai"
+ },
+ "0-0-17#3": {
+  "fr": "Ceci ou cela ?",
+  "tgt": "این یا آن؟",
+  "ro": "In yâ ân?",
+  "lit": "ceci · ou · cela"
+ },
+ "0-0-17#4": {
+  "fr": "Je préfère le café.",
+  "tgt": "من قهوه بیشتر دوست دارم.",
+  "ro": "Man ghahve bishtar dust dâram.",
+  "lit": "je · du café · plus · ami · j'ai"
+ },
+ "0-0-17#5": {
+  "fr": "Lequel voulez-vous ?",
+  "tgt": "کدام را می‌خواهید؟",
+  "ro": "Kodâm râ mikhâhid?",
+  "lit": "lequel · petit mot de l'objet · vous voulez"
+ },
+ "0-0-17#6": {
+  "fr": "J'aime la poésie.",
+  "tgt": "من شعر دوست دارم.",
+  "ro": "Man she'r dust dâram.",
+  "lit": "je · la poésie · ami · j'ai"
+ },
+ "0-0-17#7": {
+  "fr": "J'ai un frère.",
+  "tgt": "من یک برادر دارم.",
+  "ro": "Man yek barâdar dâram.",
+  "lit": "je · un · frère · j'ai"
+ },
+ "0-0-17#8": {
+  "fr": "Nous aimons Téhéran.",
+  "tgt": "ما تهران را دوست داریم.",
+  "ro": "Mâ Tehrân râ dust dârim.",
+  "lit": "nous · Téhéran · petit mot de l'objet · ami · nous avons"
+ },
+ "0-0-17#9": {
+  "fr": "Je veux celui-ci.",
+  "tgt": "من این را می‌خواهم.",
+  "ro": "Man in râ mikhâham.",
+  "lit": "je · ceci · petit mot de l'objet · je veux"
+ },
+ "0-0-18": {
+  "title": "À l'hôtel"
+ },
+ "0-0-18#0": {
+  "fr": "J'ai une réservation.",
+  "tgt": "من رزرو دارم.",
+  "ro": "Man rezerv dâram.",
+  "lit": "je · une réservation · j'ai"
+ },
+ "0-0-18#1": {
+  "fr": "Vous avez une chambre ?",
+  "tgt": "آیا اتاق دارید؟",
+  "ro": "Âyâ otâgh dârid?",
+  "lit": "petit mot de question · la chambre · vous avez"
+ },
+ "0-0-18#2": {
+  "fr": "Pour deux nuits.",
+  "tgt": "برای دو شب.",
+  "ro": "Barâye do shab.",
+  "lit": "pour · deux · la nuit"
+ },
+ "0-0-18#3": {
+  "fr": "La clé, s'il vous plaît.",
+  "tgt": "کلید، لطفاً.",
+  "ro": "Kelid, lotfan.",
+  "lit": "la clé · s'il vous plaît"
+ },
+ "0-0-18#4": {
+  "fr": "Le petit déjeuner est à quelle heure ?",
+  "tgt": "صبحانه ساعتِ چند است؟",
+  "ro": "Sobhâne sâ'at-e chand ast?",
+  "lit": "le petit déjeuner · l'heure de · combien · il est"
+ },
+ "0-0-18#5": {
+  "fr": "La chambre est très bonne.",
+  "tgt": "اتاق خیلی خوب است.",
+  "ro": "Otâgh kheyli khub ast.",
+  "lit": "la chambre · très · bon · il est"
+ },
+ "0-0-18#6": {
+  "fr": "Je veux une chambre pour trois nuits.",
+  "tgt": "من یک اتاق برای سه شب می‌خواهم.",
+  "ro": "Man yek otâgh barâye se shab mikhâham.",
+  "lit": "je · une · chambre · pour · trois · la nuit · je veux"
+ },
+ "0-0-18#7": {
+  "fr": "Vous avez une réservation ?",
+  "tgt": "آیا شما رزرو دارید؟",
+  "ro": "Âyâ shomâ rezerv dârid?",
+  "lit": "petit mot de question · vous · une réservation · vous avez"
+ },
+ "0-0-18#8": {
+  "fr": "Le petit déjeuner est délicieux.",
+  "tgt": "صبحانه خوشمزه است.",
+  "ro": "Sobhâne khoshmaze ast.",
+  "lit": "le petit déjeuner · délicieux · il est"
+ },
+ "0-0-18#9": {
+  "fr": "La chambre n'est pas chère.",
+  "tgt": "اتاق گران نیست.",
+  "ro": "Otâgh gerân nist.",
+  "lit": "la chambre · cher · n'est pas"
+ },
+ "0-0-19": {
+  "title": "Je parle un peu persan"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu persan.",
+  "tgt": "من کمی فارسی صحبت می‌کنم.",
+  "ro": "Man kami fârsi sohbat mikonam.",
+  "lit": "je · un peu · le persan · la conversation · je fais"
+ },
+ "0-0-19#1": {
+  "fr": "Vous parlez français ?",
+  "tgt": "آیا شما فرانسه صحبت می‌کنید؟",
+  "ro": "Âyâ shomâ Farânse sohbat mikonid?",
+  "lit": "petit mot de question · vous · le français · la conversation · vous faites"
+ },
+ "0-0-19#2": {
+  "fr": "Je ne comprends pas.",
+  "tgt": "نمی‌فهمم.",
+  "ro": "Nemifahmam.",
+  "lit": "je ne comprends pas"
+ },
+ "0-0-19#3": {
+  "fr": "Lentement, s'il vous plaît.",
+  "tgt": "آهسته، لطفاً.",
+  "ro": "Âheste, lotfan.",
+  "lit": "lentement · s'il vous plaît"
+ },
+ "0-0-19#4": {
+  "fr": "Répétez, s'il vous plaît.",
+  "tgt": "لطفاً، تکرار کنید.",
+  "ro": "Lotfan, tekrâr konid.",
+  "lit": "s'il vous plaît · la répétition · faites"
+ },
+ "0-0-19#5": {
+  "fr": "Je comprends un peu.",
+  "tgt": "کمی می‌فهمم.",
+  "ro": "Kami mifahmam.",
+  "lit": "un peu · je comprends"
+ },
+ "0-0-19#6": {
+  "fr": "Au revoir.",
+  "tgt": "خداحافظ.",
+  "ro": "Khodâhâfez.",
+  "lit": "au revoir"
+ },
+ "0-0-19#7": {
+  "fr": "Merci beaucoup, au revoir.",
+  "tgt": "خیلی ممنون، خداحافظ.",
+  "ro": "Kheyli mamnun, khodâhâfez.",
+  "lit": "très · merci · au revoir"
+ },
+ "0-0-19#8": {
+  "fr": "Mon ami parle persan.",
+  "tgt": "دوستم فارسی صحبت می‌کند.",
+  "ro": "Dustam fârsi sohbat mikonad.",
+  "lit": "mon ami · le persan · la conversation · il fait"
+ },
+ "0-0-19#9": {
+  "fr": "Nous allons à Chiraz demain.",
+  "tgt": "ما فردا به شیراز می‌رویم.",
+  "ro": "Mâ fardâ be Shirâz miravim.",
+  "lit": "nous · demain · à · Chiraz · nous allons"
  }
 }

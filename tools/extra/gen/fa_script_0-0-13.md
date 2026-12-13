@@ -302,7 +302,7 @@ Script écrit par `fa_m1_gen.js` à partir de `fa_m1_plan.js` et `fa_m1_lecons.j
 - **فارسی** — سلام. میدان کجاست؟  *(Salâm. Meydân kojâst?)*
 - **فارسی** — مستقیم بروید، بعد سمتِ راست.  *(Mostaghim beravid, ba'd samt-e râst.)*
 - **فارسی** — آیا دور است؟  *(Âyâ dur ast?)*
-- **فارسی** — نه، دور نیست.  *(Na, dur nist.)*
+- **فارسی** — نه، نزدیک است.  *(Na, nazdik ast.)*
 - **فارسی** — آیا پل سمتِ چپ است؟  *(Âyâ pol samt-e chap ast?)*
 - **فارسی** — بله، پل سمتِ چپ است.  *(Bale, pol samt-e chap ast.)*
 - *(silence 2,0 s)*
@@ -316,9 +316,9 @@ Script écrit par `fa_m1_gen.js` à partir de `fa_m1_plan.js` et `fa_m1_lecons.j
 - **فارسی** — آیا دور است؟  *(Âyâ dur ast?)*
 - *(silence 3,0 s)*
 - **FR** — C'est loin ?
-- **فارسی** — نه، دور نیست.  *(Na, dur nist.)*
+- **فارسی** — نه، نزدیک است.  *(Na, nazdik ast.)*
 - *(silence 3,0 s)*
-- **FR** — Non, ce n'est pas loin.
+- **FR** — Non, c'est près.
 - **فارسی** — آیا پل سمتِ چپ است؟  *(Âyâ pol samt-e chap ast?)*
 - *(silence 3,0 s)*
 - **FR** — Le pont est à gauche ?

@@ -163,11 +163,11 @@ Script écrit par `fa_m1_gen.js` à partir de `fa_m1_plan.js` et `fa_m1_lecons.j
 - *(silence 3,5 s)*
 - **فارسی** — آیا دور است؟  *(Âyâ dur ast?)*
 - *(silence 3,5 s)*
-- **FR** — Non, ce n'est pas loin.
-- **فارسی** — نه، دور نیست.  *(Na, dur nist.)*
-- *(silence 3,0 s)*
-- **فارسی** — نه، دور نیست.  *(Na, dur nist.)*
-- *(silence 3,0 s)*
+- **FR** — Non, c'est près.
+- **فارسی** — نه، نزدیک است.  *(Na, nazdik ast.)*
+- *(silence 3,5 s)*
+- **فارسی** — نه، نزدیک است.  *(Na, nazdik ast.)*
+- *(silence 3,5 s)*
 - **FR** — À toi. La banque est près.
 - *(silence 3,5 s)*
 - **فارسی** — بانک نزدیک است.  *(Bânk nazdik ast.)*
@@ -180,10 +180,10 @@ Script écrit par `fa_m1_gen.js` à partir de `fa_m1_plan.js` et `fa_m1_lecons.j
 - *(silence 3,5 s)*
 - **فارسی** — آیا دور است؟  *(Âyâ dur ast?)*
 - *(silence 3,0 s)*
-- **FR** — Non, ce n'est pas loin.
+- **FR** — Non, c'est près.
 - *(silence 3,5 s)*
-- **فارسی** — نه، دور نیست.  *(Na, dur nist.)*
-- *(silence 2,5 s)*
+- **فارسی** — نه، نزدیک است.  *(Na, nazdik ast.)*
+- *(silence 3,0 s)*
 - **FR** — L'hôtel est très près.
 - *(silence 4,0 s)*
 - **فارسی** — هتل خیلی نزدیک است.  *(Hotel kheyli nazdik ast.)*
@@ -280,10 +280,10 @@ Script écrit par `fa_m1_gen.js` à partir de `fa_m1_plan.js` et `fa_m1_lecons.j
 - *(silence 4,0 s)*
 - **فارسی** — اسمم توماس است.  *(Esmam Tomâs ast.)*
 - *(silence 3,0 s)*
-- **FR** — Non, ce n'est pas loin.
+- **FR** — Non, c'est près.
 - *(silence 3,5 s)*
-- **فارسی** — نه، دور نیست.  *(Na, dur nist.)*
-- *(silence 2,5 s)*
+- **فارسی** — نه، نزدیک است.  *(Na, nazdik ast.)*
+- *(silence 3,0 s)*
 - **FR** — La banque est loin ?
 - *(silence 4,0 s)*
 - **فارسی** — آیا بانک دور است؟  *(Âyâ bânk dur ast?)*
@@ -304,7 +304,7 @@ Script écrit par `fa_m1_gen.js` à partir de `fa_m1_plan.js` et `fa_m1_lecons.j
 - **فارسی** — سلام. آیا اینجا داروخانه هست؟  *(Salâm. Âyâ injâ dârukhâne hast?)*
 - **فارسی** — بله، آنجا داروخانه هست.  *(Bale, ânjâ dârukhâne hast.)*
 - **فارسی** — آیا دور است؟  *(Âyâ dur ast?)*
-- **فارسی** — نه، دور نیست.  *(Na, dur nist.)*
+- **فارسی** — نه، نزدیک است.  *(Na, nazdik ast.)*
 - **فارسی** — مرسی. دستشویی کجاست؟  *(Mersi. Dastshuyi kojâst?)*
 - **فارسی** — آنجا.  *(Ânjâ.)*
 - *(silence 2,0 s)*
@@ -318,9 +318,9 @@ Script écrit par `fa_m1_gen.js` à partir de `fa_m1_plan.js` et `fa_m1_lecons.j
 - **فارسی** — آیا دور است؟  *(Âyâ dur ast?)*
 - *(silence 3,0 s)*
 - **FR** — C'est loin ?
-- **فارسی** — نه، دور نیست.  *(Na, dur nist.)*
+- **فارسی** — نه، نزدیک است.  *(Na, nazdik ast.)*
 - *(silence 3,0 s)*
-- **FR** — Non, ce n'est pas loin.
+- **FR** — Non, c'est près.
 - **فارسی** — مرسی. دستشویی کجاست؟  *(Mersi. Dastshuyi kojâst?)*
 - *(silence 3,0 s)*
 - **FR** — Merci. Où sont les toilettes ?
