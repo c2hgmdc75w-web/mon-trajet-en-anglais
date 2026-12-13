@@ -263,5 +263,270 @@
   "fr": "Mon mari aussi est ici.",
   "tgt": "Eşim de burada.",
   "lit": "mon mari · aussi · ici"
+ },
+ "0-0-5": {
+  "title": "Un thé, s'il vous plaît"
+ },
+ "0-0-5#0": {
+  "fr": "Un thé, s'il vous plaît.",
+  "tgt": "Bir çay, lütfen.",
+  "lit": "un · du thé · s'il vous plaît"
+ },
+ "0-0-5#1": {
+  "fr": "Un café, s'il vous plaît.",
+  "tgt": "Bir kahve, lütfen.",
+  "lit": "un · du café · s'il vous plaît"
+ },
+ "0-0-5#2": {
+  "fr": "Vous voulez un thé ?",
+  "tgt": "Çay istiyor musunuz?",
+  "lit": "du thé · vouloir · petit mot de question pour vous"
+ },
+ "0-0-5#3": {
+  "fr": "Oui, je veux un thé.",
+  "tgt": "Evet, çay istiyorum.",
+  "lit": "oui · du thé · je veux"
+ },
+ "0-0-5#4": {
+  "fr": "Je bois de l'eau.",
+  "tgt": "Su içiyorum.",
+  "lit": "de l'eau · je bois"
+ },
+ "0-0-5#5": {
+  "fr": "Vous buvez du café ?",
+  "tgt": "Kahve içiyor musunuz?",
+  "lit": "du café · boire · petit mot de question pour vous"
+ },
+ "0-0-5#6": {
+  "fr": "Non, je bois du thé.",
+  "tgt": "Hayır, çay içiyorum.",
+  "lit": "non · du thé · je bois"
+ },
+ "0-0-5#7": {
+  "fr": "Il boit du café.",
+  "tgt": "O kahve içiyor.",
+  "lit": "il · du café · boire"
+ },
+ "0-0-5#8": {
+  "fr": "De l'eau, s'il vous plaît.",
+  "tgt": "Bir su, lütfen.",
+  "lit": "un · de l'eau · s'il vous plaît"
+ },
+ "0-0-5#9": {
+  "fr": "Merci !",
+  "tgt": "Teşekkürler!",
+  "lit": "merci"
+ },
+ "0-0-6": {
+  "title": "C'est bon !"
+ },
+ "0-0-6#0": {
+  "fr": "Le thé est chaud.",
+  "tgt": "Çay sıcak.",
+  "lit": "le thé · chaud"
+ },
+ "0-0-6#1": {
+  "fr": "La soupe est très bonne.",
+  "tgt": "Çorba çok güzel.",
+  "lit": "la soupe · très · bon"
+ },
+ "0-0-6#2": {
+  "fr": "L'eau est froide.",
+  "tgt": "Su soğuk.",
+  "lit": "l'eau · froid"
+ },
+ "0-0-6#3": {
+  "fr": "Le café est cher.",
+  "tgt": "Kahve pahalı.",
+  "lit": "le café · cher"
+ },
+ "0-0-6#4": {
+  "fr": "Le thé n'est pas cher.",
+  "tgt": "Çay ucuz.",
+  "lit": "le thé · pas cher"
+ },
+ "0-0-6#5": {
+  "fr": "La soupe n'est pas chaude.",
+  "tgt": "Çorba sıcak değil.",
+  "lit": "la soupe · chaud · ne pas"
+ },
+ "0-0-6#6": {
+  "fr": "Le café n'est pas froid.",
+  "tgt": "Kahve soğuk değil.",
+  "lit": "le café · froid · ne pas"
+ },
+ "0-0-6#7": {
+  "fr": "La soupe est bonne ?",
+  "tgt": "Çorba güzel mi?",
+  "lit": "la soupe · bon · petit mot de question"
+ },
+ "0-0-6#8": {
+  "fr": "Oui, très bonne.",
+  "tgt": "Evet, çok güzel.",
+  "lit": "oui · très · bon"
+ },
+ "0-0-6#9": {
+  "fr": "Une soupe, s'il vous plaît.",
+  "tgt": "Bir çorba, lütfen.",
+  "lit": "un · la soupe · s'il vous plaît"
+ },
+ "0-0-7": {
+  "title": "Au marché"
+ },
+ "0-0-7#0": {
+  "fr": "J'achète du pain.",
+  "tgt": "Ekmek alıyorum.",
+  "lit": "du pain · j'achète"
+ },
+ "0-0-7#1": {
+  "fr": "Le pain, c'est combien ?",
+  "tgt": "Ekmek ne kadar?",
+  "lit": "le pain · combien"
+ },
+ "0-0-7#2": {
+  "fr": "Vous achetez du fromage ?",
+  "tgt": "Peynir alıyor musunuz?",
+  "lit": "du fromage · acheter · petit mot de question pour vous"
+ },
+ "0-0-7#3": {
+  "fr": "Oui, j'achète du fromage et du pain.",
+  "tgt": "Evet, peynir ve ekmek alıyorum.",
+  "lit": "oui · du fromage · et · du pain · j'achète"
+ },
+ "0-0-7#4": {
+  "fr": "Un simit, s'il vous plaît.",
+  "tgt": "Bir simit, lütfen.",
+  "lit": "un · le simit · s'il vous plaît"
+ },
+ "0-0-7#5": {
+  "fr": "Ça, c'est combien ?",
+  "tgt": "Bu ne kadar?",
+  "lit": "ça · combien"
+ },
+ "0-0-7#6": {
+  "fr": "Le fromage est cher ?",
+  "tgt": "Peynir pahalı mı?",
+  "lit": "le fromage · cher · petit mot de question"
+ },
+ "0-0-7#7": {
+  "fr": "Elle achète des pommes.",
+  "tgt": "O elma alıyor.",
+  "lit": "elle · des pommes · acheter"
+ },
+ "0-0-7#8": {
+  "fr": "Voilà, du pain et du fromage.",
+  "tgt": "Buyurun, ekmek ve peynir.",
+  "lit": "voilà · du pain · et · du fromage"
+ },
+ "0-0-7#9": {
+  "fr": "Le simit n'est pas cher.",
+  "tgt": "Simit ucuz.",
+  "lit": "le simit · pas cher"
+ },
+ "0-0-8": {
+  "title": "Compter jusqu'à dix"
+ },
+ "0-0-8#0": {
+  "fr": "Un, deux, trois.",
+  "tgt": "Bir, iki, üç.",
+  "lit": "un · deux · trois"
+ },
+ "0-0-8#1": {
+  "fr": "Quatre, cinq.",
+  "tgt": "Dört, beş.",
+  "lit": "quatre · cinq"
+ },
+ "0-0-8#2": {
+  "fr": "Le pain coûte cinq liras.",
+  "tgt": "Ekmek beş lira.",
+  "lit": "le pain · cinq · lira"
+ },
+ "0-0-8#3": {
+  "fr": "Deux simits, s'il vous plaît.",
+  "tgt": "İki simit, lütfen.",
+  "lit": "deux · simit · s'il vous plaît"
+ },
+ "0-0-8#4": {
+  "fr": "Trois thés, s'il vous plaît.",
+  "tgt": "Üç çay, lütfen.",
+  "lit": "trois · thé · s'il vous plaît"
+ },
+ "0-0-8#5": {
+  "fr": "C'est combien ? Dix liras.",
+  "tgt": "Ne kadar? On lira.",
+  "lit": "combien · dix · lira"
+ },
+ "0-0-8#6": {
+  "fr": "Quatre pommes, s'il vous plaît.",
+  "tgt": "Dört elma, lütfen.",
+  "lit": "quatre · pomme · s'il vous plaît"
+ },
+ "0-0-8#7": {
+  "fr": "J'achète deux pains.",
+  "tgt": "İki ekmek alıyorum.",
+  "lit": "deux · pain · j'achète"
+ },
+ "0-0-8#8": {
+  "fr": "Cinq liras, voilà.",
+  "tgt": "Beş lira, buyurun.",
+  "lit": "cinq · lira · voilà"
+ },
+ "0-0-8#9": {
+  "fr": "Le simit coûte dix liras.",
+  "tgt": "Simit on lira.",
+  "lit": "le simit · dix · lira"
+ },
+ "0-0-9": {
+  "title": "Au café"
+ },
+ "0-0-9#0": {
+  "fr": "Un café au lait, s'il vous plaît.",
+  "tgt": "Bir sütlü kahve, lütfen.",
+  "lit": "un · au lait · du café · s'il vous plaît"
+ },
+ "0-0-9#1": {
+  "fr": "Un thé sans sucre, s'il vous plaît.",
+  "tgt": "Bir şekersiz çay, lütfen.",
+  "lit": "un · sans sucre · du thé · s'il vous plaît"
+ },
+ "0-0-9#2": {
+  "fr": "Encore un thé, s'il vous plaît.",
+  "tgt": "Bir çay daha, lütfen.",
+  "lit": "un · du thé · encore · s'il vous plaît"
+ },
+ "0-0-9#3": {
+  "fr": "L'addition, s'il vous plaît.",
+  "tgt": "Hesap, lütfen.",
+  "lit": "l'addition · s'il vous plaît"
+ },
+ "0-0-9#4": {
+  "fr": "Bon appétit !",
+  "tgt": "Afiyet olsun!",
+  "lit": "bon appétit"
+ },
+ "0-0-9#5": {
+  "fr": "Santé !",
+  "tgt": "Şerefe!",
+  "lit": "santé"
+ },
+ "0-0-9#6": {
+  "fr": "Vous voulez un café au lait ?",
+  "tgt": "Sütlü kahve istiyor musunuz?",
+  "lit": "au lait · du café · vouloir · petit mot de question pour vous"
+ },
+ "0-0-9#7": {
+  "fr": "Merci, je n'en veux pas.",
+  "tgt": "Teşekkürler, istemiyorum.",
+  "lit": "merci · je ne veux pas"
+ },
+ "0-0-9#8": {
+  "fr": "Je bois du café sans sucre.",
+  "tgt": "Şekersiz kahve içiyorum.",
+  "lit": "sans sucre · du café · je bois"
+ },
+ "0-0-9#9": {
+  "fr": "Le café au lait est très bon.",
+  "tgt": "Sütlü kahve çok güzel.",
+  "lit": "au lait · le café · très · bon"
  }
 }
