@@ -313,5 +313,320 @@
   "tgt": "ما به هتل نمی‌رویم.",
   "ro": "Mâ be hotel nemiravim.",
   "lit": "nous · à · l'hôtel · nous n'allons pas"
+ },
+ "0-0-5": {
+  "title": "Ma famille"
+ },
+ "0-0-5#0": {
+  "fr": "Voici mon ami.",
+  "tgt": "این دوستم است.",
+  "ro": "In dustam ast.",
+  "lit": "ceci · mon ami · il est"
+ },
+ "0-0-5#1": {
+  "fr": "Voici ma femme.",
+  "tgt": "این همسرم است.",
+  "ro": "In hamsaram ast.",
+  "lit": "ceci · ma femme · il est"
+ },
+ "0-0-5#2": {
+  "fr": "Mon frère habite à Paris.",
+  "tgt": "برادرم در پاریس زندگی می‌کند.",
+  "ro": "Barâdaram dar Pâris zendegi mikonad.",
+  "lit": "mon frère · à · Paris · la vie · il fait"
+ },
+ "0-0-5#3": {
+  "fr": "Je vais au bazar avec ma sœur.",
+  "tgt": "من با خواهرم به بازار می‌روم.",
+  "ro": "Man bâ khâharam be bâzâr miravam.",
+  "lit": "je · avec · ma sœur · à · le bazar · je vais"
+ },
+ "0-0-5#4": {
+  "fr": "Ma mère est iranienne.",
+  "tgt": "مادرم ایرانی است.",
+  "ro": "Mâdaram irâni ast.",
+  "lit": "ma mère · iranienne · il est"
+ },
+ "0-0-5#5": {
+  "fr": "Mon père est de Chiraz.",
+  "tgt": "پدرم از شیراز است.",
+  "ro": "Pedaram az Shirâz ast.",
+  "lit": "mon père · de · Chiraz · il est"
+ },
+ "0-0-5#6": {
+  "fr": "Voici ma sœur, elle habite à Téhéran.",
+  "tgt": "این خواهرم است، او در تهران زندگی می‌کند.",
+  "ro": "In khâharam ast, u dar Tehrân zendegi mikonad.",
+  "lit": "ceci · ma sœur · il est · il ou elle · à · Téhéran · la vie · il fait"
+ },
+ "0-0-5#7": {
+  "fr": "Ma femme va à l'aéroport.",
+  "tgt": "همسرم به فرودگاه می‌رود.",
+  "ro": "Hamsaram be forudgâh miravad.",
+  "lit": "ma femme · à · l'aéroport · il va"
+ },
+ "0-0-5#8": {
+  "fr": "Nous allons à Ispahan avec mon frère.",
+  "tgt": "ما با برادرم به اصفهان می‌رویم.",
+  "ro": "Mâ bâ barâdaram be Esfahân miravim.",
+  "lit": "nous · avec · mon frère · à · Ispahan · nous allons"
+ },
+ "0-0-5#9": {
+  "fr": "Mon amie est française.",
+  "tgt": "دوستم فرانسوی است.",
+  "ro": "Dustam farânsavi ast.",
+  "lit": "mon amie · française · il est"
+ },
+ "0-0-6": {
+  "title": "Un thé, s'il vous plaît"
+ },
+ "0-0-6#0": {
+  "fr": "Je veux du thé.",
+  "tgt": "من چای می‌خواهم.",
+  "ro": "Man chây mikhâham.",
+  "lit": "je · du thé · je veux"
+ },
+ "0-0-6#1": {
+  "fr": "Un café, s'il vous plaît.",
+  "tgt": "قهوه، لطفاً.",
+  "ro": "Ghahve, lotfan.",
+  "lit": "du café · s'il vous plaît"
+ },
+ "0-0-6#2": {
+  "fr": "Vous voulez du thé ?",
+  "tgt": "آیا شما چای می‌خواهید؟",
+  "ro": "Âyâ shomâ chây mikhâhid?",
+  "lit": "petit mot de question · vous · du thé · vous voulez"
+ },
+ "0-0-6#3": {
+  "fr": "Je bois de l'eau.",
+  "tgt": "من آب می‌خورم.",
+  "ro": "Man âb mikhoram.",
+  "lit": "je · de l'eau · je bois"
+ },
+ "0-0-6#4": {
+  "fr": "Non, merci.",
+  "tgt": "نه، مرسی.",
+  "ro": "Na, mersi.",
+  "lit": "non · merci"
+ },
+ "0-0-6#5": {
+  "fr": "Je veux de l'eau, s'il vous plaît.",
+  "tgt": "من آب می‌خواهم، لطفاً.",
+  "ro": "Man âb mikhâham, lotfan.",
+  "lit": "je · de l'eau · je veux · s'il vous plaît"
+ },
+ "0-0-6#6": {
+  "fr": "Je ne bois pas de café.",
+  "tgt": "من قهوه نمی‌خورم.",
+  "ro": "Man ghahve nemikhoram.",
+  "lit": "je · du café · je ne bois pas"
+ },
+ "0-0-6#7": {
+  "fr": "Vous voulez du thé ou du café ?",
+  "tgt": "آیا شما چای یا قهوه می‌خواهید؟",
+  "ro": "Âyâ shomâ chây yâ ghahve mikhâhid?",
+  "lit": "petit mot de question · vous · du thé · ou · du café · vous voulez"
+ },
+ "0-0-6#8": {
+  "fr": "Oui, du thé, merci.",
+  "tgt": "بله، چای، ممنون.",
+  "ro": "Bale, chây, mamnun.",
+  "lit": "oui · du thé · merci"
+ },
+ "0-0-6#9": {
+  "fr": "Ma femme veut du café.",
+  "tgt": "همسرم قهوه می‌خواهد.",
+  "ro": "Hamsaram ghahve mikhâhad.",
+  "lit": "ma femme · du café · il veut"
+ },
+ "0-0-7": {
+  "title": "Le thé est chaud"
+ },
+ "0-0-7#0": {
+  "fr": "Le thé est chaud.",
+  "tgt": "چای گرم است.",
+  "ro": "Chây garm ast.",
+  "lit": "du thé · chaud · il est"
+ },
+ "0-0-7#1": {
+  "fr": "L'eau est froide.",
+  "tgt": "آب سرد است.",
+  "ro": "Âb sard ast.",
+  "lit": "de l'eau · froid · il est"
+ },
+ "0-0-7#2": {
+  "fr": "Le café est très bon.",
+  "tgt": "قهوه خیلی خوب است.",
+  "ro": "Ghahve kheyli khub ast.",
+  "lit": "du café · très · bon · il est"
+ },
+ "0-0-7#3": {
+  "fr": "Ce n'est pas cher.",
+  "tgt": "گران نیست.",
+  "ro": "Gerân nist.",
+  "lit": "cher · n'est pas"
+ },
+ "0-0-7#4": {
+  "fr": "C'est très cher.",
+  "tgt": "خیلی گران است.",
+  "ro": "Kheyli gerân ast.",
+  "lit": "très · cher · il est"
+ },
+ "0-0-7#5": {
+  "fr": "Le thé n'est pas chaud.",
+  "tgt": "چای گرم نیست.",
+  "ro": "Chây garm nist.",
+  "lit": "du thé · chaud · n'est pas"
+ },
+ "0-0-7#6": {
+  "fr": "Le café est froid ?",
+  "tgt": "آیا قهوه سرد است؟",
+  "ro": "Âyâ ghahve sard ast?",
+  "lit": "petit mot de question · du café · froid · il est"
+ },
+ "0-0-7#7": {
+  "fr": "C'est délicieux.",
+  "tgt": "خوشمزه است.",
+  "ro": "Khoshmaze ast.",
+  "lit": "délicieux · il est"
+ },
+ "0-0-7#8": {
+  "fr": "Le restaurant est très bon.",
+  "tgt": "رستوران خیلی خوب است.",
+  "ro": "Resturân kheyli khub ast.",
+  "lit": "le restaurant · très · bon · il est"
+ },
+ "0-0-7#9": {
+  "fr": "L'hôtel est bon marché.",
+  "tgt": "هتل ارزان است.",
+  "ro": "Hotel arzân ast.",
+  "lit": "l'hôtel · pas cher · il est"
+ },
+ "0-0-8": {
+  "title": "Combien ça coûte ?"
+ },
+ "0-0-8#0": {
+  "fr": "C'est combien ?",
+  "tgt": "این چند است؟",
+  "ro": "In chand ast?",
+  "lit": "ceci · combien · il est"
+ },
+ "0-0-8#1": {
+  "fr": "Deux thés, s'il vous plaît.",
+  "tgt": "دو چای، لطفاً.",
+  "ro": "Do chây, lotfan.",
+  "lit": "deux · thé · s'il vous plaît"
+ },
+ "0-0-8#2": {
+  "fr": "Trois cafés, s'il vous plaît.",
+  "tgt": "سه قهوه، لطفاً.",
+  "ro": "Se ghahve, lotfan.",
+  "lit": "trois · café · s'il vous plaît"
+ },
+ "0-0-8#3": {
+  "fr": "Cinq mille tomans.",
+  "tgt": "پنج هزار تومان.",
+  "ro": "Panj hezâr tomân.",
+  "lit": "cinq · mille · toman"
+ },
+ "0-0-8#4": {
+  "fr": "Le thé, c'est combien ?",
+  "tgt": "چای چند است؟",
+  "ro": "Chây chand ast?",
+  "lit": "du thé · combien · il est"
+ },
+ "0-0-8#5": {
+  "fr": "Deux mille tomans.",
+  "tgt": "دو هزار تومان.",
+  "ro": "Do hezâr tomân.",
+  "lit": "deux · mille · toman"
+ },
+ "0-0-8#6": {
+  "fr": "Je veux quatre cafés.",
+  "tgt": "من چهار قهوه می‌خواهم.",
+  "ro": "Man chahâr ghahve mikhâham.",
+  "lit": "je · quatre · café · je veux"
+ },
+ "0-0-8#7": {
+  "fr": "Quatre mille tomans, c'est cher.",
+  "tgt": "چهار هزار تومان گران است.",
+  "ro": "Chahâr hezâr tomân gerân ast.",
+  "lit": "quatre · mille · toman · cher · il est"
+ },
+ "0-0-8#8": {
+  "fr": "Un thé et deux cafés.",
+  "tgt": "یک چای و دو قهوه.",
+  "ro": "Yek chây o do ghahve.",
+  "lit": "un · thé · et · deux · café"
+ },
+ "0-0-8#9": {
+  "fr": "Nous voulons cinq thés.",
+  "tgt": "ما پنج چای می‌خواهیم.",
+  "ro": "Mâ panj chây mikhâhim.",
+  "lit": "nous · cinq · thé · nous voulons"
+ },
+ "0-0-9": {
+  "title": "Au salon de thé"
+ },
+ "0-0-9#0": {
+  "fr": "Je vous en prie, du thé.",
+  "tgt": "بفرمایید، چای.",
+  "ro": "Befarmâyid, chây.",
+  "lit": "je vous en prie · du thé"
+ },
+ "0-0-9#1": {
+  "fr": "Un thé sans sucre, s'il vous plaît.",
+  "tgt": "یک چای بدونِ شکر، لطفاً.",
+  "ro": "Yek chây bedun-e shekar, lotfan.",
+  "lit": "un · thé · sans · du sucre · s'il vous plaît"
+ },
+ "0-0-9#2": {
+  "fr": "Du pain et du fromage, s'il vous plaît.",
+  "tgt": "نان و پنیر، لطفاً.",
+  "ro": "Nân o panir, lotfan.",
+  "lit": "du pain · et · du fromage · s'il vous plaît"
+ },
+ "0-0-9#3": {
+  "fr": "L'addition, s'il vous plaît.",
+  "tgt": "حساب، لطفاً.",
+  "ro": "Hesâb, lotfan.",
+  "lit": "l'addition · s'il vous plaît"
+ },
+ "0-0-9#4": {
+  "fr": "Le salon de thé est très bon.",
+  "tgt": "چایخانه خیلی خوب است.",
+  "ro": "Châykhâne kheyli khub ast.",
+  "lit": "le salon de thé · très · bon · il est"
+ },
+ "0-0-9#5": {
+  "fr": "Vous voulez du sucre ?",
+  "tgt": "آیا شما شکر می‌خواهید؟",
+  "ro": "Âyâ shomâ shekar mikhâhid?",
+  "lit": "petit mot de question · vous · du sucre · vous voulez"
+ },
+ "0-0-9#6": {
+  "fr": "Non merci, sans sucre.",
+  "tgt": "نه، مرسی، بدونِ شکر.",
+  "ro": "Na, mersi, bedun-e shekar.",
+  "lit": "non · merci · sans · du sucre"
+ },
+ "0-0-9#7": {
+  "fr": "Nous allons au salon de thé.",
+  "tgt": "ما به چایخانه می‌رویم.",
+  "ro": "Mâ be châykhâne miravim.",
+  "lit": "nous · à · le salon de thé · nous allons"
+ },
+ "0-0-9#8": {
+  "fr": "Le fromage est délicieux.",
+  "tgt": "پنیر خوشمزه است.",
+  "ro": "Panir khoshmaze ast.",
+  "lit": "du fromage · délicieux · il est"
+ },
+ "0-0-9#9": {
+  "fr": "Une table, s'il vous plaît.",
+  "tgt": "میز، لطفاً.",
+  "ro": "Miz, lotfan.",
+  "lit": "une table · s'il vous plaît"
  }
 }

@@ -113,7 +113,7 @@ module.exports = [
    ear: 'Le son de gorge ou le son de gare : sept mots à reconnaître.',
    elements: [['je veux', 'می‌خواهم', 'mikhâham'], ['vous voulez', 'می‌خواهید', 'mikhâhid'], ['du thé', 'چای', 'chây'], ['du café', 'قهوه', 'ghahve'], ["de l'eau", 'آب', 'âb'],
      ['je bois', 'می‌خورم', 'mikhoram', 'le même verbe pour manger et pour boire'], ["s'il vous plaît", 'لطفاً', 'lotfan'], ['merci', 'مرسی', 'mersi', 'venu du français'], ['merci', 'ممنون', 'mamnun']],
-   forms: [['je ne bois pas', 'نمی‌خورم', 'nemikhoram'], ['il veut', 'می‌خواهد', 'mikhâhad']],
+   forms: [['je ne bois pas', 'نمی‌خورم', 'nemikhoram'], ['il veut', 'می‌خواهد', 'mikhâhad'], ['il ne boit pas', 'نمی‌خورد', 'nemikhorad']],
    phrases: [['Je veux du thé.', 'je|من · du thé|چای · je veux|می‌خواهم'], ["Un café, s'il vous plaît.", "du café|قهوه, · s'il vous plaît|لطفاً"],
      ['Vous voulez du thé ?', `${Q}|آیا · vous|شما · du thé|چای · vous voulez|می‌خواهید`], ["Je bois de l'eau.", "je|من · de l'eau|آب · je bois|می‌خورم"],
      ['Non, merci.', 'non|نه, · merci|مرسی'], ["Je veux de l'eau, s'il vous plaît.", "je|من · de l'eau|آب · je veux|می‌خواهم, · s'il vous plaît|لطفاً"],
