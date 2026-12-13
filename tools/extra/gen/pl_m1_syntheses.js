@@ -23,7 +23,12 @@ const S = {
    title: 'Ce que tu sais déjà pour te déplacer',
    example: 'Il fait chaud. — Jest <b>ciepło</b>.',
    body: "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, pour demander où est quelque chose, on dit où, puis est, puis la chose. Où est le métro ? se dit « gdzie jest metro ». Deuxièmement, aller se dit de deux façons. Avec un véhicule, je vais se dit « jadę ». À pied, je vais se dit « idę ». Troisièmement, pour dire en tram ou en bus, pas de petit mot : c'est la fin du mot qui change. En tram se dit « tramwajem ». Quatrièmement, pour dire où l'on va, on apprend des blocs. Au centre se dit « do centrum ». Au parc se dit « do parku ». Enfin, pour le temps qu'il fait, pas de il : on dit est chaud, ou tombe la pluie. Il fait chaud se dit « jest ciepło ». Il pleut se dit « pada deszcz ».",
-   lit: 'est · chaud' },
+   lit: 'être · chaud' },
+ '0-0-19': {
+   title: 'Ce que tu sais déjà : le bilan du premier module',
+   example: "J'apprends le polonais. — <b>Uczę się</b> polskiego.",
+   body: "Tu as fini le premier module. Voici l'essentiel des cinq dernières leçons. Premièrement, avoir change de fin comme les autres verbes. J'ai se dit « mam ». Tu as se dit « masz ». Il a se dit « ma ». Deuxièmement, pour dire quand, on apprend des blocs. Samedi se dit « w sobotę ». Le soir se dit « wieczorem ». Troisièmement, après je veux, le verbe ne change pas. Je veux voir la vieille ville se dit « chcę zobaczyć Stare Miasto ». Quatrièmement, au passé, la fin dépend de qui parle. Un homme dit « byłem ». Une femme dit « byłam ». Enfin, la fin de beaucoup de mots change selon ce qui vient avant. Ne cherche pas encore de règle : continue d'apprendre des blocs entiers, comme « nie mam czasu », ou « uczę się polskiego ».",
+   lit: "j'apprends · le polonais" },
 };
 // les passages entre « » sont dits tels quels par la voix polonaise
 for (const t of Object.values(S)) { t.say = {}; for (const m of t.body.matchAll(/«\s*([^»]+?)\s*»/g)) t.say[m[1]] = m[1]; }

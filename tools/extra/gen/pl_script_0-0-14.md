@@ -100,7 +100,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **FR** — Traduction mot à mot.
 - **FR** — quel
 - **PL** — jaka
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — le temps qu'il fait
 - **PL** — pogoda
@@ -119,7 +119,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **FR** — Traduction mot à mot.
 - **FR** — aujourd'hui
 - **PL** — dzisiaj
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — beau
 - **PL** — ładna

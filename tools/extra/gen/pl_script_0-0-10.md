@@ -95,7 +95,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **FR** — Traduction mot à mot.
 - **FR** — où
 - **PL** — gdzie
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — le métro
 - **PL** — metro
@@ -167,7 +167,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **PL** — przepraszam
 - **FR** — où
 - **PL** — gdzie
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — l'arrêt
 - **PL** — przystanek

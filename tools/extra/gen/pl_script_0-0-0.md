@@ -119,7 +119,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **FR** — Traduction mot à mot.
 - **FR** — il
 - **PL** — on
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — ici
 - **PL** — tutaj
@@ -221,7 +221,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **PL** — on
 - **FR** — aussi
 - **PL** — też
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — ici
 - **PL** — tutaj

@@ -109,7 +109,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **FR** — Traduction mot à mot.
 - **FR** — ça
 - **PL** — to
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — mon frère
 - **PL** — mój brat
@@ -137,7 +137,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **FR** — Traduction mot à mot.
 - **FR** — ça
 - **PL** — to
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — ma sœur
 - **PL** — moja siostra
@@ -257,7 +257,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **PL** — kto
 - **FR** — ça
 - **PL** — to
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — Mot à mot : qui ça est ?
 - **FR** — À toi. C'est qui ?

@@ -118,7 +118,7 @@
    "title": "Ce que tu sais déjà pour te déplacer",
    "example": "Il fait chaud. — Jest <b>ciepło</b>.",
    "body": "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, pour demander où est quelque chose, on dit où, puis est, puis la chose. Où est le métro ? se dit « gdzie jest metro ». Deuxièmement, aller se dit de deux façons. Avec un véhicule, je vais se dit « jadę ». À pied, je vais se dit « idę ». Troisièmement, pour dire en tram ou en bus, pas de petit mot : c'est la fin du mot qui change. En tram se dit « tramwajem ». Quatrièmement, pour dire où l'on va, on apprend des blocs. Au centre se dit « do centrum ». Au parc se dit « do parku ». Enfin, pour le temps qu'il fait, pas de il : on dit est chaud, ou tombe la pluie. Il fait chaud se dit « jest ciepło ». Il pleut se dit « pada deszcz ».",
-   "lit": "est · chaud",
+   "lit": "être · chaud",
    "say": {
     "gdzie jest metro": "gdzie jest metro",
     "jadę": "jadę",
@@ -131,24 +131,21 @@
    }
   },
   "0-0-19": {
-   "title": "Ce que tu sais déjà : leçons 16 à 20",
-   "example": "Pardon, vous pouvez répéter ? — <b>Przepraszam</b>, może pan powtórzyć?",
-   "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, pour demander l'heure, on dit « która godzina ? », et pour un rendez-vous, « o ósmej », à huit heures. Deuxièmement, « chcę » veut dire je veux, et beaucoup de verbes finissent pareil avec je : « idę », je vais, « mogę », je peux. Troisièmement, après être, le métier change sa fin : « jestem studentem », je suis étudiant. Quatrièmement, « też » veut dire aussi et « tylko » veut dire seulement : « ja też », moi aussi, « tylko herbatę », seulement un thé. Enfin, les formules magiques : « proszę », s'il vous plaît, « dziękuję », merci, « przepraszam », pardon. Tu as maintenant de quoi te débrouiller dans les situations de tous les jours.",
-   "lit": "pardon · peut · monsieur · répéter",
+   "title": "Ce que tu sais déjà : le bilan du premier module",
+   "example": "J'apprends le polonais. — <b>Uczę się</b> polskiego.",
+   "body": "Tu as fini le premier module. Voici l'essentiel des cinq dernières leçons. Premièrement, avoir change de fin comme les autres verbes. J'ai se dit « mam ». Tu as se dit « masz ». Il a se dit « ma ». Deuxièmement, pour dire quand, on apprend des blocs. Samedi se dit « w sobotę ». Le soir se dit « wieczorem ». Troisièmement, après je veux, le verbe ne change pas. Je veux voir la vieille ville se dit « chcę zobaczyć Stare Miasto ». Quatrièmement, au passé, la fin dépend de qui parle. Un homme dit « byłem ». Une femme dit « byłam ». Enfin, la fin de beaucoup de mots change selon ce qui vient avant. Ne cherche pas encore de règle : continue d'apprendre des blocs entiers, comme « nie mam czasu », ou « uczę się polskiego ».",
+   "lit": "j'apprends · le polonais",
    "say": {
-    "która godzina ?": "która godzina?",
-    "o ósmej": "o ósmej",
-    "chcę": "chcę",
-    "idę": "idę",
-    "mogę": "mogę",
-    "jestem studentem": "jestem studentem",
-    "też": "też",
-    "tylko": "tylko",
-    "ja też": "ja też",
-    "tylko herbatę": "tylko herbatę",
-    "proszę": "proszę",
-    "dziękuję": "dziękuję",
-    "przepraszam": "przepraszam"
+    "mam": "mam",
+    "masz": "masz",
+    "ma": "ma",
+    "w sobotę": "w sobotę",
+    "wieczorem": "wieczorem",
+    "chcę zobaczyć Stare Miasto": "chcę zobaczyć Stare Miasto",
+    "byłem": "byłem",
+    "byłam": "byłam",
+    "nie mam czasu": "nie mam czasu",
+    "uczę się polskiego": "uczę się polskiego"
    }
   }
  },

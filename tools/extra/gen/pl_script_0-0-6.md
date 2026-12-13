@@ -100,7 +100,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **FR** — Traduction mot à mot.
 - **FR** — le café
 - **PL** — kawa
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — bon
 - **PL** — dobra
@@ -161,7 +161,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **FR** — Traduction mot à mot.
 - **FR** — le thé
 - **PL** — herbata
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — très
 - **PL** — bardzo
@@ -255,7 +255,7 @@ Script écrit par `pl_m1_gen.js` à partir de `pl_m1_plan.js` et `pl_m1_lecons.j
 - **PL** — czy
 - **FR** — la soupe
 - **PL** — zupa
-- **FR** — est
+- **FR** — être
 - **PL** — jest
 - **FR** — bonne
 - **PL** — dobra
