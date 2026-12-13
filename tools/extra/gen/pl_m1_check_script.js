@@ -66,7 +66,7 @@ const conv = inSec(/^Petite conversation/i).filter(s => s[0] === 'z').length; if
 const PLWORD = /\b(jestem|jesteś|jest|czy|tak|nie|dzień|dobry|cześć|dziękuję|proszę|poproszę|przepraszam|mieszkam|polsku|francusku|smacznego|pierogi?)\b/i;
 for (const f of steps.filter(s => s[0] === 'f')) {
   if (/[ąćęłńśźżĄĆĘŁŃŚŹŻ]/.test(f[1])) err.push(`ligne ${f[2]} : lettre polonaise dans une ligne FR (la voix française la lirait mal) : dire le mot par une ligne PL`);
-  { const w = f[1].replace(/\bdes pierogi\b|\bles pierogi\b/g, '').match(PLWORD); if (w) err.push(`ligne ${f[2]} : mot polonais « ${w[0]} » dans une ligne FR`); }
+  { const w = f[1].replace(/\b(des|les) pierogi\b/gi, '').match(PLWORD); if (w) err.push(`ligne ${f[2]} : mot polonais « ${w[0]} » dans une ligne FR`); }
   if (/[\[\]()\/=*_«»]/.test(f[1])) err.push(`ligne ${f[2]} : pas de crochets, parenthèses, guillemets ou symboles dans le français (lu à voix haute)`);
   if (/\d/.test(f[1])) err.push(`ligne ${f[2]} : pas de chiffres dans le français (écrire les nombres en lettres)`);
   if (/mélodi/i.test(f[1])) err.push(`ligne ${f[2]} : « mélodie » est déformé par la voix française`);

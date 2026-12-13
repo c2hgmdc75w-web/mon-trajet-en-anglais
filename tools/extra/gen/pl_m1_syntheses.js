@@ -19,11 +19,22 @@ const S = {
    example: "Un café au lait, s'il vous plaît. — Poproszę <b>kawę</b> z mlekiem.",
    body: "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, après je voudrais, je veux ou je bois, certains mots changent de fin. Le café se dit « kawa ». Un café, s'il vous plaît, se dit « poproszę kawę ». Deuxièmement, en polonais, le café, le thé, l'eau et la soupe sont féminins. Alors bon, chaud ou cher finissent aussi par un a. Le café est bon se dit « kawa jest dobra ». Troisièmement, pour demander un prix, on dit combien, puis coûte, puis la chose. Le pain, c'est combien ? se dit « ile kosztuje chleb ». Quatrièmement, le mot zloty change selon le nombre. Après deux, trois et quatre, on dit « złote ». Après cinq et plus, on dit « złotych ». Enfin, un petit mot sert à tout : voilà, s'il te plaît, je t'en prie. Il se dit « proszę ».",
    lit: 'je voudrais · du café · au lait' },
+ '0-0-14': {
+   title: 'Ce que tu sais déjà pour te déplacer',
+   example: 'Il fait chaud. — Jest <b>ciepło</b>.',
+   body: "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, pour demander où est quelque chose, on dit où, puis est, puis la chose. Où est le métro ? se dit « gdzie jest metro ». Deuxièmement, aller se dit de deux façons. Avec un véhicule, je vais se dit « jadę ». À pied, je vais se dit « idę ». Troisièmement, pour dire en tram ou en bus, pas de petit mot : c'est la fin du mot qui change. En tram se dit « tramwajem ». Quatrièmement, pour dire où l'on va, on apprend des blocs. Au centre se dit « do centrum ». Au parc se dit « do parku ». Enfin, pour le temps qu'il fait, pas de il : on dit est chaud, ou tombe la pluie. Il fait chaud se dit « jest ciepło ». Il pleut se dit « pada deszcz ».",
+   lit: 'est · chaud' },
 };
 // les passages entre « » sont dits tels quels par la voix polonaise
 for (const t of Object.values(S)) { t.say = {}; for (const m of t.body.matchAll(/«\s*([^»]+?)\s*»/g)) t.say[m[1]] = m[1]; }
-// l'exemple doit être une phrase de référence du plan
-for (const [k, t] of Object.entries(S)) { const pl = t.example.split(' — ')[1].replace(/<\/?b>/g, ''); if (!plan.some(L => L.phrases.some(p => p[1] === pl))) throw new Error(`${k} : exemple absent du plan : ${pl}`); }
+// l'exemple doit être une phrase de référence de la leçon qui porte la synthèse (5, 10, 15 ou 20),
+// avec le même français et le même mot à mot
+for (const [k, t] of Object.entries(S)) {
+  const [fr, pl] = t.example.replace(/<\/?b>/g, '').split(' — '), L = plan.find(x => x.n === Number(k.split('-')[2]) + 1);
+  const p = L.phrases.find(q => q[1] === pl);
+  if (!p) throw new Error(`${k} : exemple absent de la leçon ${L.n} : ${pl}`);
+  if (p[0] !== fr || p[2].split(' · ').map(x => x.split('|')[0]).join(' · ') !== t.lit) throw new Error(`${k} : français ou mot à mot différent de la leçon ${L.n}`);
+}
 all.pl = Object.assign({}, all.pl, S);
 fs.writeFileSync(F, JSON.stringify(all, null, 1) + '\n');
 console.log(`pl : ${Object.keys(S).length} synthèse(s) écrite(s) (${Object.keys(S).join(', ')})`);

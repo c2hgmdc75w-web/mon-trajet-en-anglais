@@ -115,29 +115,19 @@
    }
   },
   "0-0-14": {
-   "title": "Ce que tu sais déjà : leçons 11 à 15",
-   "example": "Qui habite au deuxième étage ? — <b>Kto</b> mieszka na drugim piętrze?",
-   "body": "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, avoir se dit « mam », j'ai, « masz », tu as, « ma », il ou elle a, et je n'ai pas se dit « nie mam ». Deuxièmement, compter de un à cinq : « jeden », « dwa », « trzy », « cztery », « pięć ». Troisièmement, pour vouvoyer, on parle à la troisième personne, avec « pan » pour un homme et « pani » pour une femme : « ma pan chwilę ? », vous avez un moment, monsieur ? Quatrièmement, quand on demande quelque chose, l'objet change sa fin : « zupa », la soupe, devient « zupę ». Enfin, les petits mots des questions : « co », quoi, « gdzie », où, « kto », qui, « ile », combien.",
-   "lit": "qui · habite · sur · deuxième · étage [locatif]",
+   "title": "Ce que tu sais déjà pour te déplacer",
+   "example": "Il fait chaud. — Jest <b>ciepło</b>.",
+   "body": "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, pour demander où est quelque chose, on dit où, puis est, puis la chose. Où est le métro ? se dit « gdzie jest metro ». Deuxièmement, aller se dit de deux façons. Avec un véhicule, je vais se dit « jadę ». À pied, je vais se dit « idę ». Troisièmement, pour dire en tram ou en bus, pas de petit mot : c'est la fin du mot qui change. En tram se dit « tramwajem ». Quatrièmement, pour dire où l'on va, on apprend des blocs. Au centre se dit « do centrum ». Au parc se dit « do parku ». Enfin, pour le temps qu'il fait, pas de il : on dit est chaud, ou tombe la pluie. Il fait chaud se dit « jest ciepło ». Il pleut se dit « pada deszcz ».",
+   "lit": "est · chaud",
    "say": {
-    "mam": "mam",
-    "masz": "masz",
-    "ma": "ma",
-    "nie mam": "nie mam",
-    "jeden": "jeden",
-    "dwa": "dwa",
-    "trzy": "trzy",
-    "cztery": "cztery",
-    "pięć": "pięć",
-    "pan": "pan",
-    "pani": "pani",
-    "ma pan chwilę ?": "ma pan chwilę?",
-    "zupa": "zupa",
-    "zupę": "zupę",
-    "co": "co",
-    "gdzie": "gdzie",
-    "kto": "kto",
-    "ile": "ile"
+    "gdzie jest metro": "gdzie jest metro",
+    "jadę": "jadę",
+    "idę": "idę",
+    "tramwajem": "tramwajem",
+    "do centrum": "do centrum",
+    "do parku": "do parku",
+    "jest ciepło": "jest ciepło",
+    "pada deszcz": "pada deszcz"
    }
   },
   "0-0-19": {

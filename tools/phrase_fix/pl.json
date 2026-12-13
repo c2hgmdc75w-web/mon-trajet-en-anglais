@@ -528,5 +528,270 @@
   "fr": "Je bois mon café sans sucre.",
   "tgt": "Piję kawę bez cukru.",
   "lit": "je bois · du café · sans sucre"
+ },
+ "0-0-10": {
+  "title": "Où est le métro ?"
+ },
+ "0-0-10#0": {
+  "fr": "Où est le métro ?",
+  "tgt": "Gdzie jest metro?",
+  "lit": "où · est · le métro"
+ },
+ "0-0-10#1": {
+  "fr": "Le métro est là-bas.",
+  "tgt": "Metro jest tam.",
+  "lit": "le métro · est · là-bas"
+ },
+ "0-0-10#2": {
+  "fr": "Pardon, où est l'arrêt ?",
+  "tgt": "Przepraszam, gdzie jest przystanek?",
+  "lit": "pardon · où · est · l'arrêt"
+ },
+ "0-0-10#3": {
+  "fr": "L'arrêt est ici.",
+  "tgt": "Przystanek jest tutaj.",
+  "lit": "l'arrêt · est · ici"
+ },
+ "0-0-10#4": {
+  "fr": "Tout droit, et à gauche.",
+  "tgt": "Prosto i na lewo.",
+  "lit": "tout droit · et · à gauche"
+ },
+ "0-0-10#5": {
+  "fr": "L'arrêt est à droite.",
+  "tgt": "Przystanek jest na prawo.",
+  "lit": "l'arrêt · est · à droite"
+ },
+ "0-0-10#6": {
+  "fr": "Le tram est là-bas.",
+  "tgt": "Tramwaj jest tam.",
+  "lit": "le tram · est · là-bas"
+ },
+ "0-0-10#7": {
+  "fr": "La gare, c'est près ?",
+  "tgt": "Czy dworzec jest blisko?",
+  "lit": "petit mot de question · la gare · est · tout près"
+ },
+ "0-0-10#8": {
+  "fr": "Oui, la gare est tout près.",
+  "tgt": "Tak, dworzec jest blisko.",
+  "lit": "oui · la gare · est · tout près"
+ },
+ "0-0-10#9": {
+  "fr": "Le métro est à gauche ?",
+  "tgt": "Czy metro jest na lewo?",
+  "lit": "petit mot de question · le métro · est · à gauche"
+ },
+ "0-0-11": {
+  "title": "En tram, en métro"
+ },
+ "0-0-11#0": {
+  "fr": "Je vais au centre.",
+  "tgt": "Jadę do centrum.",
+  "lit": "je vais · au centre"
+ },
+ "0-0-11#1": {
+  "fr": "J'y vais en tram.",
+  "tgt": "Jadę tramwajem.",
+  "lit": "je vais · en tram"
+ },
+ "0-0-11#2": {
+  "fr": "Tu vas où ?",
+  "tgt": "Dokąd jedziesz?",
+  "lit": "vers où · tu vas"
+ },
+ "0-0-11#3": {
+  "fr": "Je vais à la gare.",
+  "tgt": "Jadę na dworzec.",
+  "lit": "je vais · à la gare"
+ },
+ "0-0-11#4": {
+  "fr": "Tu y vas en métro ?",
+  "tgt": "Czy jedziesz metrem?",
+  "lit": "petit mot de question · tu vas · en métro"
+ },
+ "0-0-11#5": {
+  "fr": "Non, j'y vais en bus.",
+  "tgt": "Nie, jadę autobusem.",
+  "lit": "non · je vais · en bus"
+ },
+ "0-0-11#6": {
+  "fr": "Elle rentre à la maison.",
+  "tgt": "Ona jedzie do domu.",
+  "lit": "elle · va · à la maison"
+ },
+ "0-0-11#7": {
+  "fr": "Aujourd'hui, je vais au centre en tram.",
+  "tgt": "Dzisiaj jadę do centrum tramwajem.",
+  "lit": "aujourd'hui · je vais · au centre · en tram"
+ },
+ "0-0-11#8": {
+  "fr": "Il y va en métro.",
+  "tgt": "On jedzie metrem.",
+  "lit": "il · va · en métro"
+ },
+ "0-0-11#9": {
+  "fr": "Elle va où ?",
+  "tgt": "Dokąd ona jedzie?",
+  "lit": "vers où · elle · va"
+ },
+ "0-0-12": {
+  "title": "Au bar à lait"
+ },
+ "0-0-12#0": {
+  "fr": "Je mange des pierogi.",
+  "tgt": "Jem pierogi.",
+  "lit": "je mange · des pierogi"
+ },
+ "0-0-12#1": {
+  "fr": "J'aime les pierogi.",
+  "tgt": "Lubię pierogi.",
+  "lit": "j'aime · des pierogi"
+ },
+ "0-0-12#2": {
+  "fr": "Tu aimes la soupe au seigle ?",
+  "tgt": "Czy lubisz żurek?",
+  "lit": "petit mot de question · tu aimes · la soupe au seigle"
+ },
+ "0-0-12#3": {
+  "fr": "Au déjeuner, je mange une soupe.",
+  "tgt": "Na obiad jem zupę.",
+  "lit": "au déjeuner · je mange · une soupe"
+ },
+ "0-0-12#4": {
+  "fr": "Tu manges quoi ?",
+  "tgt": "Co jesz?",
+  "lit": "quoi · tu manges"
+ },
+ "0-0-12#5": {
+  "fr": "Je mange une soupe au seigle.",
+  "tgt": "Jem żurek.",
+  "lit": "je mange · la soupe au seigle"
+ },
+ "0-0-12#6": {
+  "fr": "Elle mange des pierogi.",
+  "tgt": "Ona je pierogi.",
+  "lit": "elle · mange · des pierogi"
+ },
+ "0-0-12#7": {
+  "fr": "J'aime le bar à lait.",
+  "tgt": "Lubię bar mleczny.",
+  "lit": "j'aime · le bar à lait"
+ },
+ "0-0-12#8": {
+  "fr": "Le bar à lait n'est pas cher.",
+  "tgt": "Bar mleczny jest tani.",
+  "lit": "le bar à lait · est · pas cher"
+ },
+ "0-0-12#9": {
+  "fr": "Tu aimes les pierogi ?",
+  "tgt": "Czy lubisz pierogi?",
+  "lit": "petit mot de question · tu aimes · des pierogi"
+ },
+ "0-0-13": {
+  "title": "Une promenade au parc"
+ },
+ "0-0-13#0": {
+  "fr": "Je vais au parc.",
+  "tgt": "Idę do parku.",
+  "lit": "je vais · au parc"
+ },
+ "0-0-13#1": {
+  "fr": "Maintenant, je vais me promener.",
+  "tgt": "Teraz idę na spacer.",
+  "lit": "maintenant · je vais · en promenade"
+ },
+ "0-0-13#2": {
+  "fr": "Tu vas te promener ?",
+  "tgt": "Czy idziesz na spacer?",
+  "lit": "petit mot de question · tu vas · en promenade"
+ },
+ "0-0-13#3": {
+  "fr": "Allons-y ensemble !",
+  "tgt": "Chodźmy razem!",
+  "lit": "allons-y · ensemble"
+ },
+ "0-0-13#4": {
+  "fr": "Demain, je vais au parc.",
+  "tgt": "Jutro idę do parku.",
+  "lit": "demain · je vais · au parc"
+ },
+ "0-0-13#5": {
+  "fr": "Elle va au parc.",
+  "tgt": "Ona idzie do parku.",
+  "lit": "elle · va · au parc"
+ },
+ "0-0-13#6": {
+  "fr": "Tu vas où, à pied ?",
+  "tgt": "Dokąd idziesz?",
+  "lit": "vers où · tu vas"
+ },
+ "0-0-13#7": {
+  "fr": "Je rentre à la maison, à pied.",
+  "tgt": "Idę do domu.",
+  "lit": "je vais · à la maison"
+ },
+ "0-0-13#8": {
+  "fr": "Allons au parc !",
+  "tgt": "Chodźmy do parku!",
+  "lit": "allons-y · au parc"
+ },
+ "0-0-13#9": {
+  "fr": "Pas maintenant, demain.",
+  "tgt": "Nie teraz, jutro.",
+  "lit": "ne pas · maintenant · demain"
+ },
+ "0-0-14": {
+  "title": "Le temps qu'il fait"
+ },
+ "0-0-14#0": {
+  "fr": "Quel temps fait-il ?",
+  "tgt": "Jaka jest pogoda?",
+  "lit": "quel · est · le temps qu'il fait"
+ },
+ "0-0-14#1": {
+  "fr": "Aujourd'hui, il fait beau.",
+  "tgt": "Dzisiaj jest ładna pogoda.",
+  "lit": "aujourd'hui · est · beau · le temps qu'il fait"
+ },
+ "0-0-14#2": {
+  "fr": "Il fait chaud.",
+  "tgt": "Jest ciepło.",
+  "lit": "est · chaud"
+ },
+ "0-0-14#3": {
+  "fr": "Il fait froid.",
+  "tgt": "Jest zimno.",
+  "lit": "est · froid"
+ },
+ "0-0-14#4": {
+  "fr": "Il pleut.",
+  "tgt": "Pada deszcz.",
+  "lit": "tombe · la pluie"
+ },
+ "0-0-14#5": {
+  "fr": "Il y a du soleil.",
+  "tgt": "Świeci słońce.",
+  "lit": "brille · le soleil"
+ },
+ "0-0-14#6": {
+  "fr": "Aujourd'hui, il fait très froid.",
+  "tgt": "Dzisiaj jest bardzo zimno.",
+  "lit": "aujourd'hui · est · très · froid"
+ },
+ "0-0-14#7": {
+  "fr": "Il pleut ?",
+  "tgt": "Czy pada deszcz?",
+  "lit": "petit mot de question · tombe · la pluie"
+ },
+ "0-0-14#8": {
+  "fr": "Non, il ne pleut pas.",
+  "tgt": "Nie, nie pada.",
+  "lit": "non · ne pas · tombe"
+ },
+ "0-0-14#9": {
+  "fr": "Il fait chaud, allons nous promener !",
+  "tgt": "Jest ciepło, chodźmy na spacer!",
+  "lit": "est · chaud · allons-y · en promenade"
  }
 }
