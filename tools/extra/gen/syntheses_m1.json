@@ -83,22 +83,20 @@
  },
  "pl": {
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Je peux payer avec ma carte ? — <b>Czy</b> mogę zapłacić kartą?",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, le verbe porte déjà la personne : « jestem » veut dire je suis, sans besoin de « ja », je. Deuxièmement, la syllabe forte est presque toujours l'avant-dernière : « dziękuję », merci, « poproszę », je voudrais. Troisièmement, pour saluer, on dit « dzień dobry », bonjour, à tout le monde, « cześć », salut, entre amis, et « do widzenia », au revoir. Quatrièmement, pour dire non, on met « nie » juste devant le verbe : « nie rozumiem », je ne comprends pas. Enfin, pour poser une question, on garde la phrase et on ajoute « czy » au début : « czy jest tu wifi ? », est-ce qu'il y a du wifi ici ?",
-   "lit": "[question] · je-peux · payer · carte [instrumental]",
+   "title": "Ce que tu sais déjà sur les phrases polonaises",
+   "example": "Mon frère ne parle pas polonais. — Mój brat <b>nie</b> mówi po polsku.",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, la fin du verbe dit qui parle. Je suis se dit « jestem », tu es se dit « jesteś », il est se dit « jest ». Pas besoin de dire je. Deuxièmement, pour poser une question, on garde la phrase et on ajoute un petit mot au début. Tu es ici ? se dit « czy jesteś tutaj ». Troisièmement, pour dire ne pas, on met un petit mot juste devant le verbe. Je ne comprends pas se dit « nie rozumiem ». Quatrièmement, la fin de certains mots change selon ce qui vient avant. On les apprend en blocs tout faits. À Varsovie se dit « w Warszawie ». De France se dit « z Francji ». Enfin, mon change pour une femme. Mon frère se dit « mój brat ». Ma sœur se dit « moja siostra ». Tout le reste, ce sont des mots à assembler.",
+   "lit": "mon frère · ne pas · parle · en polonais",
    "say": {
     "jestem": "jestem",
-    "ja": "ja",
-    "dziękuję": "dziękuję",
-    "poproszę": "poproszę",
-    "dzień dobry": "dzień dobry",
-    "cześć": "cześć",
-    "do widzenia": "do widzenia",
-    "nie": "nie",
+    "jesteś": "jesteś",
+    "jest": "jest",
+    "czy jesteś tutaj": "czy jesteś tutaj",
     "nie rozumiem": "nie rozumiem",
-    "czy": "czy",
-    "czy jest tu wifi ?": "czy jest tu wifi?"
+    "w Warszawie": "w Warszawie",
+    "z Francji": "z Francji",
+    "mój brat": "mój brat",
+    "moja siostra": "moja siostra"
    }
   },
   "0-0-9": {

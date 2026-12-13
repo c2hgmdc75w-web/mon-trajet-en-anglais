@@ -1,0 +1,267 @@
+{
+ "0-0-0": {
+  "title": "On arrive !"
+ },
+ "0-0-0#0": {
+  "fr": "Bonjour.",
+  "tgt": "Dzień dobry.",
+  "lit": "bonjour"
+ },
+ "0-0-0#1": {
+  "fr": "Je suis ici.",
+  "tgt": "Jestem tutaj.",
+  "lit": "je suis · ici"
+ },
+ "0-0-0#2": {
+  "fr": "Tu es ici ?",
+  "tgt": "Czy jesteś tutaj?",
+  "lit": "petit mot de question · tu es · ici"
+ },
+ "0-0-0#3": {
+  "fr": "Il est ici.",
+  "tgt": "On jest tutaj.",
+  "lit": "il · est · ici"
+ },
+ "0-0-0#4": {
+  "fr": "Elle est ici.",
+  "tgt": "Ona jest tutaj.",
+  "lit": "elle · est · ici"
+ },
+ "0-0-0#5": {
+  "fr": "Elle est ici ?",
+  "tgt": "Czy ona jest tutaj?",
+  "lit": "petit mot de question · elle · est · ici"
+ },
+ "0-0-0#6": {
+  "fr": "Oui, je suis ici.",
+  "tgt": "Tak, jestem tutaj.",
+  "lit": "oui · je suis · ici"
+ },
+ "0-0-0#7": {
+  "fr": "Il est ici aussi.",
+  "tgt": "On też jest tutaj.",
+  "lit": "il · aussi · est · ici"
+ },
+ "0-0-0#8": {
+  "fr": "Il est ici aussi ?",
+  "tgt": "Czy on też jest tutaj?",
+  "lit": "petit mot de question · il · aussi · est · ici"
+ },
+ "0-0-0#9": {
+  "fr": "Oui, elle aussi est ici.",
+  "tgt": "Tak, ona też jest tutaj.",
+  "lit": "oui · elle · aussi · est · ici"
+ },
+ "0-0-1": {
+  "title": "D'où viens-tu ?"
+ },
+ "0-0-1#0": {
+  "fr": "Salut !",
+  "tgt": "Cześć!",
+  "lit": "salut"
+ },
+ "0-0-1#1": {
+  "fr": "Je viens de France.",
+  "tgt": "Jestem z Francji.",
+  "lit": "je suis · de France"
+ },
+ "0-0-1#2": {
+  "fr": "Tu viens d'où ?",
+  "tgt": "Skąd jesteś?",
+  "lit": "d'où · tu es"
+ },
+ "0-0-1#3": {
+  "fr": "Il vient de Pologne.",
+  "tgt": "On jest z Polski.",
+  "lit": "il · est · de Pologne"
+ },
+ "0-0-1#4": {
+  "fr": "Elle vient de Paris.",
+  "tgt": "Ona jest z Paryża.",
+  "lit": "elle · est · de Paris"
+ },
+ "0-0-1#5": {
+  "fr": "Moi, je viens de Paris.",
+  "tgt": "Ja jestem z Paryża.",
+  "lit": "moi · je suis · de Paris"
+ },
+ "0-0-1#6": {
+  "fr": "Et toi ?",
+  "tgt": "A ty?",
+  "lit": "et · toi"
+ },
+ "0-0-1#7": {
+  "fr": "Moi aussi, je viens de France.",
+  "tgt": "Ja też jestem z Francji.",
+  "lit": "moi · aussi · je suis · de France"
+ },
+ "0-0-1#8": {
+  "fr": "Elle vient de Pologne ?",
+  "tgt": "Czy ona jest z Polski?",
+  "lit": "petit mot de question · elle · est · de Pologne"
+ },
+ "0-0-1#9": {
+  "fr": "Au revoir !",
+  "tgt": "Do widzenia!",
+  "lit": "au revoir"
+ },
+ "0-0-2": {
+  "title": "Où habites-tu ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Varsovie.",
+  "tgt": "Mieszkam w Warszawie.",
+  "lit": "j'habite · à Varsovie"
+ },
+ "0-0-2#1": {
+  "fr": "Tu habites où ?",
+  "tgt": "Gdzie mieszkasz?",
+  "lit": "où · tu habites"
+ },
+ "0-0-2#2": {
+  "fr": "Il habite à Paris.",
+  "tgt": "On mieszka w Paryżu.",
+  "lit": "il · habite · à Paris"
+ },
+ "0-0-2#3": {
+  "fr": "Elle habite à Cracovie.",
+  "tgt": "Ona mieszka w Krakowie.",
+  "lit": "elle · habite · à Cracovie"
+ },
+ "0-0-2#4": {
+  "fr": "Tu habites dans le centre ?",
+  "tgt": "Czy mieszkasz w centrum?",
+  "lit": "petit mot de question · tu habites · dans le centre"
+ },
+ "0-0-2#5": {
+  "fr": "Oui, j'habite dans le centre.",
+  "tgt": "Tak, mieszkam w centrum.",
+  "lit": "oui · j'habite · dans le centre"
+ },
+ "0-0-2#6": {
+  "fr": "Il habite où ?",
+  "tgt": "Gdzie on mieszka?",
+  "lit": "où · il · habite"
+ },
+ "0-0-2#7": {
+  "fr": "Elle aussi habite à Varsovie.",
+  "tgt": "Ona też mieszka w Warszawie.",
+  "lit": "elle · aussi · habite · à Varsovie"
+ },
+ "0-0-2#8": {
+  "fr": "J'habite tout près.",
+  "tgt": "Mieszkam blisko.",
+  "lit": "j'habite · tout près"
+ },
+ "0-0-2#9": {
+  "fr": "Moi, j'habite à Paris, et toi ?",
+  "tgt": "Ja mieszkam w Paryżu, a ty?",
+  "lit": "moi · j'habite · à Paris · et · toi"
+ },
+ "0-0-3": {
+  "title": "Je ne comprends pas"
+ },
+ "0-0-3#0": {
+  "fr": "Pardon, je ne comprends pas.",
+  "tgt": "Przepraszam, nie rozumiem.",
+  "lit": "pardon · ne pas · je comprends"
+ },
+ "0-0-3#1": {
+  "fr": "Tu comprends le polonais ?",
+  "tgt": "Czy rozumiesz po polsku?",
+  "lit": "petit mot de question · tu comprends · en polonais"
+ },
+ "0-0-3#2": {
+  "fr": "Oui, je comprends un peu.",
+  "tgt": "Tak, trochę rozumiem.",
+  "lit": "oui · un peu · je comprends"
+ },
+ "0-0-3#3": {
+  "fr": "Je parle français.",
+  "tgt": "Mówię po francusku.",
+  "lit": "je parle · en français"
+ },
+ "0-0-3#4": {
+  "fr": "Tu parles français ?",
+  "tgt": "Czy mówisz po francusku?",
+  "lit": "petit mot de question · tu parles · en français"
+ },
+ "0-0-3#5": {
+  "fr": "Non, je ne parle pas français.",
+  "tgt": "Nie, nie mówię po francusku.",
+  "lit": "non · ne pas · je parle · en français"
+ },
+ "0-0-3#6": {
+  "fr": "Je parle un peu polonais.",
+  "tgt": "Mówię trochę po polsku.",
+  "lit": "je parle · un peu · en polonais"
+ },
+ "0-0-3#7": {
+  "fr": "Il ne vient pas de Pologne.",
+  "tgt": "On nie jest z Polski.",
+  "lit": "il · ne pas · est · de Pologne"
+ },
+ "0-0-3#8": {
+  "fr": "Elle n'habite pas à Varsovie.",
+  "tgt": "Ona nie mieszka w Warszawie.",
+  "lit": "elle · ne pas · habite · à Varsovie"
+ },
+ "0-0-3#9": {
+  "fr": "Elle parle polonais.",
+  "tgt": "Ona mówi po polsku.",
+  "lit": "elle · parle · en polonais"
+ },
+ "0-0-4": {
+  "title": "La famille"
+ },
+ "0-0-4#0": {
+  "fr": "C'est mon frère.",
+  "tgt": "To jest mój brat.",
+  "lit": "ça · est · mon frère"
+ },
+ "0-0-4#1": {
+  "fr": "C'est ma sœur.",
+  "tgt": "To jest moja siostra.",
+  "lit": "ça · est · ma sœur"
+ },
+ "0-0-4#2": {
+  "fr": "C'est qui ?",
+  "tgt": "Kto to jest?",
+  "lit": "qui · ça · est"
+ },
+ "0-0-4#3": {
+  "fr": "C'est ma mère.",
+  "tgt": "To jest moja mama.",
+  "lit": "ça · est · ma mère"
+ },
+ "0-0-4#4": {
+  "fr": "Mon père habite à Paris.",
+  "tgt": "Mój tata mieszka w Paryżu.",
+  "lit": "mon père · habite · à Paris"
+ },
+ "0-0-4#5": {
+  "fr": "Ma sœur habite à Varsovie.",
+  "tgt": "Moja siostra mieszka w Warszawie.",
+  "lit": "ma sœur · habite · à Varsovie"
+ },
+ "0-0-4#6": {
+  "fr": "Mon frère ne parle pas polonais.",
+  "tgt": "Mój brat nie mówi po polsku.",
+  "lit": "mon frère · ne pas · parle · en polonais"
+ },
+ "0-0-4#7": {
+  "fr": "C'est ma femme.",
+  "tgt": "To jest moja żona.",
+  "lit": "ça · est · ma femme"
+ },
+ "0-0-4#8": {
+  "fr": "C'est mon mari.",
+  "tgt": "To jest mój mąż.",
+  "lit": "ça · est · mon mari"
+ },
+ "0-0-4#9": {
+  "fr": "Mon mari est ici aussi.",
+  "tgt": "Mój mąż też jest tutaj.",
+  "lit": "mon mari · aussi · est · ici"
+ }
+}
