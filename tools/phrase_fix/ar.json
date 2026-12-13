@@ -1,0 +1,1262 @@
+{
+ "0-0-0": {
+  "title": "Bonjour !"
+ },
+ "0-0-0#0": {
+  "fr": "Bonjour.",
+  "tgt": "مَرْحَبًا.",
+  "ro": "Marḥaban.",
+  "lit": "bonjour"
+ },
+ "0-0-0#1": {
+  "fr": "Je suis de France.",
+  "tgt": "أَنَا مِنْ فَرَنْسَا.",
+  "ro": "Anā min Faransā.",
+  "lit": "je · de · France"
+ },
+ "0-0-0#2": {
+  "fr": "Il est de France.",
+  "tgt": "هُوَ مِنْ فَرَنْسَا.",
+  "ro": "Huwa min Faransā.",
+  "lit": "il · de · France"
+ },
+ "0-0-0#3": {
+  "fr": "Tu es de France ?",
+  "tgt": "هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+  "ro": "Hal anta min Faransā?",
+  "lit": "petit mot de question · tu, à un homme · de · France"
+ },
+ "0-0-0#4": {
+  "fr": "À une femme : tu es de France ?",
+  "tgt": "هَلْ أَنْتِ مِنْ فَرَنْسَا؟",
+  "ro": "Hal anti min Faransā?",
+  "lit": "petit mot de question · tu, à une femme · de · France"
+ },
+ "0-0-0#5": {
+  "fr": "Oui, je suis de France.",
+  "tgt": "نَعَمْ، أَنَا مِنْ فَرَنْسَا.",
+  "ro": "Naʿam, anā min Faransā.",
+  "lit": "oui · je · de · France"
+ },
+ "0-0-0#6": {
+  "fr": "Elle est de France.",
+  "tgt": "هِيَ مِنْ فَرَنْسَا.",
+  "ro": "Hiya min Faransā.",
+  "lit": "elle · de · France"
+ },
+ "0-0-0#7": {
+  "fr": "Il est de France ?",
+  "tgt": "هَلْ هُوَ مِنْ فَرَنْسَا؟",
+  "ro": "Hal huwa min Faransā?",
+  "lit": "petit mot de question · il · de · France"
+ },
+ "0-0-0#8": {
+  "fr": "Oui, elle est de France.",
+  "tgt": "نَعَمْ، هِيَ مِنْ فَرَنْسَا.",
+  "ro": "Naʿam, hiya min Faransā.",
+  "lit": "oui · elle · de · France"
+ },
+ "0-0-0#9": {
+  "fr": "Bonjour, tu es de France ?",
+  "tgt": "مَرْحَبًا، هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+  "ro": "Marḥaban, hal anta min Faransā?",
+  "lit": "bonjour · petit mot de question · tu, à un homme · de · France"
+ },
+ "0-0-1": {
+  "title": "D'où viens-tu ?"
+ },
+ "0-0-1#0": {
+  "fr": "Je suis français.",
+  "tgt": "أَنَا فَرَنْسِيّ.",
+  "ro": "Anā faransī.",
+  "lit": "je · français"
+ },
+ "0-0-1#1": {
+  "fr": "Une femme dit : je suis française.",
+  "tgt": "أَنَا فَرَنْسِيَّة.",
+  "ro": "Anā faransiyya.",
+  "lit": "je · française"
+ },
+ "0-0-1#2": {
+  "fr": "Tu viens d'où ?",
+  "tgt": "مِنْ أَيْنَ أَنْتَ؟",
+  "ro": "Min ayna anta?",
+  "lit": "de · où · tu, à un homme"
+ },
+ "0-0-1#3": {
+  "fr": "À une femme : tu viens d'où ?",
+  "tgt": "مِنْ أَيْنَ أَنْتِ؟",
+  "ro": "Min ayna anti?",
+  "lit": "de · où · tu, à une femme"
+ },
+ "0-0-1#4": {
+  "fr": "Il est d'Amman.",
+  "tgt": "هُوَ مِنْ عَمَّانْ.",
+  "ro": "Huwa min ʿAmmān.",
+  "lit": "il · de · Amman"
+ },
+ "0-0-1#5": {
+  "fr": "Elle est jordanienne.",
+  "tgt": "هِيَ أُرْدُنِيَّة.",
+  "ro": "Hiya urduniyya.",
+  "lit": "elle · jordanienne"
+ },
+ "0-0-1#6": {
+  "fr": "Tu es jordanien ?",
+  "tgt": "هَلْ أَنْتَ أُرْدُنِيّ؟",
+  "ro": "Hal anta urdunī?",
+  "lit": "petit mot de question · tu, à un homme · jordanien"
+ },
+ "0-0-1#7": {
+  "fr": "Non, je suis français.",
+  "tgt": "لَا، أَنَا فَرَنْسِيّ.",
+  "ro": "Lā, anā faransī.",
+  "lit": "non · je · français"
+ },
+ "0-0-1#8": {
+  "fr": "Il est jordanien et elle est française.",
+  "tgt": "هُوَ أُرْدُنِيّ وَهِيَ فَرَنْسِيَّة.",
+  "ro": "Huwa urdunī wa-hiya faransiyya.",
+  "lit": "il · jordanien · et · elle · française"
+ },
+ "0-0-1#9": {
+  "fr": "Elle est de Jordanie.",
+  "tgt": "هِيَ مِنَ الْأُرْدُنّ.",
+  "ro": "Hiya mina l-Urdunn.",
+  "lit": "elle · de · la Jordanie"
+ },
+ "0-0-2": {
+  "title": "Où habites-tu ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Paris.",
+  "tgt": "أَسْكُنْ فِي بَارِيسْ.",
+  "ro": "Askun fī Bārīs.",
+  "lit": "j'habite · à · Paris"
+ },
+ "0-0-2#1": {
+  "fr": "Tu habites où ?",
+  "tgt": "أَيْنَ تَسْكُنْ؟",
+  "ro": "Ayna taskun?",
+  "lit": "où · tu habites"
+ },
+ "0-0-2#2": {
+  "fr": "À une femme : tu habites où ?",
+  "tgt": "أَيْنَ تَسْكُنِينْ؟",
+  "ro": "Ayna taskunīn?",
+  "lit": "où · tu habites, à une femme"
+ },
+ "0-0-2#3": {
+  "fr": "Il habite au Caire.",
+  "tgt": "يَسْكُنْ فِي الْقَاهِرَة.",
+  "ro": "Yaskun fī l-Qāhira.",
+  "lit": "il habite · à · Le Caire"
+ },
+ "0-0-2#4": {
+  "fr": "Elle habite à Amman.",
+  "tgt": "تَسْكُنْ فِي عَمَّانْ.",
+  "ro": "Taskun fī ʿAmmān.",
+  "lit": "elle habite · à · Amman"
+ },
+ "0-0-2#5": {
+  "fr": "Tu habites à Amman ?",
+  "tgt": "هَلْ تَسْكُنْ فِي عَمَّانْ؟",
+  "ro": "Hal taskun fī ʿAmmān?",
+  "lit": "petit mot de question · tu habites · à · Amman"
+ },
+ "0-0-2#6": {
+  "fr": "Oui, j'habite à Amman.",
+  "tgt": "نَعَمْ، أَسْكُنْ فِي عَمَّانْ.",
+  "ro": "Naʿam, askun fī ʿAmmān.",
+  "lit": "oui · j'habite · à · Amman"
+ },
+ "0-0-2#7": {
+  "fr": "Il habite à Marrakech ?",
+  "tgt": "هَلْ يَسْكُنْ فِي مَرَّاكُشْ؟",
+  "ro": "Hal yaskun fī Marrākush?",
+  "lit": "petit mot de question · il habite · à · Marrakech"
+ },
+ "0-0-2#8": {
+  "fr": "Non, il habite à Paris.",
+  "tgt": "لَا، يَسْكُنْ فِي بَارِيسْ.",
+  "ro": "Lā, yaskun fī Bārīs.",
+  "lit": "non · il habite · à · Paris"
+ },
+ "0-0-2#9": {
+  "fr": "Elle aussi habite au Caire.",
+  "tgt": "هِيَ أَيْضًا تَسْكُنْ فِي الْقَاهِرَة.",
+  "ro": "Hiya ayḍan taskun fī l-Qāhira.",
+  "lit": "elle · aussi · elle habite · à · Le Caire"
+ },
+ "0-0-3": {
+  "title": "Je vais au souk"
+ },
+ "0-0-3#0": {
+  "fr": "Je vais au souk.",
+  "tgt": "أَذْهَبْ إِلَى السُّوقْ.",
+  "ro": "Adhhab ilā s-sūq.",
+  "lit": "je vais · vers · le souk"
+ },
+ "0-0-3#1": {
+  "fr": "Tu vas où ?",
+  "tgt": "إِلَى أَيْنَ تَذْهَبْ؟",
+  "ro": "Ilā ayna tadhhab?",
+  "lit": "vers · où · tu vas"
+ },
+ "0-0-3#2": {
+  "fr": "À une femme : tu vas où ?",
+  "tgt": "إِلَى أَيْنَ تَذْهَبِينْ؟",
+  "ro": "Ilā ayna tadhhabīn?",
+  "lit": "vers · où · tu vas, à une femme"
+ },
+ "0-0-3#3": {
+  "fr": "Il va à l'hôtel.",
+  "tgt": "يَذْهَبْ إِلَى الْفُنْدُقْ.",
+  "ro": "Yadhhab ilā l-funduq.",
+  "lit": "il va · vers · l'hôtel"
+ },
+ "0-0-3#4": {
+  "fr": "Elle va au restaurant.",
+  "tgt": "تَذْهَبْ إِلَى الْمَطْعَمْ.",
+  "ro": "Tadhhab ilā l-maṭʿam.",
+  "lit": "elle va · vers · le restaurant"
+ },
+ "0-0-3#5": {
+  "fr": "Je ne vais pas au souk.",
+  "tgt": "لَا أَذْهَبْ إِلَى السُّوقْ.",
+  "ro": "Lā adhhab ilā s-sūq.",
+  "lit": "ne pas · je vais · vers · le souk"
+ },
+ "0-0-3#6": {
+  "fr": "Tu vas au souk ?",
+  "tgt": "هَلْ تَذْهَبْ إِلَى السُّوقْ؟",
+  "ro": "Hal tadhhab ilā s-sūq?",
+  "lit": "petit mot de question · tu vas · vers · le souk"
+ },
+ "0-0-3#7": {
+  "fr": "Maintenant, je vais à l'hôtel.",
+  "tgt": "الْآنْ، أَذْهَبْ إِلَى الْفُنْدُقْ.",
+  "ro": "Al-ān, adhhab ilā l-funduq.",
+  "lit": "maintenant · je vais · vers · l'hôtel"
+ },
+ "0-0-3#8": {
+  "fr": "Il ne va pas au restaurant.",
+  "tgt": "لَا يَذْهَبْ إِلَى الْمَطْعَمْ.",
+  "ro": "Lā yadhhab ilā l-maṭʿam.",
+  "lit": "ne pas · il va · vers · le restaurant"
+ },
+ "0-0-3#9": {
+  "fr": "Non, je vais à Amman.",
+  "tgt": "لَا، أَذْهَبْ إِلَى عَمَّانْ.",
+  "ro": "Lā, adhhab ilā ʿAmmān.",
+  "lit": "non · je vais · vers · Amman"
+ },
+ "0-0-4": {
+  "title": "Taxi, bus ou train ?"
+ },
+ "0-0-4#0": {
+  "fr": "Je vais en taxi.",
+  "tgt": "أَذْهَبْ بِالتَّاكْسِي.",
+  "ro": "Adhhab bit-tāksī.",
+  "lit": "je vais · en · le taxi"
+ },
+ "0-0-4#1": {
+  "fr": "Nous allons à l'aéroport.",
+  "tgt": "نَحْنُ نَذْهَبْ إِلَى الْمَطَارْ.",
+  "ro": "Naḥnu nadhhab ilā l-maṭār.",
+  "lit": "nous · nous allons · vers · l'aéroport"
+ },
+ "0-0-4#2": {
+  "fr": "Tu vas en bus ?",
+  "tgt": "هَلْ تَذْهَبْ بِالْبَاصْ؟",
+  "ro": "Hal tadhhab bil-bāṣ?",
+  "lit": "petit mot de question · tu vas · en · le bus"
+ },
+ "0-0-4#3": {
+  "fr": "En taxi ou en bus ?",
+  "tgt": "بِالتَّاكْسِي أَوْ بِالْبَاصْ؟",
+  "ro": "Bit-tāksī aw bil-bāṣ?",
+  "lit": "en · le taxi · ou · en · le bus"
+ },
+ "0-0-4#4": {
+  "fr": "Nous allons à la gare en bus.",
+  "tgt": "نَذْهَبْ إِلَى الْمَحَطَّة بِالْبَاصْ.",
+  "ro": "Nadhhab ilā l-maḥaṭṭa bil-bāṣ.",
+  "lit": "nous allons · vers · la gare · en · le bus"
+ },
+ "0-0-4#5": {
+  "fr": "Il va à l'aéroport en train.",
+  "tgt": "يَذْهَبْ إِلَى الْمَطَارْ بِالْقِطَارْ.",
+  "ro": "Yadhhab ilā l-maṭār bil-qiṭār.",
+  "lit": "il va · vers · l'aéroport · en · le train"
+ },
+ "0-0-4#6": {
+  "fr": "Je ne vais pas en train.",
+  "tgt": "لَا أَذْهَبْ بِالْقِطَارْ.",
+  "ro": "Lā adhhab bil-qiṭār.",
+  "lit": "ne pas · je vais · en · le train"
+ },
+ "0-0-4#7": {
+  "fr": "Nous allons au souk en taxi.",
+  "tgt": "نَذْهَبْ إِلَى السُّوقْ بِالتَّاكْسِي.",
+  "ro": "Nadhhab ilā s-sūq bit-tāksī.",
+  "lit": "nous allons · vers · le souk · en · le taxi"
+ },
+ "0-0-4#8": {
+  "fr": "À la gare ou à l'aéroport ?",
+  "tgt": "إِلَى الْمَحَطَّة أَوْ إِلَى الْمَطَارْ؟",
+  "ro": "Ilā l-maḥaṭṭa aw ilā l-maṭār?",
+  "lit": "vers · la gare · ou · vers · l'aéroport"
+ },
+ "0-0-4#9": {
+  "fr": "Nous n'allons pas à l'hôtel.",
+  "tgt": "نَحْنُ لَا نَذْهَبْ إِلَى الْفُنْدُقْ.",
+  "ro": "Naḥnu lā nadhhab ilā l-funduq.",
+  "lit": "nous · ne pas · nous allons · vers · l'hôtel"
+ },
+ "0-0-5": {
+  "title": "Mon frère, ma sœur"
+ },
+ "0-0-5#0": {
+  "fr": "Voici mon ami.",
+  "tgt": "هَذَا صَدِيقِي.",
+  "ro": "Hādhā ṣadīqī.",
+  "lit": "voici · mon ami"
+ },
+ "0-0-5#1": {
+  "fr": "Voici ma femme.",
+  "tgt": "هَذِهِ زَوْجَتِي.",
+  "ro": "Hādhihi zawjatī.",
+  "lit": "voici, au féminin · ma femme"
+ },
+ "0-0-5#2": {
+  "fr": "Une femme dit : voici mon mari.",
+  "tgt": "هَذَا زَوْجِي.",
+  "ro": "Hādhā zawjī.",
+  "lit": "voici · mon mari"
+ },
+ "0-0-5#3": {
+  "fr": "Mon frère habite à Paris.",
+  "tgt": "أَخِي يَسْكُنْ فِي بَارِيسْ.",
+  "ro": "Akhī yaskun fī Bārīs.",
+  "lit": "mon frère · il habite · à · Paris"
+ },
+ "0-0-5#4": {
+  "fr": "Je vais au souk avec ma sœur.",
+  "tgt": "أَذْهَبْ إِلَى السُّوقْ مَعَ أُخْتِي.",
+  "ro": "Adhhab ilā s-sūq maʿa ukhtī.",
+  "lit": "je vais · vers · le souk · avec · ma sœur"
+ },
+ "0-0-5#5": {
+  "fr": "Ma femme est jordanienne.",
+  "tgt": "زَوْجَتِي أُرْدُنِيَّة.",
+  "ro": "Zawjatī urduniyya.",
+  "lit": "ma femme · jordanienne"
+ },
+ "0-0-5#6": {
+  "fr": "Mon amie est française.",
+  "tgt": "صَدِيقَتِي فَرَنْسِيَّة.",
+  "ro": "Ṣadīqatī faransiyya.",
+  "lit": "mon amie · française"
+ },
+ "0-0-5#7": {
+  "fr": "Voici ma sœur, elle habite au Caire.",
+  "tgt": "هَذِهِ أُخْتِي، تَسْكُنْ فِي الْقَاهِرَة.",
+  "ro": "Hādhihi ukhtī, taskun fī l-Qāhira.",
+  "lit": "voici, au féminin · ma sœur · elle habite · à · Le Caire"
+ },
+ "0-0-5#8": {
+  "fr": "Une femme dit : mon mari va à l'aéroport.",
+  "tgt": "زَوْجِي يَذْهَبْ إِلَى الْمَطَارْ.",
+  "ro": "Zawjī yadhhab ilā l-maṭār.",
+  "lit": "mon mari · il va · vers · l'aéroport"
+ },
+ "0-0-5#9": {
+  "fr": "Nous allons à Amman avec mon frère.",
+  "tgt": "نَحْنُ نَذْهَبْ إِلَى عَمَّانْ مَعَ أَخِي.",
+  "ro": "Naḥnu nadhhab ilā ʿAmmān maʿa akhī.",
+  "lit": "nous · nous allons · vers · Amman · avec · mon frère"
+ },
+ "0-0-6": {
+  "title": "Un thé, s'il vous plaît"
+ },
+ "0-0-6#0": {
+  "fr": "Je veux du thé.",
+  "tgt": "أُرِيدْ شَايْ.",
+  "ro": "Urīd shāy.",
+  "lit": "je veux · du thé"
+ },
+ "0-0-6#1": {
+  "fr": "Un café, s'il vous plaît.",
+  "tgt": "قَهْوَة، مِنْ فَضْلِكَ.",
+  "ro": "Qahwa, min faḍlika.",
+  "lit": "du café · de · ta bonté"
+ },
+ "0-0-6#2": {
+  "fr": "Tu veux du thé ?",
+  "tgt": "هَلْ تُرِيدْ شَايْ؟",
+  "ro": "Hal turīd shāy?",
+  "lit": "petit mot de question · tu veux · du thé"
+ },
+ "0-0-6#3": {
+  "fr": "À une femme : tu veux du café ?",
+  "tgt": "هَلْ تُرِيدِينْ قَهْوَة؟",
+  "ro": "Hal turīdīn qahwa?",
+  "lit": "petit mot de question · tu veux, à une femme · du café"
+ },
+ "0-0-6#4": {
+  "fr": "Je bois de l'eau.",
+  "tgt": "أَشْرَبْ مَاءْ.",
+  "ro": "Ashrab māʾ.",
+  "lit": "je bois · de l'eau"
+ },
+ "0-0-6#5": {
+  "fr": "Non, merci.",
+  "tgt": "لَا، شُكْرًا.",
+  "ro": "Lā, shukran.",
+  "lit": "non · merci"
+ },
+ "0-0-6#6": {
+  "fr": "Je veux du jus, s'il vous plaît.",
+  "tgt": "أُرِيدْ عَصِيرْ، مِنْ فَضْلِكَ.",
+  "ro": "Urīd ʿaṣīr, min faḍlika.",
+  "lit": "je veux · du jus · de · ta bonté"
+ },
+ "0-0-6#7": {
+  "fr": "Je ne bois pas de café.",
+  "tgt": "لَا أَشْرَبْ قَهْوَة.",
+  "ro": "Lā ashrab qahwa.",
+  "lit": "ne pas · je bois · du café"
+ },
+ "0-0-6#8": {
+  "fr": "Tu veux de l'eau ou du jus ?",
+  "tgt": "هَلْ تُرِيدْ مَاءْ أَوْ عَصِيرْ؟",
+  "ro": "Hal turīd māʾ aw ʿaṣīr?",
+  "lit": "petit mot de question · tu veux · de l'eau · ou · du jus"
+ },
+ "0-0-6#9": {
+  "fr": "Oui, du thé, merci.",
+  "tgt": "نَعَمْ، شَايْ، شُكْرًا.",
+  "ro": "Naʿam, shāy, shukran.",
+  "lit": "oui · du thé · merci"
+ },
+ "0-0-7": {
+  "title": "C'est très bon !"
+ },
+ "0-0-7#0": {
+  "fr": "Le thé est chaud.",
+  "tgt": "الشَّايْ سَاخِنْ.",
+  "ro": "Ash-shāy sākhin.",
+  "lit": "le thé · chaud"
+ },
+ "0-0-7#1": {
+  "fr": "Le café est très chaud.",
+  "tgt": "الْقَهْوَة سَاخِنَة جِدًّا.",
+  "ro": "Al-qahwa sākhina jiddan.",
+  "lit": "le café · chaude · très"
+ },
+ "0-0-7#2": {
+  "fr": "L'eau est froide.",
+  "tgt": "الْمَاءْ بَارِدْ.",
+  "ro": "Al-māʾ bārid.",
+  "lit": "l'eau · froid"
+ },
+ "0-0-7#3": {
+  "fr": "La ville est très belle.",
+  "tgt": "الْمَدِينَة جَمِيلَة جِدًّا.",
+  "ro": "Al-madīna jamīla jiddan.",
+  "lit": "la ville · belle · très"
+ },
+ "0-0-7#4": {
+  "fr": "La maison est petite.",
+  "tgt": "الْبَيْتْ صَغِيرْ.",
+  "ro": "Al-bayt ṣaghīr.",
+  "lit": "la maison · petit"
+ },
+ "0-0-7#5": {
+  "fr": "L'hôtel est grand.",
+  "tgt": "الْفُنْدُقْ كَبِيرْ.",
+  "ro": "Al-funduq kabīr.",
+  "lit": "l'hôtel · grand"
+ },
+ "0-0-7#6": {
+  "fr": "Le thé est délicieux.",
+  "tgt": "الشَّايْ لَذِيذْ.",
+  "ro": "Ash-shāy ladhīdh.",
+  "lit": "le thé · délicieux"
+ },
+ "0-0-7#7": {
+  "fr": "Le café est délicieux ?",
+  "tgt": "هَلِ الْقَهْوَة لَذِيذَة؟",
+  "ro": "Hali l-qahwa ladhīdha?",
+  "lit": "petit mot de question · le café · délicieuse"
+ },
+ "0-0-7#8": {
+  "fr": "Amman est une grande ville.",
+  "tgt": "عَمَّانْ مَدِينَة كَبِيرَة.",
+  "ro": "ʿAmmān madīna kabīra.",
+  "lit": "Amman · une ville · grande"
+ },
+ "0-0-7#9": {
+  "fr": "Le souk est très beau.",
+  "tgt": "السُّوقْ جَمِيلْ جِدًّا.",
+  "ro": "As-sūq jamīl jiddan.",
+  "lit": "le souk · beau · très"
+ },
+ "0-0-8": {
+  "title": "C'est combien ?"
+ },
+ "0-0-8#0": {
+  "fr": "C'est combien ?",
+  "tgt": "بِكَمْ هَذَا؟",
+  "ro": "Bikam hādhā?",
+  "lit": "combien · ceci"
+ },
+ "0-0-8#1": {
+  "fr": "Cinq dinars.",
+  "tgt": "خَمْسَة دَنَانِيرْ.",
+  "ro": "Khamsa danānīr.",
+  "lit": "cinq · des dinars"
+ },
+ "0-0-8#2": {
+  "fr": "Un dinar.",
+  "tgt": "دِينَارْ وَاحِدْ.",
+  "ro": "Dīnār wāḥid.",
+  "lit": "un dinar · un"
+ },
+ "0-0-8#3": {
+  "fr": "C'est cher.",
+  "tgt": "هَذَا غَالِي.",
+  "ro": "Hādhā ghālī.",
+  "lit": "ceci · cher"
+ },
+ "0-0-8#4": {
+  "fr": "Ce n'est pas cher.",
+  "tgt": "هَذَا رَخِيصْ.",
+  "ro": "Hādhā rakhīṣ.",
+  "lit": "ceci · pas cher"
+ },
+ "0-0-8#5": {
+  "fr": "C'est très cher.",
+  "tgt": "هَذَا غَالِي جِدًّا.",
+  "ro": "Hādhā ghālī jiddan.",
+  "lit": "ceci · cher · très"
+ },
+ "0-0-8#6": {
+  "fr": "Quatre dinars.",
+  "tgt": "أَرْبَعَة دَنَانِيرْ.",
+  "ro": "Arbaʿa danānīr.",
+  "lit": "quatre · des dinars"
+ },
+ "0-0-8#7": {
+  "fr": "Un, deux, trois.",
+  "tgt": "وَاحِدْ، اِثْنَانْ، ثَلَاثَة.",
+  "ro": "Wāḥid, ithnān, thalātha.",
+  "lit": "un · deux · trois"
+ },
+ "0-0-8#8": {
+  "fr": "Le thé est cher ?",
+  "tgt": "هَلِ الشَّايْ غَالِي؟",
+  "ro": "Hali sh-shāy ghālī?",
+  "lit": "petit mot de question · le thé · cher"
+ },
+ "0-0-8#9": {
+  "fr": "Non, trois dinars.",
+  "tgt": "لَا، ثَلَاثَة دَنَانِيرْ.",
+  "ro": "Lā, thalātha danānīr.",
+  "lit": "non · trois · des dinars"
+ },
+ "0-0-9": {
+  "title": "Au café"
+ },
+ "0-0-9#0": {
+  "fr": "Un verre de thé, s'il vous plaît.",
+  "tgt": "كُوبْ شَايْ، مِنْ فَضْلِكَ.",
+  "ro": "Kūb shāy, min faḍlika.",
+  "lit": "un verre · du thé · de · ta bonté"
+ },
+ "0-0-9#1": {
+  "fr": "Du café avec du lait.",
+  "tgt": "قَهْوَة مَعَ حَلِيبْ.",
+  "ro": "Qahwa maʿa ḥalīb.",
+  "lit": "du café · avec · du lait"
+ },
+ "0-0-9#2": {
+  "fr": "Un thé sans sucre.",
+  "tgt": "شَايْ بِدُونْ سُكَّرْ.",
+  "ro": "Shāy bidūn sukkar.",
+  "lit": "du thé · sans · du sucre"
+ },
+ "0-0-9#3": {
+  "fr": "Tu veux du sucre ?",
+  "tgt": "هَلْ تُرِيدْ سُكَّرْ؟",
+  "ro": "Hal turīd sukkar?",
+  "lit": "petit mot de question · tu veux · du sucre"
+ },
+ "0-0-9#4": {
+  "fr": "Tenez.",
+  "tgt": "تَفَضَّلْ.",
+  "ro": "Tafaḍḍal.",
+  "lit": "tenez"
+ },
+ "0-0-9#5": {
+  "fr": "De rien.",
+  "tgt": "عَفْوًا.",
+  "ro": "ʿAfwan.",
+  "lit": "de rien"
+ },
+ "0-0-9#6": {
+  "fr": "L'addition, s'il vous plaît.",
+  "tgt": "الْحِسَابْ، مِنْ فَضْلِكَ.",
+  "ro": "Al-ḥisāb, min faḍlika.",
+  "lit": "l'addition · de · ta bonté"
+ },
+ "0-0-9#7": {
+  "fr": "Un autre verre, s'il vous plaît.",
+  "tgt": "كُوبْ آخَرْ، مِنْ فَضْلِكَ.",
+  "ro": "Kūb ākhar, min faḍlika.",
+  "lit": "un verre · un autre · de · ta bonté"
+ },
+ "0-0-9#8": {
+  "fr": "À une femme : tenez.",
+  "tgt": "تَفَضَّلِي.",
+  "ro": "Tafaḍḍalī.",
+  "lit": "tenez, à une femme"
+ },
+ "0-0-9#9": {
+  "fr": "Je veux du café sans sucre.",
+  "tgt": "أُرِيدْ قَهْوَة بِدُونْ سُكَّرْ.",
+  "ro": "Urīd qahwa bidūn sukkar.",
+  "lit": "je veux · du café · sans · du sucre"
+ },
+ "0-0-10": {
+  "title": "Livres et librairie"
+ },
+ "0-0-10#0": {
+  "fr": "Je lis un livre.",
+  "tgt": "أَقْرَأْ كِتَابْ.",
+  "ro": "Aqraʾ kitāb.",
+  "lit": "je lis · un livre"
+ },
+ "0-0-10#1": {
+  "fr": "J'achète des livres.",
+  "tgt": "أَشْتَرِي كُتُبْ.",
+  "ro": "Ashtarī kutub.",
+  "lit": "j'achète · des livres"
+ },
+ "0-0-10#2": {
+  "fr": "Je vais à la librairie.",
+  "tgt": "أَذْهَبْ إِلَى الْمَكْتَبَة.",
+  "ro": "Adhhab ilā l-maktaba.",
+  "lit": "je vais · vers · la librairie"
+ },
+ "0-0-10#3": {
+  "fr": "Mon ami est écrivain.",
+  "tgt": "صَدِيقِي كَاتِبْ.",
+  "ro": "Ṣadīqī kātib.",
+  "lit": "mon ami · un écrivain"
+ },
+ "0-0-10#4": {
+  "fr": "J'écris un livre.",
+  "tgt": "أَكْتُبْ كِتَابْ.",
+  "ro": "Aktub kitāb.",
+  "lit": "j'écris · un livre"
+ },
+ "0-0-10#5": {
+  "fr": "Un livre arabe.",
+  "tgt": "كِتَابْ عَرَبِيّ.",
+  "ro": "Kitāb ʿarabī.",
+  "lit": "un livre · arabe"
+ },
+ "0-0-10#6": {
+  "fr": "Le livre est très beau.",
+  "tgt": "الْكِتَابْ جَمِيلْ جِدًّا.",
+  "ro": "Al-kitāb jamīl jiddan.",
+  "lit": "le livre · beau · très"
+ },
+ "0-0-10#7": {
+  "fr": "Le bureau est petit.",
+  "tgt": "الْمَكْتَبْ صَغِيرْ.",
+  "ro": "Al-maktab ṣaghīr.",
+  "lit": "le bureau · petit"
+ },
+ "0-0-10#8": {
+  "fr": "La librairie est grande ?",
+  "tgt": "هَلِ الْمَكْتَبَة كَبِيرَة؟",
+  "ro": "Hali l-maktaba kabīra?",
+  "lit": "petit mot de question · la librairie · grande"
+ },
+ "0-0-10#9": {
+  "fr": "Il est écrivain, il habite au Caire.",
+  "tgt": "هُوَ كَاتِبْ، يَسْكُنْ فِي الْقَاهِرَة.",
+  "ro": "Huwa kātib, yaskun fī l-Qāhira.",
+  "lit": "il · un écrivain · il habite · à · Le Caire"
+ },
+ "0-0-11": {
+  "title": "Études et travail"
+ },
+ "0-0-11#0": {
+  "fr": "Je suis étudiant.",
+  "tgt": "أَنَا طَالِبْ.",
+  "ro": "Anā ṭālib.",
+  "lit": "je · un étudiant"
+ },
+ "0-0-11#1": {
+  "fr": "Une femme dit : je suis étudiante.",
+  "tgt": "أَنَا طَالِبَة.",
+  "ro": "Anā ṭāliba.",
+  "lit": "je · une étudiante"
+ },
+ "0-0-11#2": {
+  "fr": "J'étudie à l'université.",
+  "tgt": "أَدْرُسْ فِي الْجَامِعَة.",
+  "ro": "Adrus fī l-jāmiʿa.",
+  "lit": "j'étudie · à · l'université"
+ },
+ "0-0-11#3": {
+  "fr": "Tu travailles où ?",
+  "tgt": "أَيْنَ تَعْمَلْ؟",
+  "ro": "Ayna taʿmal?",
+  "lit": "où · tu travailles"
+ },
+ "0-0-11#4": {
+  "fr": "Je travaille dans une école.",
+  "tgt": "أَعْمَلْ فِي مَدْرَسَة.",
+  "ro": "Aʿmal fī madrasa.",
+  "lit": "je travaille · dans · une école"
+ },
+ "0-0-11#5": {
+  "fr": "Il est professeur.",
+  "tgt": "هُوَ مُدَرِّسْ.",
+  "ro": "Huwa mudarris.",
+  "lit": "il · un professeur"
+ },
+ "0-0-11#6": {
+  "fr": "Ma sœur est médecin.",
+  "tgt": "أُخْتِي طَبِيبَة.",
+  "ro": "Ukhtī ṭabība.",
+  "lit": "ma sœur · une médecin"
+ },
+ "0-0-11#7": {
+  "fr": "Mon frère travaille au Caire.",
+  "tgt": "أَخِي يَعْمَلْ فِي الْقَاهِرَة.",
+  "ro": "Akhī yaʿmal fī l-Qāhira.",
+  "lit": "mon frère · il travaille · à · Le Caire"
+ },
+ "0-0-11#8": {
+  "fr": "J'étudie l'arabe.",
+  "tgt": "أَدْرُسُ الْعَرَبِيَّة.",
+  "ro": "Adrusu l-ʿarabiyya.",
+  "lit": "j'étudie · l'arabe"
+ },
+ "0-0-11#9": {
+  "fr": "Elle est professeure à l'université.",
+  "tgt": "هِيَ مُدَرِّسَة فِي الْجَامِعَة.",
+  "ro": "Hiya mudarrisa fī l-jāmiʿa.",
+  "lit": "elle · une professeure · à · l'université"
+ },
+ "0-0-12": {
+  "title": "Il y a un restaurant ?"
+ },
+ "0-0-12#0": {
+  "fr": "Il y a un restaurant ici ?",
+  "tgt": "هَلْ هُنَاكَ مَطْعَمْ هُنَا؟",
+  "ro": "Hal hunāka maṭʿam hunā?",
+  "lit": "petit mot de question · il y a · un restaurant · ici"
+ },
+ "0-0-12#1": {
+  "fr": "Oui, il y a un restaurant tout près.",
+  "tgt": "نَعَمْ، هُنَاكَ مَطْعَمْ قَرِيبْ.",
+  "ro": "Naʿam, hunāka maṭʿam qarīb.",
+  "lit": "oui · il y a · un restaurant · près"
+ },
+ "0-0-12#2": {
+  "fr": "Il n'y a pas de pharmacie ici.",
+  "tgt": "لَيْسَ هُنَاكَ صَيْدَلِيَّة هُنَا.",
+  "ro": "Laysa hunāka ṣaydaliyya hunā.",
+  "lit": "pas · il y a · une pharmacie · ici"
+ },
+ "0-0-12#3": {
+  "fr": "Il y a une banque ?",
+  "tgt": "هَلْ هُنَاكَ بَنْكْ؟",
+  "ro": "Hal hunāka bank?",
+  "lit": "petit mot de question · il y a · une banque"
+ },
+ "0-0-12#4": {
+  "fr": "L'hôtel est loin ?",
+  "tgt": "هَلِ الْفُنْدُقْ بَعِيدْ؟",
+  "ro": "Hali l-funduq baʿīd?",
+  "lit": "petit mot de question · l'hôtel · loin"
+ },
+ "0-0-12#5": {
+  "fr": "Non, il est tout près.",
+  "tgt": "لَا، هُوَ قَرِيبْ.",
+  "ro": "Lā, huwa qarīb.",
+  "lit": "non · il · près"
+ },
+ "0-0-12#6": {
+  "fr": "Le restaurant est loin.",
+  "tgt": "الْمَطْعَمْ بَعِيدْ.",
+  "ro": "Al-maṭʿam baʿīd.",
+  "lit": "le restaurant · loin"
+ },
+ "0-0-12#7": {
+  "fr": "Il y a un hôtel ici ?",
+  "tgt": "هَلْ هُنَاكَ فُنْدُقْ هُنَا؟",
+  "ro": "Hal hunāka funduq hunā?",
+  "lit": "petit mot de question · il y a · un hôtel · ici"
+ },
+ "0-0-12#8": {
+  "fr": "La pharmacie est près ?",
+  "tgt": "هَلِ الصَّيْدَلِيَّة قَرِيبَة؟",
+  "ro": "Hali ṣ-ṣaydaliyya qarība?",
+  "lit": "petit mot de question · la pharmacie · près"
+ },
+ "0-0-12#9": {
+  "fr": "L'aéroport est très loin.",
+  "tgt": "الْمَطَارْ بَعِيدْ جِدًّا.",
+  "ro": "Al-maṭār baʿīd jiddan.",
+  "lit": "l'aéroport · loin · très"
+ },
+ "0-0-13": {
+  "title": "Où est le musée ?"
+ },
+ "0-0-13#0": {
+  "fr": "Excusez-moi, où est le musée ?",
+  "tgt": "لَوْ سَمَحْتَ، أَيْنَ الْمَتْحَفْ؟",
+  "ro": "Law samaḥta, ayna l-matḥaf?",
+  "lit": "si · tu permets · où · le musée"
+ },
+ "0-0-13#1": {
+  "fr": "Le musée est à droite.",
+  "tgt": "الْمَتْحَفْ عَلَى الْيَمِينْ.",
+  "ro": "Al-matḥaf ʿalā l-yamīn.",
+  "lit": "le musée · sur · la droite"
+ },
+ "0-0-13#2": {
+  "fr": "La gare est à gauche.",
+  "tgt": "الْمَحَطَّة عَلَى الْيَسَارْ.",
+  "ro": "Al-maḥaṭṭa ʿalā l-yasār.",
+  "lit": "la gare · sur · la gauche"
+ },
+ "0-0-13#3": {
+  "fr": "Va tout droit.",
+  "tgt": "اِذْهَبْ إِلَى الْأَمَامْ.",
+  "ro": "Idhhab ilā l-amām.",
+  "lit": "va · vers · l'avant"
+ },
+ "0-0-13#4": {
+  "fr": "Où est la pharmacie ?",
+  "tgt": "أَيْنَ الصَّيْدَلِيَّة؟",
+  "ro": "Ayna ṣ-ṣaydaliyya?",
+  "lit": "où · la pharmacie"
+ },
+ "0-0-13#5": {
+  "fr": "Le restaurant est à gauche ?",
+  "tgt": "هَلِ الْمَطْعَمْ عَلَى الْيَسَارْ؟",
+  "ro": "Hali l-maṭʿam ʿalā l-yasār?",
+  "lit": "petit mot de question · le restaurant · sur · la gauche"
+ },
+ "0-0-13#6": {
+  "fr": "La banque est dans la rue.",
+  "tgt": "الْبَنْكْ فِي الشَّارِعْ.",
+  "ro": "Al-bank fī sh-shāriʿ.",
+  "lit": "la banque · dans · la rue"
+ },
+ "0-0-13#7": {
+  "fr": "Va à droite.",
+  "tgt": "اِذْهَبْ إِلَى الْيَمِينْ.",
+  "ro": "Idhhab ilā l-yamīn.",
+  "lit": "va · vers · la droite"
+ },
+ "0-0-13#8": {
+  "fr": "Le musée est loin ?",
+  "tgt": "هَلِ الْمَتْحَفْ بَعِيدْ؟",
+  "ro": "Hali l-matḥaf baʿīd?",
+  "lit": "petit mot de question · le musée · loin"
+ },
+ "0-0-13#9": {
+  "fr": "Non, c'est tout droit.",
+  "tgt": "لَا، هُوَ إِلَى الْأَمَامْ.",
+  "ro": "Lā, huwa ilā l-amām.",
+  "lit": "non · il · vers · l'avant"
+ },
+ "0-0-14": {
+  "title": "Au restaurant"
+ },
+ "0-0-14#0": {
+  "fr": "Je mange du pain.",
+  "tgt": "آكُلْ خُبْزْ.",
+  "ro": "Ākul khubz.",
+  "lit": "je mange · du pain"
+ },
+ "0-0-14#1": {
+  "fr": "Tu manges du poisson ?",
+  "tgt": "هَلْ تَأْكُلْ سَمَكْ؟",
+  "ro": "Hal taʾkul samak?",
+  "lit": "petit mot de question · tu manges · du poisson"
+ },
+ "0-0-14#2": {
+  "fr": "Je ne mange pas de viande.",
+  "tgt": "لَا آكُلْ لَحْمْ.",
+  "ro": "Lā ākul laḥm.",
+  "lit": "ne pas · je mange · de la viande"
+ },
+ "0-0-14#3": {
+  "fr": "Nous mangeons des falafels.",
+  "tgt": "نَحْنُ نَأْكُلْ فَلَافِلْ.",
+  "ro": "Naḥnu naʾkul falāfil.",
+  "lit": "nous · nous mangeons · des falafels"
+ },
+ "0-0-14#4": {
+  "fr": "Du houmous avec du pain, s'il vous plaît.",
+  "tgt": "حُمُّصْ مَعَ خُبْزْ، مِنْ فَضْلِكَ.",
+  "ro": "Ḥummuṣ maʿa khubz, min faḍlika.",
+  "lit": "du houmous · avec · du pain · de · ta bonté"
+ },
+ "0-0-14#5": {
+  "fr": "À une femme : tu manges du poulet ?",
+  "tgt": "هَلْ تَأْكُلِينْ دَجَاجْ؟",
+  "ro": "Hal taʾkulīn dajāj?",
+  "lit": "petit mot de question · tu manges, à une femme · du poulet"
+ },
+ "0-0-14#6": {
+  "fr": "Le poisson est délicieux.",
+  "tgt": "السَّمَكْ لَذِيذْ.",
+  "ro": "As-samak ladhīdh.",
+  "lit": "le poisson · délicieux"
+ },
+ "0-0-14#7": {
+  "fr": "Je veux du poulet, s'il vous plaît.",
+  "tgt": "أُرِيدْ دَجَاجْ، مِنْ فَضْلِكَ.",
+  "ro": "Urīd dajāj, min faḍlika.",
+  "lit": "je veux · du poulet · de · ta bonté"
+ },
+ "0-0-14#8": {
+  "fr": "Nous mangeons au restaurant.",
+  "tgt": "نَأْكُلْ فِي الْمَطْعَمْ.",
+  "ro": "Naʾkul fī l-maṭʿam.",
+  "lit": "nous mangeons · à · le restaurant"
+ },
+ "0-0-14#9": {
+  "fr": "Le houmous est très bon.",
+  "tgt": "الْحُمُّصْ لَذِيذْ جِدًّا.",
+  "ro": "Al-ḥummuṣ ladhīdh jiddan.",
+  "lit": "le houmous · délicieux · très"
+ },
+ "0-0-15": {
+  "title": "Hier et demain"
+ },
+ "0-0-15#0": {
+  "fr": "Hier, je suis allé au souk.",
+  "tgt": "أَمْسِ، ذَهَبْتُ إِلَى السُّوقْ.",
+  "ro": "Amsi, dhahabtu ilā s-sūq.",
+  "lit": "hier · je suis allé · vers · le souk"
+ },
+ "0-0-15#1": {
+  "fr": "Tu es allé où ?",
+  "tgt": "إِلَى أَيْنَ ذَهَبْتَ؟",
+  "ro": "Ilā ayna dhahabta?",
+  "lit": "vers · où · tu es allé"
+ },
+ "0-0-15#2": {
+  "fr": "À une femme : tu es allée où ?",
+  "tgt": "إِلَى أَيْنَ ذَهَبْتِ؟",
+  "ro": "Ilā ayna dhahabti?",
+  "lit": "vers · où · tu es allée"
+ },
+ "0-0-15#3": {
+  "fr": "Il est allé au musée.",
+  "tgt": "ذَهَبَ إِلَى الْمَتْحَفْ.",
+  "ro": "Dhahaba ilā l-matḥaf.",
+  "lit": "il est allé · vers · le musée"
+ },
+ "0-0-15#4": {
+  "fr": "Elle est allée à Marrakech.",
+  "tgt": "ذَهَبَتْ إِلَى مَرَّاكُشْ.",
+  "ro": "Dhahabat ilā Marrākush.",
+  "lit": "elle est allée · vers · Marrakech"
+ },
+ "0-0-15#5": {
+  "fr": "Aujourd'hui, je vais au restaurant.",
+  "tgt": "الْيَوْمْ، أَذْهَبْ إِلَى الْمَطْعَمْ.",
+  "ro": "Al-yawm, adhhab ilā l-maṭʿam.",
+  "lit": "aujourd'hui · je vais · vers · le restaurant"
+ },
+ "0-0-15#6": {
+  "fr": "Demain, j'irai à Amman.",
+  "tgt": "غَدًا، سَأَذْهَبْ إِلَى عَمَّانْ.",
+  "ro": "Ghadan, sa-adhhab ilā ʿAmmān.",
+  "lit": "demain · petit mot du futur · je vais · vers · Amman"
+ },
+ "0-0-15#7": {
+  "fr": "Demain, nous irons au Caire.",
+  "tgt": "غَدًا، سَنَذْهَبْ إِلَى الْقَاهِرَة.",
+  "ro": "Ghadan, sa-nadhhab ilā l-Qāhira.",
+  "lit": "demain · petit mot du futur · nous allons · vers · Le Caire"
+ },
+ "0-0-15#8": {
+  "fr": "Il est allé à l'aéroport hier.",
+  "tgt": "ذَهَبَ إِلَى الْمَطَارْ أَمْسِ.",
+  "ro": "Dhahaba ilā l-maṭār amsi.",
+  "lit": "il est allé · vers · l'aéroport · hier"
+ },
+ "0-0-15#9": {
+  "fr": "Tu iras où demain ?",
+  "tgt": "إِلَى أَيْنَ سَتَذْهَبْ غَدًا؟",
+  "ro": "Ilā ayna sa-tadhhab ghadan?",
+  "lit": "vers · où · petit mot du futur · tu vas · demain"
+ },
+ "0-0-16": {
+  "title": "Quel temps fait-il ?"
+ },
+ "0-0-16#0": {
+  "fr": "Quel temps fait-il ?",
+  "tgt": "كَيْفَ الطَّقْسْ؟",
+  "ro": "Kayfa ṭ-ṭaqs?",
+  "lit": "comment · le temps"
+ },
+ "0-0-16#1": {
+  "fr": "Aujourd'hui, il fait chaud.",
+  "tgt": "الْيَوْمْ، الطَّقْسْ حَارّ.",
+  "ro": "Al-yawm, aṭ-ṭaqs ḥārr.",
+  "lit": "aujourd'hui · le temps · chaud"
+ },
+ "0-0-16#2": {
+  "fr": "En été, il fait très chaud.",
+  "tgt": "فِي الصَّيْفْ، الطَّقْسْ حَارّ جِدًّا.",
+  "ro": "Fī ṣ-ṣayf, aṭ-ṭaqs ḥārr jiddan.",
+  "lit": "à · l'été · le temps · chaud · très"
+ },
+ "0-0-16#3": {
+  "fr": "Il pleut.",
+  "tgt": "تُمْطِرْ.",
+  "ro": "Tumṭir.",
+  "lit": "il pleut"
+ },
+ "0-0-16#4": {
+  "fr": "En hiver, il pleut.",
+  "tgt": "فِي الشِّتَاءْ، تُمْطِرْ.",
+  "ro": "Fī sh-shitāʾ, tumṭir.",
+  "lit": "à · l'hiver · il pleut"
+ },
+ "0-0-16#5": {
+  "fr": "Il fait froid ?",
+  "tgt": "هَلِ الطَّقْسْ بَارِدْ؟",
+  "ro": "Hali ṭ-ṭaqs bārid?",
+  "lit": "petit mot de question · le temps · froid"
+ },
+ "0-0-16#6": {
+  "fr": "Il fait beau.",
+  "tgt": "الطَّقْسْ جَمِيلْ.",
+  "ro": "Aṭ-ṭaqs jamīl.",
+  "lit": "le temps · beau"
+ },
+ "0-0-16#7": {
+  "fr": "Il y a du soleil.",
+  "tgt": "الطَّقْسْ مُشْمِسْ.",
+  "ro": "Aṭ-ṭaqs mushmis.",
+  "lit": "le temps · ensoleillé"
+ },
+ "0-0-16#8": {
+  "fr": "Nous allons à la mer.",
+  "tgt": "نَذْهَبْ إِلَى الْبَحْرْ.",
+  "ro": "Nadhhab ilā l-baḥr.",
+  "lit": "nous allons · vers · la mer"
+ },
+ "0-0-16#9": {
+  "fr": "Comment vas-tu ?",
+  "tgt": "كَيْفَ حَالُكَ؟",
+  "ro": "Kayfa ḥāluka?",
+  "lit": "comment · ton état"
+ },
+ "0-0-17": {
+  "title": "Tu aimes ?"
+ },
+ "0-0-17#0": {
+  "fr": "J'aime le thé.",
+  "tgt": "أُحِبُّ الشَّايْ.",
+  "ro": "Uḥibbu sh-shāy.",
+  "lit": "j'aime · le thé"
+ },
+ "0-0-17#1": {
+  "fr": "Tu aimes le café ?",
+  "tgt": "هَلْ تُحِبُّ الْقَهْوَة؟",
+  "ro": "Hal tuḥibbu l-qahwa?",
+  "lit": "petit mot de question · tu aimes · le café"
+ },
+ "0-0-17#2": {
+  "fr": "À une femme : tu aimes Amman ?",
+  "tgt": "هَلْ تُحِبِّينْ عَمَّانْ؟",
+  "ro": "Hal tuḥibbīn ʿAmmān?",
+  "lit": "petit mot de question · tu aimes, à une femme · Amman"
+ },
+ "0-0-17#3": {
+  "fr": "Une chemise rouge.",
+  "tgt": "قَمِيصْ أَحْمَرْ.",
+  "ro": "Qamīṣ aḥmar.",
+  "lit": "une chemise · rouge"
+ },
+ "0-0-17#4": {
+  "fr": "Ceci ou cela ?",
+  "tgt": "هَذَا أَمْ ذَلِكَ؟",
+  "ro": "Hādhā am dhālika?",
+  "lit": "ceci · ou · cela"
+ },
+ "0-0-17#5": {
+  "fr": "Je préfère le bleu.",
+  "tgt": "أُفَضِّلُ الْأَزْرَقْ.",
+  "ro": "Ufaḍḍilu l-azraq.",
+  "lit": "je préfère · le bleu"
+ },
+ "0-0-17#6": {
+  "fr": "Je n'aime pas le café.",
+  "tgt": "لَا أُحِبُّ الْقَهْوَة.",
+  "ro": "Lā uḥibbu l-qahwa.",
+  "lit": "ne pas · j'aime · le café"
+ },
+ "0-0-17#7": {
+  "fr": "Le thé ou le café ?",
+  "tgt": "الشَّايْ أَمِ الْقَهْوَة؟",
+  "ro": "Ash-shāy ami l-qahwa?",
+  "lit": "le thé · ou · le café"
+ },
+ "0-0-17#8": {
+  "fr": "Une chemise blanche, s'il vous plaît.",
+  "tgt": "قَمِيصْ أَبْيَضْ، مِنْ فَضْلِكَ.",
+  "ro": "Qamīṣ abyaḍ, min faḍlika.",
+  "lit": "une chemise · blanc · de · ta bonté"
+ },
+ "0-0-17#9": {
+  "fr": "J'aime beaucoup Marrakech.",
+  "tgt": "أُحِبّ مَرَّاكُشْ جِدًّا.",
+  "ro": "Uḥibb Marrākush jiddan.",
+  "lit": "j'aime · Marrakech · très"
+ },
+ "0-0-18": {
+  "title": "À l'hôtel"
+ },
+ "0-0-18#0": {
+  "fr": "J'ai une réservation.",
+  "tgt": "عِنْدِي حَجْزْ.",
+  "ro": "ʿIndī ḥajz.",
+  "lit": "j'ai · une réservation"
+ },
+ "0-0-18#1": {
+  "fr": "Tu as une chambre ?",
+  "tgt": "هَلْ عِنْدَكَ غُرْفَة؟",
+  "ro": "Hal ʿindaka ghurfa?",
+  "lit": "petit mot de question · tu as · une chambre"
+ },
+ "0-0-18#2": {
+  "fr": "Oui, une chambre propre.",
+  "tgt": "نَعَمْ، غُرْفَة نَظِيفَة.",
+  "ro": "Naʿam, ghurfa naẓīfa.",
+  "lit": "oui · une chambre · propre"
+ },
+ "0-0-18#3": {
+  "fr": "La chambre est très propre.",
+  "tgt": "الْغُرْفَة نَظِيفَة جِدًّا.",
+  "ro": "Al-ghurfa naẓīfa jiddan.",
+  "lit": "la chambre · propre · très"
+ },
+ "0-0-18#4": {
+  "fr": "Je n'ai pas de réservation.",
+  "tgt": "لَيْسَ عِنْدِي حَجْزْ.",
+  "ro": "Laysa ʿindī ḥajz.",
+  "lit": "pas · j'ai · une réservation"
+ },
+ "0-0-18#5": {
+  "fr": "Voici la clé.",
+  "tgt": "هَذَا الْمِفْتَاحْ.",
+  "ro": "Hādhā l-miftāḥ.",
+  "lit": "voici · la clé"
+ },
+ "0-0-18#6": {
+  "fr": "À une femme : tu as la clé ?",
+  "tgt": "هَلْ عِنْدَكِ الْمِفْتَاحْ؟",
+  "ro": "Hal ʿindaki l-miftāḥ?",
+  "lit": "petit mot de question · tu as, à une femme · la clé"
+ },
+ "0-0-18#7": {
+  "fr": "J'ai une chambre à l'hôtel.",
+  "tgt": "عِنْدِي غُرْفَة فِي الْفُنْدُقْ.",
+  "ro": "ʿIndī ghurfa fī l-funduq.",
+  "lit": "j'ai · une chambre · à · l'hôtel"
+ },
+ "0-0-18#8": {
+  "fr": "J'ai un frère et une sœur.",
+  "tgt": "عِنْدِي أَخْ وَأُخْتْ.",
+  "ro": "ʿIndī akh wa-ukht.",
+  "lit": "j'ai · un frère · et · une sœur"
+ },
+ "0-0-18#9": {
+  "fr": "Une seule nuit.",
+  "tgt": "لَيْلَة وَاحِدَة.",
+  "ro": "Layla wāḥida.",
+  "lit": "une nuit · une seule"
+ },
+ "0-0-19": {
+  "title": "Je parle un peu arabe"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu arabe.",
+  "tgt": "أَتَكَلَّمُ الْعَرَبِيَّة قَلِيلًا.",
+  "ro": "Atakallamu l-ʿarabiyya qalīlan.",
+  "lit": "je parle · l'arabe · un peu"
+ },
+ "0-0-19#1": {
+  "fr": "Tu parles français ?",
+  "tgt": "هَلْ تَتَكَلَّمُ الْفَرَنْسِيَّة؟",
+  "ro": "Hal tatakallamu l-faransiyya?",
+  "lit": "petit mot de question · tu parles · le français"
+ },
+ "0-0-19#2": {
+  "fr": "À une femme : tu parles anglais ?",
+  "tgt": "هَلْ تَتَكَلَّمِينَ الْإِنْجِلِيزِيَّة؟",
+  "ro": "Hal tatakallamīna l-injilīziyya?",
+  "lit": "petit mot de question · tu parles, à une femme · l'anglais"
+ },
+ "0-0-19#3": {
+  "fr": "Je ne comprends pas.",
+  "tgt": "لَا أَفْهَمْ.",
+  "ro": "Lā afham.",
+  "lit": "ne pas · je comprends"
+ },
+ "0-0-19#4": {
+  "fr": "Parle lentement, s'il te plaît.",
+  "tgt": "تَكَلَّمْ بِبُطْءْ، مِنْ فَضْلِكَ.",
+  "ro": "Takallam bi-buṭʾ, min faḍlika.",
+  "lit": "parle · avec · la lenteur · de · ta bonté"
+ },
+ "0-0-19#5": {
+  "fr": "Je comprends un peu.",
+  "tgt": "أَفْهَمْ قَلِيلًا.",
+  "ro": "Afham qalīlan.",
+  "lit": "je comprends · un peu"
+ },
+ "0-0-19#6": {
+  "fr": "Au revoir.",
+  "tgt": "مَعَ السَّلَامَة.",
+  "ro": "Maʿa s-salāma.",
+  "lit": "avec · la paix"
+ },
+ "0-0-19#7": {
+  "fr": "Bienvenue !",
+  "tgt": "أَهْلًا!",
+  "ro": "Ahlan!",
+  "lit": "bienvenue"
+ },
+ "0-0-19#8": {
+  "fr": "Je parle français et anglais.",
+  "tgt": "أَتَكَلَّمُ الْفَرَنْسِيَّة وَالْإِنْجِلِيزِيَّة.",
+  "ro": "Atakallamu l-faransiyya wal-injilīziyya.",
+  "lit": "je parle · le français · et · l'anglais"
+ },
+ "0-0-19#9": {
+  "fr": "Je ne parle pas anglais.",
+  "tgt": "لَا أَتَكَلَّمُ الْإِنْجِلِيزِيَّة.",
+  "ro": "Lā atakallamu l-injilīziyya.",
+  "lit": "ne pas · je parle · l'anglais"
+ }
+}
