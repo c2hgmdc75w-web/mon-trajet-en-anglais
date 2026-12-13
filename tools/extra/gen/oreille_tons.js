@@ -96,6 +96,9 @@ const LANG = {
       { id: 'montant', show: ['หมา', 'mǎa'], intro: "Cinquième ton, le ton montant : la voix descend d'abord, puis remonte bien.", short: 'Ton montant : la voix descend, puis remonte.', answer: 'Elle descend, puis remonte. Ton montant.' },
     ],
     choices: 'si la voix reste au milieu, reste basse, tombe, est haute, ou descend puis remonte',
+    // Demande d'Alexis (13/12/2026) : tons du thaï mal distingués à l'écoute → chaque ton dit deux fois,
+    // puis les cinq à la suite, deux fois, pour les comparer (la voix les dit aussi plus lentement : EAR_RATE dans app.js).
+    series: true,
     toneOf: (ro) => { const d = ro.normalize('NFD');
       if (/̀/.test(d)) return 'bas'; if (/̂/.test(d)) return 'descendant'; if (/́/.test(d)) return 'haut'; if (/̌/.test(d)) return 'montant'; return 'moyen'; },
     // mots d'une syllabe, de préférence sans finale p, t, k
@@ -138,10 +141,20 @@ function section(code, n) {
   L.push(first ? '## 3. Oreille — ≈ 1 min 40 s' : '## 3. Oreille — ≈ 1 min 20 s', '');
   if (first) L.push(`- **FR** — On entraîne ton oreille. En ${C.name.replace(/^le /, '')}, il y a ${C.count}. Écoute-les sur un même petit son.`);
   else L.push(`- **FR** — On entraîne ton oreille. ${C.recall}`);
+  const showLine = t => C.line(C.han ? { w: t.show[0], py: t.show[1] } : { w: t.show });
   for (const t of C.tones) {
     L.push(`- **FR** — ${first ? t.intro : (t.short || t.intro)}`);
-    L.push(C.line(C.han ? { w: t.show[0], py: t.show[1] } : { w: t.show }));
+    L.push(showLine(t));
+    if (C.series) { L.push('- *(silence 1,0 s)*'); L.push(showLine(t)); }
     L.push('- *(silence 1,5 s)*');
+  }
+  if (C.series) {
+    // les tons à la suite, deux fois : c'est en les comparant qu'on entend la différence
+    L.push(`- **FR** — Maintenant, ${first ? 'écoute' : 'réécoute'} les ${C.count.split(' ')[0]} tons à la suite, pour bien les comparer.`);
+    for (let k = 0; k < 2; k++) {
+      C.tones.forEach((t, j) => { L.push(showLine(t)); L.push(j < C.tones.length - 1 ? '- *(silence 1,0 s)*' : '- *(silence 2,0 s)*'); });
+      if (k === 0) L.push('- **FR** — Encore une fois.');
+    }
   }
   if (first) {
     L.push(`- **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.`);

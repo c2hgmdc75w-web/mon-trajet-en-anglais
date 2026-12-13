@@ -30,7 +30,10 @@ const zs = steps.filter(s => s[0] === 'z');
 const toneOf = ro => { const d = ro.normalize('NFD'); return /̀/.test(d) ? 'bas' : /̂/.test(d) ? 'descendant' : /́/.test(d) ? 'haut' : /̌/.test(d) ? 'montant' : 'moyen'; };
 if (n >= 2) {
   const ez = zs.filter(z => /^Oreille/i.test(z[4]));
-  const shown = ez.slice(0, 5), guess = ez.slice(5);
+  // mots à deviner = ceux suivis d'un temps de réponse (≥ 2,5 s) ; avant eux, la présentation des tons
+  // (13/12/2026 : chaque ton dit deux fois, puis les cinq à la suite, deux fois)
+  const nextW = z => { const k = steps.indexOf(z); const nx = steps[k + 1]; return nx && nx[0] === 'w' ? nx[1] : 0; };
+  const guess = ez.filter(z => nextW(z) >= 2500), shown = ez.filter(z => nextW(z) < 2500);
   if (new Set(shown.map(z => toneOf(z[3]))).size < 5) err.push('Oreille : présenter d\'abord les 5 tons, un par un');
   if (guess.length < 5 || guess.length > 10) err.push(`Oreille : 5 à 10 mots à deviner (trouvé ${guess.length})`);
   if (new Set(guess.map(z => toneOf(z[3]))).size < 5) err.push('Oreille : les 5 tons dans les mots à deviner');
@@ -82,7 +85,9 @@ for (const f of steps.filter(s => s[0] === 'f')) {
   if (f[1].length > 190) err.push(`ligne ${f[2]} : phrase française trop longue (${f[1].length} caractères)`);
   if (/\b(jeu|elleu|mo ta mo|tu va|tu a)\b/.test(f[1])) err.push(`ligne ${f[2]} : écrire le français normalement`);
 }
-steps.forEach(s => { if (s[0] === 'w' && (s[1] < 1500 || s[1] > 6000)) err.push(`ligne ${s[2]} : silence de ${s[1] / 1000} s (entre 1,5 et 6 s)`); });
+// Dans la partie Oreille, les tons sont dits deux fois puis à la suite (13/12/2026) : petits temps de 1 s permis.
+const earW = new Set(inSec(/^Oreille/i).filter(s => s[0] === 'w'));
+steps.forEach(s => { if (s[0] === 'w' && (s[1] < (earW.has(s) ? 1000 : 1500) || s[1] > 6000)) err.push(`ligne ${s[2]} : silence de ${s[1] / 1000} s (entre ${earW.has(s) ? 1 : '1,5'} et 6 s)`); });
 // durée (même estimation que le cantonais : 330 ms par syllabe, à vitesse 0,85)
 let ms = 0; steps.forEach(s => { if (s[0] === 'f') ms += 350 + s[1].length / 15 * 1000 + 350; else if (s[0] === 'z') ms += 300 + sylls(s[3]).length * 330 / 0.85 + 350; else if (s[0] === 'w') ms += s[1]; });
 const min = ms / 60000; if (min < 10.5 || min > 16.5) err.push(`durée estimée ${min.toFixed(1)} min (attendu : entre 11 et 16 min)`);

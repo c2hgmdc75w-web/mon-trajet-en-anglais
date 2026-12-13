@@ -701,12 +701,13 @@ const FR_VOICE = [
   [/\b(m)élodie(s?)\b/gi, (m, a, pl) => (a === 'M' ? 'M' : 'm') + 'usique' + pl],
   // Verbe à la 2e personne du singulier (après « tu ») : la terminaison s ou x est muette ;
   // on l'enlève pour que la voix ne la prononce pas (tu mords → tu mord, tu arrives → tu arrive,
-  // tu veux → tu veu). « tu es » → « tu è ». Les petits mots entre tu et le verbe sont gardés
+  // tu veux → tu veu). « tu es » → « tu ais » (13/12/2026 : avec « è » seul, la voix disait « e accent
+  // grave » ; « ais » se lit « è », comme dans « mais »). Les petits mots entre tu et le verbe sont gardés
   // (tu n'y arrives pas, tu me prends). Pas après un trait d'union (« Prends-tu le bus ? » :
   // le mot qui suit n'est pas le verbe).
   [/(?<![-\p{L}])(tu)((?:\s+(?:ne|y|en|me|te|le|la|les|lui|leur|nous|vous)\b|\s*\b[nmtl]'|\s+[nmtl]'|\s+y\b)*)(\s*)(\p{L}+)\b/giu,
     (m, tu, mid, sp, v) => {
-      if (/^es$/i.test(v)) return tu + mid + sp + 'è';
+      if (/^es$/i.test(v)) return tu + mid + sp + 'ais';
       // -ais / -ois (tu sais, tu connais, tu dois) : laissés tels quels, « sai » ou « doi » seraient mal lus
       if (v.length > 2 && /[sx]$/i.test(v) && !/(ss|ais|ois)$/i.test(v)) return tu + mid + sp + v.slice(0, -1);
       if (/^(as|vas)$/i.test(v)) return tu + mid + sp + v.slice(0, -1);
@@ -714,18 +715,18 @@ const FR_VOICE = [
     }],
   // Inversions avec trait d'union : la voix s'arrête au trait d'union et ne fait pas la
   // liaison. a-t-il → a til, va-t-on → va ton ; dit-on → di ton, faut-il → fau til,
-  // sont-elles → son telles ; est-il → è til ; vient-il → vien til.
+  // sont-elles → son telles ; est-il → ais til ; vient-il → vien til.
   // Inversion avec tu, vous, nous (« Vas-tu à Paris ? ») : on enlève le trait d'union, et le
-  // s ou x muet devant « tu » (vas-tu → va tu, habites-tu → habite tu, es-tu → è tu).
+  // s ou x muet devant « tu » (vas-tu → va tu, habites-tu → habite tu, es-tu → ais tu).
   [/\b(\p{L}+)-(tu|vous|nous)\b/giu, (m, v, p) => {
     if (/^tu$/i.test(p)) {
-      if (/^es$/i.test(v)) v = (v[0] === 'E' ? 'È' : 'è');
+      if (/^es$/i.test(v)) v = (v[0] === 'E' ? 'Ais' : 'ais');
       else if (/^(as|vas)$/i.test(v) || (v.length > 2 && /[sx]$/i.test(v) && !/(ss|ais|ois)$/i.test(v))) v = v.slice(0, -1);
     }
     return v + ' ' + p; }],
   // viennent-ils → vienne tils (le « ent » du pluriel est muet, la liaison en t s'entend)
   [/\b(\p{L}{2,})ent-(ils|elles)\b/giu, '$1e t$2'],
-  [/\b(est)-(on|il|elle|ils|elles)\b/gi, (m, v, p) => (v[0] === 'E' ? 'È' : 'è') + ' t' + p],
+  [/\b(est)-(on|il|elle|ils|elles)\b/gi, (m, v, p) => (v[0] === 'E' ? 'Ais' : 'ais') + ' t' + p],
   [/\b([\p{L}]+)-t-(on|il|elle|ils|elles)\b/giu, '$1 t$2'],
   // vient-il → vien til, vient-elle → vien telle, prend-on → pren ton (29/11 → 02/12/2026 :
   // « vient-il » était dit sans liaison). Une forme en -ent devant ils/elles est un pluriel,
@@ -749,6 +750,9 @@ function frIsolated(word){
 /* Voix native : un mot dit seul peut être mal lu. Japonais : les particules は et へ
    se lisent « wa » et « e » dans une phrase, mais « ha » et « he » seules. */
 const TGT_ISOLATED = { ja: { 'は':'わ', 'へ':'え' } };
+// Vitesse de la voix native dans la partie « Oreille » des leçons scénarisées, par langue
+// (0,85 par défaut). Thaï : tons jugés trop peu marqués à l'écoute par Alexis (13/12/2026).
+const EAR_RATE = { th: 0.6 };
 function tgtIsolated(word){ const m = TGT_ISOLATED[currentLang]; return (m && m[word]) || word; }
 // Deux-points dans un texte français (« Premier mot : venir. », « Votre monnaie : onze
 // dirhams. ») : la voix enchaînait presque les deux parties. Le segment garde la liste des
@@ -1164,7 +1168,8 @@ function buildScriptSegments(lesson){
         return;
       }
       if(kind === 'z'){
-        const seg = S(tgtIsolated(st[1]), 'tgt', 0.85, part.title, TGT, 'speaker', false, lastFr, st[1], ex);
+        const earRate = /^Oreille/i.test(part.title) && EAR_RATE[currentLang];
+        const seg = S(tgtIsolated(st[1]), 'tgt', earRate || 0.85, part.title, TGT, 'speaker', false, lastFr, st[1], ex);
         if(convPart){
           // chaque réplique garde sa voix aux deux écoutes : 1re réplique aiguë, 2e grave, etc.
           if(!speakers.has(st[1])) speakers.set(st[1], speakers.size % 2);

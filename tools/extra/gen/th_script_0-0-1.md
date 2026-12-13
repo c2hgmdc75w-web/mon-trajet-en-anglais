@@ -35,19 +35,51 @@ Fichier écrit par `th_m1_make_scripts.js` à partir de `th_m1_plan.js` ; la par
 - **FR** — On entraîne ton oreille. En thaï, il y a cinq tons. Écoute-les sur un même petit son.
 - **FR** — Premier ton, le ton moyen : la voix reste droite, au milieu.
 - **ไทย** — มา  *(maa)*
+- *(silence 1,0 s)*
+- **ไทย** — มา  *(maa)*
 - *(silence 1,5 s)*
 - **FR** — Deuxième ton, le ton bas : la voix reste droite, mais basse.
+- **ไทย** — หม่า  *(màa)*
+- *(silence 1,0 s)*
 - **ไทย** — หม่า  *(màa)*
 - *(silence 1,5 s)*
 - **FR** — Troisième ton, le ton descendant : la voix monte un peu, puis tombe.
 - **ไทย** — ม่า  *(mâa)*
+- *(silence 1,0 s)*
+- **ไทย** — ม่า  *(mâa)*
 - *(silence 1,5 s)*
 - **FR** — Quatrième ton, le ton haut : la voix est haute, et monte encore un peu.
+- **ไทย** — ม้า  *(máa)*
+- *(silence 1,0 s)*
 - **ไทย** — ม้า  *(máa)*
 - *(silence 1,5 s)*
 - **FR** — Cinquième ton, le ton montant : la voix descend d'abord, puis remonte bien.
 - **ไทย** — หมา  *(mǎa)*
+- *(silence 1,0 s)*
+- **ไทย** — หมา  *(mǎa)*
 - *(silence 1,5 s)*
+- **FR** — Maintenant, écoute les cinq tons à la suite, pour bien les comparer.
+- **ไทย** — มา  *(maa)*
+- *(silence 1,0 s)*
+- **ไทย** — หม่า  *(màa)*
+- *(silence 1,0 s)*
+- **ไทย** — ม่า  *(mâa)*
+- *(silence 1,0 s)*
+- **ไทย** — ม้า  *(máa)*
+- *(silence 1,0 s)*
+- **ไทย** — หมา  *(mǎa)*
+- *(silence 2,0 s)*
+- **FR** — Encore une fois.
+- **ไทย** — มา  *(maa)*
+- *(silence 1,0 s)*
+- **ไทย** — หม่า  *(màa)*
+- *(silence 1,0 s)*
+- **ไทย** — ม่า  *(mâa)*
+- *(silence 1,0 s)*
+- **ไทย** — ม้า  *(máa)*
+- *(silence 1,0 s)*
+- **ไทย** — หมา  *(mǎa)*
+- *(silence 2,0 s)*
 - **FR** — À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas.
 - **FR** — Dis seulement si la voix reste au milieu, reste basse, tombe, est haute, ou descend puis remonte.
 - **ไทย** — สอง  *(sǎwng)*
