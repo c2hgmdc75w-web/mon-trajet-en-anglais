@@ -1,1243 +1,5 @@
 {
  "notes": {
-  "0-0-0": [
-   {
-    "words": [
-     [
-      "je",
-      "मैं"
-     ],
-     [
-      "Delhi",
-      "दिल्ली"
-     ],
-     [
-      "dans",
-      "में"
-     ],
-     [
-      "suis",
-      "हूँ"
-     ]
-    ],
-    "note": "En hindi, le verbe se place tout à la fin de la phrase. Ici, je suis se dit « hūṃ ».",
-    "say": {
-     "hūṃ": "हूँ"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "मैं"
-     ],
-     [
-      "Paris",
-      "पेरिस"
-     ],
-     [
-      "de",
-      "से"
-     ],
-     [
-      "suis",
-      "हूँ"
-     ]
-    ],
-    "note": "Pour dire d'où l'on vient, on met un petit mot après le nom de la ville. Ce petit mot se dit « se ».",
-    "say": {
-     "se": "से"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "मैं"
-     ],
-     [
-      "chai",
-      "चाय"
-     ],
-     [
-      "boire",
-      "पीता"
-     ],
-     [
-      "suis",
-      "हूँ"
-     ]
-    ],
-    "note": "Pour une habitude, on prend le verbe puis on ajoute je suis à la fin. Je bois se dit donc « pītā hūṃ ».",
-    "say": {
-     "pītā hūṃ": "पीता हूँ"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "मैं"
-     ],
-     [
-      "français",
-      "फ़्रांसीसी"
-     ],
-     [
-      "parler",
-      "बोलता"
-     ],
-     [
-      "suis",
-      "हूँ"
-     ]
-    ],
-    "note": "La langue se place avant le verbe parler. Le français se dit « frānsīsī ».",
-    "say": {
-     "frānsīsī": "फ़्रांसीसी"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "मैं"
-     ],
-     [
-      "un peu",
-      "थोड़ी"
-     ],
-     [
-      "hindi",
-      "हिंदी"
-     ],
-     [
-      "parler",
-      "बोलता"
-     ],
-     [
-      "suis",
-      "हूँ"
-     ]
-    ],
-    "note": "Un peu se dit « thoṛī ». Ici il est au féminin, car la langue hindi est un nom féminin.",
-    "say": {
-     "thoṛī": "थोड़ी"
-    }
-   },
-   {
-    "words": [
-     [
-      "Delhi",
-      "दिल्ली"
-     ],
-     [
-      "très",
-      "बहुत"
-     ],
-     [
-      "grand",
-      "बड़ी"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Très se dit « bahut ». Il se place juste avant l'adjectif, comme en français.",
-    "say": {
-     "bahut": "बहुत"
-    }
-   },
-   {
-    "words": [
-     [
-      "hôtel",
-      "होटल"
-     ],
-     [
-      "Connaught",
-      "कनॉट"
-     ],
-     [
-      "Place",
-      "प्लेस"
-     ],
-     [
-      "dans",
-      "में"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Pour il ou elle, le verbe être se dit « hai ». Il se place toujours en fin de phrase.",
-    "say": {
-     "hai": "है"
-    }
-   },
-   {
-    "words": [
-     [
-      "à moi",
-      "मुझे"
-     ],
-     [
-      "Delhi",
-      "दिल्ली"
-     ],
-     [
-      "beaucoup",
-      "बहुत"
-     ],
-     [
-      "plaisant",
-      "पसंद"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Pour dire j'aime, on dit en fait Delhi me plaît beaucoup. À moi se dit « mujhe ».",
-    "say": {
-     "mujhe": "मुझे"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "मेरा"
-     ],
-     [
-      "ami",
-      "दोस्त"
-     ],
-     [
-      "Delhi",
-      "दिल्ली"
-     ],
-     [
-      "dans",
-      "में"
-     ],
-     [
-      "habiter",
-      "रहता"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Ici, l'ami est un homme. Mon se dit alors « merā ».",
-    "say": {
-     "merā": "मेरा"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "मैं"
-     ],
-     [
-      "ici",
-      "यहाँ"
-     ],
-     [
-      "travail",
-      "काम"
-     ],
-     [
-      "faire",
-      "करता"
-     ],
-     [
-      "suis",
-      "हूँ"
-     ]
-    ],
-    "note": "Travailler se dit littéralement faire du travail. Le travail se dit « kām ».",
-    "say": {
-     "kām": "काम"
-    }
-   }
-  ],
-  "0-0-1": [
-   {
-    "words": [
-     [
-      "ceci",
-      "यह"
-     ],
-     [
-      "Delhi",
-      "दिल्ली"
-     ],
-     [
-      "dans",
-      "में"
-     ],
-     [
-      "mon",
-      "मेरा"
-     ],
-     [
-      "appartement",
-      "फ़्लैट"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Pour présenter quelque chose, on commence par ceci. Ceci se dit « yah ».",
-    "say": {
-     "yah": "यह"
-    }
-   },
-   {
-    "words": [
-     [
-      "appartement",
-      "फ़्लैट"
-     ],
-     [
-      "petit",
-      "छोटा"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Il n'y a pas d'article en hindi, ni le ni un. Appartement se dit simplement « flaiṭ ».",
-    "say": {
-     "flaiṭ": "फ़्लैट"
-    }
-   },
-   {
-    "words": [
-     [
-      "cuisine",
-      "रसोई"
-     ],
-     [
-      "propre",
-      "साफ़"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Propre se dit « sāf ». L'adjectif se place juste avant le verbe être.",
-    "say": {
-     "sāf": "साफ़"
-    }
-   },
-   {
-    "words": [
-     [
-      "chambre",
-      "कमरा"
-     ],
-     [
-      "grand",
-      "बड़ा"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "La chambre est un mot masculin en hindi. Grand se dit donc « baṛā ».",
-    "say": {
-     "baṛā": "बड़ा"
-    }
-   },
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "आज"
-     ],
-     [
-      "appartement",
-      "फ़्लैट"
-     ],
-     [
-      "dans",
-      "में"
-     ],
-     [
-      "chaleur",
-      "गर्मी"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Pour dire il fait chaud, on dit en fait il y a de la chaleur. La chaleur se dit « garmī ».",
-    "say": {
-     "garmī": "गर्मी"
-    }
-   },
-   {
-    "words": [
-     [
-      "ventilateur",
-      "पंखा"
-     ],
-     [
-      "neuf",
-      "नया"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Neuf ou nouveau se dit « nayā ». C'est la forme pour un mot masculin, comme ventilateur.",
-    "say": {
-     "nayā": "नया"
-    }
-   },
-   {
-    "words": [
-     [
-      "loyer",
-      "किराया"
-     ],
-     [
-      "cher",
-      "महँगा"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Cher se dit « mahaṃgā ». C'est un mot très utile au marché.",
-    "say": {
-     "mahaṃgā": "महँगा"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "हम"
-     ],
-     [
-      "ici",
-      "यहाँ"
-     ],
-     [
-      "content",
-      "ख़ुश"
-     ],
-     [
-      "sommes",
-      "हैं"
-     ]
-    ],
-    "note": "Avec nous, le verbe être se dit « haiṃ ». Il sert aussi avec vous et avec ils.",
-    "say": {
-     "haiṃ": "हैं"
-    }
-   },
-   {
-    "words": [
-     [
-      "quartier",
-      "मोहल्ला"
-     ],
-     [
-      "calme",
-      "शांत"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Calme se dit « shānt ». Cet adjectif ne change pas au féminin.",
-    "say": {
-     "shānt": "शांत"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "मैं"
-     ],
-     [
-      "maison",
-      "घर"
-     ],
-     [
-      "à",
-      "पर"
-     ],
-     [
-      "suis",
-      "हूँ"
-     ]
-    ],
-    "note": "Pour dire chez moi, on dit à la maison. La maison se dit « ghar ».",
-    "say": {
-     "ghar": "घर"
-    }
-   }
-  ],
-  "0-0-2": [
-   {
-    "words": [
-     [
-      "Chandni",
-      "चाँदनी"
-     ],
-     [
-      "Chowk",
-      "चौक"
-     ],
-     [
-      "dans",
-      "में"
-     ],
-     [
-      "beaucoup",
-      "बहुत"
-     ],
-     [
-      "foule",
-      "भीड़"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Au début de ce mot, on entend un b suivi d'un petit souffle. La foule se dit « bhīṛ ».",
-    "say": {
-     "bhīṛ": "भीड़"
-    }
-   },
-   {
-    "words": [
-     [
-      "un",
-      "एक"
-     ],
-     [
-      "chai",
-      "चाय"
-     ],
-     [
-      "donner",
-      "दीजिए"
-     ]
-    ],
-    "note": "Pour commander poliment, on dit simplement donnez. Donnez se dit « dījie ».",
-    "say": {
-     "dījie": "दीजिए"
-    }
-   },
-   {
-    "words": [
-     [
-      "chai",
-      "चाय"
-     ],
-     [
-      "très",
-      "बहुत"
-     ],
-     [
-      "chaud",
-      "गरम"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Chaud se dit « garam ». Cet adjectif ne change jamais de forme.",
-    "say": {
-     "garam": "गरम"
-    }
-   },
-   {
-    "words": [
-     [
-      "eau",
-      "पानी"
-     ],
-     [
-      "froid",
-      "ठंडा"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Dans ce mot, le t se fait langue repliée vers le palais, avec un souffle. Froid se dit « ṭhaṇḍā ».",
-    "say": {
-     "ṭhaṇḍā": "ठंडा"
-    }
-   },
-   {
-    "words": [
-     [
-      "chai",
-      "चाय"
-     ],
-     [
-      "dans",
-      "में"
-     ],
-     [
-      "lait",
-      "दूध"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "En hindi, il y a se dit simplement est. Le lait se dit « dūdh ».",
-    "say": {
-     "dūdh": "दूध"
-    }
-   },
-   {
-    "words": [
-     [
-      "tout",
-      "सब"
-     ],
-     [
-      "bien",
-      "ठीक"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Une formule à connaître pour dire que tout va bien. Bien se dit « ṭhīk ».",
-    "say": {
-     "ṭhīk": "ठीक"
-    }
-   },
-   {
-    "words": [
-     [
-      "cette",
-      "यह"
-     ],
-     [
-      "ruelle",
-      "गली"
-     ],
-     [
-      "étroit",
-      "पतली"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "La ruelle se dit « galī ». C'est un mot féminin, et étroit prend donc la forme féminine.",
-    "say": {
-     "galī": "गली"
-    }
-   },
-   {
-    "words": [
-     [
-      "samosa",
-      "समोसा"
-     ],
-     [
-      "très",
-      "बहुत"
-     ],
-     [
-      "croustillant",
-      "कुरकुरा"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Croustillant se dit « kurkurā ». Les r se font d'un petit coup de langue.",
-    "say": {
-     "kurkurā": "कुरकुरा"
-    }
-   },
-   {
-    "words": [
-     [
-      "boutique",
-      "दुकान"
-     ],
-     [
-      "fermé",
-      "बंद"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Fermé se dit « band ». Ce mot ne change pas, que la chose soit masculine ou féminine.",
-    "say": {
-     "band": "बंद"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "यह"
-     ],
-     [
-      "chai",
-      "चाय"
-     ],
-     [
-      "très",
-      "बहुत"
-     ],
-     [
-      "sucré",
-      "मीठी"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "En hindi, le chai est un mot féminin. Sucré prend donc la forme « mīṭhī ».",
-    "say": {
-     "mīṭhī": "मीठी"
-    }
-   }
-  ],
-  "0-0-3": [
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "क्या"
-     ],
-     [
-      "ceci",
-      "यह"
-     ],
-     [
-      "jaune",
-      "पीली"
-     ],
-     [
-      "ligne",
-      "लाइन"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Pour poser une question, on ajoute un petit mot au tout début. Ce petit mot se dit « kyā ».",
-    "say": {
-     "kyā": "क्या"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "क्या"
-     ],
-     [
-      "ce",
-      "यह"
-     ],
-     [
-      "métro",
-      "मेट्रो"
-     ],
-     [
-      "Chandni",
-      "चाँदनी"
-     ],
-     [
-      "Chowk",
-      "चौक"
-     ],
-     [
-      "aller",
-      "जाती"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Après le nom du lieu, on met directement le verbe aller. Il va se dit ici « jātī hai ».",
-    "say": {
-     "jātī hai": "जाती है"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "क्या"
-     ],
-     [
-      "métro",
-      "मेट्रो"
-     ],
-     [
-      "rapide",
-      "तेज़"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Rapide se dit « tez ». Le même mot sert aussi pour dire fort.",
-    "say": {
-     "tez": "तेज़"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "हाँ"
-     ],
-     [
-      "très",
-      "बहुत"
-     ],
-     [
-      "rapide",
-      "तेज़"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Oui se dit « hāṃ ». Le son de la fin passe un peu par le nez.",
-    "say": {
-     "hāṃ": "हाँ"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "क्या"
-     ],
-     [
-      "ce",
-      "यह"
-     ],
-     [
-      "place",
-      "सीट"
-     ],
-     [
-      "libre",
-      "ख़ाली"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Libre se dit « khālī ». Il veut aussi dire vide.",
-    "say": {
-     "khālī": "ख़ाली"
-    }
-   },
-   {
-    "words": [
-     [
-      "wagon",
-      "डिब्बा"
-     ],
-     [
-      "rempli",
-      "भरा"
-     ],
-     [
-      "devenir",
-      "हुआ"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Pour dire plein, on ajoute un petit mot qui marque l'état. Plein se dit « bharā huā ».",
-    "say": {
-     "bharā huā": "भरा हुआ"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "क्या"
-     ],
-     [
-      "vous",
-      "आप"
-     ],
-     [
-      "Delhi",
-      "दिल्ली"
-     ],
-     [
-      "de",
-      "से"
-     ],
-     [
-      "êtes",
-      "हैं"
-     ]
-    ],
-    "note": "Vous se dit « āp ». C'est la forme polie pour parler à quelqu'un.",
-    "say": {
-     "āp": "आप"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "हाँ"
-     ],
-     [
-      "je",
-      "मैं"
-     ],
-     [
-      "ici même",
-      "यहीं"
-     ],
-     [
-      "de",
-      "से"
-     ],
-     [
-      "suis",
-      "हूँ"
-     ]
-    ],
-    "note": "Ici même se dit « yahīṃ ». Il insiste sur le fait qu'on est vraiment d'ici.",
-    "say": {
-     "yahīṃ": "यहीं"
-    }
-   },
-   {
-    "words": [
-     [
-      "petit mot de question",
-      "क्या"
-     ],
-     [
-      "station",
-      "स्टेशन"
-     ],
-     [
-      "loin",
-      "दूर"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Loin se dit « dūr ». Le mot se place juste avant le verbe être.",
-    "say": {
-     "dūr": "दूर"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "नहीं"
-     ],
-     [
-      "très",
-      "बहुत"
-     ],
-     [
-      "près",
-      "पास"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Non se dit « nahīṃ ». Dans la réponse, pas besoin de répéter la station.",
-    "say": {
-     "nahīṃ": "नहीं"
-    }
-   }
-  ],
-  "0-0-4": [
-   {
-    "words": [
-     [
-      "rickshaw",
-      "रिक्शा"
-     ],
-     [
-      "ici",
-      "यहाँ"
-     ],
-     [
-      "pas",
-      "नहीं"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "La négation se place juste avant le verbe. Pas se dit « nahīṃ ».",
-    "say": {
-     "nahīṃ": "नहीं"
-    }
-   },
-   {
-    "words": [
-     [
-      "loin",
-      "दूर"
-     ],
-     [
-      "pas",
-      "नहीं"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "En hindi, on peut se passer du sujet quand tout est clair. Ce n'est pas loin se dit « dūr nahīṃ hai ».",
-    "say": {
-     "dūr nahīṃ hai": "दूर नहीं है"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "यह"
-     ],
-     [
-      "cher",
-      "महँगा"
-     ],
-     [
-      "pas",
-      "नहीं"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Une phrase très utile pour négocier. Pas cher se dit « mahaṃgā nahīṃ ».",
-    "say": {
-     "mahaṃgā nahīṃ": "महँगा नहीं"
-    }
-   },
-   {
-    "words": [
-     [
-      "compteur",
-      "मीटर"
-     ],
-     [
-      "pas",
-      "नहीं"
-     ],
-     [
-      "marcher",
-      "चलता"
-     ]
-    ],
-    "note": "Au présent négatif, on enlève souvent le verbe être de la fin. On dit simplement « nahīṃ chaltā ».",
-    "say": {
-     "nahīṃ chaltā": "नहीं चलता"
-    }
-   },
-   {
-    "words": [
-     [
-      "à moi",
-      "मुझे"
-     ],
-     [
-      "route",
-      "रास्ता"
-     ],
-     [
-      "pas",
-      "नहीं"
-     ],
-     [
-      "connu",
-      "पता"
-     ]
-    ],
-    "note": "Pour dire je sais, on dit à moi c'est connu. Connu se dit « patā ».",
-    "say": {
-     "patā": "पता"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "मैं"
-     ],
-     [
-      "hâte",
-      "जल्दी"
-     ],
-     [
-      "dans",
-      "में"
-     ],
-     [
-      "pas",
-      "नहीं"
-     ],
-     [
-      "suis",
-      "हूँ"
-     ]
-    ],
-    "note": "Pressé se dit en hindi dans la hâte. La hâte se dit « jaldī ».",
-    "say": {
-     "jaldī": "जल्दी"
-    }
-   },
-   {
-    "words": [
-     [
-      "cent",
-      "सौ"
-     ],
-     [
-      "roupies",
-      "रुपये"
-     ],
-     [
-      "très",
-      "बहुत"
-     ],
-     [
-      "trop",
-      "ज़्यादा"
-     ],
-     [
-      "sont",
-      "हैं"
-     ]
-    ],
-    "note": "Cent se dit « sau ». Les roupies sont au pluriel, alors le verbe aussi.",
-    "say": {
-     "sau": "सौ"
-    }
-   },
-   {
-    "words": [
-     [
-      "chauffeur",
-      "ड्राइवर"
-     ],
-     [
-      "français",
-      "फ़्रांसीसी"
-     ],
-     [
-      "pas",
-      "नहीं"
-     ],
-     [
-      "parler",
-      "बोलता"
-     ]
-    ],
-    "note": "Le chauffeur se dit « ḍrāivar ». C'est le mot anglais, prononcé à la manière hindi.",
-    "say": {
-     "ḍrāivar": "ड्राइवर"
-    }
-   },
-   {
-    "words": [
-     [
-      "froid",
-      "ठंड"
-     ],
-     [
-      "pas",
-      "नहीं"
-     ],
-     [
-      "est",
-      "है"
-     ]
-    ],
-    "note": "Le froid se dit « ṭhaṇḍ ». On dit il n'y a pas de froid pour dire il ne fait pas froid.",
-    "say": {
-     "ṭhaṇḍ": "ठंड"
-    }
-   },
-   {
-    "words": [
-     [
-      "aucun",
-      "कोई"
-     ],
-     [
-      "chose",
-      "बात"
-     ],
-     [
-      "pas",
-      "नहीं"
-     ]
-    ],
-    "note": "Une formule très courante pour dire ce n'est rien. On dit « koī bāt nahīṃ ».",
-    "say": {
-     "koī bāt nahīṃ": "कोई बात नहीं"
-    }
-   }
-  ],
   "0-0-5": [
    {
     "words": [
@@ -16610,5 +15372,7806 @@
    "exampleRo": "Māf kījie, ek minaṭ.",
    "lit": "pardon · faites · une · minute"
   }
+ },
+ "scripts": {
+  "0-0-0": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon un. On arrive à Delhi !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases en hindi."
+   ],
+   [
+    "f",
+    "Quand tu entends du hindi, répète à voix haute pendant le silence."
+   ],
+   [
+    "f",
+    "Quand je te demande de traduire, essaie de répondre en hindi avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+   ],
+   [
+    "sec",
+    "Bonjour"
+   ],
+   [
+    "f",
+    "Premier mot : bonjour."
+   ],
+   [
+    "z",
+    "नमस्ते",
+    "namaste"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "नमस्ते",
+    "namaste"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le dit en arrivant, et aussi en partant. Il sert à tout le monde, toute la journée."
+   ],
+   [
+    "sec",
+    "Je suis ici"
+   ],
+   [
+    "f",
+    "Deuxième mot : je."
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la voix passe un peu par le nez à la fin."
+   ],
+   [
+    "f",
+    "Troisième mot : ici."
+   ],
+   [
+    "z",
+    "यहाँ",
+    "yahāṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "यहाँ",
+    "yahāṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Quatrième mot : suis, quand on dit je."
+   ],
+   [
+    "z",
+    "हूँ",
+    "hūṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "हूँ",
+    "hūṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Voici la règle d'or du hindi : le verbe se dit tout à la fin de la phrase. Pour dire je suis ici, on dit : je, ici, suis."
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "z",
+    "मैं यहाँ हूँ।",
+    "Maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं यहाँ हूँ।",
+    "Maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "यहाँ",
+    "yahāṃ"
+   ],
+   [
+    "fw",
+    "suis"
+   ],
+   [
+    "z",
+    "हूँ",
+    "hūṃ"
+   ],
+   [
+    "f",
+    "À toi. Je."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "मैं।",
+    "Maiṃ."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "यहाँ।",
+    "Yahāṃ."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं यहाँ हूँ।",
+    "Maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "नमस्ते, मैं यहाँ हूँ।",
+    "Namaste, maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Vous êtes ici"
+   ],
+   [
+    "f",
+    "Pour dire vous :"
+   ],
+   [
+    "z",
+    "आप",
+    "āp"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "आप",
+    "āp"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En hindi, on dit vous à tout le monde, même à un ami. C'est poli et toujours juste. Dans ce module, on dit toujours vous."
+   ],
+   [
+    "f",
+    "Avec vous, le verbe être change :"
+   ],
+   [
+    "z",
+    "हैं",
+    "haiṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "हैं",
+    "haiṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute bien la fin : elle passe par le nez."
+   ],
+   [
+    "f",
+    "Vous êtes ici."
+   ],
+   [
+    "z",
+    "आप यहाँ हैं।",
+    "Āp yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप यहाँ हैं।",
+    "Āp yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous, ici, êtes. Le verbe est encore à la fin."
+   ],
+   [
+    "f",
+    "À toi. Vous êtes ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप यहाँ हैं।",
+    "Āp yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं यहाँ हूँ।",
+    "Maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, vous êtes ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "नमस्ते, आप यहाँ हैं।",
+    "Namaste, āp yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Il, elle"
+   ],
+   [
+    "f",
+    "Pour dire il, ou elle, un seul mot :"
+   ],
+   [
+    "z",
+    "वह",
+    "vah"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "वह",
+    "vah"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est le même mot pour un homme et pour une femme."
+   ],
+   [
+    "f",
+    "Avec il ou elle, être se dit :"
+   ],
+   [
+    "z",
+    "है",
+    "hai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "है",
+    "hai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la différence avec vous êtes : ici, la voix ne passe pas par le nez."
+   ],
+   [
+    "z",
+    "है",
+    "hai"
+   ],
+   [
+    "z",
+    "हैं",
+    "haiṃ"
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "z",
+    "वह यहाँ है।",
+    "Vah yahāṃ hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह यहाँ है।",
+    "Vah yahāṃ hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "वह",
+    "vah"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "यहाँ",
+    "yahāṃ"
+   ],
+   [
+    "fw",
+    "est"
+   ],
+   [
+    "z",
+    "है",
+    "hai"
+   ],
+   [
+    "f",
+    "À toi. Il est ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह यहाँ है।",
+    "Vah yahāṃ hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह यहाँ है।",
+    "Vah yahāṃ hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous êtes ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप यहाँ हैं।",
+    "Āp yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं यहाँ हूँ।",
+    "Maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Poser une question"
+   ],
+   [
+    "f",
+    "Pour poser une question, on garde la même phrase, et on met un petit mot au tout début."
+   ],
+   [
+    "f",
+    "Ce petit mot de question se dit :"
+   ],
+   [
+    "z",
+    "क्या",
+    "kyā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "क्या",
+    "kyā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous êtes ici."
+   ],
+   [
+    "z",
+    "आप यहाँ हैं।",
+    "Āp yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप यहाँ हैं।",
+    "Āp yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous êtes ici ?"
+   ],
+   [
+    "z",
+    "क्या आप यहाँ हैं?",
+    "Kyā āp yahāṃ haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "क्या आप यहाँ हैं?",
+    "Kyā āp yahāṃ haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "क्या",
+    "kyā"
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "आप",
+    "āp"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "यहाँ",
+    "yahāṃ"
+   ],
+   [
+    "fw",
+    "êtes"
+   ],
+   [
+    "z",
+    "हैं",
+    "haiṃ"
+   ],
+   [
+    "f",
+    "Petit mot de question, puis la phrase. La voix monte un peu à la fin."
+   ],
+   [
+    "f",
+    "Il est ici ?"
+   ],
+   [
+    "z",
+    "क्या वह यहाँ है?",
+    "Kyā vah yahāṃ hai?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "क्या वह यहाँ है?",
+    "Kyā vah yahāṃ hai?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Vous êtes ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "क्या आप यहाँ हैं?",
+    "Kyā āp yahāṃ haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "क्या वह यहाँ है?",
+    "Kyā vah yahāṃ hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, vous êtes ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "नमस्ते, क्या आप यहाँ हैं?",
+    "Namaste, kyā āp yahāṃ haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "क्या मैं यहाँ हूँ?",
+    "Kyā maiṃ yahāṃ hūṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Aussi"
+   ],
+   [
+    "f",
+    "Pour dire aussi, un petit mot qui se met juste après le mot qu'il accompagne :"
+   ],
+   [
+    "z",
+    "भी",
+    "bhī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "भी",
+    "bhī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Moi aussi, je suis ici."
+   ],
+   [
+    "z",
+    "मैं भी यहाँ हूँ।",
+    "Maiṃ bhī yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं भी यहाँ हूँ।",
+    "Maiṃ bhī yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "fw",
+    "aussi"
+   ],
+   [
+    "z",
+    "भी",
+    "bhī"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "यहाँ",
+    "yahāṃ"
+   ],
+   [
+    "fw",
+    "suis"
+   ],
+   [
+    "z",
+    "हूँ",
+    "hūṃ"
+   ],
+   [
+    "f",
+    "Mot à mot : je, aussi, ici, suis. Moi aussi."
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "z",
+    "वह भी यहाँ है।",
+    "Vah bhī yahāṃ hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह भी यहाँ है।",
+    "Vah bhī yahāṃ hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous aussi, vous êtes ici."
+   ],
+   [
+    "z",
+    "आप भी यहाँ हैं।",
+    "Āp bhī yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप भी यहाँ हैं।",
+    "Āp bhī yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle aussi est ici ?"
+   ],
+   [
+    "z",
+    "क्या वह भी यहाँ है?",
+    "Kyā vah bhī yahāṃ hai?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "क्या वह भी यहाँ है?",
+    "Kyā vah bhī yahāṃ hai?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Moi aussi, je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं भी यहाँ हूँ।",
+    "Maiṃ bhī yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह भी यहाँ है।",
+    "Vah bhī yahāṃ hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous aussi, vous êtes ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप भी यहाँ हैं।",
+    "Āp bhī yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या वह भी यहाँ है?",
+    "Kyā vah bhī yahāṃ hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est ici aussi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या वह भी यहाँ है?",
+    "Kyā vah bhī yahāṃ hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "नमस्ते, क्या आप यहाँ हैं?",
+    "Namaste, kyā āp yahāṃ haiṃ?"
+   ],
+   [
+    "z",
+    "मैं यहाँ हूँ। आप भी?",
+    "Maiṃ yahāṃ hūṃ. Āp bhī?"
+   ],
+   [
+    "z",
+    "मैं भी यहाँ हूँ।",
+    "Maiṃ bhī yahāṃ hūṃ."
+   ],
+   [
+    "z",
+    "क्या वह भी यहाँ है?",
+    "Kyā vah bhī yahāṃ hai?"
+   ],
+   [
+    "z",
+    "वह भी यहाँ है।",
+    "Vah bhī yahāṃ hai."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "नमस्ते, क्या आप यहाँ हैं?",
+    "Namaste, kyā āp yahāṃ haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, vous êtes ici ?"
+   ],
+   [
+    "z",
+    "मैं यहाँ हूँ। आप भी?",
+    "Maiṃ yahāṃ hūṃ. Āp bhī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici. Vous aussi ?"
+   ],
+   [
+    "z",
+    "मैं भी यहाँ हूँ।",
+    "Maiṃ bhī yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, je suis ici."
+   ],
+   [
+    "z",
+    "क्या वह भी यहाँ है?",
+    "Kyā vah bhī yahāṃ hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici ?"
+   ],
+   [
+    "z",
+    "वह भी यहाँ है।",
+    "Vah bhī yahāṃ hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hindi."
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं यहाँ हूँ।",
+    "Maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह यहाँ है।",
+    "Vah yahāṃ hai."
+   ],
+   [
+    "f",
+    "Vous aussi, vous êtes ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "आप भी यहाँ हैं।",
+    "Āp bhī yahāṃ haiṃ."
+   ],
+   [
+    "f",
+    "Bonjour, je suis ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "नमस्ते, मैं यहाँ हूँ।",
+    "Namaste, maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह भी यहाँ है।",
+    "Vah bhī yahāṃ hai."
+   ],
+   [
+    "f",
+    "Il est ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या वह यहाँ है?",
+    "Kyā vah yahāṃ hai?"
+   ],
+   [
+    "f",
+    "Moi aussi, je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं भी यहाँ हूँ।",
+    "Maiṃ bhī yahāṃ hūṃ."
+   ],
+   [
+    "f",
+    "Elle aussi est ici ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "क्या वह भी यहाँ है?",
+    "Kyā vah bhī yahāṃ hai?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire une dizaine de phrases en hindi. Tu as fini la première leçon."
+   ],
+   [
+    "f",
+    "Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-1": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon deux. Vous venez d'où ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire d'où tu viens, et à le demander."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hindi avant moi."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह यहाँ है।",
+    "Vah yahāṃ hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous aussi, vous êtes ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप भी यहाँ हैं।",
+    "Āp bhī yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं भी यहाँ हूँ।",
+    "Maiṃ bhī yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं यहाँ हूँ।",
+    "Maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह भी यहाँ है।",
+    "Vah bhī yahāṃ hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, vous êtes ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "नमस्ते, क्या आप यहाँ हैं?",
+    "Namaste, kyā āp yahāṃ haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "नमस्ते, मैं यहाँ हूँ।",
+    "Namaste, maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Le hindi n'a pas de tons, mais trois choses comptent beaucoup à l'oreille."
+   ],
+   [
+    "f",
+    "Premièrement, le souffle."
+   ],
+   [
+    "f",
+    "Certaines consonnes se disent avec un petit souffle juste après, comme si on soufflait sur une bougie. D'autres, sans aucun souffle."
+   ],
+   [
+    "f",
+    "Un instant : sans souffle."
+   ],
+   [
+    "z",
+    "पल",
+    "pal"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le fruit : avec un souffle."
+   ],
+   [
+    "z",
+    "फल",
+    "phal"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxièmement, la langue retournée."
+   ],
+   [
+    "f",
+    "Certaines consonnes se disent le bout de la langue retourné vers le haut du palais : le son est plus sourd. Les autres se disent la langue contre les dents."
+   ],
+   [
+    "f",
+    "Le dal, les lentilles : la langue contre les dents."
+   ],
+   [
+    "z",
+    "दाल",
+    "dāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La branche : la langue retournée."
+   ],
+   [
+    "z",
+    "डाल",
+    "ḍāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisièmement, la voix qui passe par le nez."
+   ],
+   [
+    "f",
+    "Certaines voyelles se disent en laissant passer l'air par le nez, comme le son on ou an en français. Cela change le sens du mot."
+   ],
+   [
+    "f",
+    "Il est : sans le nez."
+   ],
+   [
+    "z",
+    "है",
+    "hai"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Vous êtes : par le nez."
+   ],
+   [
+    "z",
+    "हैं",
+    "haiṃ"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Aujourd'hui, on s'entraîne sur le souffle."
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si le premier son a un souffle, ou pas de souffle."
+   ],
+   [
+    "z",
+    "जल",
+    "jal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "काम",
+    "kām"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "खाना",
+    "khānā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "बीस",
+    "bīs"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "गली",
+    "galī"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "थाली",
+    "thālī"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "भारत",
+    "Bhārat"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
+   ],
+   [
+    "sec",
+    "Oui, non"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : oui."
+   ],
+   [
+    "z",
+    "हाँ",
+    "hāṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "हाँ",
+    "hāṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la voix passe par le nez."
+   ],
+   [
+    "f",
+    "Non se dit :"
+   ],
+   [
+    "z",
+    "नहीं",
+    "nahīṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "नहीं",
+    "nahīṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À toi. Oui, je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "हाँ, मैं यहाँ हूँ।",
+    "Hāṃ, maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "नहीं, वह यहाँ है।",
+    "Nahīṃ, vah yahāṃ hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "De France"
+   ],
+   [
+    "f",
+    "La France se dit, à la hindie :"
+   ],
+   [
+    "z",
+    "फ़्रांस",
+    "Frāns"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "फ़्रांस",
+    "Frāns"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire de, un petit mot qui se place après le nom :"
+   ],
+   [
+    "z",
+    "से",
+    "se"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "से",
+    "se"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est la deuxième règle du hindi : les petits mots comme de, dans, avec, viennent après le nom, pas avant."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "z",
+    "मैं फ़्रांस से हूँ।",
+    "Maiṃ Frāns se hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं फ़्रांस से हूँ।",
+    "Maiṃ Frāns se hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "fw",
+    "France"
+   ],
+   [
+    "z",
+    "फ़्रांस",
+    "Frāns"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "से",
+    "se"
+   ],
+   [
+    "fw",
+    "suis"
+   ],
+   [
+    "z",
+    "हूँ",
+    "hūṃ"
+   ],
+   [
+    "f",
+    "Mot à mot : je, France, de, suis. On dit France de, et le verbe à la fin."
+   ],
+   [
+    "f",
+    "Paris."
+   ],
+   [
+    "z",
+    "पेरिस",
+    "Peris"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "पेरिस",
+    "Peris"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et Delhi, la capitale :"
+   ],
+   [
+    "z",
+    "दिल्ली",
+    "Dillī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "दिल्ली",
+    "Dillī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il vient de Paris."
+   ],
+   [
+    "z",
+    "वह पेरिस से है।",
+    "Vah Peris se hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह पेरिस से है।",
+    "Vah Peris se hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient de Delhi."
+   ],
+   [
+    "z",
+    "वह दिल्ली से है।",
+    "Vah Dillī se hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह दिल्ली से है।",
+    "Vah Dillī se hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je viens de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं फ़्रांस से हूँ।",
+    "Maiṃ Frāns se hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient de Paris."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह पेरिस से है।",
+    "Vah Peris se hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient de Delhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह दिल्ली से है।",
+    "Vah Dillī se hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de Delhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं दिल्ली से हूँ।",
+    "Maiṃ Dillī se hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "D'où ?"
+   ],
+   [
+    "f",
+    "Pour demander d'où, on dit d'abord où :"
+   ],
+   [
+    "z",
+    "कहाँ",
+    "kahāṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "कहाँ",
+    "kahāṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute encore la voix qui passe par le nez, à la fin."
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "z",
+    "आप कहाँ से हैं?",
+    "Āp kahāṃ se haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप कहाँ से हैं?",
+    "Āp kahāṃ se haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "आप",
+    "āp"
+   ],
+   [
+    "fw",
+    "où"
+   ],
+   [
+    "z",
+    "कहाँ",
+    "kahāṃ"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "से",
+    "se"
+   ],
+   [
+    "fw",
+    "êtes"
+   ],
+   [
+    "z",
+    "हैं",
+    "haiṃ"
+   ],
+   [
+    "f",
+    "Mot à mot : vous, où, de, êtes. Le verbe reste à la fin, même dans une question."
+   ],
+   [
+    "f",
+    "Vous venez de Delhi ?"
+   ],
+   [
+    "z",
+    "क्या आप दिल्ली से हैं?",
+    "Kyā āp Dillī se haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "क्या आप दिल्ली से हैं?",
+    "Kyā āp Dillī se haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Vous venez d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप कहाँ से हैं?",
+    "Āp kahāṃ se haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez de Delhi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप दिल्ली से हैं?",
+    "Kyā āp Dillī se haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह कहाँ से है?",
+    "Vah kahāṃ se hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Et vous ?"
+   ],
+   [
+    "f",
+    "Pour dire et, on dit :"
+   ],
+   [
+    "z",
+    "और",
+    "aur"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "और",
+    "aur"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et vous, vous venez d'où ?"
+   ],
+   [
+    "z",
+    "और आप कहाँ से हैं?",
+    "Aur āp kahāṃ se haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "और आप कहाँ से हैं?",
+    "Aur āp kahāṃ se haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "et"
+   ],
+   [
+    "z",
+    "और",
+    "aur"
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "आप",
+    "āp"
+   ],
+   [
+    "fw",
+    "où"
+   ],
+   [
+    "z",
+    "कहाँ",
+    "kahāṃ"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "से",
+    "se"
+   ],
+   [
+    "fw",
+    "êtes"
+   ],
+   [
+    "z",
+    "हैं",
+    "haiṃ"
+   ],
+   [
+    "f",
+    "Oui, je viens de Paris."
+   ],
+   [
+    "z",
+    "हाँ, मैं पेरिस से हूँ।",
+    "Hāṃ, maiṃ Peris se hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "हाँ, मैं पेरिस से हूँ।",
+    "Hāṃ, maiṃ Peris se hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je viens de Delhi."
+   ],
+   [
+    "z",
+    "नहीं, मैं दिल्ली से हूँ।",
+    "Nahīṃ, maiṃ Dillī se hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "नहीं, मैं दिल्ली से हूँ।",
+    "Nahīṃ, maiṃ Dillī se hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Et vous, vous venez d'où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "और आप कहाँ से हैं?",
+    "Aur āp kahāṃ se haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens de Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "हाँ, मैं पेरिस से हूँ।",
+    "Hāṃ, maiṃ Peris se hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je viens de Delhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "नहीं, मैं दिल्ली से हूँ।",
+    "Nahīṃ, maiṃ Dillī se hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et il vient d'où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "और वह कहाँ से है?",
+    "Aur vah kahāṃ se hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Français"
+   ],
+   [
+    "f",
+    "Français se dit :"
+   ],
+   [
+    "z",
+    "फ़्रांसीसी",
+    "frānsīsī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "फ़्रांसीसी",
+    "frānsīsī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est le même mot pour un homme et pour une femme."
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "z",
+    "मैं फ़्रांसीसी हूँ।",
+    "Maiṃ frānsīsī hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं फ़्रांसीसी हूँ।",
+    "Maiṃ frānsīsī hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "fw",
+    "français"
+   ],
+   [
+    "z",
+    "फ़्रांसीसी",
+    "frānsīsī"
+   ],
+   [
+    "fw",
+    "suis"
+   ],
+   [
+    "z",
+    "हूँ",
+    "hūṃ"
+   ],
+   [
+    "f",
+    "Une femme dit donc la même chose :"
+   ],
+   [
+    "f",
+    "Je suis française."
+   ],
+   [
+    "z",
+    "मैं फ़्रांसीसी हूँ।",
+    "Maiṃ frānsīsī hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं फ़्रांसीसी हूँ।",
+    "Maiṃ frānsīsī hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il est français, lui aussi ?"
+   ],
+   [
+    "z",
+    "क्या वह भी फ़्रांसीसी है?",
+    "Kyā vah bhī frānsīsī hai?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "क्या वह भी फ़्रांसीसी है?",
+    "Kyā vah bhī frānsīsī hai?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je suis français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं फ़्रांसीसी हूँ।",
+    "Maiṃ frānsīsī hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français, lui aussi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या वह भी फ़्रांसीसी है?",
+    "Kyā vah bhī frānsīsī hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous êtes français ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप फ़्रांसीसी हैं?",
+    "Kyā āp frānsīsī haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "हाँ, वह फ़्रांसीसी है।",
+    "Hāṃ, vah frānsīsī hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Bonjour ! Vous venez de Paris ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "नमस्ते! क्या आप पेरिस से हैं?",
+    "Namaste! Kyā āp Peris se haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je viens de Delhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "नहीं, मैं दिल्ली से हूँ।",
+    "Nahīṃ, maiṃ Dillī se hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et vous, vous venez d'où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "और आप कहाँ से हैं?",
+    "Aur āp kahāṃ se haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est française ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या वह फ़्रांसीसी है?",
+    "Kyā vah frānsīsī hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient de Delhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह दिल्ली से है।",
+    "Vah Dillī se hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, je viens de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं भी फ़्रांस से हूँ।",
+    "Maiṃ bhī Frāns se hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं फ़्रांस से हूँ।",
+    "Maiṃ Frāns se hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "हाँ, वह यहाँ है।",
+    "Hāṃ, vah yahāṃ hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "नमस्ते। आप कहाँ से हैं?",
+    "Namaste. Āp kahāṃ se haiṃ?"
+   ],
+   [
+    "z",
+    "मैं फ़्रांस से हूँ। और आप?",
+    "Maiṃ Frāns se hūṃ. Aur āp?"
+   ],
+   [
+    "z",
+    "मैं दिल्ली से हूँ।",
+    "Maiṃ Dillī se hūṃ."
+   ],
+   [
+    "z",
+    "क्या वह भी फ़्रांसीसी है?",
+    "Kyā vah bhī frānsīsī hai?"
+   ],
+   [
+    "z",
+    "हाँ, वह पेरिस से है।",
+    "Hāṃ, vah Peris se hai."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "नमस्ते। आप कहाँ से हैं?",
+    "Namaste. Āp kahāṃ se haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Vous venez d'où ?"
+   ],
+   [
+    "z",
+    "मैं फ़्रांस से हूँ। और आप?",
+    "Maiṃ Frāns se hūṃ. Aur āp?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de France. Et vous ?"
+   ],
+   [
+    "z",
+    "मैं दिल्ली से हूँ।",
+    "Maiṃ Dillī se hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de Delhi."
+   ],
+   [
+    "z",
+    "क्या वह भी फ़्रांसीसी है?",
+    "Kyā vah bhī frānsīsī hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est française ?"
+   ],
+   [
+    "z",
+    "हाँ, वह पेरिस से है।",
+    "Hāṃ, vah Peris se hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, elle vient de Paris."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hindi."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं फ़्रांस से हूँ।",
+    "Maiṃ Frāns se hūṃ."
+   ],
+   [
+    "f",
+    "Il vient de Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह पेरिस से है।",
+    "Vah Peris se hai."
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं फ़्रांसीसी हूँ।",
+    "Maiṃ frānsīsī hūṃ."
+   ],
+   [
+    "f",
+    "Oui, je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "हाँ, मैं पेरिस से हूँ।",
+    "Hāṃ, maiṃ Peris se hūṃ."
+   ],
+   [
+    "f",
+    "Il est français, lui aussi ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "क्या वह भी फ़्रांसीसी है?",
+    "Kyā vah bhī frānsīsī hai?"
+   ],
+   [
+    "f",
+    "Vous venez de Delhi ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "क्या आप दिल्ली से हैं?",
+    "Kyā āp Dillī se haiṃ?"
+   ],
+   [
+    "f",
+    "Bonjour, vous êtes ici ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "नमस्ते, क्या आप यहाँ हैं?",
+    "Namaste, kyā āp yahāṃ haiṃ?"
+   ],
+   [
+    "f",
+    "Elle aussi est ici ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "क्या वह भी यहाँ है?",
+    "Kyā vah bhī yahāṃ hai?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon deux."
+   ],
+   [
+    "f",
+    "Demain, la leçon trois commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-2": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon trois. Où habitez-vous ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu habites, et à le demander."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hindi avant moi."
+   ],
+   [
+    "f",
+    "Elle vient de Delhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह दिल्ली से है।",
+    "Vah Dillī se hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens de Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "हाँ, मैं पेरिस से हूँ।",
+    "Hāṃ, maiṃ Peris se hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez de Delhi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप दिल्ली से हैं?",
+    "Kyā āp Dillī se haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, vous êtes ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "नमस्ते, क्या आप यहाँ हैं?",
+    "Namaste, kyā āp yahāṃ haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप कहाँ से हैं?",
+    "Āp kahāṃ se haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं फ़्रांसीसी हूँ।",
+    "Maiṃ frānsīsī hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français, lui aussi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या वह भी फ़्रांसीसी है?",
+    "Kyā vah bhī frānsīsī hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, la langue retournée."
+   ],
+   [
+    "f",
+    "Certaines consonnes se disent le bout de la langue retourné vers le haut du palais : le son est plus sourd. Les autres se disent la langue contre les dents."
+   ],
+   [
+    "f",
+    "Le dal, les lentilles : la langue contre les dents."
+   ],
+   [
+    "z",
+    "दाल",
+    "dāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La branche : la langue retournée."
+   ],
+   [
+    "z",
+    "डाल",
+    "ḍāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si le premier son se dit la langue retournée, ou la langue contre les dents."
+   ],
+   [
+    "z",
+    "ताला",
+    "tālā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "ठीक",
+    "ṭhīk"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "धूप",
+    "dhūp"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "ठंडा",
+    "ṭhaṇḍā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "टैक्सी",
+    "ṭaiksī"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "दूध",
+    "dūdh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "थाली",
+    "thālī"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "À Delhi"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : dans, ou à. Comme de, il se place après le nom :"
+   ],
+   [
+    "z",
+    "में",
+    "meṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "में",
+    "meṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la voix passe par le nez."
+   ],
+   [
+    "f",
+    "Je suis à Delhi."
+   ],
+   [
+    "z",
+    "मैं दिल्ली में हूँ।",
+    "Maiṃ Dillī meṃ hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं दिल्ली में हूँ।",
+    "Maiṃ Dillī meṃ hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mot à mot : je, Delhi, dans, suis."
+   ],
+   [
+    "f",
+    "Je viens de Delhi."
+   ],
+   [
+    "z",
+    "मैं दिल्ली से हूँ।",
+    "Maiṃ Dillī se hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं दिल्ली से हूँ।",
+    "Maiṃ Dillī se hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Delhi de : je viens de Delhi. Delhi dans : je suis à Delhi."
+   ],
+   [
+    "f",
+    "L'Inde, c'est :"
+   ],
+   [
+    "z",
+    "भारत",
+    "Bhārat"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "भारत",
+    "Bhārat"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et la grande ville du bord de mer, Mumbai :"
+   ],
+   [
+    "z",
+    "मुंबई",
+    "Mumbaī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "मुंबई",
+    "Mumbaī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À toi. Je suis en Inde."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं भारत में हूँ।",
+    "Maiṃ Bhārat meṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est à Mumbai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह मुंबई में है।",
+    "Vah Mumbaī meṃ hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Habiter"
+   ],
+   [
+    "f",
+    "En hindi, beaucoup de verbes s'apprennent en un bloc de deux mots : le verbe, puis le petit mot suis, ou est, à la fin."
+   ],
+   [
+    "f",
+    "J'habite, un bloc :"
+   ],
+   [
+    "z",
+    "रहता हूँ",
+    "rahtā hūṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "रहता हूँ",
+    "rahtā hūṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "J'habite à Delhi."
+   ],
+   [
+    "z",
+    "मैं दिल्ली में रहता हूँ।",
+    "Maiṃ Dillī meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं दिल्ली में रहता हूँ।",
+    "Maiṃ Dillī meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "fw",
+    "Delhi"
+   ],
+   [
+    "z",
+    "दिल्ली",
+    "Dillī"
+   ],
+   [
+    "fw",
+    "dans"
+   ],
+   [
+    "z",
+    "में",
+    "meṃ"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "रहता हूँ",
+    "rahtā hūṃ"
+   ],
+   [
+    "f",
+    "Mot à mot : je, Delhi, dans, habite. Toujours le verbe à la fin."
+   ],
+   [
+    "f",
+    "Avec il, le petit mot de la fin change :"
+   ],
+   [
+    "z",
+    "रहता है",
+    "rahtā hai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "रहता है",
+    "rahtā hai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "z",
+    "वह पेरिस में रहता है।",
+    "Vah Peris meṃ rahtā hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह पेरिस में रहता है।",
+    "Vah Peris meṃ rahtā hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "वह",
+    "vah"
+   ],
+   [
+    "fw",
+    "Paris"
+   ],
+   [
+    "z",
+    "पेरिस",
+    "Peris"
+   ],
+   [
+    "fw",
+    "dans"
+   ],
+   [
+    "z",
+    "में",
+    "meṃ"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "रहता है",
+    "rahtā hai"
+   ],
+   [
+    "f",
+    "À toi. J'habite à Delhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं दिल्ली में रहता हूँ।",
+    "Maiṃ Dillī meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह पेरिस में रहता है।",
+    "Vah Peris meṃ rahtā hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Delhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह दिल्ली में रहता है।",
+    "Vah Dillī meṃ rahtā hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Il ou elle"
+   ],
+   [
+    "f",
+    "Il et elle se disent avec le même mot. C'est le verbe qui change : pour une femme, la fin du verbe devient un i."
+   ],
+   [
+    "f",
+    "Elle habite :"
+   ],
+   [
+    "z",
+    "रहती है",
+    "rahtī hai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "रहती है",
+    "rahtī hai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "रहता है",
+    "rahtā hai"
+   ],
+   [
+    "z",
+    "रहती है",
+    "rahtī hai"
+   ],
+   [
+    "f",
+    "Elle habite à Mumbai."
+   ],
+   [
+    "z",
+    "वह मुंबई में रहती है।",
+    "Vah Mumbaī meṃ rahtī hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह मुंबई में रहती है।",
+    "Vah Mumbaī meṃ rahtī hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "elle"
+   ],
+   [
+    "z",
+    "वह",
+    "vah"
+   ],
+   [
+    "fw",
+    "Mumbai"
+   ],
+   [
+    "z",
+    "मुंबई",
+    "Mumbaī"
+   ],
+   [
+    "fw",
+    "dans"
+   ],
+   [
+    "z",
+    "में",
+    "meṃ"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "रहती है",
+    "rahtī hai"
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "z",
+    "वह कहाँ रहती है?",
+    "Vah kahāṃ rahtī hai?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह कहाँ रहती है?",
+    "Vah kahāṃ rahtī hai?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Une femme qui parle d'elle dit donc :"
+   ],
+   [
+    "f",
+    "Moi, une femme : j'habite à Delhi."
+   ],
+   [
+    "z",
+    "मैं दिल्ली में रहती हूँ।",
+    "Maiṃ Dillī meṃ rahtī hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं दिल्ली में रहती हूँ।",
+    "Maiṃ Dillī meṃ rahtī hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Elle habite à Mumbai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह मुंबई में रहती है।",
+    "Vah Mumbaī meṃ rahtī hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह कहाँ रहती है?",
+    "Vah kahāṃ rahtī hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Lui aussi habite à Mumbai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह भी मुंबई में रहता है।",
+    "Vah bhī Mumbaī meṃ rahtā hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Vous, nous"
+   ],
+   [
+    "f",
+    "Avec vous, le bloc devient :"
+   ],
+   [
+    "z",
+    "रहते हैं",
+    "rahte haiṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "रहते हैं",
+    "rahte haiṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "z",
+    "आप कहाँ रहते हैं?",
+    "Āp kahāṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप कहाँ रहते हैं?",
+    "Āp kahāṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "आप",
+    "āp"
+   ],
+   [
+    "fw",
+    "où"
+   ],
+   [
+    "z",
+    "कहाँ",
+    "kahāṃ"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "रहते हैं",
+    "rahte haiṃ"
+   ],
+   [
+    "f",
+    "Vous, où, habitez. La question où se place juste avant le verbe."
+   ],
+   [
+    "f",
+    "Nous se dit :"
+   ],
+   [
+    "z",
+    "हम",
+    "ham"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "हम",
+    "ham"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "z",
+    "हम फ़्रांस में रहते हैं।",
+    "Ham Frāns meṃ rahte haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "हम फ़्रांस में रहते हैं।",
+    "Ham Frāns meṃ rahte haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "हम",
+    "ham"
+   ],
+   [
+    "fw",
+    "France"
+   ],
+   [
+    "z",
+    "फ़्रांस",
+    "Frāns"
+   ],
+   [
+    "fw",
+    "dans"
+   ],
+   [
+    "z",
+    "में",
+    "meṃ"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "रहते हैं",
+    "rahte haiṃ"
+   ],
+   [
+    "f",
+    "Avec nous, on dit comme avec vous."
+   ],
+   [
+    "f",
+    "Nous sommes en Inde."
+   ],
+   [
+    "z",
+    "हम भारत में हैं।",
+    "Ham Bhārat meṃ haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "हम भारत में हैं।",
+    "Ham Bhārat meṃ haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Vous habitez où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "आप कहाँ रहते हैं?",
+    "Āp kahāṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "हम फ़्रांस में रहते हैं।",
+    "Ham Frāns meṃ rahte haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous sommes en Inde."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "हम भारत में हैं।",
+    "Ham Bhārat meṃ haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous habitez à Delhi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप दिल्ली में रहते हैं?",
+    "Kyā āp Dillī meṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Maintenant"
+   ],
+   [
+    "f",
+    "Maintenant se dit :"
+   ],
+   [
+    "z",
+    "अभी",
+    "abhī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "अभी",
+    "abhī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Maintenant, j'habite en Inde."
+   ],
+   [
+    "z",
+    "अभी मैं भारत में रहता हूँ।",
+    "Abhī maiṃ Bhārat meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "अभी मैं भारत में रहता हूँ।",
+    "Abhī maiṃ Bhārat meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "maintenant"
+   ],
+   [
+    "z",
+    "अभी",
+    "abhī"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "fw",
+    "Inde"
+   ],
+   [
+    "z",
+    "भारत",
+    "Bhārat"
+   ],
+   [
+    "fw",
+    "dans"
+   ],
+   [
+    "z",
+    "में",
+    "meṃ"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "रहता हूँ",
+    "rahtā hūṃ"
+   ],
+   [
+    "f",
+    "À toi. Maintenant, j'habite en Inde."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "अभी मैं भारत में रहता हूँ।",
+    "Abhī maiṃ Bhārat meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Maintenant, je suis à Mumbai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "अभी मैं मुंबई में हूँ।",
+    "Abhī maiṃ Mumbaī meṃ hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, nous habitons à Delhi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "अभी हम दिल्ली में रहते हैं।",
+    "Abhī ham Dillī meṃ rahte haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous habitez à Paris ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप पेरिस में रहते हैं?",
+    "Kyā āp Peris meṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, j'habite à Delhi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "नहीं, मैं दिल्ली में रहता हूँ।",
+    "Nahīṃ, maiṃ Dillī meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Lui aussi habite à Mumbai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह भी मुंबई में रहता है।",
+    "Vah bhī Mumbaī meṃ rahtā hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "क्या वह फ़्रांस से है?",
+    "Kyā vah Frāns se hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite à Mumbai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह मुंबई में रहती है।",
+    "Vah Mumbaī meṃ rahtī hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et vous, vous habitez où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "और आप कहाँ रहते हैं?",
+    "Aur āp kahāṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, j'habite en Inde."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "अभी मैं भारत में रहता हूँ।",
+    "Abhī maiṃ Bhārat meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "आप कहाँ रहते हैं?",
+    "Āp kahāṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "नमस्ते! आप कहाँ रहते हैं?",
+    "Namaste! Āp kahāṃ rahte haiṃ?"
+   ],
+   [
+    "z",
+    "मैं दिल्ली में रहता हूँ। और आप?",
+    "Maiṃ Dillī meṃ rahtā hūṃ. Aur āp?"
+   ],
+   [
+    "z",
+    "अभी मैं मुंबई में रहता हूँ।",
+    "Abhī maiṃ Mumbaī meṃ rahtā hūṃ."
+   ],
+   [
+    "z",
+    "क्या वह भी मुंबई में रहती है?",
+    "Kyā vah bhī Mumbaī meṃ rahtī hai?"
+   ],
+   [
+    "z",
+    "नहीं, वह फ़्रांस में रहती है।",
+    "Nahīṃ, vah Frāns meṃ rahtī hai."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "नमस्ते! आप कहाँ रहते हैं?",
+    "Namaste! Āp kahāṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour ! Vous habitez où ?"
+   ],
+   [
+    "z",
+    "मैं दिल्ली में रहता हूँ। और आप?",
+    "Maiṃ Dillī meṃ rahtā hūṃ. Aur āp?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Delhi. Et vous ?"
+   ],
+   [
+    "z",
+    "अभी मैं मुंबई में रहता हूँ।",
+    "Abhī maiṃ Mumbaī meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, j'habite à Mumbai."
+   ],
+   [
+    "z",
+    "क्या वह भी मुंबई में रहती है?",
+    "Kyā vah bhī Mumbaī meṃ rahtī hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi habite à Mumbai ?"
+   ],
+   [
+    "z",
+    "नहीं, वह फ़्रांस में रहती है।",
+    "Nahīṃ, vah Frāns meṃ rahtī hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, elle habite en France."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hindi."
+   ],
+   [
+    "f",
+    "J'habite à Delhi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मैं दिल्ली में रहता हूँ।",
+    "Maiṃ Dillī meṃ rahtā hūṃ."
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "वह पेरिस में रहता है।",
+    "Vah Peris meṃ rahtā hai."
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "हम फ़्रांस में रहते हैं।",
+    "Ham Frāns meṃ rahte haiṃ."
+   ],
+   [
+    "f",
+    "Nous sommes en Inde."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "हम भारत में हैं।",
+    "Ham Bhārat meṃ haiṃ."
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "वह कहाँ रहती है?",
+    "Vah kahāṃ rahtī hai?"
+   ],
+   [
+    "f",
+    "Lui aussi habite à Mumbai."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "वह भी मुंबई में रहता है।",
+    "Vah bhī Mumbaī meṃ rahtā hai."
+   ],
+   [
+    "f",
+    "Il est français, lui aussi ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "क्या वह भी फ़्रांसीसी है?",
+    "Kyā vah bhī frānsīsī hai?"
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं यहाँ हूँ।",
+    "Maiṃ yahāṃ hūṃ."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon trois."
+   ],
+   [
+    "f",
+    "Demain, la leçon quatre commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-3": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quatre. Métro, rickshaw ou taxi ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu vas, comment, et à dire ne pas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hindi avant moi."
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "हम फ़्रांस में रहते हैं।",
+    "Ham Frāns meṃ rahte haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous habitez à Delhi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप दिल्ली में रहते हैं?",
+    "Kyā āp Dillī meṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Delhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं दिल्ली में रहता हूँ।",
+    "Maiṃ Dillī meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous aussi, vous êtes ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आप भी यहाँ हैं।",
+    "Āp bhī yahāṃ haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français, lui aussi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या वह भी फ़्रांसीसी है?",
+    "Kyā vah bhī frānsīsī hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह पेरिस में रहता है।",
+    "Vah Peris meṃ rahtā hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, j'habite en Inde."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "अभी मैं भारत में रहता हूँ।",
+    "Abhī maiṃ Bhārat meṃ rahtā hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, la voix qui passe par le nez."
+   ],
+   [
+    "f",
+    "Certaines voyelles se disent en laissant passer l'air par le nez, comme le son on ou an en français. Cela change le sens du mot."
+   ],
+   [
+    "f",
+    "Il est : sans le nez."
+   ],
+   [
+    "z",
+    "है",
+    "hai"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Vous êtes : par le nez."
+   ],
+   [
+    "z",
+    "हैं",
+    "haiṃ"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends une voyelle qui passe par le nez, ou pas."
+   ],
+   [
+    "z",
+    "दाँत",
+    "dāṃt"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "माँ",
+    "māṃ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "कहा",
+    "kahā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "z",
+    "सास",
+    "sās"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "z",
+    "वहाँ",
+    "vahāṃ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "आम",
+    "ām"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "z",
+    "खाना",
+    "khānā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Je vais au marché"
+   ],
+   [
+    "f",
+    "Pour dire je vais, en ce moment, le hindi dit un bloc de trois petits mots : aller, en train de, suis."
+   ],
+   [
+    "f",
+    "Je vais :"
+   ],
+   [
+    "z",
+    "जा रहा हूँ",
+    "jā rahā hūṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "जा रहा हूँ",
+    "jā rahā hūṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le marché :"
+   ],
+   [
+    "z",
+    "बाज़ार",
+    "bāzār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "बाज़ार",
+    "bāzār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "z",
+    "मैं बाज़ार जा रहा हूँ।",
+    "Maiṃ bāzār jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं बाज़ार जा रहा हूँ।",
+    "Maiṃ bāzār jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "fw",
+    "marché"
+   ],
+   [
+    "z",
+    "बाज़ार",
+    "bāzār"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "जा रहा हूँ",
+    "jā rahā hūṃ"
+   ],
+   [
+    "f",
+    "Pour dire où l'on va, pas besoin de petit mot : je, marché, vais."
+   ],
+   [
+    "f",
+    "La gare, un mot venu de l'anglais, dit à la hindie :"
+   ],
+   [
+    "z",
+    "स्टेशन",
+    "sṭeshan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "स्टेशन",
+    "sṭeshan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La maison :"
+   ],
+   [
+    "z",
+    "घर",
+    "ghar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "घर",
+    "ghar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le souffle, juste après le premier son."
+   ],
+   [
+    "f",
+    "À toi. Je vais au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं बाज़ार जा रहा हूँ।",
+    "Maiṃ bāzār jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à la gare."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं स्टेशन जा रहा हूँ।",
+    "Maiṃ sṭeshan jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je rentre à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं घर जा रहा हूँ।",
+    "Maiṃ ghar jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Il va, vous allez"
+   ],
+   [
+    "f",
+    "Avec il, le dernier mot change :"
+   ],
+   [
+    "z",
+    "जा रहा है",
+    "jā rahā hai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "जा रहा है",
+    "jā rahā hai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et avec elle, le mot du milieu change aussi :"
+   ],
+   [
+    "z",
+    "जा रही है",
+    "jā rahī hai"
+   ],
+   [
+    "f",
+    "Elle va au marché."
+   ],
+   [
+    "z",
+    "वह बाज़ार जा रही है।",
+    "Vah bāzār jā rahī hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह बाज़ार जा रही है।",
+    "Vah bāzār jā rahī hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Avec vous, ou nous :"
+   ],
+   [
+    "z",
+    "जा रहे हैं",
+    "jā rahe haiṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "जा रहे हैं",
+    "jā rahe haiṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous allez à la gare ?"
+   ],
+   [
+    "z",
+    "क्या आप स्टेशन जा रहे हैं?",
+    "Kyā āp sṭeshan jā rahe haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "क्या आप स्टेशन जा रहे हैं?",
+    "Kyā āp sṭeshan jā rahe haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "क्या",
+    "kyā"
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "आप",
+    "āp"
+   ],
+   [
+    "fw",
+    "gare"
+   ],
+   [
+    "z",
+    "स्टेशन",
+    "sṭeshan"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "जा रहे हैं",
+    "jā rahe haiṃ"
+   ],
+   [
+    "f",
+    "Une femme dit donc :"
+   ],
+   [
+    "f",
+    "Moi, une femme : je vais au marché."
+   ],
+   [
+    "z",
+    "मैं बाज़ार जा रही हूँ।",
+    "Maiṃ bāzār jā rahī hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं बाज़ार जा रही हूँ।",
+    "Maiṃ bāzār jā rahī hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Vous allez à la gare ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप स्टेशन जा रहे हैं?",
+    "Kyā āp sṭeshan jā rahe haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle va au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह बाज़ार जा रही है।",
+    "Vah bāzār jā rahī hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous rentrez à la maison ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप घर जा रहे हैं?",
+    "Kyā āp ghar jā rahe haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va à la gare."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह स्टेशन जा रहा है।",
+    "Vah sṭeshan jā rahā hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "En métro, en rickshaw, en taxi"
+   ],
+   [
+    "f",
+    "Le métro :"
+   ],
+   [
+    "z",
+    "मेट्रो",
+    "meṭro"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "मेट्रो",
+    "meṭro"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le rickshaw, le petit taxi à trois roues :"
+   ],
+   [
+    "z",
+    "रिक्शा",
+    "rikshā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "रिक्शा",
+    "rikshā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le taxi :"
+   ],
+   [
+    "z",
+    "टैक्सी",
+    "ṭaiksī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "टैक्सी",
+    "ṭaiksī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le premier son : la langue est retournée vers le haut."
+   ],
+   [
+    "f",
+    "Pour dire en métro, on reprend le petit mot de, toujours après le nom : métro de. Il veut dire aussi : avec, au moyen de."
+   ],
+   [
+    "f",
+    "Je vais au marché en métro."
+   ],
+   [
+    "z",
+    "मैं मेट्रो से बाज़ार जा रहा हूँ।",
+    "Maiṃ meṭro se bāzār jā rahā hūṃ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं मेट्रो से बाज़ार जा रहा हूँ।",
+    "Maiṃ meṭro se bāzār jā rahā hūṃ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "fw",
+    "métro"
+   ],
+   [
+    "z",
+    "मेट्रो",
+    "meṭro"
+   ],
+   [
+    "fw",
+    "avec"
+   ],
+   [
+    "z",
+    "से",
+    "se"
+   ],
+   [
+    "fw",
+    "marché"
+   ],
+   [
+    "z",
+    "बाज़ार",
+    "bāzār"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "जा रहा हूँ",
+    "jā rahā hūṃ"
+   ],
+   [
+    "f",
+    "Il rentre à la maison en rickshaw."
+   ],
+   [
+    "z",
+    "वह रिक्शा से घर जा रहा है।",
+    "Vah rikshā se ghar jā rahā hai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह रिक्शा से घर जा रहा है।",
+    "Vah rikshā se ghar jā rahā hai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en métro."
+   ],
+   [
+    "z",
+    "हम मेट्रो से स्टेशन जा रहे हैं।",
+    "Ham meṭro se sṭeshan jā rahe haiṃ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "हम मेट्रो से स्टेशन जा रहे हैं।",
+    "Ham meṭro se sṭeshan jā rahe haiṃ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je vais au marché en métro."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मैं मेट्रो से बाज़ार जा रहा हूँ।",
+    "Maiṃ meṭro se bāzār jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il rentre à la maison en rickshaw."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "वह रिक्शा से घर जा रहा है।",
+    "Vah rikshā se ghar jā rahā hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à la gare en métro."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "हम मेट्रो से स्टेशन जा रहे हैं।",
+    "Ham meṭro se sṭeshan jā rahe haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais à la gare en taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मैं टैक्सी से स्टेशन जा रहा हूँ।",
+    "Maiṃ ṭaiksī se sṭeshan jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Ne pas"
+   ],
+   [
+    "f",
+    "Pour dire ne pas, on prend le mot non, et on le met juste devant le verbe."
+   ],
+   [
+    "f",
+    "Je vais en taxi."
+   ],
+   [
+    "z",
+    "मैं टैक्सी से जा रहा हूँ।",
+    "Maiṃ ṭaiksī se jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मैं टैक्सी से जा रहा हूँ।",
+    "Maiṃ ṭaiksī se jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne vais pas en taxi."
+   ],
+   [
+    "z",
+    "मैं टैक्सी से नहीं जा रहा हूँ।",
+    "Maiṃ ṭaiksī se nahīṃ jā rahā hūṃ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं टैक्सी से नहीं जा रहा हूँ।",
+    "Maiṃ ṭaiksī se nahīṃ jā rahā hūṃ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "fw",
+    "taxi"
+   ],
+   [
+    "z",
+    "टैक्सी",
+    "ṭaiksī"
+   ],
+   [
+    "fw",
+    "avec"
+   ],
+   [
+    "z",
+    "से",
+    "se"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "नहीं",
+    "nahīṃ"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "जा रहा हूँ",
+    "jā rahā hūṃ"
+   ],
+   [
+    "f",
+    "Il ne va pas au marché."
+   ],
+   [
+    "z",
+    "वह बाज़ार नहीं जा रहा है।",
+    "Vah bāzār nahīṃ jā rahā hai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह बाज़ार नहीं जा रहा है।",
+    "Vah bāzār nahīṃ jā rahā hai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je ne vais pas en taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मैं टैक्सी से नहीं जा रहा हूँ।",
+    "Maiṃ ṭaiksī se nahīṃ jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il ne va pas au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "वह बाज़ार नहीं जा रहा है।",
+    "Vah bāzār nahīṃ jā rahā hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je vais à la gare."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "नहीं, मैं स्टेशन जा रहा हूँ।",
+    "Nahīṃ, maiṃ sṭeshan jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous ne rentrons pas à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "हम घर नहीं जा रहे हैं।",
+    "Ham ghar nahīṃ jā rahe haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous allez au marché en rickshaw ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "क्या आप रिक्शा से बाज़ार जा रहे हैं?",
+    "Kyā āp rikshā se bāzār jā rahe haiṃ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je vais en métro."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "नहीं, मैं मेट्रो से जा रहा हूँ।",
+    "Nahīṃ, maiṃ meṭro se jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à la gare en métro."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "हम मेट्रो से स्टेशन जा रहे हैं।",
+    "Ham meṭro se sṭeshan jā rahe haiṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il n'habite pas à Delhi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "वह दिल्ली में नहीं रहता है।",
+    "Vah Dillī meṃ nahīṃ rahtā hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il rentre à la maison en rickshaw."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "वह रिक्शा से घर जा रहा है।",
+    "Vah rikshā se ghar jā rahā hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient de Mumbai ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या वह मुंबई से है?",
+    "Kyā vah Mumbaī se hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne vais pas en taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मैं टैक्सी से नहीं जा रहा हूँ।",
+    "Maiṃ ṭaiksī se nahīṃ jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous allez à la gare ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप स्टेशन जा रहे हैं?",
+    "Kyā āp sṭeshan jā rahe haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "नमस्ते! क्या आप घर जा रहे हैं?",
+    "Namaste! Kyā āp ghar jā rahe haiṃ?"
+   ],
+   [
+    "z",
+    "नहीं, मैं स्टेशन जा रहा हूँ।",
+    "Nahīṃ, maiṃ sṭeshan jā rahā hūṃ."
+   ],
+   [
+    "z",
+    "मेट्रो से?",
+    "Meṭro se?"
+   ],
+   [
+    "z",
+    "नहीं, मैं मेट्रो से नहीं जा रहा हूँ। मैं रिक्शा से जा रहा हूँ।",
+    "Nahīṃ, maiṃ meṭro se nahīṃ jā rahā hūṃ. Maiṃ rikshā se jā rahā hūṃ."
+   ],
+   [
+    "z",
+    "हम भी स्टेशन जा रहे हैं!",
+    "Ham bhī sṭeshan jā rahe haiṃ!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "नमस्ते! क्या आप घर जा रहे हैं?",
+    "Namaste! Kyā āp ghar jā rahe haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour ! Vous rentrez à la maison ?"
+   ],
+   [
+    "z",
+    "नहीं, मैं स्टेशन जा रहा हूँ।",
+    "Nahīṃ, maiṃ sṭeshan jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je vais à la gare."
+   ],
+   [
+    "z",
+    "मेट्रो से?",
+    "Meṭro se?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En métro ?"
+   ],
+   [
+    "z",
+    "नहीं, मैं मेट्रो से नहीं जा रहा हूँ। मैं रिक्शा से जा रहा हूँ।",
+    "Nahīṃ, maiṃ meṭro se nahīṃ jā rahā hūṃ. Maiṃ rikshā se jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je ne vais pas en métro. Je vais en rickshaw."
+   ],
+   [
+    "z",
+    "हम भी स्टेशन जा रहे हैं!",
+    "Ham bhī sṭeshan jā rahe haiṃ!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous aussi, nous allons à la gare !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hindi."
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मैं बाज़ार जा रहा हूँ।",
+    "Maiṃ bāzār jā rahā hūṃ."
+   ],
+   [
+    "f",
+    "Il rentre à la maison en rickshaw."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "वह रिक्शा से घर जा रहा है।",
+    "Vah rikshā se ghar jā rahā hai."
+   ],
+   [
+    "f",
+    "Je ne vais pas en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "मैं टैक्सी से नहीं जा रहा हूँ।",
+    "Maiṃ ṭaiksī se nahīṃ jā rahā hūṃ."
+   ],
+   [
+    "f",
+    "Vous rentrez à la maison ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "क्या आप घर जा रहे हैं?",
+    "Kyā āp ghar jā rahe haiṃ?"
+   ],
+   [
+    "f",
+    "Je vais au marché en métro."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "मैं मेट्रो से बाज़ार जा रहा हूँ।",
+    "Maiṃ meṭro se bāzār jā rahā hūṃ."
+   ],
+   [
+    "f",
+    "Il ne va pas au marché."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "वह बाज़ार नहीं जा रहा है।",
+    "Vah bāzār nahīṃ jā rahā hai."
+   ],
+   [
+    "f",
+    "Lui aussi habite à Mumbai."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "वह भी मुंबई में रहता है।",
+    "Vah bhī Mumbaī meṃ rahtā hai."
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "आप कहाँ से हैं?",
+    "Āp kahāṃ se haiṃ?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quatre."
+   ],
+   [
+    "f",
+    "Demain, la leçon cinq commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-4": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon cinq. Mon ami, ma femme."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas présenter tes proches, dire ton prénom, et dire avec qui tu y vas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hindi avant moi."
+   ],
+   [
+    "f",
+    "Elle va au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह बाज़ार जा रही है।",
+    "Vah bāzār jā rahī hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au marché en métro."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मैं मेट्रो से बाज़ार जा रहा हूँ।",
+    "Maiṃ meṭro se bāzār jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous allez à la gare ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप स्टेशन जा रहे हैं?",
+    "Kyā āp sṭeshan jā rahe haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens de Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "हाँ, मैं पेरिस से हूँ।",
+    "Hāṃ, maiṃ Peris se hūṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Lui aussi habite à Mumbai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "वह भी मुंबई में रहता है।",
+    "Vah bhī Mumbaī meṃ rahtā hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en métro."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "हम मेट्रो से स्टेशन जा रहे हैं।",
+    "Ham meṭro se sṭeshan jā rahe haiṃ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous rentrez à la maison ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप घर जा रहे हैं?",
+    "Kyā āp ghar jā rahe haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le souffle."
+   ],
+   [
+    "f",
+    "La parole : sans souffle."
+   ],
+   [
+    "z",
+    "बात",
+    "bāt"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le riz cuit : avec un souffle."
+   ],
+   [
+    "z",
+    "भात",
+    "bhāt"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si le premier son a un souffle, ou pas."
+   ],
+   [
+    "z",
+    "दस",
+    "das"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "तीन",
+    "tīn"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "फूल",
+    "phūl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "झील",
+    "jhīl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "गली",
+    "galī"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "छाता",
+    "chhātā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "घी",
+    "ghī"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Voici mon ami"
+   ],
+   [
+    "f",
+    "Pour présenter, voici, ou c'est :"
+   ],
+   [
+    "z",
+    "यह",
+    "yah"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "यह",
+    "yah"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un ami, ou une amie :"
+   ],
+   [
+    "z",
+    "दोस्त",
+    "dost"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "दोस्त",
+    "dost"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon :"
+   ],
+   [
+    "z",
+    "मेरा",
+    "merā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "मेरा",
+    "merā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Voici mon ami."
+   ],
+   [
+    "z",
+    "यह मेरा दोस्त है।",
+    "Yah merā dost hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "यह मेरा दोस्त है।",
+    "Yah merā dost hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "voici"
+   ],
+   [
+    "z",
+    "यह",
+    "yah"
+   ],
+   [
+    "fw",
+    "mon"
+   ],
+   [
+    "z",
+    "मेरा",
+    "merā"
+   ],
+   [
+    "fw",
+    "ami"
+   ],
+   [
+    "z",
+    "दोस्त",
+    "dost"
+   ],
+   [
+    "fw",
+    "est"
+   ],
+   [
+    "z",
+    "है",
+    "hai"
+   ],
+   [
+    "f",
+    "Mot à mot : voici, mon, ami, est. Toujours le verbe à la fin."
+   ],
+   [
+    "f",
+    "Pour un mot féminin, mon change de fin, comme les verbes : il finit par un i."
+   ],
+   [
+    "f",
+    "Ma :"
+   ],
+   [
+    "z",
+    "मेरी",
+    "merī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "मेरी",
+    "merī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Voici mon amie."
+   ],
+   [
+    "z",
+    "यह मेरी दोस्त है।",
+    "Yah merī dost hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "यह मेरी दोस्त है।",
+    "Yah merī dost hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le même mot ami, mais avec ma : c'est une amie."
+   ],
+   [
+    "f",
+    "Ma femme, mon épouse :"
+   ],
+   [
+    "z",
+    "पत्नी",
+    "patnī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "पत्नी",
+    "patnī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Voici ma femme."
+   ],
+   [
+    "z",
+    "यह मेरी पत्नी है।",
+    "Yah merī patnī hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "यह मेरी पत्नी है।",
+    "Yah merī patnī hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Voici mon ami."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "यह मेरा दोस्त है।",
+    "Yah merā dost hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici mon amie."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "यह मेरी दोस्त है।",
+    "Yah merī dost hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici ma femme."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "यह मेरी पत्नी है।",
+    "Yah merī patnī hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme aussi est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मेरी पत्नी भी यहाँ है।",
+    "Merī patnī bhī yahāṃ hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Votre nom ?"
+   ],
+   [
+    "f",
+    "Le nom :"
+   ],
+   [
+    "z",
+    "नाम",
+    "nām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "नाम",
+    "nām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Votre :"
+   ],
+   [
+    "z",
+    "आपका",
+    "āpkā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "आपका",
+    "āpkā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour demander le prénom, on dit : votre nom, quoi, est. Quoi se dit avec le même petit mot que la question :"
+   ],
+   [
+    "z",
+    "क्या",
+    "kyā"
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "z",
+    "आपका नाम क्या है?",
+    "Āpkā nām kyā hai?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आपका नाम क्या है?",
+    "Āpkā nām kyā hai?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "votre"
+   ],
+   [
+    "z",
+    "आपका",
+    "āpkā"
+   ],
+   [
+    "fw",
+    "nom"
+   ],
+   [
+    "z",
+    "नाम",
+    "nām"
+   ],
+   [
+    "fw",
+    "quoi"
+   ],
+   [
+    "z",
+    "क्या",
+    "kyā"
+   ],
+   [
+    "fw",
+    "est"
+   ],
+   [
+    "z",
+    "है",
+    "hai"
+   ],
+   [
+    "f",
+    "Pour répondre, mon nom est, puis le prénom. Par exemple Paul :"
+   ],
+   [
+    "z",
+    "पॉल",
+    "Pôl"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "पॉल",
+    "Pôl"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je m'appelle Paul."
+   ],
+   [
+    "z",
+    "मेरा नाम पॉल है।",
+    "Merā nām Pôl hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मेरा नाम पॉल है।",
+    "Merā nām Pôl hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "mon"
+   ],
+   [
+    "z",
+    "मेरा",
+    "merā"
+   ],
+   [
+    "fw",
+    "nom"
+   ],
+   [
+    "z",
+    "नाम",
+    "nām"
+   ],
+   [
+    "fw",
+    "Paul"
+   ],
+   [
+    "z",
+    "पॉल",
+    "Pôl"
+   ],
+   [
+    "fw",
+    "est"
+   ],
+   [
+    "z",
+    "है",
+    "hai"
+   ],
+   [
+    "f",
+    "À toi. Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आपका नाम क्या है?",
+    "Āpkā nām kyā hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Paul."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मेरा नाम पॉल है।",
+    "Merā nām Pôl hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, je m'appelle Paul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "नमस्ते, मेरा नाम पॉल है।",
+    "Namaste, merā nām Pôl hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Avec Priya"
+   ],
+   [
+    "f",
+    "Un prénom de femme, très courant en Inde : Priya."
+   ],
+   [
+    "z",
+    "प्रिया",
+    "Priyā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "प्रिया",
+    "Priyā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Voici Priya, elle vient de Delhi."
+   ],
+   [
+    "z",
+    "यह प्रिया है, वह दिल्ली से है।",
+    "Yah Priyā hai, vah Dillī se hai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "यह प्रिया है, वह दिल्ली से है।",
+    "Yah Priyā hai, vah Dillī se hai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Pour dire avec, un petit bloc, après le nom :"
+   ],
+   [
+    "z",
+    "के साथ",
+    "ke sāth"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "के साथ",
+    "ke sāth"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je vais au marché avec Priya."
+   ],
+   [
+    "z",
+    "मैं प्रिया के साथ बाज़ार जा रहा हूँ।",
+    "Maiṃ Priyā ke sāth bāzār jā rahā hūṃ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मैं प्रिया के साथ बाज़ार जा रहा हूँ।",
+    "Maiṃ Priyā ke sāth bāzār jā rahā hūṃ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "मैं",
+    "maiṃ"
+   ],
+   [
+    "fw",
+    "Priya"
+   ],
+   [
+    "z",
+    "प्रिया",
+    "Priyā"
+   ],
+   [
+    "fw",
+    "avec"
+   ],
+   [
+    "z",
+    "के साथ",
+    "ke sāth"
+   ],
+   [
+    "fw",
+    "marché"
+   ],
+   [
+    "z",
+    "बाज़ार",
+    "bāzār"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "जा रहा हूँ",
+    "jā rahā hūṃ"
+   ],
+   [
+    "f",
+    "Mot à mot : je, Priya, avec, marché, vais."
+   ],
+   [
+    "f",
+    "Paul va à la gare avec Priya."
+   ],
+   [
+    "z",
+    "पॉल प्रिया के साथ स्टेशन जा रहा है।",
+    "Pôl Priyā ke sāth sṭeshan jā rahā hai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "पॉल प्रिया के साथ स्टेशन जा रहा है।",
+    "Pôl Priyā ke sāth sṭeshan jā rahā hai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Mon ami habite à Delhi."
+   ],
+   [
+    "z",
+    "मेरा दोस्त दिल्ली में रहता है।",
+    "Merā dost Dillī meṃ rahtā hai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मेरा दोस्त दिल्ली में रहता है।",
+    "Merā dost Dillī meṃ rahtā hai."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je vais au marché avec Priya."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मैं प्रिया के साथ बाज़ार जा रहा हूँ।",
+    "Maiṃ Priyā ke sāth bāzār jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Paul va à la gare avec Priya."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "पॉल प्रिया के साथ स्टेशन जा रहा है।",
+    "Pôl Priyā ke sāth sṭeshan jā rahā hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami habite à Delhi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मेरा दोस्त दिल्ली में रहता है।",
+    "Merā dost Dillī meṃ rahtā hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Voici Priya, elle vient de Delhi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "यह प्रिया है, वह दिल्ली से है।",
+    "Yah Priyā hai, vah Dillī se hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais à la gare avec mon ami."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मैं दोस्त के साथ स्टेशन जा रहा हूँ।",
+    "Maiṃ dost ke sāth sṭeshan jā rahā hūṃ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Voici mon ami Paul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "यह मेरा दोस्त पॉल है।",
+    "Yah merā dost Pôl hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "वह फ़्रांस से है।",
+    "Vah Frāns se hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Paul va à la gare avec Priya."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "पॉल प्रिया के साथ स्टेशन जा रहा है।",
+    "Pôl Priyā ke sāth sṭeshan jā rahā hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous habitez à Delhi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "क्या आप दिल्ली में रहते हैं?",
+    "Kyā āp Dillī meṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "आपका नाम क्या है?",
+    "Āpkā nām kyā hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme ne va pas au marché."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "मेरी पत्नी बाज़ार नहीं जा रही है।",
+    "Merī patnī bāzār nahīṃ jā rahī hai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Voici ma femme."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "यह मेरी पत्नी है।",
+    "Yah merī patnī hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Paul."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "मेरा नाम पॉल है।",
+    "Merā nām Pôl hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "नमस्ते! आपका नाम क्या है?",
+    "Namaste! Āpkā nām kyā hai?"
+   ],
+   [
+    "z",
+    "मेरा नाम पॉल है। और आप?",
+    "Merā nām Pôl hai. Aur āp?"
+   ],
+   [
+    "z",
+    "मेरा नाम प्रिया है। यह मेरी दोस्त है।",
+    "Merā nām Priyā hai. Yah merī dost hai."
+   ],
+   [
+    "z",
+    "क्या आप दिल्ली में रहते हैं?",
+    "Kyā āp Dillī meṃ rahte haiṃ?"
+   ],
+   [
+    "z",
+    "हाँ, और अभी हम बाज़ार जा रहे हैं!",
+    "Hāṃ, aur abhī ham bāzār jā rahe haiṃ!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "नमस्ते! आपका नाम क्या है?",
+    "Namaste! Āpkā nām kyā hai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour ! Comment vous appelez-vous ?"
+   ],
+   [
+    "z",
+    "मेरा नाम पॉल है। और आप?",
+    "Merā nām Pôl hai. Aur āp?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Paul. Et vous ?"
+   ],
+   [
+    "z",
+    "मेरा नाम प्रिया है। यह मेरी दोस्त है।",
+    "Merā nām Priyā hai. Yah merī dost hai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Priya. Voici mon amie."
+   ],
+   [
+    "z",
+    "क्या आप दिल्ली में रहते हैं?",
+    "Kyā āp Dillī meṃ rahte haiṃ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous habitez à Delhi ?"
+   ],
+   [
+    "z",
+    "हाँ, और अभी हम बाज़ार जा रहे हैं!",
+    "Hāṃ, aur abhī ham bāzār jā rahe haiṃ!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, et maintenant, nous allons au marché !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hindi."
+   ],
+   [
+    "f",
+    "Voici mon ami."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "यह मेरा दोस्त है।",
+    "Yah merā dost hai."
+   ],
+   [
+    "f",
+    "Voici mon amie."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "यह मेरी दोस्त है।",
+    "Yah merī dost hai."
+   ],
+   [
+    "f",
+    "Je m'appelle Paul."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "मेरा नाम पॉल है।",
+    "Merā nām Pôl hai."
+   ],
+   [
+    "f",
+    "Voici Priya, elle vient de Delhi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "यह प्रिया है, वह दिल्ली से है।",
+    "Yah Priyā hai, vah Dillī se hai."
+   ],
+   [
+    "f",
+    "Ma femme aussi est ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मेरी पत्नी भी यहाँ है।",
+    "Merī patnī bhī yahāṃ hai."
+   ],
+   [
+    "f",
+    "Paul va à la gare avec Priya."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "पॉल प्रिया के साथ स्टेशन जा रहा है।",
+    "Pôl Priyā ke sāth sṭeshan jā rahā hai."
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "मैं बाज़ार जा रहा हूँ।",
+    "Maiṃ bāzār jā rahā hūṃ."
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "वह पेरिस में रहता है।",
+    "Vah Peris meṃ rahtā hai."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon cinq."
+   ],
+   [
+    "f",
+    "Demain, la leçon six commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ]
+ },
+ "vocab": {
+  "0-0-0": [
+   {
+    "fr": "bonjour",
+    "tgt": "नमस्ते",
+    "ro": "namaste"
+   },
+   {
+    "fr": "ici",
+    "tgt": "यहाँ",
+    "ro": "yahāṃ"
+   }
+  ],
+  "0-0-1": [
+   {
+    "fr": "la France",
+    "tgt": "फ़्रांस",
+    "ro": "Frāns"
+   },
+   {
+    "fr": "Paris",
+    "tgt": "पेरिस",
+    "ro": "Peris"
+   },
+   {
+    "fr": "Delhi",
+    "tgt": "दिल्ली",
+    "ro": "Dillī"
+   },
+   {
+    "fr": "où",
+    "tgt": "कहाँ",
+    "ro": "kahāṃ"
+   },
+   {
+    "fr": "français",
+    "tgt": "फ़्रांसीसी",
+    "ro": "frānsīsī"
+   },
+   {
+    "fr": "bonjour",
+    "tgt": "नमस्ते",
+    "ro": "namaste"
+   }
+  ],
+  "0-0-2": [
+   {
+    "fr": "habiter",
+    "tgt": "रहता हूँ",
+    "ro": "rahtā hūṃ"
+   },
+   {
+    "fr": "habiter",
+    "tgt": "रहते हैं",
+    "ro": "rahte haiṃ"
+   },
+   {
+    "fr": "habiter",
+    "tgt": "रहता है",
+    "ro": "rahtā hai"
+   },
+   {
+    "fr": "habiter",
+    "tgt": "रहती है",
+    "ro": "rahtī hai"
+   },
+   {
+    "fr": "maintenant",
+    "tgt": "अभी",
+    "ro": "abhī"
+   },
+   {
+    "fr": "l'Inde",
+    "tgt": "भारत",
+    "ro": "Bhārat"
+   }
+  ],
+  "0-0-3": [
+   {
+    "fr": "aller",
+    "tgt": "जा रहा हूँ",
+    "ro": "jā rahā hūṃ"
+   },
+   {
+    "fr": "aller",
+    "tgt": "जा रहे हैं",
+    "ro": "jā rahe haiṃ"
+   },
+   {
+    "fr": "aller",
+    "tgt": "जा रहा है",
+    "ro": "jā rahā hai"
+   },
+   {
+    "fr": "le métro",
+    "tgt": "मेट्रो",
+    "ro": "meṭro"
+   },
+   {
+    "fr": "le rickshaw",
+    "tgt": "रिक्शा",
+    "ro": "rikshā"
+   },
+   {
+    "fr": "le taxi",
+    "tgt": "टैक्सी",
+    "ro": "ṭaiksī"
+   }
+  ],
+  "0-0-4": [
+   {
+    "fr": "ami",
+    "tgt": "दोस्त",
+    "ro": "dost"
+   },
+   {
+    "fr": "épouse",
+    "tgt": "पत्नी",
+    "ro": "patnī"
+   },
+   {
+    "fr": "nom",
+    "tgt": "नाम",
+    "ro": "nām"
+   },
+   {
+    "fr": "Paul",
+    "tgt": "पॉल",
+    "ro": "Pôl"
+   },
+   {
+    "fr": "Priya",
+    "tgt": "प्रिया",
+    "ro": "Priyā"
+   },
+   {
+    "fr": "aller",
+    "tgt": "जा रहा हूँ",
+    "ro": "jā rahā hūṃ"
+   }
+  ]
  }
 }

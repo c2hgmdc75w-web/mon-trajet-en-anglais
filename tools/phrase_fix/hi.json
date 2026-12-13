@@ -1,0 +1,317 @@
+{
+ "0-0-0": {
+  "title": "On arrive à Delhi !"
+ },
+ "0-0-0#0": {
+  "fr": "Je suis ici.",
+  "tgt": "मैं यहाँ हूँ।",
+  "ro": "Maiṃ yahāṃ hūṃ.",
+  "lit": "je · ici · suis"
+ },
+ "0-0-0#1": {
+  "fr": "Vous êtes ici ?",
+  "tgt": "क्या आप यहाँ हैं?",
+  "ro": "Kyā āp yahāṃ haiṃ?",
+  "lit": "petit mot de question · vous · ici · êtes"
+ },
+ "0-0-0#2": {
+  "fr": "Il est ici.",
+  "tgt": "वह यहाँ है।",
+  "ro": "Vah yahāṃ hai.",
+  "lit": "il · ici · est"
+ },
+ "0-0-0#3": {
+  "fr": "Elle aussi est ici.",
+  "tgt": "वह भी यहाँ है।",
+  "ro": "Vah bhī yahāṃ hai.",
+  "lit": "elle · aussi · ici · est"
+ },
+ "0-0-0#4": {
+  "fr": "Bonjour, je suis ici.",
+  "tgt": "नमस्ते, मैं यहाँ हूँ।",
+  "ro": "Namaste, maiṃ yahāṃ hūṃ.",
+  "lit": "bonjour · je · ici · suis"
+ },
+ "0-0-0#5": {
+  "fr": "Vous aussi, vous êtes ici.",
+  "tgt": "आप भी यहाँ हैं।",
+  "ro": "Āp bhī yahāṃ haiṃ.",
+  "lit": "vous · aussi · ici · êtes"
+ },
+ "0-0-0#6": {
+  "fr": "Il est ici ?",
+  "tgt": "क्या वह यहाँ है?",
+  "ro": "Kyā vah yahāṃ hai?",
+  "lit": "petit mot de question · il · ici · est"
+ },
+ "0-0-0#7": {
+  "fr": "Bonjour, vous êtes ici ?",
+  "tgt": "नमस्ते, क्या आप यहाँ हैं?",
+  "ro": "Namaste, kyā āp yahāṃ haiṃ?",
+  "lit": "bonjour · petit mot de question · vous · ici · êtes"
+ },
+ "0-0-0#8": {
+  "fr": "Moi aussi, je suis ici.",
+  "tgt": "मैं भी यहाँ हूँ।",
+  "ro": "Maiṃ bhī yahāṃ hūṃ.",
+  "lit": "je · aussi · ici · suis"
+ },
+ "0-0-0#9": {
+  "fr": "Elle aussi est ici ?",
+  "tgt": "क्या वह भी यहाँ है?",
+  "ro": "Kyā vah bhī yahāṃ hai?",
+  "lit": "petit mot de question · elle · aussi · ici · est"
+ },
+ "0-0-1": {
+  "title": "Vous venez d'où ?"
+ },
+ "0-0-1#0": {
+  "fr": "Je viens de France.",
+  "tgt": "मैं फ़्रांस से हूँ।",
+  "ro": "Maiṃ Frāns se hūṃ.",
+  "lit": "je · France · de · suis"
+ },
+ "0-0-1#1": {
+  "fr": "Vous venez d'où ?",
+  "tgt": "आप कहाँ से हैं?",
+  "ro": "Āp kahāṃ se haiṃ?",
+  "lit": "vous · où · de · êtes"
+ },
+ "0-0-1#2": {
+  "fr": "Il vient de Paris.",
+  "tgt": "वह पेरिस से है।",
+  "ro": "Vah Peris se hai.",
+  "lit": "il · Paris · de · est"
+ },
+ "0-0-1#3": {
+  "fr": "Elle vient de Delhi.",
+  "tgt": "वह दिल्ली से है।",
+  "ro": "Vah Dillī se hai.",
+  "lit": "elle · Delhi · de · est"
+ },
+ "0-0-1#4": {
+  "fr": "Je suis français.",
+  "tgt": "मैं फ़्रांसीसी हूँ।",
+  "ro": "Maiṃ frānsīsī hūṃ.",
+  "lit": "je · français · suis"
+ },
+ "0-0-1#5": {
+  "fr": "Et vous, vous venez d'où ?",
+  "tgt": "और आप कहाँ से हैं?",
+  "ro": "Aur āp kahāṃ se haiṃ?",
+  "lit": "et · vous · où · de · êtes"
+ },
+ "0-0-1#6": {
+  "fr": "Oui, je viens de Paris.",
+  "tgt": "हाँ, मैं पेरिस से हूँ।",
+  "ro": "Hāṃ, maiṃ Peris se hūṃ.",
+  "lit": "oui · je · Paris · de · suis"
+ },
+ "0-0-1#7": {
+  "fr": "Non, je viens de Delhi.",
+  "tgt": "नहीं, मैं दिल्ली से हूँ।",
+  "ro": "Nahīṃ, maiṃ Dillī se hūṃ.",
+  "lit": "non · je · Delhi · de · suis"
+ },
+ "0-0-1#8": {
+  "fr": "Il est français, lui aussi ?",
+  "tgt": "क्या वह भी फ़्रांसीसी है?",
+  "ro": "Kyā vah bhī frānsīsī hai?",
+  "lit": "petit mot de question · il · aussi · français · est"
+ },
+ "0-0-1#9": {
+  "fr": "Vous venez de Delhi ?",
+  "tgt": "क्या आप दिल्ली से हैं?",
+  "ro": "Kyā āp Dillī se haiṃ?",
+  "lit": "petit mot de question · vous · Delhi · de · êtes"
+ },
+ "0-0-2": {
+  "title": "Où habitez-vous ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Delhi.",
+  "tgt": "मैं दिल्ली में रहता हूँ।",
+  "ro": "Maiṃ Dillī meṃ rahtā hūṃ.",
+  "lit": "je · Delhi · dans · habiter"
+ },
+ "0-0-2#1": {
+  "fr": "Vous habitez où ?",
+  "tgt": "आप कहाँ रहते हैं?",
+  "ro": "Āp kahāṃ rahte haiṃ?",
+  "lit": "vous · où · habiter"
+ },
+ "0-0-2#2": {
+  "fr": "Il habite à Paris.",
+  "tgt": "वह पेरिस में रहता है।",
+  "ro": "Vah Peris meṃ rahtā hai.",
+  "lit": "il · Paris · dans · habiter"
+ },
+ "0-0-2#3": {
+  "fr": "Elle habite à Mumbai.",
+  "tgt": "वह मुंबई में रहती है।",
+  "ro": "Vah Mumbaī meṃ rahtī hai.",
+  "lit": "elle · Mumbai · dans · habiter"
+ },
+ "0-0-2#4": {
+  "fr": "Nous habitons en France.",
+  "tgt": "हम फ़्रांस में रहते हैं।",
+  "ro": "Ham Frāns meṃ rahte haiṃ.",
+  "lit": "nous · France · dans · habiter"
+ },
+ "0-0-2#5": {
+  "fr": "Maintenant, j'habite en Inde.",
+  "tgt": "अभी मैं भारत में रहता हूँ।",
+  "ro": "Abhī maiṃ Bhārat meṃ rahtā hūṃ.",
+  "lit": "maintenant · je · Inde · dans · habiter"
+ },
+ "0-0-2#6": {
+  "fr": "Nous sommes en Inde.",
+  "tgt": "हम भारत में हैं।",
+  "ro": "Ham Bhārat meṃ haiṃ.",
+  "lit": "nous · Inde · dans · sommes"
+ },
+ "0-0-2#7": {
+  "fr": "Vous habitez à Delhi ?",
+  "tgt": "क्या आप दिल्ली में रहते हैं?",
+  "ro": "Kyā āp Dillī meṃ rahte haiṃ?",
+  "lit": "petit mot de question · vous · Delhi · dans · habiter"
+ },
+ "0-0-2#8": {
+  "fr": "Elle habite où ?",
+  "tgt": "वह कहाँ रहती है?",
+  "ro": "Vah kahāṃ rahtī hai?",
+  "lit": "elle · où · habiter"
+ },
+ "0-0-2#9": {
+  "fr": "Lui aussi habite à Mumbai.",
+  "tgt": "वह भी मुंबई में रहता है।",
+  "ro": "Vah bhī Mumbaī meṃ rahtā hai.",
+  "lit": "il · aussi · Mumbai · dans · habiter"
+ },
+ "0-0-3": {
+  "title": "Métro, rickshaw ou taxi ?"
+ },
+ "0-0-3#0": {
+  "fr": "Je vais au marché.",
+  "tgt": "मैं बाज़ार जा रहा हूँ।",
+  "ro": "Maiṃ bāzār jā rahā hūṃ.",
+  "lit": "je · marché · aller"
+ },
+ "0-0-3#1": {
+  "fr": "Vous allez à la gare ?",
+  "tgt": "क्या आप स्टेशन जा रहे हैं?",
+  "ro": "Kyā āp sṭeshan jā rahe haiṃ?",
+  "lit": "petit mot de question · vous · gare · aller"
+ },
+ "0-0-3#2": {
+  "fr": "Il rentre à la maison en rickshaw.",
+  "tgt": "वह रिक्शा से घर जा रहा है।",
+  "ro": "Vah rikshā se ghar jā rahā hai.",
+  "lit": "il · rickshaw · avec · maison · aller"
+ },
+ "0-0-3#3": {
+  "fr": "Nous allons à la gare en métro.",
+  "tgt": "हम मेट्रो से स्टेशन जा रहे हैं।",
+  "ro": "Ham meṭro se sṭeshan jā rahe haiṃ.",
+  "lit": "nous · métro · avec · gare · aller"
+ },
+ "0-0-3#4": {
+  "fr": "Je ne vais pas en taxi.",
+  "tgt": "मैं टैक्सी से नहीं जा रहा हूँ।",
+  "ro": "Maiṃ ṭaiksī se nahīṃ jā rahā hūṃ.",
+  "lit": "je · taxi · avec · ne pas · aller"
+ },
+ "0-0-3#5": {
+  "fr": "Elle va au marché.",
+  "tgt": "वह बाज़ार जा रही है।",
+  "ro": "Vah bāzār jā rahī hai.",
+  "lit": "elle · marché · aller"
+ },
+ "0-0-3#6": {
+  "fr": "Vous rentrez à la maison ?",
+  "tgt": "क्या आप घर जा रहे हैं?",
+  "ro": "Kyā āp ghar jā rahe haiṃ?",
+  "lit": "petit mot de question · vous · maison · aller"
+ },
+ "0-0-3#7": {
+  "fr": "Non, je vais à la gare.",
+  "tgt": "नहीं, मैं स्टेशन जा रहा हूँ।",
+  "ro": "Nahīṃ, maiṃ sṭeshan jā rahā hūṃ.",
+  "lit": "non · je · gare · aller"
+ },
+ "0-0-3#8": {
+  "fr": "Je vais au marché en métro.",
+  "tgt": "मैं मेट्रो से बाज़ार जा रहा हूँ।",
+  "ro": "Maiṃ meṭro se bāzār jā rahā hūṃ.",
+  "lit": "je · métro · avec · marché · aller"
+ },
+ "0-0-3#9": {
+  "fr": "Il ne va pas au marché.",
+  "tgt": "वह बाज़ार नहीं जा रहा है।",
+  "ro": "Vah bāzār nahīṃ jā rahā hai.",
+  "lit": "il · marché · ne pas · aller"
+ },
+ "0-0-4": {
+  "title": "Mon ami, ma femme"
+ },
+ "0-0-4#0": {
+  "fr": "Voici mon ami.",
+  "tgt": "यह मेरा दोस्त है।",
+  "ro": "Yah merā dost hai.",
+  "lit": "voici · mon · ami · est"
+ },
+ "0-0-4#1": {
+  "fr": "Voici ma femme.",
+  "tgt": "यह मेरी पत्नी है।",
+  "ro": "Yah merī patnī hai.",
+  "lit": "voici · ma · épouse · est"
+ },
+ "0-0-4#2": {
+  "fr": "Voici mon amie.",
+  "tgt": "यह मेरी दोस्त है।",
+  "ro": "Yah merī dost hai.",
+  "lit": "voici · ma · amie · est"
+ },
+ "0-0-4#3": {
+  "fr": "Comment vous appelez-vous ?",
+  "tgt": "आपका नाम क्या है?",
+  "ro": "Āpkā nām kyā hai?",
+  "lit": "votre · nom · quoi · est"
+ },
+ "0-0-4#4": {
+  "fr": "Je m'appelle Paul.",
+  "tgt": "मेरा नाम पॉल है।",
+  "ro": "Merā nām Pôl hai.",
+  "lit": "mon · nom · Paul · est"
+ },
+ "0-0-4#5": {
+  "fr": "Je vais au marché avec Priya.",
+  "tgt": "मैं प्रिया के साथ बाज़ार जा रहा हूँ।",
+  "ro": "Maiṃ Priyā ke sāth bāzār jā rahā hūṃ.",
+  "lit": "je · Priya · avec · marché · aller"
+ },
+ "0-0-4#6": {
+  "fr": "Voici Priya, elle vient de Delhi.",
+  "tgt": "यह प्रिया है, वह दिल्ली से है।",
+  "ro": "Yah Priyā hai, vah Dillī se hai.",
+  "lit": "voici · Priya · est · elle · Delhi · de · est"
+ },
+ "0-0-4#7": {
+  "fr": "Mon ami habite à Delhi.",
+  "tgt": "मेरा दोस्त दिल्ली में रहता है।",
+  "ro": "Merā dost Dillī meṃ rahtā hai.",
+  "lit": "mon · ami · Delhi · dans · habiter"
+ },
+ "0-0-4#8": {
+  "fr": "Ma femme aussi est ici.",
+  "tgt": "मेरी पत्नी भी यहाँ है।",
+  "ro": "Merī patnī bhī yahāṃ hai.",
+  "lit": "ma · épouse · aussi · ici · est"
+ },
+ "0-0-4#9": {
+  "fr": "Paul va à la gare avec Priya.",
+  "tgt": "पॉल प्रिया के साथ स्टेशन जा रहा है।",
+  "ro": "Pôl Priyā ke sāth sṭeshan jā rahā hai.",
+  "lit": "Paul · Priya · avec · gare · aller"
+ }
+}
