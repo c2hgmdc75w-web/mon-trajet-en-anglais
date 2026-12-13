@@ -1,1239 +1,5 @@
 {
  "notes": {
-  "0-0-10": [
-   {
-    "words": [
-     [
-      "un",
-      "یک"
-     ],
-     [
-      "kilo",
-      "کیلو"
-     ],
-     [
-      "tomate",
-      "گوجه"
-     ],
-     [
-      "s'il vous plaît",
-      "لطفا"
-     ]
-    ],
-    "note": "Un se dit « yek ». S'il vous plaît se place en fin de phrase.",
-    "say": {
-     "yek": "یک"
-    }
-   },
-   {
-    "words": [
-     [
-      "deux",
-      "دو"
-     ],
-     [
-      "pain",
-      "نان"
-     ],
-     [
-      "sangak",
-      "سنگک"
-     ],
-     [
-      "s'il vous plaît",
-      "لطفا"
-     ]
-    ],
-    "note": "Deux se dit « do ». Le pain sangak est cuit sur de petits cailloux brûlants.",
-    "say": {
-     "do": "دو"
-    }
-   },
-   {
-    "words": [
-     [
-      "trois",
-      "سه"
-     ],
-     [
-      "kilo",
-      "کیلو"
-     ],
-     [
-      "riz",
-      "برنج"
-     ],
-     [
-      "nécessaire",
-      "لازم"
-     ],
-     [
-      "avoir",
-      "دارم"
-     ]
-    ],
-    "note": "Trois se dit « se ». Il me faut se dit j'ai besoin, avec le verbe avoir.",
-    "say": {
-     "se": "سه"
-    }
-   },
-   {
-    "words": [
-     [
-      "quatre",
-      "چهار"
-     ],
-     [
-      "bouteille",
-      "بطری"
-     ],
-     [
-      "eau",
-      "آب"
-     ],
-     [
-      "prendre",
-      "برمی‌دارم"
-     ]
-    ],
-    "note": "Quatre se dit « chahâr ». Le nom bouteille reste au singulier après le nombre.",
-    "say": {
-     "chahâr": "چهار"
-    }
-   },
-   {
-    "words": [
-     [
-      "cinq",
-      "پنج"
-     ],
-     [
-      "œuf",
-      "تخم‌مرغ"
-     ],
-     [
-      "suffisant",
-      "کافی"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Œuf se dit graine de poule. Cela donne « tokhm-e morgh ».",
-    "say": {
-     "tokhm-e morgh": "تخم‌مرغ"
-    }
-   },
-   {
-    "words": [
-     [
-      "six",
-      "شش"
-     ],
-     [
-      "orange",
-      "پرتقال"
-     ],
-     [
-      "s'il vous plaît",
-      "لطفا"
-     ]
-    ],
-    "note": "Six se dit « shesh ». Orange se dit d'ailleurs comme le Portugal.",
-    "say": {
-     "shesh": "شش"
-    }
-   },
-   {
-    "words": [
-     [
-      "magasin",
-      "مغازه"
-     ],
-     [
-      "heure",
-      "ساعت"
-     ],
-     [
-      "sept",
-      "هفت"
-     ],
-     [
-      "ouvert",
-      "باز"
-     ],
-     [
-      "devenir",
-      "می‌شود"
-     ]
-    ],
-    "note": "Sept se dit « haft ». À sept heures se dit heure sept, sans préposition.",
-    "say": {
-     "haft": "هفت"
-    }
-   },
-   {
-    "words": [
-     [
-      "fille de",
-      "دختر"
-     ],
-     [
-      "voisin",
-      "همسایه"
-     ],
-     [
-      "huit",
-      "هشت"
-     ],
-     [
-      "an",
-      "سال"
-     ],
-     [
-      "avoir",
-      "دارد"
-     ]
-    ],
-    "note": "Huit se dit « hasht ». Voisin et voisine, c'est le même mot.",
-    "say": {
-     "hasht": "هشت"
-    }
-   },
-   {
-    "words": [
-     [
-      "devenir",
-      "می‌شود"
-     ],
-     [
-      "neuf",
-      "نه"
-     ],
-     [
-      "mille",
-      "هزار"
-     ],
-     [
-      "toman",
-      "تومان"
-     ]
-    ],
-    "note": "Neuf se dit « noh ». Ça fait se dit ça devient, en tête de phrase.",
-    "say": {
-     "noh": "نه"
-    }
-   },
-   {
-    "words": [
-     [
-      "un",
-      "یک"
-     ],
-     [
-      "deux",
-      "دو"
-     ],
-     [
-      "trois",
-      "سه"
-     ],
-     [
-      "jusqu'à",
-      "تا"
-     ],
-     [
-      "dix",
-      "ده"
-     ]
-    ],
-    "note": "On sait maintenant compter de un à dix. Dix se dit « dah ».",
-    "say": {
-     "dah": "ده"
-    }
-   }
-  ],
-  "0-0-11": [
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "un",
-      "یک"
-     ],
-     [
-      "appartement",
-      "آپارتمان"
-     ],
-     [
-      "petit",
-      "کوچک"
-     ],
-     [
-      "avoir",
-      "دارم"
-     ]
-    ],
-    "note": "J'ai se dit « dâram ». L'objet possédé se place avant le verbe.",
-    "say": {
-     "dâram": "دارم"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "télévision",
-      "تلویزیون"
-     ],
-     [
-      "ne pas avoir",
-      "ندارم"
-     ]
-    ],
-    "note": "Je n'ai pas se dit « nadâram ». Télévision se dit presque comme en français.",
-    "say": {
-     "nadâram": "ندارم"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "شما"
-     ],
-     [
-      "à",
-      "در"
-     ],
-     [
-      "maison",
-      "خانه"
-     ],
-     [
-      "internet",
-      "اینترنت"
-     ],
-     [
-      "avoir",
-      "دارید"
-     ]
-    ],
-    "note": "Avec vous, avoir devient « dârid ». La question se fait juste avec la voix.",
-    "say": {
-     "dârid": "دارید"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "ما"
-     ],
-     [
-      "deux",
-      "دو"
-     ],
-     [
-      "chambre",
-      "اتاق"
-     ],
-     [
-      "sommeil",
-      "خواب"
-     ],
-     [
-      "avoir",
-      "داریم"
-     ]
-    ],
-    "note": "Nous avons se dit « dârim ». Après deux, le nom chambre reste au singulier.",
-    "say": {
-     "dârim": "داریم"
-    }
-   },
-   {
-    "words": [
-     [
-      "appartement",
-      "آپارتمان"
-     ],
-     [
-      "un",
-      "یک"
-     ],
-     [
-      "balcon",
-      "بالکن"
-     ],
-     [
-      "grand",
-      "بزرگ"
-     ],
-     [
-      "avoir",
-      "دارد"
-     ]
-    ],
-    "note": "Il a se dit « dârad ». Pour une chose aussi, on utilise ce verbe.",
-    "say": {
-     "dârad": "دارد"
-    }
-   },
-   {
-    "words": [
-     [
-      "encore",
-      "هنوز"
-     ],
-     [
-      "rideau",
-      "پرده"
-     ],
-     [
-      "ne pas avoir",
-      "ندارم"
-     ]
-    ],
-    "note": "Encore se dit « hanuz ». Avec une négation, cela veut dire pas encore.",
-    "say": {
-     "hanuz": "هنوز"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "تو"
-     ],
-     [
-      "marteau",
-      "چکش"
-     ],
-     [
-      "avoir",
-      "داری"
-     ]
-    ],
-    "note": "Avec tu, avoir devient « dâri ». On reconnaît le tu au son i final.",
-    "say": {
-     "dâri": "داری"
-    }
-   },
-   {
-    "words": [
-     [
-      "il",
-      "او"
-     ],
-     [
-      "clé",
-      "کلید"
-     ],
-     [
-      "ne pas avoir",
-      "ندارد"
-     ]
-    ],
-    "note": "Il n'a pas se dit « nadârad ». Le même mot sert pour il et pour elle.",
-    "say": {
-     "nadârad": "ندارد"
-    }
-   },
-   {
-    "words": [
-     [
-      "ils",
-      "آن‌ها"
-     ],
-     [
-      "un",
-      "یک"
-     ],
-     [
-      "tapis",
-      "فرش"
-     ],
-     [
-      "beau",
-      "قشنگ"
-     ],
-     [
-      "avoir",
-      "دارند"
-     ]
-    ],
-    "note": "Ils ont se dit « dârand ». Le tapis est un trésor dans chaque maison iranienne.",
-    "say": {
-     "dârand": "دارند"
-    }
-   },
-   {
-    "words": [
-     [
-      "cuisine",
-      "آشپزخانه"
-     ],
-     [
-      "fenêtre",
-      "پنجره"
-     ],
-     [
-      "ne pas avoir",
-      "ندارد"
-     ]
-    ],
-    "note": "Fenêtre se dit « panjare ». Pour une pièce, on dit qu'elle n'a pas de fenêtre, comme en français.",
-    "say": {
-     "panjare": "پنجره"
-    }
-   }
-  ],
-  "0-0-12": [
-   {
-    "words": [
-     [
-      "station de",
-      "ایستگاه"
-     ],
-     [
-      "métro",
-      "مترو"
-     ],
-     [
-      "où est",
-      "کجاست"
-     ]
-    ],
-    "note": "Station se dit « istgâh ». Mot à mot, c'est l'endroit où l'on s'arrête.",
-    "say": {
-     "istgâh": "ایستگاه"
-    }
-   },
-   {
-    "words": [
-     [
-      "train",
-      "قطار"
-     ],
-     [
-      "suivant",
-      "بعدی"
-     ],
-     [
-      "quand",
-      "کی"
-     ],
-     [
-      "départ",
-      "حرکت"
-     ],
-     [
-      "faire",
-      "می‌کند"
-     ]
-    ],
-    "note": "Quand se dit « key ». Il se place juste avant le verbe.",
-    "say": {
-     "key": "کی"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "آن"
-     ],
-     [
-      "monsieur",
-      "آقا"
-     ],
-     [
-      "qui est",
-      "کیست"
-     ]
-    ],
-    "note": "Qui est se dit « kist ». C'est qui et est collés ensemble.",
-    "say": {
-     "kist": "کیست"
-    }
-   },
-   {
-    "words": [
-     [
-      "nom de",
-      "اسم"
-     ],
-     [
-      "cette",
-      "این"
-     ],
-     [
-      "station",
-      "ایستگاه"
-     ],
-     [
-      "qu'est-ce que",
-      "چیست"
-     ]
-    ],
-    "note": "Pour demander un nom, on dit le nom de cette station est quoi. Quoi est se dit « chist ».",
-    "say": {
-     "chist": "چیست"
-    }
-   },
-   {
-    "words": [
-     [
-      "madame",
-      "خانم"
-     ],
-     [
-      "où",
-      "کجا"
-     ],
-     [
-      "aller",
-      "می‌روید"
-     ]
-    ],
-    "note": "Où se dit « kojâ ». Il se place juste avant le verbe, pas au début.",
-    "say": {
-     "kojâ": "کجا"
-    }
-   },
-   {
-    "words": [
-     [
-      "à la recherche de",
-      "دنبال"
-     ],
-     [
-      "quoi",
-      "چی"
-     ],
-     [
-      "être",
-      "هستید"
-     ]
-    ],
-    "note": "Dans la langue parlée, quoi se dit « chi ». Chercher, c'est être à la poursuite de quelque chose.",
-    "say": {
-     "chi": "چی"
-    }
-   },
-   {
-    "words": [
-     [
-      "qui",
-      "کی"
-     ],
-     [
-      "avec",
-      "با"
-     ],
-     [
-      "nous",
-      "ما"
-     ],
-     [
-      "venir",
-      "می‌آید"
-     ]
-    ],
-    "note": "Qui se dit « ki ». Il prend la place de la personne, au début de la phrase.",
-    "say": {
-     "ki": "کی"
-    }
-   },
-   {
-    "words": [
-     [
-      "quand",
-      "کی"
-     ],
-     [
-      "arriver",
-      "می‌رسید"
-     ]
-    ],
-    "note": "Avec vous, arriver se dit « miresid ». Deux mots suffisent pour poser la question.",
-    "say": {
-     "miresid": "می‌رسید"
-    }
-   },
-   {
-    "words": [
-     [
-      "sortie",
-      "خروجی"
-     ],
-     [
-      "où est",
-      "کجاست"
-     ]
-    ],
-    "note": "Sortie se dit « khoruji ». C'est un mot très utile dans le métro.",
-    "say": {
-     "khoruji": "خروجی"
-    }
-   },
-   {
-    "words": [
-     [
-      "cette",
-      "این"
-     ],
-     [
-      "carte",
-      "کارت"
-     ],
-     [
-      "qu'est-ce que",
-      "چیست"
-     ]
-    ],
-    "note": "Carte se dit presque comme en français, « kârt ». Beaucoup de mots du quotidien viennent du français.",
-    "say": {
-     "kârt": "کارت"
-    }
-   }
-  ],
-  "0-0-13": [
-   {
-    "words": [
-     [
-      "safran",
-      "زعفران"
-     ],
-     [
-      "combien",
-      "چند"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Le safran coûte très cher, on l'achète par petites quantités. Combien se dit « chand ».",
-    "say": {
-     "chand": "چند"
-    }
-   },
-   {
-    "words": [
-     [
-      "deux",
-      "دو"
-     ],
-     [
-      "petit mot pour compter",
-      "تا"
-     ],
-     [
-      "paquet",
-      "بسته"
-     ],
-     [
-      "thé",
-      "چای"
-     ],
-     [
-      "vouloir",
-      "می‌خواهم"
-     ]
-    ],
-    "note": "Entre le nombre et le nom, on glisse souvent le petit mot « tâ ». Il sert juste à compter les choses.",
-    "say": {
-     "tâ": "تا"
-    }
-   },
-   {
-    "words": [
-     [
-      "combien de",
-      "چند"
-     ],
-     [
-      "petit mot pour compter",
-      "تا"
-     ],
-     [
-      "paquet",
-      "بسته"
-     ],
-     [
-      "vouloir",
-      "می‌خواهید"
-     ]
-    ],
-    "note": "Vous voulez se dit « mikhâhid ». La question commence par combien.",
-    "say": {
-     "mikhâhid": "می‌خواهید"
-    }
-   },
-   {
-    "words": [
-     [
-      "cinq",
-      "پنج"
-     ],
-     [
-      "petit mot pour compter",
-      "تا"
-     ],
-     [
-      "s'il vous plaît",
-      "لطفا"
-     ]
-    ],
-    "note": "On peut répondre juste avec le nombre et « tâ ». Le nom est alors sous-entendu.",
-    "say": {
-     "tâ": "تا"
-    }
-   },
-   {
-    "words": [
-     [
-      "combien de",
-      "چند"
-     ],
-     [
-      "petit mot pour compter",
-      "تا"
-     ],
-     [
-      "enfant",
-      "بچه"
-     ],
-     [
-      "avoir",
-      "دارید"
-     ]
-    ],
-    "note": "Enfant se dit « bachche ». Le petit mot pour compter sert aussi pour les personnes.",
-    "say": {
-     "bachche": "بچه"
-    }
-   },
-   {
-    "words": [
-     [
-      "deux",
-      "دو"
-     ],
-     [
-      "petit mot pour compter",
-      "تا"
-     ],
-     [
-      "enfant",
-      "بچه"
-     ],
-     [
-      "avoir",
-      "دارم"
-     ],
-     [
-      "un",
-      "یک"
-     ],
-     [
-      "fils",
-      "پسر"
-     ],
-     [
-      "et",
-      "و"
-     ],
-     [
-      "une",
-      "یک"
-     ],
-     [
-      "fille",
-      "دختر"
-     ]
-    ],
-    "note": "Fils se dit « pesar ». Ce mot veut aussi dire garçon.",
-    "say": {
-     "pesar": "پسر"
-    }
-   },
-   {
-    "words": [
-     [
-      "sur",
-      "روی"
-     ],
-     [
-      "ensemble",
-      "هم"
-     ],
-     [
-      "combien",
-      "چند"
-     ],
-     [
-      "devenir",
-      "می‌شود"
-     ]
-    ],
-    "note": "En tout se dit mot à mot l'un sur l'autre. Cela donne « ru-ye ham ».",
-    "say": {
-     "ru-ye ham": "روی هم"
-    }
-   },
-   {
-    "words": [
-     [
-      "devenir",
-      "می‌شود"
-     ],
-     [
-      "trois cents",
-      "سیصد"
-     ],
-     [
-      "mille",
-      "هزار"
-     ],
-     [
-      "toman",
-      "تومان"
-     ]
-    ],
-    "note": "Mille se dit « hezâr ». Les prix se comptent souvent en milliers de tomans.",
-    "say": {
-     "hezâr": "هزار"
-    }
-   },
-   {
-    "words": [
-     [
-      "quatre",
-      "چهار"
-     ],
-     [
-      "petit mot pour compter",
-      "تا"
-     ],
-     [
-      "grenade",
-      "انار"
-     ],
-     [
-      "prendre",
-      "برمی‌دارم"
-     ]
-    ],
-    "note": "Je prends se dit « barmidâram ». Mot à mot, c'est je soulève.",
-    "say": {
-     "barmidâram": "برمی‌دارم"
-    }
-   },
-   {
-    "words": [
-     [
-      "combien de",
-      "چند"
-     ],
-     [
-      "temps",
-      "وقت"
-     ],
-     [
-      "à",
-      "در"
-     ],
-     [
-      "Téhéran",
-      "تهران"
-     ],
-     [
-      "rester",
-      "می‌مانید"
-     ]
-    ],
-    "note": "Combien de temps se dit « chand vaght ». Le verbe rester ferme la phrase.",
-    "say": {
-     "chand vaght": "چند وقت"
-    }
-   }
-  ],
-  "0-0-14": [
-   {
-    "words": [
-     [
-      "pardon",
-      "ببخشید"
-     ],
-     [
-      "heure",
-      "ساعت"
-     ],
-     [
-      "combien",
-      "چند"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Pardon se dit « bebakhshid ». Pour l'heure, on demande l'heure est combien.",
-    "say": {
-     "bebakhshid": "ببخشید"
-    }
-   },
-   {
-    "words": [
-     [
-      "heure",
-      "ساعت"
-     ],
-     [
-      "combien est",
-      "چنده"
-     ]
-    ],
-    "note": "Dans la langue parlée, combien est devient « chande ». C'est la façon la plus courante de demander l'heure.",
-    "say": {
-     "chande": "چنده"
-    }
-   },
-   {
-    "words": [
-     [
-      "heure",
-      "ساعت"
-     ],
-     [
-      "huit",
-      "هشت"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Heure se dit « sâ'at ». Ce mot se place avant le nombre.",
-    "say": {
-     "sâ'at": "ساعت"
-    }
-   },
-   {
-    "words": [
-     [
-      "heure",
-      "ساعت"
-     ],
-     [
-      "neuf",
-      "نه"
-     ],
-     [
-      "et",
-      "و"
-     ],
-     [
-      "demi",
-      "نیم"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Demie se dit « nim ». On dit neuf et demie, comme en français.",
-    "say": {
-     "nim": "نیم"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "heure",
-      "ساعت"
-     ],
-     [
-      "sept",
-      "هفت"
-     ],
-     [
-      "à",
-      "به"
-     ],
-     [
-      "bureau",
-      "اداره"
-     ],
-     [
-      "aller",
-      "می‌روم"
-     ]
-    ],
-    "note": "Le lieu de travail se dit souvent « edâre ». L'heure vient tôt dans la phrase, et le verbe à la fin.",
-    "say": {
-     "edâre": "اداره"
-    }
-   },
-   {
-    "words": [
-     [
-      "réunion de",
-      "جلسه‌ی"
-     ],
-     [
-      "nous",
-      "ما"
-     ],
-     [
-      "heure",
-      "ساعت"
-     ],
-     [
-      "dix",
-      "ده"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Réunion se dit « jalase ». Notre réunion se dit la réunion de nous.",
-    "say": {
-     "jalase": "جلسه"
-    }
-   },
-   {
-    "words": [
-     [
-      "heure",
-      "ساعت"
-     ],
-     [
-      "cinq",
-      "پنج"
-     ],
-     [
-      "et",
-      "و"
-     ],
-     [
-      "quart",
-      "ربع"
-     ],
-     [
-      "à",
-      "به"
-     ],
-     [
-      "maison",
-      "خانه"
-     ],
-     [
-      "revenir",
-      "برمی‌گردم"
-     ]
-    ],
-    "note": "Quart se dit « rob' ». On dit cinq heures et quart, comme en français.",
-    "say": {
-     "rob'": "ربع"
-    }
-   },
-   {
-    "words": [
-     [
-      "un",
-      "یک"
-     ],
-     [
-      "quart",
-      "ربع"
-     ],
-     [
-      "à",
-      "به"
-     ],
-     [
-      "dix",
-      "ده"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Dix heures moins le quart se dit un quart jusqu'à dix. Ce petit mot à se dit « be ».",
-    "say": {
-     "be": "به"
-    }
-   },
-   {
-    "words": [
-     [
-      "métro",
-      "مترو"
-     ],
-     [
-      "cinq",
-      "پنج"
-     ],
-     [
-      "minute",
-      "دقیقه‌ی"
-     ],
-     [
-      "autre",
-      "دیگر"
-     ],
-     [
-      "arriver",
-      "می‌رسد"
-     ]
-    ],
-    "note": "Dans cinq minutes se dit cinq autres minutes. Minute se dit « daghighe ».",
-    "say": {
-     "daghighe": "دقیقه"
-    }
-   },
-   {
-    "words": [
-     [
-      "heure",
-      "ساعت"
-     ],
-     [
-      "sept",
-      "هفت"
-     ],
-     [
-      "nuit",
-      "شب"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Pour le soir, on ajoute le mot nuit après l'heure. Nuit se dit « shab ».",
-    "say": {
-     "shab": "شب"
-    }
-   }
-  ],
   "0-0-15": [
    {
     "words": [
@@ -27314,6 +26080,7196 @@
     "w",
     3000
    ]
+  ],
+  "0-0-10": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon onze. Comment vous appelez-vous ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas dire ton nom, demander celui des autres, et découvrir le petit son qui relie deux mots."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en persan avant moi."
+   ],
+   [
+    "f",
+    "Un thé sans sucre, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "یک چای بدونِ شکر، لطفاً.",
+    "Yek chây bedun-e shekar, lotfan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le salon de thé est très bon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "چایخانه خیلی خوب است.",
+    "Châykhâne kheyli khub ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons au salon de thé."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ما به چایخانه می‌رویم.",
+    "Mâ be châykhâne miravim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café est très bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "قهوه خیلی خوب است.",
+    "Ghahve kheyli khub ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او به رستوران می‌رود.",
+    "U be resturân miravad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux mille tomans."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "دو هزار تومان.",
+    "Do hezâr tomân."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une table, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "میز، لطفاً.",
+    "Miz, lotfan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son de gorge et le son de gare."
+   ],
+   [
+    "f",
+    "L'oie, avec le son de gorge."
+   ],
+   [
+    "z",
+    "قاز",
+    "ghâz"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le gaz, avec le son de gare."
+   ],
+   [
+    "z",
+    "گاز",
+    "gâz"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le son de gorge, ou le son de gare."
+   ],
+   [
+    "z",
+    "گَرم",
+    "garm"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "z",
+    "اَنگور",
+    "angur"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "z",
+    "قِرمِز",
+    "ghermez"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gorge."
+   ],
+   [
+    "z",
+    "گوش",
+    "gush"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "z",
+    "مُرغ",
+    "morgh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gorge."
+   ],
+   [
+    "z",
+    "گوشت",
+    "gusht"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "z",
+    "اُتاق",
+    "otâgh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gorge."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Mon nom"
+   ],
+   [
+    "f",
+    "En persan, on ne dit pas je m'appelle. On dit : mon nom est."
+   ],
+   [
+    "f",
+    "Mon nom :"
+   ],
+   [
+    "z",
+    "اسمم",
+    "esmam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "اسمم",
+    "esmam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu reconnais la fin : le petit son qui veut dire mon."
+   ],
+   [
+    "f",
+    "Thomas, dit à la persane."
+   ],
+   [
+    "z",
+    "توماس",
+    "Tomâs"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "توماس",
+    "Tomâs"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je m'appelle Thomas."
+   ],
+   [
+    "z",
+    "اسمم توماس است.",
+    "Esmam Tomâs ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمم توماس است.",
+    "Esmam Tomâs ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "mon nom"
+   ],
+   [
+    "z",
+    "اسمم",
+    "esmam"
+   ],
+   [
+    "fw",
+    "Thomas"
+   ],
+   [
+    "z",
+    "توماس",
+    "Tomâs"
+   ],
+   [
+    "fw",
+    "il est"
+   ],
+   [
+    "z",
+    "است",
+    "ast"
+   ],
+   [
+    "f",
+    "Ali, un prénom courant en Iran."
+   ],
+   [
+    "z",
+    "علی",
+    "Ali"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "علی",
+    "Ali"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À toi. Je m'appelle Thomas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمم توماس است.",
+    "Esmam Tomâs ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Ali."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمم علی است.",
+    "Esmam Ali ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Votre nom"
+   ],
+   [
+    "f",
+    "Votre nom :"
+   ],
+   [
+    "z",
+    "اسمتان",
+    "esmetân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "اسمتان",
+    "esmetân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une autre fin, qui veut dire votre."
+   ],
+   [
+    "f",
+    "Et qu'est-ce que c'est, en un seul mot :"
+   ],
+   [
+    "z",
+    "چیست",
+    "chist"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "چیست",
+    "chist"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "z",
+    "اسمتان چیست؟",
+    "Esmetân chist?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمتان چیست؟",
+    "Esmetân chist?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "votre nom"
+   ],
+   [
+    "z",
+    "اسمتان",
+    "esmetân"
+   ],
+   [
+    "fw",
+    "qu'est-ce que c'est"
+   ],
+   [
+    "z",
+    "چیست",
+    "chist"
+   ],
+   [
+    "f",
+    "Mot à mot : votre nom, qu'est-ce que c'est ?"
+   ],
+   [
+    "f",
+    "Enchanté :"
+   ],
+   [
+    "z",
+    "خوشبختم",
+    "khoshbakhtam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "خوشبختم",
+    "khoshbakhtam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : je suis heureux. C'est aussi enchantée, pour une femme."
+   ],
+   [
+    "f",
+    "Enchanté."
+   ],
+   [
+    "z",
+    "خوشبختم.",
+    "Khoshbakhtam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "خوشبختم.",
+    "Khoshbakhtam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À toi. Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمتان چیست؟",
+    "Esmetân chist?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Enchanté."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "خوشبختم.",
+    "Khoshbakhtam."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je m'appelle Thomas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمم توماس است.",
+    "Esmam Tomâs ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Son nom"
+   ],
+   [
+    "f",
+    "Son nom :"
+   ],
+   [
+    "z",
+    "اسمش",
+    "esmash"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "اسمش",
+    "esmash"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore une autre fin, pour il ou elle."
+   ],
+   [
+    "f",
+    "Maryam, un prénom de femme."
+   ],
+   [
+    "z",
+    "مریم",
+    "Maryam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "مریم",
+    "Maryam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon nom, votre nom, son nom :"
+   ],
+   [
+    "z",
+    "اسمم",
+    "esmam"
+   ],
+   [
+    "z",
+    "اسمتان",
+    "esmetân"
+   ],
+   [
+    "z",
+    "اسمش",
+    "esmash"
+   ],
+   [
+    "f",
+    "Il s'appelle Ali."
+   ],
+   [
+    "z",
+    "اسمش علی است.",
+    "Esmash Ali ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمش علی است.",
+    "Esmash Ali ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle s'appelle Maryam."
+   ],
+   [
+    "z",
+    "اسمش مریم است.",
+    "Esmash Maryam ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمش مریم است.",
+    "Esmash Maryam ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Enchantée, je m'appelle Maryam."
+   ],
+   [
+    "z",
+    "خوشبختم، اسمم مریم است.",
+    "Khoshbakhtam, esmam Maryam ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "خوشبختم، اسمم مریم است.",
+    "Khoshbakhtam, esmam Maryam ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Il s'appelle Ali."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمش علی است.",
+    "Esmash Ali ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle s'appelle Maryam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمش مریم است.",
+    "Esmash Maryam ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Enchantée, je m'appelle Maryam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "خوشبختم، اسمم مریم است.",
+    "Khoshbakhtam, esmam Maryam ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Le nom de"
+   ],
+   [
+    "f",
+    "Pour dire le nom de quelqu'un, on ajoute un petit son à la fin du mot nom. Il le relie au mot suivant."
+   ],
+   [
+    "f",
+    "Le nom de :"
+   ],
+   [
+    "z",
+    "اسمِ",
+    "esm-e"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "اسمِ",
+    "esm-e"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le nom de mon frère est Ali."
+   ],
+   [
+    "z",
+    "اسمِ برادرم علی است.",
+    "Esm-e barâdaram Ali ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمِ برادرم علی است.",
+    "Esm-e barâdaram Ali ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "le nom de"
+   ],
+   [
+    "z",
+    "اسمِ",
+    "esm-e"
+   ],
+   [
+    "fw",
+    "mon frère"
+   ],
+   [
+    "z",
+    "برادرم",
+    "barâdaram"
+   ],
+   [
+    "fw",
+    "Ali"
+   ],
+   [
+    "z",
+    "علی",
+    "Ali"
+   ],
+   [
+    "fw",
+    "il est"
+   ],
+   [
+    "z",
+    "است",
+    "ast"
+   ],
+   [
+    "f",
+    "Mot à mot : nom de, mon frère, Ali, est."
+   ],
+   [
+    "f",
+    "Le nom de ma sœur est Maryam."
+   ],
+   [
+    "z",
+    "اسمِ خواهرم مریم است.",
+    "Esm-e khâharam Maryam ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمِ خواهرم مریم است.",
+    "Esm-e khâharam Maryam ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le nom de l'hôtel, c'est quoi ?"
+   ],
+   [
+    "z",
+    "اسمِ هتل چیست؟",
+    "Esm-e hotel chist?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمِ هتل چیست؟",
+    "Esm-e hotel chist?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Comment s'appelle votre ami ?"
+   ],
+   [
+    "z",
+    "اسمِ دوستتان چیست؟",
+    "Esm-e dustetân chist?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمِ دوستتان چیست؟",
+    "Esm-e dustetân chist?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Votre ami : la même fin que pour votre nom."
+   ],
+   [
+    "f",
+    "À toi. Le nom de mon frère est Ali."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "اسمِ برادرم علی است.",
+    "Esm-e barâdaram Ali ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le nom de ma sœur est Maryam."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "اسمِ خواهرم مریم است.",
+    "Esm-e khâharam Maryam ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le nom de l'hôtel, c'est quoi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمِ هتل چیست؟",
+    "Esm-e hotel chist?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment s'appelle votre ami ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمِ دوستتان چیست؟",
+    "Esm-e dustetân chist?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Enchantée, je m'appelle Maryam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "خوشبختم، اسمم مریم است.",
+    "Khoshbakhtam, esmam Maryam ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "حساب، لطفاً.",
+    "Hesâb, lotfan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il s'appelle Ali."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمش علی است.",
+    "Esmash Ali ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le nom de mon ami est Thomas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمِ دوستم توماس است.",
+    "Esm-e dustam Tomâs ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "این چند است؟",
+    "In chand ast?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمتان چیست؟",
+    "Esmetân chist?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le nom du restaurant, c'est quoi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمِ رستوران چیست؟",
+    "Esm-e resturân chist?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Enchanté."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "خوشبختم.",
+    "Khoshbakhtam."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre deux personnes. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "سلام. اسمتان چیست؟",
+    "Salâm. Esmetân chist?"
+   ],
+   [
+    "z",
+    "اسمم توماس است. اسمتان چیست؟",
+    "Esmam Tomâs ast. Esmetân chist?"
+   ],
+   [
+    "z",
+    "خوشبختم، اسمم مریم است.",
+    "Khoshbakhtam, esmam Maryam ast."
+   ],
+   [
+    "z",
+    "خوشبختم. اسمِ دوستتان چیست؟",
+    "Khoshbakhtam. Esm-e dustetân chist?"
+   ],
+   [
+    "z",
+    "اسمش علی است.",
+    "Esmash Ali ast."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "سلام. اسمتان چیست؟",
+    "Salâm. Esmetân chist?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Comment vous appelez-vous ?"
+   ],
+   [
+    "z",
+    "اسمم توماس است. اسمتان چیست؟",
+    "Esmam Tomâs ast. Esmetân chist?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Thomas. Comment vous appelez-vous ?"
+   ],
+   [
+    "z",
+    "خوشبختم، اسمم مریم است.",
+    "Khoshbakhtam, esmam Maryam ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Enchantée, je m'appelle Maryam."
+   ],
+   [
+    "z",
+    "خوشبختم. اسمِ دوستتان چیست؟",
+    "Khoshbakhtam. Esm-e dustetân chist?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Enchanté. Comment s'appelle votre ami ?"
+   ],
+   [
+    "z",
+    "اسمش علی است.",
+    "Esmash Ali ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il s'appelle Ali."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en persan."
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمتان چیست؟",
+    "Esmetân chist?"
+   ],
+   [
+    "f",
+    "Enchanté."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "خوشبختم.",
+    "Khoshbakhtam."
+   ],
+   [
+    "f",
+    "Elle s'appelle Maryam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمش مریم است.",
+    "Esmash Maryam ast."
+   ],
+   [
+    "f",
+    "Le nom de l'hôtel, c'est quoi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمِ هتل چیست؟",
+    "Esm-e hotel chist?"
+   ],
+   [
+    "f",
+    "Comment s'appelle votre ami ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "اسمِ دوستتان چیست؟",
+    "Esm-e dustetân chist?"
+   ],
+   [
+    "f",
+    "Le nom de ma sœur est Maryam."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "اسمِ خواهرم مریم است.",
+    "Esm-e khâharam Maryam ast."
+   ],
+   [
+    "f",
+    "Non merci, sans sucre."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نه، مرسی، بدونِ شکر.",
+    "Na, mersi, bedun-e shekar."
+   ],
+   [
+    "f",
+    "Un thé et deux cafés."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "یک چای و دو قهوه.",
+    "Yek chây o do ghahve."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon onze."
+   ],
+   [
+    "f",
+    "Demain, la leçon douze commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-11": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon douze. Le travail et les études."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas parler de ton travail et de tes études. Et tu vas dire que tu apprends le persan."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en persan avant moi."
+   ],
+   [
+    "f",
+    "Enchanté."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "خوشبختم.",
+    "Khoshbakhtam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le nom de mon frère est Ali."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "اسمِ برادرم علی است.",
+    "Esm-e barâdaram Ali ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment s'appelle votre ami ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمِ دوستتان چیست؟",
+    "Esm-e dustetân chist?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq mille tomans."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "پنج هزار تومان.",
+    "Panj hezâr tomân."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ما با اتوبوس به ایستگاه می‌رویم.",
+    "Mâ bâ otobus be istgâh miravim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non merci, sans sucre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "نه، مرسی، بدونِ شکر.",
+    "Na, mersi, bedun-e shekar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اسمتان چیست؟",
+    "Esmetân chist?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le a long et le a court."
+   ],
+   [
+    "f",
+    "Le travail, avec le a long."
+   ],
+   [
+    "z",
+    "کار",
+    "kâr"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Sourd, avec le a court."
+   ],
+   [
+    "z",
+    "کَر",
+    "kar"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le a long, ou le a court."
+   ],
+   [
+    "z",
+    "خاک",
+    "khâk"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a long."
+   ],
+   [
+    "z",
+    "راه",
+    "râh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a long."
+   ],
+   [
+    "z",
+    "بَرف",
+    "barf"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a court."
+   ],
+   [
+    "z",
+    "مَرد",
+    "mard"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a court."
+   ],
+   [
+    "z",
+    "سال",
+    "sâl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a long."
+   ],
+   [
+    "z",
+    "دَرس",
+    "dars"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a court."
+   ],
+   [
+    "z",
+    "سَگ",
+    "sag"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a court."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Travailler"
+   ],
+   [
+    "f",
+    "Comme habiter, travailler se dit avec deux mots : le travail, et faire."
+   ],
+   [
+    "f",
+    "Le travail :"
+   ],
+   [
+    "z",
+    "کار",
+    "kâr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "کار",
+    "kâr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : le a long."
+   ],
+   [
+    "f",
+    "Je travaille à Paris."
+   ],
+   [
+    "z",
+    "من در پاریس کار می‌کنم.",
+    "Man dar Pâris kâr mikonam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من در پاریس کار می‌کنم.",
+    "Man dar Pâris kâr mikonam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "در",
+    "dar"
+   ],
+   [
+    "fw",
+    "Paris"
+   ],
+   [
+    "z",
+    "پاریس",
+    "Pâris"
+   ],
+   [
+    "fw",
+    "le travail"
+   ],
+   [
+    "z",
+    "کار",
+    "kâr"
+   ],
+   [
+    "fw",
+    "je fais"
+   ],
+   [
+    "z",
+    "می‌کنم",
+    "mikonam"
+   ],
+   [
+    "f",
+    "Mot à mot : je, à Paris, le travail, je fais."
+   ],
+   [
+    "f",
+    "Vous travaillez où ?"
+   ],
+   [
+    "z",
+    "شما کجا کار می‌کنید؟",
+    "Shomâ kojâ kâr mikonid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "شما کجا کار می‌کنید؟",
+    "Shomâ kojâ kâr mikonid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je travaille à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من در پاریس کار می‌کنم.",
+    "Man dar Pâris kâr mikonam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous travaillez où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما کجا کار می‌کنید؟",
+    "Shomâ kojâ kâr mikonid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il travaille à Ispahan."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او در اصفهان کار می‌کند.",
+    "U dar Esfahân kâr mikonad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Les métiers"
+   ],
+   [
+    "f",
+    "Étudiant, ou étudiante :"
+   ],
+   [
+    "z",
+    "دانشجو",
+    "dâneshju"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "دانشجو",
+    "dâneshju"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis étudiant."
+   ],
+   [
+    "z",
+    "من دانشجو هستم.",
+    "Man dâneshju hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "من دانشجو هستم.",
+    "Man dâneshju hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "étudiant"
+   ],
+   [
+    "z",
+    "دانشجو",
+    "dâneshju"
+   ],
+   [
+    "fw",
+    "je suis"
+   ],
+   [
+    "z",
+    "هستم",
+    "hastam"
+   ],
+   [
+    "f",
+    "Médecin."
+   ],
+   [
+    "z",
+    "دکتر",
+    "doktor"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "دکتر",
+    "doktor"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un mot venu du français : docteur."
+   ],
+   [
+    "f",
+    "Il est médecin."
+   ],
+   [
+    "z",
+    "او دکتر است.",
+    "U doktor ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "او دکتر است.",
+    "U doktor ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Professeur."
+   ],
+   [
+    "z",
+    "معلم",
+    "mo'allem"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "معلم",
+    "mo'allem"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le petit arrêt de la voix, au milieu du mot."
+   ],
+   [
+    "f",
+    "Ma femme est professeur."
+   ],
+   [
+    "z",
+    "همسرم معلم است.",
+    "Hamsaram mo'allem ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "همسرم معلم است.",
+    "Hamsaram mo'allem ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle est étudiante à Téhéran."
+   ],
+   [
+    "z",
+    "او در تهران دانشجو است.",
+    "U dar Tehrân dâneshju ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او در تهران دانشجو است.",
+    "U dar Tehrân dâneshju ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je suis étudiant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من دانشجو هستم.",
+    "Man dâneshju hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est médecin."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "او دکتر است.",
+    "U doktor ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme est professeur."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "همسرم معلم است.",
+    "Hamsaram mo'allem ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est étudiante à Téhéran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او در تهران دانشجو است.",
+    "U dar Tehrân dâneshju ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Une entreprise"
+   ],
+   [
+    "f",
+    "Une entreprise :"
+   ],
+   [
+    "z",
+    "شرکت",
+    "sherkat"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "شرکت",
+    "sherkat"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon frère travaille dans une entreprise."
+   ],
+   [
+    "z",
+    "برادرم در یک شرکت کار می‌کند.",
+    "Barâdaram dar yek sherkat kâr mikonad."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "برادرم در یک شرکت کار می‌کند.",
+    "Barâdaram dar yek sherkat kâr mikonad."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Mon frère travaille dans une entreprise."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "برادرم در یک شرکت کار می‌کند.",
+    "Barâdaram dar yek sherkat kâr mikonad."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ma sœur travaille dans une entreprise."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "خواهرم در یک شرکت کار می‌کند.",
+    "Khâharam dar yek sherkat kâr mikonad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Apprendre le persan"
+   ],
+   [
+    "f",
+    "Le persan :"
+   ],
+   [
+    "z",
+    "فارسی",
+    "fârsi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "فارسی",
+    "fârsi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Les Iraniens appellent leur langue ainsi."
+   ],
+   [
+    "f",
+    "Apprendre se dit avec deux mots : le souvenir, et prendre. Mot à mot : je prends le souvenir."
+   ],
+   [
+    "f",
+    "Le souvenir :"
+   ],
+   [
+    "z",
+    "یاد",
+    "yâd"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "یاد",
+    "yâd"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je prends :"
+   ],
+   [
+    "z",
+    "می‌گیرم",
+    "migiram"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "می‌گیرم",
+    "migiram"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "J'apprends le persan."
+   ],
+   [
+    "z",
+    "من فارسی یاد می‌گیرم.",
+    "Man fârsi yâd migiram."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من فارسی یاد می‌گیرم.",
+    "Man fârsi yâd migiram."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "le persan"
+   ],
+   [
+    "z",
+    "فارسی",
+    "fârsi"
+   ],
+   [
+    "fw",
+    "le souvenir"
+   ],
+   [
+    "z",
+    "یاد",
+    "yâd"
+   ],
+   [
+    "fw",
+    "je prends"
+   ],
+   [
+    "z",
+    "می‌گیرم",
+    "migiram"
+   ],
+   [
+    "f",
+    "Vous apprenez le persan ?"
+   ],
+   [
+    "z",
+    "آیا شما فارسی یاد می‌گیرید؟",
+    "Âyâ shomâ fârsi yâd migirid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا شما فارسی یاد می‌گیرید؟",
+    "Âyâ shomâ fârsi yâd migirid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Vous prenez : la fin de vous."
+   ],
+   [
+    "f",
+    "À toi. J'apprends le persan."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من فارسی یاد می‌گیرم.",
+    "Man fârsi yâd migiram."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous apprenez le persan ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما فارسی یاد می‌گیرید؟",
+    "Âyâ shomâ fârsi yâd migirid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ma femme apprend le persan."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "همسرم فارسی یاد می‌گیرد.",
+    "Hamsaram fârsi yâd migirad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Je ne travaille pas"
+   ],
+   [
+    "f",
+    "Je ne travaille pas maintenant."
+   ],
+   [
+    "z",
+    "من الان کار نمی‌کنم.",
+    "Man alân kâr nemikonam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من الان کار نمی‌کنم.",
+    "Man alân kâr nemikonam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je ne fais pas : le même petit son, au début du verbe."
+   ],
+   [
+    "f",
+    "À toi. Je ne travaille pas maintenant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من الان کار نمی‌کنم.",
+    "Man alân kâr nemikonam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne travaille pas à Téhéran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من در تهران کار نمی‌کنم.",
+    "Man dar Tehrân kâr nemikonam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Je m'appelle Thomas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمم توماس است.",
+    "Esmam Tomâs ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est étudiante à Téhéran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او در تهران دانشجو است.",
+    "U dar Tehrân dâneshju ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous êtes étudiant ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا شما دانشجو هستید؟",
+    "Âyâ shomâ dâneshju hastid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il est médecin."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "او دکتر است.",
+    "U doktor ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du pain et du fromage, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "نان و پنیر، لطفاً.",
+    "Nân o panir, lotfan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon père est médecin."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "پدرم دکتر است.",
+    "Pedaram doktor ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous apprenez le persan ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما فارسی یاد می‌گیرید؟",
+    "Âyâ shomâ fârsi yâd migirid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous travaillez où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما کجا کار می‌کنید؟",
+    "Shomâ kojâ kâr mikonid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre deux personnes. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "سلام. شما کجا کار می‌کنید؟",
+    "Salâm. Shomâ kojâ kâr mikonid?"
+   ],
+   [
+    "z",
+    "من در تهران کار می‌کنم. من دکتر هستم.",
+    "Man dar Tehrân kâr mikonam. Man doktor hastam."
+   ],
+   [
+    "z",
+    "من دانشجو هستم. من فارسی یاد می‌گیرم.",
+    "Man dâneshju hastam. Man fârsi yâd migiram."
+   ],
+   [
+    "z",
+    "خیلی خوب!",
+    "Kheyli khub!"
+   ],
+   [
+    "z",
+    "همسرم معلم است.",
+    "Hamsaram mo'allem ast."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "سلام. شما کجا کار می‌کنید؟",
+    "Salâm. Shomâ kojâ kâr mikonid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Vous travaillez où ?"
+   ],
+   [
+    "z",
+    "من در تهران کار می‌کنم. من دکتر هستم.",
+    "Man dar Tehrân kâr mikonam. Man doktor hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je travaille à Téhéran. Je suis médecin."
+   ],
+   [
+    "z",
+    "من دانشجو هستم. من فارسی یاد می‌گیرم.",
+    "Man dâneshju hastam. Man fârsi yâd migiram."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis étudiant. J'apprends le persan."
+   ],
+   [
+    "z",
+    "خیلی خوب!",
+    "Kheyli khub!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien !"
+   ],
+   [
+    "z",
+    "همسرم معلم است.",
+    "Hamsaram mo'allem ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme est professeur."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en persan."
+   ],
+   [
+    "f",
+    "Je travaille à Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من در پاریس کار می‌کنم.",
+    "Man dar Pâris kâr mikonam."
+   ],
+   [
+    "f",
+    "Je suis étudiant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من دانشجو هستم.",
+    "Man dâneshju hastam."
+   ],
+   [
+    "f",
+    "Ma femme est professeur."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "همسرم معلم است.",
+    "Hamsaram mo'allem ast."
+   ],
+   [
+    "f",
+    "Vous apprenez le persan ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "آیا شما فارسی یاد می‌گیرید؟",
+    "Âyâ shomâ fârsi yâd migirid?"
+   ],
+   [
+    "f",
+    "Elle est étudiante à Téhéran."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "او در تهران دانشجو است.",
+    "U dar Tehrân dâneshju ast."
+   ],
+   [
+    "f",
+    "Je ne travaille pas maintenant."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من الان کار نمی‌کنم.",
+    "Man alân kâr nemikonam."
+   ],
+   [
+    "f",
+    "Enchantée, je m'appelle Maryam."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "خوشبختم، اسمم مریم است.",
+    "Khoshbakhtam, esmam Maryam ast."
+   ],
+   [
+    "f",
+    "Une table, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "میز، لطفاً.",
+    "Miz, lotfan."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon douze."
+   ],
+   [
+    "f",
+    "Demain, la leçon treize commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-12": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon treize. Il y a une pharmacie ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas demander où sont les choses, si c'est près ou loin, et s'il y a ce que tu cherches."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en persan avant moi."
+   ],
+   [
+    "f",
+    "Il est médecin."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "او دکتر است.",
+    "U doktor ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous apprenez le persan ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما فارسی یاد می‌گیرید؟",
+    "Âyâ shomâ fârsi yâd migirid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne travaille pas maintenant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من الان کار نمی‌کنم.",
+    "Man alân kâr nemikonam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le salon de thé est très bon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "چایخانه خیلی خوب است.",
+    "Châykhâne kheyli khub ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon père est de Chiraz."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "پدرم از شیراز است.",
+    "Pedaram az Shirâz ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Enchantée, je m'appelle Maryam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "خوشبختم، اسمم مریم است.",
+    "Khoshbakhtam, esmam Maryam ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous travaillez où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما کجا کار می‌کنید؟",
+    "Shomâ kojâ kâr mikonid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son ou et le son o."
+   ],
+   [
+    "f",
+    "L'argent, avec le son ou."
+   ],
+   [
+    "z",
+    "پول",
+    "pul"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le pont, avec le son o."
+   ],
+   [
+    "z",
+    "پُل",
+    "pol"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le son ou, ou le son o."
+   ],
+   [
+    "z",
+    "بوق",
+    "bugh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son ou."
+   ],
+   [
+    "z",
+    "گُرگ",
+    "gorg"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son o."
+   ],
+   [
+    "z",
+    "توپ",
+    "tup"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son ou."
+   ],
+   [
+    "z",
+    "گُل",
+    "gol"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son o."
+   ],
+   [
+    "z",
+    "تُخم",
+    "tokhm"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son o."
+   ],
+   [
+    "z",
+    "خوب",
+    "khub"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son ou."
+   ],
+   [
+    "z",
+    "شُتُر",
+    "shotor"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son o."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "C'est où ?"
+   ],
+   [
+    "f",
+    "C'est où :"
+   ],
+   [
+    "z",
+    "کجاست",
+    "kojâst"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "کجاست",
+    "kojâst"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Où, et est, collés en un seul mot."
+   ],
+   [
+    "f",
+    "Les toilettes :"
+   ],
+   [
+    "z",
+    "دستشویی",
+    "dastshuyi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "دستشویی",
+    "dastshuyi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le mot à connaître en voyage."
+   ],
+   [
+    "f",
+    "Où sont les toilettes ?"
+   ],
+   [
+    "z",
+    "دستشویی کجاست؟",
+    "Dastshuyi kojâst?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "دستشویی کجاست؟",
+    "Dastshuyi kojâst?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "les toilettes"
+   ],
+   [
+    "z",
+    "دستشویی",
+    "dastshuyi"
+   ],
+   [
+    "fw",
+    "c'est où"
+   ],
+   [
+    "z",
+    "کجاست",
+    "kojâst"
+   ],
+   [
+    "f",
+    "La gare, c'est où ?"
+   ],
+   [
+    "z",
+    "ایستگاه کجاست؟",
+    "Istgâh kojâst?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ایستگاه کجاست؟",
+    "Istgâh kojâst?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Où sont les toilettes ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "دستشویی کجاست؟",
+    "Dastshuyi kojâst?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La gare, c'est où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ایستگاه کجاست؟",
+    "Istgâh kojâst?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'hôtel, c'est où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هتل کجاست؟",
+    "Hotel kojâst?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Près, loin"
+   ],
+   [
+    "f",
+    "Près :"
+   ],
+   [
+    "z",
+    "نزدیک",
+    "nazdik"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "نزدیک",
+    "nazdik"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Loin :"
+   ],
+   [
+    "z",
+    "دور",
+    "dur"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "دور",
+    "dur"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : le son ou."
+   ],
+   [
+    "f",
+    "La banque."
+   ],
+   [
+    "z",
+    "بانک",
+    "bânk"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "بانک",
+    "bânk"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore un mot venu du français."
+   ],
+   [
+    "f",
+    "La banque est près."
+   ],
+   [
+    "z",
+    "بانک نزدیک است.",
+    "Bânk nazdik ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "بانک نزدیک است.",
+    "Bânk nazdik ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "la banque"
+   ],
+   [
+    "z",
+    "بانک",
+    "bânk"
+   ],
+   [
+    "fw",
+    "près"
+   ],
+   [
+    "z",
+    "نزدیک",
+    "nazdik"
+   ],
+   [
+    "fw",
+    "il est"
+   ],
+   [
+    "z",
+    "است",
+    "ast"
+   ],
+   [
+    "f",
+    "Le bazar est loin."
+   ],
+   [
+    "z",
+    "بازار دور است.",
+    "Bâzâr dur ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "بازار دور است.",
+    "Bâzâr dur ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est loin ?"
+   ],
+   [
+    "z",
+    "آیا دور است؟",
+    "Âyâ dur ast?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "آیا دور است؟",
+    "Âyâ dur ast?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, ce n'est pas loin."
+   ],
+   [
+    "z",
+    "نه، دور نیست.",
+    "Na, dur nist."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "نه، دور نیست.",
+    "Na, dur nist."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À toi. La banque est près."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "بانک نزدیک است.",
+    "Bânk nazdik ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le bazar est loin."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بازار دور است.",
+    "Bâzâr dur ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est loin ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "آیا دور است؟",
+    "Âyâ dur ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas loin."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "نه، دور نیست.",
+    "Na, dur nist."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "L'hôtel est très près."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هتل خیلی نزدیک است.",
+    "Hotel kheyli nazdik ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Il y a"
+   ],
+   [
+    "f",
+    "Pour dire il y a, on met un petit mot tout à la fin. Et pour il n'y a pas, le même mot que n'est pas."
+   ],
+   [
+    "f",
+    "Il y a :"
+   ],
+   [
+    "z",
+    "هست",
+    "hast"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "هست",
+    "hast"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La pharmacie."
+   ],
+   [
+    "z",
+    "داروخانه",
+    "dârukhâne"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "داروخانه",
+    "dârukhâne"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot, la maison des remèdes."
+   ],
+   [
+    "f",
+    "Ici :"
+   ],
+   [
+    "z",
+    "اینجا",
+    "injâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "اینجا",
+    "injâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il y a une pharmacie ici ?"
+   ],
+   [
+    "z",
+    "آیا اینجا داروخانه هست؟",
+    "Âyâ injâ dârukhâne hast?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا اینجا داروخانه هست؟",
+    "Âyâ injâ dârukhâne hast?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "آیا",
+    "âyâ"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "اینجا",
+    "injâ"
+   ],
+   [
+    "fw",
+    "la pharmacie"
+   ],
+   [
+    "z",
+    "داروخانه",
+    "dârukhâne"
+   ],
+   [
+    "fw",
+    "il y a"
+   ],
+   [
+    "z",
+    "هست",
+    "hast"
+   ],
+   [
+    "f",
+    "Ici, il n'y a pas de banque."
+   ],
+   [
+    "z",
+    "اینجا بانک نیست.",
+    "Injâ bânk nist."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "اینجا بانک نیست.",
+    "Injâ bânk nist."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Il y a une pharmacie ici ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا اینجا داروخانه هست؟",
+    "Âyâ injâ dârukhâne hast?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ici, il n'y a pas de banque."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اینجا بانک نیست.",
+    "Injâ bânk nist."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y a une banque ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا اینجا بانک هست؟",
+    "Âyâ injâ bânk hast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Là-bas"
+   ],
+   [
+    "f",
+    "Là-bas :"
+   ],
+   [
+    "z",
+    "آنجا",
+    "ânjâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "آنجا",
+    "ânjâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Oui, il y a une pharmacie là-bas."
+   ],
+   [
+    "z",
+    "بله، آنجا داروخانه هست.",
+    "Bale, ânjâ dârukhâne hast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بله، آنجا داروخانه هست.",
+    "Bale, ânjâ dârukhâne hast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Oui, il y a une pharmacie là-bas."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "بله، آنجا داروخانه هست.",
+    "Bale, ânjâ dârukhâne hast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La pharmacie est là-bas."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "داروخانه آنجا است.",
+    "Dârukhâne ânjâ ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "J'apprends le persan."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من فارسی یاد می‌گیرم.",
+    "Man fârsi yâd migiram."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il y a des toilettes ici ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا اینجا دستشویی هست؟",
+    "Âyâ injâ dastshuyi hast?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "L'hôtel est très près."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هتل خیلی نزدیک است.",
+    "Hotel kheyli nazdik ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Thomas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمم توماس است.",
+    "Esmam Tomâs ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas loin."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "نه، دور نیست.",
+    "Na, dur nist."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La banque est loin ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا بانک دور است؟",
+    "Âyâ bânk dur ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ici, il n'y a pas de banque."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اینجا بانک نیست.",
+    "Injâ bânk nist."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "حساب، لطفاً.",
+    "Hesâb, lotfan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre deux personnes. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "سلام. آیا اینجا داروخانه هست؟",
+    "Salâm. Âyâ injâ dârukhâne hast?"
+   ],
+   [
+    "z",
+    "بله، آنجا داروخانه هست.",
+    "Bale, ânjâ dârukhâne hast."
+   ],
+   [
+    "z",
+    "آیا دور است؟",
+    "Âyâ dur ast?"
+   ],
+   [
+    "z",
+    "نه، دور نیست.",
+    "Na, dur nist."
+   ],
+   [
+    "z",
+    "مرسی. دستشویی کجاست؟",
+    "Mersi. Dastshuyi kojâst?"
+   ],
+   [
+    "z",
+    "آنجا.",
+    "Ânjâ."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "سلام. آیا اینجا داروخانه هست؟",
+    "Salâm. Âyâ injâ dârukhâne hast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Il y a une pharmacie ici ?"
+   ],
+   [
+    "z",
+    "بله، آنجا داروخانه هست.",
+    "Bale, ânjâ dârukhâne hast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il y a une pharmacie là-bas."
+   ],
+   [
+    "z",
+    "آیا دور است؟",
+    "Âyâ dur ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est loin ?"
+   ],
+   [
+    "z",
+    "نه، دور نیست.",
+    "Na, dur nist."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas loin."
+   ],
+   [
+    "z",
+    "مرسی. دستشویی کجاست؟",
+    "Mersi. Dastshuyi kojâst?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci. Où sont les toilettes ?"
+   ],
+   [
+    "z",
+    "آنجا.",
+    "Ânjâ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Là-bas."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en persan."
+   ],
+   [
+    "f",
+    "Où sont les toilettes ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "دستشویی کجاست؟",
+    "Dastshuyi kojâst?"
+   ],
+   [
+    "f",
+    "C'est loin ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا دور است؟",
+    "Âyâ dur ast?"
+   ],
+   [
+    "f",
+    "Il y a une pharmacie ici ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "آیا اینجا داروخانه هست؟",
+    "Âyâ injâ dârukhâne hast?"
+   ],
+   [
+    "f",
+    "Ici, il n'y a pas de banque."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "اینجا بانک نیست.",
+    "Injâ bânk nist."
+   ],
+   [
+    "f",
+    "L'hôtel est très près."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هتل خیلی نزدیک است.",
+    "Hotel kheyli nazdik ast."
+   ],
+   [
+    "f",
+    "Le bazar est loin."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بازار دور است.",
+    "Bâzâr dur ast."
+   ],
+   [
+    "f",
+    "Elle est étudiante à Téhéran."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "او در تهران دانشجو است.",
+    "U dar Tehrân dâneshju ast."
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "اسمتان چیست؟",
+    "Esmetân chist?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon treize."
+   ],
+   [
+    "f",
+    "Demain, la leçon quatorze commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-13": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quatorze. À droite, à gauche."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas demander ton chemin, et comprendre la réponse : tout droit, à droite, à gauche."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en persan avant moi."
+   ],
+   [
+    "f",
+    "Il y a une pharmacie ici ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا اینجا داروخانه هست؟",
+    "Âyâ injâ dârukhâne hast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La gare, c'est où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ایستگاه کجاست؟",
+    "Istgâh kojâst?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Où sont les toilettes ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "دستشویی کجاست؟",
+    "Dastshuyi kojâst?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le nom de mon frère est Ali."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "اسمِ برادرم علی است.",
+    "Esm-e barâdaram Ali ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من قهوه نمی‌خورم.",
+    "Man ghahve nemikhoram."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est étudiante à Téhéran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او در تهران دانشجو است.",
+    "U dar Tehrân dâneshju ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est loin ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "آیا دور است؟",
+    "Âyâ dur ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son raclé et le simple souffle."
+   ],
+   [
+    "f",
+    "Courbé, avec le son raclé."
+   ],
+   [
+    "z",
+    "خَم",
+    "kham"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Aussi, avec le simple souffle."
+   ],
+   [
+    "z",
+    "هَم",
+    "ham"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le son raclé, ou le simple souffle."
+   ],
+   [
+    "z",
+    "خیار",
+    "khiyâr"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "میخ",
+    "mikh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "ماه",
+    "mâh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le simple souffle."
+   ],
+   [
+    "z",
+    "خوش",
+    "khosh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "صُبح",
+    "sobh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le simple souffle."
+   ],
+   [
+    "z",
+    "هوش",
+    "hush"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le simple souffle."
+   ],
+   [
+    "z",
+    "حَمّام",
+    "hammâm"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le simple souffle."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Allez"
+   ],
+   [
+    "f",
+    "Pour dire à quelqu'un d'aller, on change le début du verbe. Écoute : vous allez, puis allez."
+   ],
+   [
+    "z",
+    "می‌روید",
+    "miravid"
+   ],
+   [
+    "z",
+    "بروید",
+    "beravid"
+   ],
+   [
+    "f",
+    "Allez :"
+   ],
+   [
+    "z",
+    "بروید",
+    "beravid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "بروید",
+    "beravid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tout droit :"
+   ],
+   [
+    "z",
+    "مستقیم",
+    "mostaghim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "مستقیم",
+    "mostaghim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Allez tout droit."
+   ],
+   [
+    "z",
+    "مستقیم بروید.",
+    "Mostaghim beravid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مستقیم بروید.",
+    "Mostaghim beravid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "tout droit"
+   ],
+   [
+    "z",
+    "مستقیم",
+    "mostaghim"
+   ],
+   [
+    "fw",
+    "allez"
+   ],
+   [
+    "z",
+    "بروید",
+    "beravid"
+   ],
+   [
+    "f",
+    "Le verbe, toujours à la fin."
+   ],
+   [
+    "f",
+    "La place."
+   ],
+   [
+    "z",
+    "میدان",
+    "meydân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "میدان",
+    "meydân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En Iran, chaque ville a ses grandes places."
+   ],
+   [
+    "f",
+    "Allez à la place."
+   ],
+   [
+    "z",
+    "به میدان بروید.",
+    "Be meydân beravid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "به میدان بروید.",
+    "Be meydân beravid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La place, c'est où ?"
+   ],
+   [
+    "z",
+    "میدان کجاست؟",
+    "Meydân kojâst?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "میدان کجاست؟",
+    "Meydân kojâst?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Allez tout droit."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "مستقیم بروید.",
+    "Mostaghim beravid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allez à la place."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "به میدان بروید.",
+    "Be meydân beravid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La place, c'est où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "میدان کجاست؟",
+    "Meydân kojâst?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "À droite, à gauche"
+   ],
+   [
+    "f",
+    "Le côté de :"
+   ],
+   [
+    "z",
+    "سمتِ",
+    "samt-e"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "سمتِ",
+    "samt-e"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la petite fin, qui relie au mot suivant."
+   ],
+   [
+    "f",
+    "Droite :"
+   ],
+   [
+    "z",
+    "راست",
+    "râst"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "راست",
+    "râst"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : le a long."
+   ],
+   [
+    "f",
+    "Allez à droite."
+   ],
+   [
+    "z",
+    "سمتِ راست بروید.",
+    "Samt-e râst beravid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "سمتِ راست بروید.",
+    "Samt-e râst beravid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "le côté de"
+   ],
+   [
+    "z",
+    "سمتِ",
+    "samt-e"
+   ],
+   [
+    "fw",
+    "droite"
+   ],
+   [
+    "z",
+    "راست",
+    "râst"
+   ],
+   [
+    "fw",
+    "allez"
+   ],
+   [
+    "z",
+    "بروید",
+    "beravid"
+   ],
+   [
+    "f",
+    "Mot à mot : le côté de, droite, allez."
+   ],
+   [
+    "f",
+    "Gauche :"
+   ],
+   [
+    "z",
+    "چپ",
+    "chap"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "چپ",
+    "chap"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le pont."
+   ],
+   [
+    "z",
+    "پل",
+    "pol"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "پل",
+    "pol"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À Ispahan, les vieux ponts sont célèbres."
+   ],
+   [
+    "f",
+    "Le pont est à gauche."
+   ],
+   [
+    "z",
+    "پل سمتِ چپ است.",
+    "Pol samt-e chap ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "پل سمتِ چپ است.",
+    "Pol samt-e chap ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le pont est loin ?"
+   ],
+   [
+    "z",
+    "آیا پل دور است؟",
+    "Âyâ pol dur ast?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "آیا پل دور است؟",
+    "Âyâ pol dur ast?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Allez à droite."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "سمتِ راست بروید.",
+    "Samt-e râst beravid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le pont est à gauche."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "پل سمتِ چپ است.",
+    "Pol samt-e chap ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le pont est loin ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "آیا پل دور است؟",
+    "Âyâ pol dur ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allez à gauche."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "سمتِ چپ بروید.",
+    "Samt-e chap beravid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Ensuite"
+   ],
+   [
+    "f",
+    "Ensuite :"
+   ],
+   [
+    "z",
+    "بعد",
+    "ba'd"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "بعد",
+    "ba'd"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le petit arrêt de la voix, au milieu."
+   ],
+   [
+    "f",
+    "Ensuite, à gauche."
+   ],
+   [
+    "z",
+    "بعد، سمتِ چپ.",
+    "Ba'd, samt-e chap."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "بعد، سمتِ چپ.",
+    "Ba'd, samt-e chap."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Allez tout droit, ensuite à droite."
+   ],
+   [
+    "z",
+    "مستقیم بروید، بعد سمتِ راست.",
+    "Mostaghim beravid, ba'd samt-e râst."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "مستقیم بروید، بعد سمتِ راست.",
+    "Mostaghim beravid, ba'd samt-e râst."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ensuite, la pharmacie est à droite."
+   ],
+   [
+    "z",
+    "بعد، داروخانه سمتِ راست است.",
+    "Ba'd, dârukhâne samt-e râst ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بعد، داروخانه سمتِ راست است.",
+    "Ba'd, dârukhâne samt-e râst ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Ensuite, à gauche."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "بعد، سمتِ چپ.",
+    "Ba'd, samt-e chap."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allez tout droit, ensuite à droite."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "مستقیم بروید، بعد سمتِ راست.",
+    "Mostaghim beravid, ba'd samt-e râst."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ensuite, la pharmacie est à droite."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "بعد، داروخانه سمتِ راست است.",
+    "Ba'd, dârukhâne samt-e râst ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "La rue"
+   ],
+   [
+    "f",
+    "La rue, ou l'avenue :"
+   ],
+   [
+    "z",
+    "خیابان",
+    "khiyâbân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "خیابان",
+    "khiyâbân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le premier son : le son raclé."
+   ],
+   [
+    "f",
+    "Et pour dire cette rue, on emploie le mot ceci."
+   ],
+   [
+    "f",
+    "La banque est dans cette rue."
+   ],
+   [
+    "z",
+    "بانک در این خیابان است.",
+    "Bânk dar in khiyâbân ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بانک در این خیابان است.",
+    "Bânk dar in khiyâbân ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. La banque est dans cette rue."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بانک در این خیابان است.",
+    "Bânk dar in khiyâbân ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le restaurant est dans cette rue."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "رستوران در این خیابان است.",
+    "Resturân dar in khiyâbân ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Où sont les toilettes ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "دستشویی کجاست؟",
+    "Dastshuyi kojâst?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le pont est loin ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "آیا پل دور است؟",
+    "Âyâ pol dur ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La place est à droite."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "میدان سمتِ راست است.",
+    "Meydân samt-e râst ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il y a une pharmacie là-bas."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "بله، آنجا داروخانه هست.",
+    "Bale, ânjâ dârukhâne hast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ensuite, à gauche."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "بعد، سمتِ چپ.",
+    "Ba'd, samt-e chap."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le bazar est dans cette rue ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا بازار در این خیابان است؟",
+    "Âyâ bâzâr dar in khiyâbân ast?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Allez à la place."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "به میدان بروید.",
+    "Be meydân beravid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous travaillez où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما کجا کار می‌کنید؟",
+    "Shomâ kojâ kâr mikonid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre deux personnes. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "سلام. میدان کجاست؟",
+    "Salâm. Meydân kojâst?"
+   ],
+   [
+    "z",
+    "مستقیم بروید، بعد سمتِ راست.",
+    "Mostaghim beravid, ba'd samt-e râst."
+   ],
+   [
+    "z",
+    "آیا دور است؟",
+    "Âyâ dur ast?"
+   ],
+   [
+    "z",
+    "نه، دور نیست.",
+    "Na, dur nist."
+   ],
+   [
+    "z",
+    "آیا پل سمتِ چپ است؟",
+    "Âyâ pol samt-e chap ast?"
+   ],
+   [
+    "z",
+    "بله، پل سمتِ چپ است.",
+    "Bale, pol samt-e chap ast."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "سلام. میدان کجاست؟",
+    "Salâm. Meydân kojâst?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. La place, c'est où ?"
+   ],
+   [
+    "z",
+    "مستقیم بروید، بعد سمتِ راست.",
+    "Mostaghim beravid, ba'd samt-e râst."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allez tout droit, ensuite à droite."
+   ],
+   [
+    "z",
+    "آیا دور است؟",
+    "Âyâ dur ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est loin ?"
+   ],
+   [
+    "z",
+    "نه، دور نیست.",
+    "Na, dur nist."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas loin."
+   ],
+   [
+    "z",
+    "آیا پل سمتِ چپ است؟",
+    "Âyâ pol samt-e chap ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le pont est à gauche ?"
+   ],
+   [
+    "z",
+    "بله، پل سمتِ چپ است.",
+    "Bale, pol samt-e chap ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, le pont est à gauche."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en persan."
+   ],
+   [
+    "f",
+    "Allez tout droit."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "مستقیم بروید.",
+    "Mostaghim beravid."
+   ],
+   [
+    "f",
+    "Ensuite, à gauche."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بعد، سمتِ چپ.",
+    "Ba'd, samt-e chap."
+   ],
+   [
+    "f",
+    "Allez tout droit, ensuite à droite."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "مستقیم بروید، بعد سمتِ راست.",
+    "Mostaghim beravid, ba'd samt-e râst."
+   ],
+   [
+    "f",
+    "La banque est dans cette rue."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "بانک در این خیابان است.",
+    "Bânk dar in khiyâbân ast."
+   ],
+   [
+    "f",
+    "Allez à la place."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "به میدان بروید.",
+    "Be meydân beravid."
+   ],
+   [
+    "f",
+    "Ensuite, la pharmacie est à droite."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "بعد، داروخانه سمتِ راست است.",
+    "Ba'd, dârukhâne samt-e râst ast."
+   ],
+   [
+    "f",
+    "Le bazar est loin."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بازار دور است.",
+    "Bâzâr dur ast."
+   ],
+   [
+    "f",
+    "Vous travaillez où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "شما کجا کار می‌کنید؟",
+    "Shomâ kojâ kâr mikonid?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quatorze."
+   ],
+   [
+    "f",
+    "Demain, la leçon quinze commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-14": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quinze. Au restaurant."
+   ],
+   [
+    "f",
+    "Aujourd'hui, on va au restaurant. Tu vas commander un kebab, du riz au safran, et dire ce que tu manges."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en persan avant moi."
+   ],
+   [
+    "f",
+    "Le pont est loin ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "آیا پل دور است؟",
+    "Âyâ pol dur ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allez à la place."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "به میدان بروید.",
+    "Be meydân beravid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allez à droite."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "سمتِ راست بروید.",
+    "Samt-e râst beravid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous apprenez le persan ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما فارسی یاد می‌گیرید؟",
+    "Âyâ shomâ fârsi yâd migirid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est délicieux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "خوشمزه است.",
+    "Khoshmaze ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le bazar est loin."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بازار دور است.",
+    "Bâzâr dur ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La place, c'est où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "میدان کجاست؟",
+    "Meydân kojâst?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son de gorge et le son de gare."
+   ],
+   [
+    "f",
+    "L'électricité, avec le son de gorge."
+   ],
+   [
+    "z",
+    "بَرق",
+    "bargh"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La feuille, avec le son de gare."
+   ],
+   [
+    "z",
+    "بَرگ",
+    "barg"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le son de gorge, ou le son de gare."
+   ],
+   [
+    "z",
+    "قَهوه",
+    "ghahve"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gorge."
+   ],
+   [
+    "z",
+    "باغ",
+    "bâgh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gorge."
+   ],
+   [
+    "z",
+    "گُربه",
+    "gorbe"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "z",
+    "سَگ",
+    "sag"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "z",
+    "دَقیقه",
+    "daghighe"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gorge."
+   ],
+   [
+    "z",
+    "گاز",
+    "gâz"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "z",
+    "اَنگور",
+    "angur"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Le menu"
+   ],
+   [
+    "f",
+    "Le menu."
+   ],
+   [
+    "z",
+    "منو",
+    "meno"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "منو",
+    "meno"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore un mot venu du français."
+   ],
+   [
+    "f",
+    "Le menu, s'il vous plaît."
+   ],
+   [
+    "z",
+    "منو، لطفاً.",
+    "Meno, lotfan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "منو، لطفاً.",
+    "Meno, lotfan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "le menu"
+   ],
+   [
+    "z",
+    "منو",
+    "meno"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "لطفاً",
+    "lotfan"
+   ],
+   [
+    "f",
+    "Vous avez :"
+   ],
+   [
+    "z",
+    "دارید",
+    "dârid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "دارید",
+    "dârid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le kebab :"
+   ],
+   [
+    "z",
+    "کباب",
+    "kabâb"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "کباب",
+    "kabâb"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En Iran, on le mange avec du riz."
+   ],
+   [
+    "f",
+    "Vous avez du kebab ?"
+   ],
+   [
+    "z",
+    "آیا کباب دارید؟",
+    "Âyâ kabâb dârid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "آیا کباب دارید؟",
+    "Âyâ kabâb dârid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "آیا",
+    "âyâ"
+   ],
+   [
+    "fw",
+    "du kebab"
+   ],
+   [
+    "z",
+    "کباب",
+    "kabâb"
+   ],
+   [
+    "fw",
+    "vous avez"
+   ],
+   [
+    "z",
+    "دارید",
+    "dârid"
+   ],
+   [
+    "f",
+    "Mot à mot : kebab, vous avez ?"
+   ],
+   [
+    "f",
+    "À toi. Le menu, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "منو، لطفاً.",
+    "Meno, lotfan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous avez du kebab ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا کباب دارید؟",
+    "Âyâ kabâb dârid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous avez du thé ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا چای دارید؟",
+    "Âyâ chây dârid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Le riz au safran"
+   ],
+   [
+    "f",
+    "Le riz :"
+   ],
+   [
+    "z",
+    "برنج",
+    "berenj"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "برنج",
+    "berenj"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je veux du kebab avec du riz."
+   ],
+   [
+    "z",
+    "من کباب با برنج می‌خواهم.",
+    "Man kabâb bâ berenj mikhâham."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من کباب با برنج می‌خواهم.",
+    "Man kabâb bâ berenj mikhâham."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le safran :"
+   ],
+   [
+    "z",
+    "زعفران",
+    "za'farân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "زعفران",
+    "za'farân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "L'Iran est le pays du safran. Écoute le petit arrêt de la voix, au milieu."
+   ],
+   [
+    "f",
+    "Le riz au safran est délicieux."
+   ],
+   [
+    "z",
+    "برنج با زعفران خوشمزه است.",
+    "Berenj bâ za'farân khoshmaze ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "برنج با زعفران خوشمزه است.",
+    "Berenj bâ za'farân khoshmaze ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je veux du kebab avec du riz."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من کباب با برنج می‌خواهم.",
+    "Man kabâb bâ berenj mikhâham."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le riz au safran est délicieux."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "برنج با زعفران خوشمزه است.",
+    "Berenj bâ za'farân khoshmaze ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je veux du riz au safran."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من برنج با زعفران می‌خواهم.",
+    "Man berenj bâ za'farân mikhâham."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "La salade, la viande"
+   ],
+   [
+    "f",
+    "La salade :"
+   ],
+   [
+    "z",
+    "سالاد",
+    "sâlâd"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "سالاد",
+    "sâlâd"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une salade, s'il vous plaît."
+   ],
+   [
+    "z",
+    "یک سالاد، لطفاً.",
+    "Yek sâlâd, lotfan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "یک سالاد، لطفاً.",
+    "Yek sâlâd, lotfan."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La viande :"
+   ],
+   [
+    "z",
+    "گوشت",
+    "gusht"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "گوشت",
+    "gusht"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je ne mange pas de viande."
+   ],
+   [
+    "z",
+    "من گوشت نمی‌خورم.",
+    "Man gusht nemikhoram."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "من گوشت نمی‌خورم.",
+    "Man gusht nemikhoram."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ne pas manger : le même verbe que boire, avec le petit son du début."
+   ],
+   [
+    "f",
+    "À toi. Une salade, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "یک سالاد، لطفاً.",
+    "Yek sâlâd, lotfan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne mange pas de viande."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من گوشت نمی‌خورم.",
+    "Man gusht nemikhoram."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous voulons deux kebabs et une salade."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "ما دو کباب و یک سالاد می‌خواهیم.",
+    "Mâ do kabâb o yek sâlâd mikhâhim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Le plat"
+   ],
+   [
+    "f",
+    "Le plat, ou la nourriture :"
+   ],
+   [
+    "z",
+    "غذا",
+    "ghazâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "غذا",
+    "ghazâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le premier son : le son de gorge."
+   ],
+   [
+    "f",
+    "Le plat est très chaud."
+   ],
+   [
+    "z",
+    "غذا خیلی گرم است.",
+    "Ghazâ kheyli garm ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "غذا خیلی گرم است.",
+    "Ghazâ kheyli garm ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le kebab est très bon."
+   ],
+   [
+    "z",
+    "کباب خیلی خوب است.",
+    "Kabâb kheyli khub ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "کباب خیلی خوب است.",
+    "Kabâb kheyli khub ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Le plat est très chaud."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "غذا خیلی گرم است.",
+    "Ghazâ kheyli garm ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le kebab est très bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "کباب خیلی خوب است.",
+    "Kabâb kheyli khub ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Quoi ?"
+   ],
+   [
+    "f",
+    "Quoi :"
+   ],
+   [
+    "z",
+    "چه",
+    "che"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "چه",
+    "che"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous mangez quoi ?"
+   ],
+   [
+    "z",
+    "شما چه می‌خورید؟",
+    "Shomâ che mikhorid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "شما چه می‌خورید؟",
+    "Shomâ che mikhorid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "شما",
+    "shomâ"
+   ],
+   [
+    "fw",
+    "quoi"
+   ],
+   [
+    "z",
+    "چه",
+    "che"
+   ],
+   [
+    "fw",
+    "vous mangez"
+   ],
+   [
+    "z",
+    "می‌خورید",
+    "mikhorid"
+   ],
+   [
+    "f",
+    "Vous mangez : le même verbe, avec la fin de vous."
+   ],
+   [
+    "f",
+    "À toi. Vous mangez quoi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "شما چه می‌خورید؟",
+    "Shomâ che mikhorid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous voulez quoi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "شما چه می‌خواهید؟",
+    "Shomâ che mikhâhid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Nous voulons deux kebabs et une salade."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "ما دو کباب و یک سالاد می‌خواهیم.",
+    "Mâ do kabâb o yek sâlâd mikhâhim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Allez à droite."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "سمتِ راست بروید.",
+    "Samt-e râst beravid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous avez de la salade ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا سالاد دارید؟",
+    "Âyâ sâlâd dârid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne mange pas de viande."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من گوشت نمی‌خورم.",
+    "Man gusht nemikhoram."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'apprends le persan."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من فارسی یاد می‌گیرم.",
+    "Man fârsi yâd migiram."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le plat est délicieux."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "غذا خوشمزه است.",
+    "Ghazâ khoshmaze ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le menu, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "منو، لطفاً.",
+    "Meno, lotfan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "حساب، لطفاً.",
+    "Hesâb, lotfan."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre deux personnes. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "سلام. بفرمایید، منو.",
+    "Salâm. Befarmâyid, meno."
+   ],
+   [
+    "z",
+    "ممنون. آیا کباب دارید؟",
+    "Mamnun. Âyâ kabâb dârid?"
+   ],
+   [
+    "z",
+    "بله، بفرمایید.",
+    "Bale, befarmâyid."
+   ],
+   [
+    "z",
+    "من کباب با برنج می‌خواهم.",
+    "Man kabâb bâ berenj mikhâham."
+   ],
+   [
+    "z",
+    "آیا شما سالاد می‌خواهید؟",
+    "Âyâ shomâ sâlâd mikhâhid?"
+   ],
+   [
+    "z",
+    "نه، مرسی.",
+    "Na, mersi."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "سلام. بفرمایید، منو.",
+    "Salâm. Befarmâyid, meno."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Je vous en prie, le menu."
+   ],
+   [
+    "z",
+    "ممنون. آیا کباب دارید؟",
+    "Mamnun. Âyâ kabâb dârid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci. Vous avez du kebab ?"
+   ],
+   [
+    "z",
+    "بله، بفرمایید.",
+    "Bale, befarmâyid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je vous en prie."
+   ],
+   [
+    "z",
+    "من کباب با برنج می‌خواهم.",
+    "Man kabâb bâ berenj mikhâham."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux du kebab avec du riz."
+   ],
+   [
+    "z",
+    "آیا شما سالاد می‌خواهید؟",
+    "Âyâ shomâ sâlâd mikhâhid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous voulez de la salade ?"
+   ],
+   [
+    "z",
+    "نه، مرسی.",
+    "Na, mersi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, merci."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en persan."
+   ],
+   [
+    "f",
+    "Le menu, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "منو، لطفاً.",
+    "Meno, lotfan."
+   ],
+   [
+    "f",
+    "Je veux du kebab avec du riz."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "من کباب با برنج می‌خواهم.",
+    "Man kabâb bâ berenj mikhâham."
+   ],
+   [
+    "f",
+    "Une salade, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "یک سالاد، لطفاً.",
+    "Yek sâlâd, lotfan."
+   ],
+   [
+    "f",
+    "Vous mangez quoi ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما چه می‌خورید؟",
+    "Shomâ che mikhorid?"
+   ],
+   [
+    "f",
+    "Nous voulons deux kebabs et une salade."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "ما دو کباب و یک سالاد می‌خواهیم.",
+    "Mâ do kabâb o yek sâlâd mikhâhim."
+   ],
+   [
+    "f",
+    "Le kebab est très bon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "کباب خیلی خوب است.",
+    "Kabâb kheyli khub ast."
+   ],
+   [
+    "f",
+    "Allez tout droit."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "مستقیم بروید.",
+    "Mostaghim beravid."
+   ],
+   [
+    "f",
+    "C'est loin ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا دور است؟",
+    "Âyâ dur ast?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quinze."
+   ],
+   [
+    "f",
+    "Demain, la leçon seize commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
   ]
  },
  "vocab": {
@@ -27635,6 +33591,166 @@
     "fr": "l'addition",
     "tgt": "حساب",
     "ro": "hesâb"
+   }
+  ],
+  "0-0-10": [
+   {
+    "fr": "mon nom",
+    "tgt": "اسمم",
+    "ro": "esmam"
+   },
+   {
+    "fr": "votre nom",
+    "tgt": "اسمتان",
+    "ro": "esmetân"
+   },
+   {
+    "fr": "son nom",
+    "tgt": "اسمش",
+    "ro": "esmash"
+   },
+   {
+    "fr": "qu'est-ce que c'est",
+    "tgt": "چیست",
+    "ro": "chist"
+   },
+   {
+    "fr": "enchanté",
+    "tgt": "خوشبختم",
+    "ro": "khoshbakhtam"
+   },
+   {
+    "fr": "Ali",
+    "tgt": "علی",
+    "ro": "Ali"
+   }
+  ],
+  "0-0-11": [
+   {
+    "fr": "le travail",
+    "tgt": "کار",
+    "ro": "kâr"
+   },
+   {
+    "fr": "étudiant",
+    "tgt": "دانشجو",
+    "ro": "dâneshju"
+   },
+   {
+    "fr": "médecin",
+    "tgt": "دکتر",
+    "ro": "doktor"
+   },
+   {
+    "fr": "professeur",
+    "tgt": "معلم",
+    "ro": "mo'allem"
+   },
+   {
+    "fr": "une entreprise",
+    "tgt": "شرکت",
+    "ro": "sherkat"
+   },
+   {
+    "fr": "le persan",
+    "tgt": "فارسی",
+    "ro": "fârsi"
+   }
+  ],
+  "0-0-12": [
+   {
+    "fr": "c'est où",
+    "tgt": "کجاست",
+    "ro": "kojâst"
+   },
+   {
+    "fr": "ici",
+    "tgt": "اینجا",
+    "ro": "injâ"
+   },
+   {
+    "fr": "là-bas",
+    "tgt": "آنجا",
+    "ro": "ânjâ"
+   },
+   {
+    "fr": "près",
+    "tgt": "نزدیک",
+    "ro": "nazdik"
+   },
+   {
+    "fr": "loin",
+    "tgt": "دور",
+    "ro": "dur"
+   },
+   {
+    "fr": "les toilettes",
+    "tgt": "دستشویی",
+    "ro": "dastshuyi"
+   }
+  ],
+  "0-0-13": [
+   {
+    "fr": "droite",
+    "tgt": "راست",
+    "ro": "râst"
+   },
+   {
+    "fr": "gauche",
+    "tgt": "چپ",
+    "ro": "chap"
+   },
+   {
+    "fr": "tout droit",
+    "tgt": "مستقیم",
+    "ro": "mostaghim"
+   },
+   {
+    "fr": "allez",
+    "tgt": "بروید",
+    "ro": "beravid"
+   },
+   {
+    "fr": "ensuite",
+    "tgt": "بعد",
+    "ro": "ba'd"
+   },
+   {
+    "fr": "la rue",
+    "tgt": "خیابان",
+    "ro": "khiyâbân"
+   }
+  ],
+  "0-0-14": [
+   {
+    "fr": "le plat",
+    "tgt": "غذا",
+    "ro": "ghazâ"
+   },
+   {
+    "fr": "du kebab",
+    "tgt": "کباب",
+    "ro": "kabâb"
+   },
+   {
+    "fr": "du riz",
+    "tgt": "برنج",
+    "ro": "berenj"
+   },
+   {
+    "fr": "de la salade",
+    "tgt": "سالاد",
+    "ro": "sâlâd"
+   },
+   {
+    "fr": "de la viande",
+    "tgt": "گوشت",
+    "ro": "gusht"
+   },
+   {
+    "fr": "le menu",
+    "tgt": "منو",
+    "ro": "meno"
    }
   ]
  }

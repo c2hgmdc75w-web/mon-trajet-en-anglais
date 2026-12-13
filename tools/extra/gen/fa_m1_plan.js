@@ -172,7 +172,7 @@ module.exports = [
    elements: [['le travail', 'کار', 'kâr', 'travailler se dit : faire le travail'], ['étudiant', 'دانشجو', 'dâneshju'], ['médecin', 'دکتر', 'doktor', 'venu du français'],
      ['professeur', 'معلم', "mo'allem"], ['une entreprise', 'شرکت', 'sherkat'], ['le persan', 'فارسی', 'fârsi'], ['le souvenir', 'یاد', 'yâd', 'apprendre se dit : prendre le souvenir'],
      ['je prends', 'می‌گیرم', 'migiram']],
-   forms: [['vous prenez', 'می‌گیرید', 'migirid'], ['je ne fais pas', 'نمی‌کنم', 'nemikonam']],
+   forms: [['vous prenez', 'می‌گیرید', 'migirid'], ['il prend', 'می‌گیرد', 'migirad'], ['je ne fais pas', 'نمی‌کنم', 'nemikonam']],
    phrases: [['Je travaille à Paris.', 'je|من · à|در · Paris|پاریس · le travail|کار · je fais|می‌کنم'], ['Vous travaillez où ?', 'vous|شما · où|کجا · le travail|کار · vous faites|می‌کنید'],
      ['Je suis étudiant.', `je|من · étudiant|دانشجو · ${ES}|هستم`], ['Il est médecin.', `il ou elle|او · médecin|دکتر · ${IL}|است`],
      ['Ma femme est professeur.', `ma femme|همسرم · professeur|معلم · ${IL}|است`], ["J'apprends le persan.", 'je|من · le persan|فارسی · le souvenir|یاد · je prends|می‌گیرم'],
