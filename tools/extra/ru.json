@@ -1,1143 +1,5 @@
 {
  "notes": {
-  "0-0-5": [
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "cuisine",
-      "кухня"
-     ]
-    ],
-    "note": "C'est se dit « éta ». Ce mot ne change pas, que la chose soit masculine ou féminine.",
-    "say": {
-     "éta": "Это"
-    }
-   },
-   {
-    "words": [
-     [
-      "et",
-      "А"
-     ],
-     [
-      "c'est",
-      "это"
-     ],
-     [
-      "salle de bains",
-      "ванная"
-     ]
-    ],
-    "note": "Salle de bains se dit « vánnaya ». C'est la pièce de la baignoire.",
-    "say": {
-     "vánnaya": "ванная"
-    }
-   },
-   {
-    "words": [
-     [
-      "et",
-      "А"
-     ],
-     [
-      "voilà",
-      "вот"
-     ],
-     [
-      "c'est",
-      "это"
-     ],
-     [
-      "ma",
-      "моя"
-     ],
-     [
-      "chambre",
-      "спальня"
-     ]
-    ],
-    "note": "Chambre à coucher se dit « spál'nya ». Le mot vient du verbe dormir.",
-    "say": {
-     "spál'nya": "спальня"
-    }
-   },
-   {
-    "words": [
-     [
-      "et",
-      "А"
-     ],
-     [
-      "c'est",
-      "это"
-     ],
-     [
-      "quoi",
-      "что"
-     ]
-    ],
-    "note": "Quoi se dit « shto ». Mot à mot, et ça quoi, c'est très naturel.",
-    "say": {
-     "shto": "что"
-    }
-   },
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "vieux",
-      "старый"
-     ],
-     [
-      "samovar",
-      "самовар"
-     ]
-    ],
-    "note": "Samovar se dit « samavár ». Mot à mot, il veut dire qui chauffe tout seul.",
-    "say": {
-     "samavár": "самовар"
-    }
-   },
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "balcon",
-      "балкон"
-     ]
-    ],
-    "note": "Pour poser la question, on ne change pas les mots. On fait juste monter la voix sur « balkón ».",
-    "say": {
-     "balkón": "балкон"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "Нет"
-     ],
-     [
-      "c'est",
-      "это"
-     ],
-     [
-      "armoire",
-      "шкаф"
-     ]
-    ],
-    "note": "Non se dit « net ». Il se met en tête de la réponse, comme en français.",
-    "say": {
-     "net": "Нет"
-    }
-   },
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "clé",
-      "ключ"
-     ],
-     [
-      "de",
-      "от"
-     ],
-     [
-      "appartement",
-      "квартиры"
-     ]
-    ],
-    "note": "Pour la clé de quelque chose, on emploie le petit mot « at ». Mot à mot, la clé depuis l'appartement.",
-    "say": {
-     "at": "от"
-    }
-   },
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "notre",
-      "наш"
-     ],
-     [
-      "voisin",
-      "сосед"
-     ],
-     [
-      "Igor",
-      "Игорь"
-     ]
-    ],
-    "note": "Notre se dit « nash ». Il change de fin si le nom est féminin.",
-    "say": {
-     "nash": "наш"
-    }
-   },
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "pratique",
-      "удобно"
-     ]
-    ],
-    "note": "Pratique se dit « udóbna ». Après c'est, on emploie cette forme courte et neutre.",
-    "say": {
-     "udóbna": "удобно"
-    }
-   }
-  ],
-  "0-0-6": [
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "station",
-      "станция"
-     ],
-     [
-      "Pouchkinskaïa",
-      "Пушкинская"
-     ]
-    ],
-    "note": "Station se dit « stántsiya ». Pour demander si c'est bien elle, on garde les mots et on fait monter la voix.",
-    "say": {
-     "stántsiya": "станция"
-    }
-   },
-   {
-    "words": [
-     [
-      "métro",
-      "Метро"
-     ],
-     [
-      "loin",
-      "далеко"
-     ]
-    ],
-    "note": "Loin se dit « dalekó ». Dit avec la voix qui monte, cela devient une question.",
-    "say": {
-     "dalekó": "далеко"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "Вы"
-     ],
-     [
-      "maintenant",
-      "сейчас"
-     ],
-     [
-      "sortir",
-      "выходите"
-     ]
-    ],
-    "note": "Dans le métro, pour passer, on demande « vykhódite ». Mot à mot, vous sortez, avec la voix qui monte.",
-    "say": {
-     "vykhódite": "выходите"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "Да"
-     ],
-     [
-      "sortir",
-      "выхожу"
-     ]
-    ],
-    "note": "Je sors se dit « vykhazhú ». Le verbe suffit, on peut laisser tomber je.",
-    "say": {
-     "vykhazhú": "выхожу"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "Этот"
-     ],
-     [
-      "train",
-      "поезд"
-     ],
-     [
-      "aller",
-      "идёт"
-     ],
-     [
-      "dans",
-      "в"
-     ],
-     [
-      "centre",
-      "центр"
-     ]
-    ],
-    "note": "En russe, un train marche comme un piéton. Il va se dit « idyót ».",
-    "say": {
-     "idyót": "идёт"
-    }
-   },
-   {
-    "words": [
-     [
-      "ticket",
-      "Билет"
-     ],
-     [
-      "cher",
-      "дорогой"
-     ]
-    ],
-    "note": "Cher se dit « daragóy ». Le même mot veut aussi dire cher dans mon cher ami.",
-    "say": {
-     "daragóy": "дорогой"
-    }
-   },
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "votre",
-      "ваша"
-     ],
-     [
-      "station",
-      "станция"
-     ]
-    ],
-    "note": "Votre se dit ici « vásha ». Il finit par a, car station est féminin.",
-    "say": {
-     "vásha": "ваша"
-    }
-   },
-   {
-    "words": [
-     [
-      "métro",
-      "Метро"
-     ],
-     [
-      "déjà",
-      "уже"
-     ],
-     [
-      "ouvert",
-      "открыто"
-     ]
-    ],
-    "note": "Déjà se dit « uzhé ». Avec la voix qui monte, la phrase devient une question.",
-    "say": {
-     "uzhé": "уже"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "Да"
-     ],
-     [
-      "métro",
-      "метро"
-     ],
-     [
-      "déjà",
-      "уже"
-     ],
-     [
-      "ouvert",
-      "открыто"
-     ]
-    ],
-    "note": "Ouvert se dit ici « atkrýta ». En réponse, la voix descend à la fin, c'est une affirmation.",
-    "say": {
-     "atkrýta": "открыто"
-    }
-   },
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "suivante",
-      "следующая"
-     ],
-     [
-      "station",
-      "станция"
-     ]
-    ],
-    "note": "Suivante se dit « sléduyushchaya ». On l'entend dans toutes les annonces du métro.",
-    "say": {
-     "sléduyushchaya": "следующая"
-    }
-   }
-  ],
-  "0-0-7": [
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "boire",
-      "пью"
-     ],
-     [
-      "café",
-      "кофе"
-     ],
-     [
-      "le matin",
-      "утром"
-     ]
-    ],
-    "note": "Pour dire ne pas, on met juste devant le verbe le petit mot « ne ». Il n'y a pas de deuxième petit mot comme pas.",
-    "say": {
-     "ne": "не"
-    }
-   },
-   {
-    "words": [
-     [
-      "dans",
-      "В"
-     ],
-     [
-      "c'est",
-      "это"
-     ],
-     [
-      "dimanche",
-      "воскресенье"
-     ],
-     [
-      "je",
-      "я"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "travailler",
-      "работаю"
-     ]
-    ],
-    "note": "Dimanche se dit « vaskresén'ye ». Ce mot vient de résurrection.",
-    "say": {
-     "vaskresén'ye": "воскресенье"
-    }
-   },
-   {
-    "words": [
-     [
-      "pardon",
-      "Извините"
-     ],
-     [
-      "je",
-      "я"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "comprendre",
-      "понимаю"
-     ]
-    ],
-    "note": "Pour s'excuser, on dit « izviníte ». C'est très utile quand on ne comprend pas.",
-    "say": {
-     "izviníte": "Извините"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "Моя"
-     ],
-     [
-      "femme",
-      "жена"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "manger",
-      "ест"
-     ],
-     [
-      "viande",
-      "мясо"
-     ]
-    ],
-    "note": "Viande se dit ici « myása ». Après une négation, le nom change souvent de fin.",
-    "say": {
-     "myása": "мясо"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "Мы"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "se presser",
-      "спешим"
-     ]
-    ],
-    "note": "Avec nous, se presser se dit « speshím ». Mot à mot, nous ne nous pressons pas.",
-    "say": {
-     "speshím": "спешим"
-    }
-   },
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "mon",
-      "мой"
-     ],
-     [
-      "thé",
-      "чай"
-     ]
-    ],
-    "note": "Ce n'est pas se dit « éta ne ». La négation se place devant le mot qu'elle nie.",
-    "say": {
-     "éta ne": "Это не"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "savoir",
-      "знаю"
-     ],
-     [
-      "où",
-      "где"
-     ],
-     [
-      "clés",
-      "ключи"
-     ]
-    ],
-    "note": "Je ne sais pas se dit « ne znáyu ». C'est une phrase qu'on entend tout le temps.",
-    "say": {
-     "ne znáyu": "не знаю"
-    }
-   },
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "Сегодня"
-     ],
-     [
-      "le matin",
-      "утром"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "froid",
-      "холодно"
-     ]
-    ],
-    "note": "Aujourd'hui se dit « sevódnya ». Il ne fait pas froid se dit en deux mots, pas froid.",
-    "say": {
-     "sevódnya": "Сегодня"
-    }
-   },
-   {
-    "words": [
-     [
-      "voisins",
-      "Соседи"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "faire du bruit",
-      "шумят"
-     ]
-    ],
-    "note": "Faire du bruit se dit en un seul verbe, « shumyát ». Mot à mot, les voisins ne bruitent pas.",
-    "say": {
-     "shumyát": "шумят"
-    }
-   },
-   {
-    "words": [
-     [
-      "le matin",
-      "Утром"
-     ],
-     [
-      "je",
-      "я"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "regarder",
-      "смотрю"
-     ],
-     [
-      "télévision",
-      "телевизор"
-     ]
-    ],
-    "note": "Télévision se dit « televízar ». La négation vient juste avant le verbe regarder.",
-    "say": {
-     "televízar": "телевизор"
-    }
-   }
-  ],
-  "0-0-8": [
-   {
-    "words": [
-     [
-      "pain",
-      "Хлеб"
-     ],
-     [
-      "encore",
-      "ещё"
-     ],
-     [
-      "chaud",
-      "тёплый"
-     ]
-    ],
-    "note": "Pain est masculin, il finit par une consonne. Chaud se dit donc « tyóplyy ».",
-    "say": {
-     "tyóplyy": "тёплый"
-    }
-   },
-   {
-    "words": [
-     [
-      "brioche",
-      "Булка"
-     ],
-     [
-      "fraîche",
-      "свежая"
-     ]
-    ],
-    "note": "Brioche est féminin, il finit par a. Fraîche se dit donc « svézhaya ».",
-    "say": {
-     "svézhaya": "свежая"
-    }
-   },
-   {
-    "words": [
-     [
-      "gâteau",
-      "Торт"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "bon",
-      "вкусный"
-     ]
-    ],
-    "note": "Pour un plat, bon se dit « vkúsnyy ». C'est le mot pour délicieux, à table.",
-    "say": {
-     "vkúsnyy": "вкусный"
-    }
-   },
-   {
-    "words": [
-     [
-      "boulangerie",
-      "Пекарня"
-     ],
-     [
-      "déjà",
-      "уже"
-     ],
-     [
-      "ouverte",
-      "открыта"
-     ]
-    ],
-    "note": "Boulangerie se dit « pekárnya ». Ce mot finit par ya, c'est un mot féminin.",
-    "say": {
-     "pekárnya": "Пекарня"
-    }
-   },
-   {
-    "words": [
-     [
-      "lait",
-      "Молоко"
-     ],
-     [
-      "frais",
-      "свежее"
-     ]
-    ],
-    "note": "Lait est neutre, il finit par o. Frais se dit donc « svézheye ».",
-    "say": {
-     "svézheye": "свежее"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "Этот"
-     ],
-     [
-      "petit pâté",
-      "пирожок"
-     ],
-     [
-      "avec",
-      "с"
-     ],
-     [
-      "chou",
-      "капустой"
-     ]
-    ],
-    "note": "Petit pâté se dit « pirazhók ». C'est un petit chausson farci, très populaire.",
-    "say": {
-     "pirazhók": "пирожок"
-    }
-   },
-   {
-    "words": [
-     [
-      "cette",
-      "Эта"
-     ],
-     [
-      "petite brioche",
-      "булочка"
-     ],
-     [
-      "avec",
-      "с"
-     ],
-     [
-      "cannelle",
-      "корицей"
-     ]
-    ],
-    "note": "Avec se dit « s ». C'est un son tout seul, qu'on colle au mot suivant.",
-    "say": {
-     "s": "с"
-    }
-   },
-   {
-    "words": [
-     [
-      "vendeuse",
-      "Продавщица"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "accueillante",
-      "приветливая"
-     ]
-    ],
-    "note": "Vendeuse se dit « pradavshchítsa ». La fin en a montre que c'est une femme.",
-    "say": {
-     "pradavshchítsa": "Продавщица"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "aimer",
-      "люблю"
-     ],
-     [
-      "noir",
-      "чёрный"
-     ],
-     [
-      "pain",
-      "хлеб"
-     ]
-    ],
-    "note": "J'aime se dit « lyublyú ». Le pain noir, au seigle, est un classique russe.",
-    "say": {
-     "lyublyú": "люблю"
-    }
-   },
-   {
-    "words": [
-     [
-      "cette",
-      "Это"
-     ],
-     [
-      "pâtisserie",
-      "пирожное"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "sucrée",
-      "сладкое"
-     ]
-    ],
-    "note": "Ici, sucrée se dit « sládkaye ». Cette fin montre que pâtisserie est un mot neutre en russe.",
-    "say": {
-     "sládkaye": "сладкое"
-    }
-   }
-  ],
-  "0-0-9": [
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "mon",
-      "моё"
-     ],
-     [
-      "préféré",
-      "любимое"
-     ],
-     [
-      "fauteuil",
-      "кресло"
-     ]
-    ],
-    "note": "Fauteuil est neutre en russe. Mon se dit donc « mayó ».",
-    "say": {
-     "mayó": "моё"
-    }
-   },
-   {
-    "words": [
-     [
-      "où",
-      "Где"
-     ],
-     [
-      "ma",
-      "моя"
-     ],
-     [
-      "tasse",
-      "чашка"
-     ]
-    ],
-    "note": "Tasse est féminin. Ma se dit donc « mayá ».",
-    "say": {
-     "mayá": "моя"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "Мой"
-     ],
-     [
-      "frère",
-      "брат"
-     ],
-     [
-      "vivre",
-      "живёт"
-     ],
-     [
-      "à",
-      "в"
-     ],
-     [
-      "Pétersbourg",
-      "Петербурге"
-     ]
-    ],
-    "note": "Pour dire à Pétersbourg, on dit « v Peterbúrge ». Après à, le nom de la ville prend un e à la fin.",
-    "say": {
-     "v Peterbúrge": "в Петербурге"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "Моя"
-     ],
-     [
-      "sœur",
-      "сестра"
-     ],
-     [
-      "venir",
-      "приходит"
-     ],
-     [
-      "aujourd'hui",
-      "сегодня"
-     ],
-     [
-      "le soir",
-      "вечером"
-     ]
-    ],
-    "note": "Ce soir se dit « sevódnya vécheram ». Mot à mot, aujourd'hui le soir.",
-    "say": {
-     "sevódnya vécheram": "сегодня вечером"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "Мой"
-     ],
-     [
-      "téléphone",
-      "телефон"
-     ],
-     [
-      "sur",
-      "на"
-     ],
-     [
-      "table",
-      "столе"
-     ]
-    ],
-    "note": "Téléphone est masculin. Mon se dit donc « moy ».",
-    "say": {
-     "moy": "Мой"
-    }
-   },
-   {
-    "words": [
-     [
-      "votre",
-      "Ваше"
-     ],
-     [
-      "manteau",
-      "пальто"
-     ],
-     [
-      "ici",
-      "здесь"
-     ]
-    ],
-    "note": "Manteau se dit « pal'tó ». C'est un mot neutre qui ne change jamais de forme.",
-    "say": {
-     "pal'tó": "пальто"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "Моё"
-     ],
-     [
-      "fenêtre",
-      "окно"
-     ],
-     [
-      "sortir",
-      "выходит"
-     ],
-     [
-      "sur",
-      "на"
-     ],
-     [
-      "parc",
-      "парк"
-     ]
-    ],
-    "note": "Fenêtre est neutre en russe. Ma fenêtre se dit donc « mayó aknó ».",
-    "say": {
-     "mayó aknó": "Моё окно"
-    }
-   },
-   {
-    "words": [
-     [
-      "mes",
-      "Мои"
-     ],
-     [
-      "parents",
-      "родители"
-     ],
-     [
-      "vivre",
-      "живут"
-     ],
-     [
-      "à",
-      "в"
-     ],
-     [
-      "Lyon",
-      "Лионе"
-     ]
-    ],
-    "note": "Mes se dit « maí ». Au pluriel, c'est la même forme pour tous les genres.",
-    "say": {
-     "maí": "Мои"
-    }
-   },
-   {
-    "words": [
-     [
-      "ton",
-      "Твоя"
-     ],
-     [
-      "livre",
-      "книга"
-     ],
-     [
-      "sur",
-      "на"
-     ],
-     [
-      "canapé",
-      "диване"
-     ]
-    ],
-    "note": "Quand on tutoie, ton se dit ici « tvayá ». Livre est féminin en russe.",
-    "say": {
-     "tvayá": "Твоя"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "Моя"
-     ],
-     [
-      "appartement",
-      "квартира"
-     ],
-     [
-      "pas grand",
-      "небольшая"
-     ],
-     [
-      "mais",
-      "но"
-     ],
-     [
-      "douillet",
-      "уютная"
-     ]
-    ],
-    "note": "Pas grand se dit en un seul mot, « nebal'sháya ». C'est une façon douce de dire petit.",
-    "say": {
-     "nebal'sháya": "небольшая"
-    }
-   }
-  ],
   "0-0-10": [
    {
     "words": [
@@ -21289,6 +20151,7950 @@
     "w",
     3000
    ]
+  ],
+  "0-0-5": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon six. Du thé ou du café ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à commander à boire, à dire ce que tu veux, et à dire merci."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Elle habite à Moscou avec un ami."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она живёт в Москве с другом.",
+    "Aná zhivyót v Maskvé s drúgam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme est ici aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Моя жена тоже здесь.",
+    "Mayá zhená tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici mon mari."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это мой муж.",
+    "Éta moy muzh."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites à Moscou ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты живёшь в Москве?",
+    "Ty zhivyósh v Maskvé?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais en métro."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я еду на метро.",
+    "Ya yédu na metró."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Pierre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Меня зовут Пьер.",
+    "Menyá zavút P'yer."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est mon amie, elle vient de Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Это моя подруга, она из Парижа.",
+    "Éta mayá padrúga, aná iz Parízha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la syllabe forte."
+   ],
+   [
+    "f",
+    "Le sucre : sur la première."
+   ],
+   [
+    "z",
+    "сахар",
+    "sákhar"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La gare : sur la dernière."
+   ],
+   [
+    "z",
+    "вокзал",
+    "vagzál"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la force est sur la première syllabe, ou sur la dernière."
+   ],
+   [
+    "z",
+    "рыба",
+    "rýba"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "номер",
+    "nómer"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "звезда",
+    "zvezdá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "z",
+    "папа",
+    "pápa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "рука",
+    "ruká"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "z",
+    "мама",
+    "máma"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "вино",
+    "vinó"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Du thé, du café"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : le thé."
+   ],
+   [
+    "z",
+    "чай",
+    "chay"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "чай",
+    "chay"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En Russie, on en boit toute la journée."
+   ],
+   [
+    "f",
+    "Le café."
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il ne change jamais. Écoute : la force est au début, et on entend un vrai o."
+   ],
+   [
+    "f",
+    "S'il vous plaît se dit :"
+   ],
+   [
+    "z",
+    "пожалуйста",
+    "pazhálsta"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "пожалуйста",
+    "pazhálsta"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le mot est long, mais les Russes l'avalent un peu."
+   ],
+   [
+    "f",
+    "Du thé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Чай, пожалуйста.",
+    "Chay, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Чай, пожалуйста.",
+    "Chay, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "чай",
+    "chay"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "пожалуйста",
+    "pazhálsta"
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Кофе, пожалуйста.",
+    "Kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Кофе, пожалуйста.",
+    "Kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Merci se dit :"
+   ],
+   [
+    "z",
+    "спасибо",
+    "spasíba"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "спасибо",
+    "spasíba"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est au milieu."
+   ],
+   [
+    "f",
+    "À toi. Du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Чай, пожалуйста.",
+    "Chay, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Кофе, пожалуйста.",
+    "Kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Спасибо.",
+    "Spasíba."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Du thé, merci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Чай, спасибо.",
+    "Chay, spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Vouloir"
+   ],
+   [
+    "f",
+    "Vouloir, quand c'est moi :"
+   ],
+   [
+    "z",
+    "хочу",
+    "khachú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "хочу",
+    "khachú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je veux du thé."
+   ],
+   [
+    "z",
+    "Я хочу чай.",
+    "Ya khachú chay."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я хочу чай.",
+    "Ya khachú chay."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "vouloir"
+   ],
+   [
+    "z",
+    "хочу",
+    "khachú"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "чай",
+    "chay"
+   ],
+   [
+    "f",
+    "Moi, veux, thé : le même ordre qu'en français."
+   ],
+   [
+    "f",
+    "Avec tu, la fin change, et la force passe au début :"
+   ],
+   [
+    "z",
+    "хочешь",
+    "khóchesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "хочешь",
+    "khóchesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu veux du café ?"
+   ],
+   [
+    "z",
+    "Ты хочешь кофе?",
+    "Ty khóchesh kófe?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты хочешь кофе?",
+    "Ty khóchesh kófe?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Avec il ou elle :"
+   ],
+   [
+    "z",
+    "хочет",
+    "khóchet"
+   ],
+   [
+    "f",
+    "Ma femme veut du thé."
+   ],
+   [
+    "z",
+    "Моя жена хочет чай.",
+    "Mayá zhená khóchet chay."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Моя жена хочет чай.",
+    "Mayá zhená khóchet chay."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je veux du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я хочу чай.",
+    "Ya khachú chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux du café ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты хочешь кофе?",
+    "Ty khóchesh kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme veut du thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Моя жена хочет чай.",
+    "Mayá zhená khóchet chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il veut du café."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он хочет кофе.",
+    "On khóchet kófe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Boire"
+   ],
+   [
+    "f",
+    "Boire, quand c'est moi :"
+   ],
+   [
+    "z",
+    "пью",
+    "p'yu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "пью",
+    "p'yu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un mot très court, mouillé au début."
+   ],
+   [
+    "f",
+    "L'eau, quand on la boit ou qu'on la veut, un bloc :"
+   ],
+   [
+    "z",
+    "воду",
+    "vódu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "воду",
+    "vódu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Retiens-le tel quel."
+   ],
+   [
+    "f",
+    "Je bois de l'eau."
+   ],
+   [
+    "z",
+    "Я пью воду.",
+    "Ya p'yu vódu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я пью воду.",
+    "Ya p'yu vódu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "пью",
+    "p'yu"
+   ],
+   [
+    "fw",
+    "eau"
+   ],
+   [
+    "z",
+    "воду",
+    "vódu"
+   ],
+   [
+    "f",
+    "Avec tu :"
+   ],
+   [
+    "z",
+    "пьёшь",
+    "p'yosh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "пьёшь",
+    "p'yosh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu bois du thé ?"
+   ],
+   [
+    "z",
+    "Ты пьёшь чай?",
+    "Ty p'yosh chay?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Ты пьёшь чай?",
+    "Ty p'yosh chay?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "z",
+    "Я не пью кофе.",
+    "Ya ne p'yu kófe."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я не пью кофе.",
+    "Ya ne p'yu kófe."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ne pas, juste devant le verbe, comme toujours."
+   ],
+   [
+    "f",
+    "À toi. Je bois de l'eau."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я пью воду.",
+    "Ya p'yu vódu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я не пью кофе.",
+    "Ya ne p'yu kófe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu bois du café ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты пьёшь кофе?",
+    "Ty p'yosh kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne bois pas de thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я не пью чай.",
+    "Ya ne p'yu chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Ou"
+   ],
+   [
+    "f",
+    "Pour dire ou :"
+   ],
+   [
+    "z",
+    "или",
+    "íli"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "или",
+    "íli"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est au début."
+   ],
+   [
+    "f",
+    "Tu bois du thé ou du café ?"
+   ],
+   [
+    "z",
+    "Ты пьёшь чай или кофе?",
+    "Ty p'yosh chay íli kófe?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты пьёшь чай или кофе?",
+    "Ty p'yosh chay íli kófe?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "tu"
+   ],
+   [
+    "z",
+    "ты",
+    "ty"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "пьёшь",
+    "p'yosh"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "чай",
+    "chay"
+   ],
+   [
+    "fw",
+    "ou"
+   ],
+   [
+    "z",
+    "или",
+    "íli"
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "f",
+    "À toi. Tu bois du thé ou du café ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты пьёшь чай или кофе?",
+    "Ty p'yosh chay íli kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux du thé ou du café ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты хочешь чай или кофе?",
+    "Ty khóchesh chay íli kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du thé ou du café ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Чай или кофе?",
+    "Chay íli kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "J'ai soif"
+   ],
+   [
+    "f",
+    "Pour dire j'ai soif, on dit simplement : je veux boire."
+   ],
+   [
+    "z",
+    "пить",
+    "pit'"
+   ],
+   [
+    "f",
+    "J'ai soif."
+   ],
+   [
+    "z",
+    "Я хочу пить.",
+    "Ya khachú pit'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я хочу пить.",
+    "Ya khachú pit'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "vouloir"
+   ],
+   [
+    "z",
+    "хочу",
+    "khachú"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "пить",
+    "pit'"
+   ],
+   [
+    "f",
+    "Merci, je veux de l'eau."
+   ],
+   [
+    "z",
+    "Спасибо, я хочу воду.",
+    "Spasíba, ya khachú vódu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Спасибо, я хочу воду.",
+    "Spasíba, ya khachú vódu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. J'ai soif."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я хочу пить.",
+    "Ya khachú pit'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci, je veux de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Спасибо, я хочу воду.",
+    "Spasíba, ya khachú vódu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu as soif ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты хочешь пить?",
+    "Ty khóchesh pit'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu veux du thé ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты хочешь чай?",
+    "Ty khóchesh chay?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, merci. Je veux de l'eau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Нет, спасибо. Я хочу воду.",
+    "Net, spasíba. Ya khachú vódu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я не пью кофе.",
+    "Ya ne p'yu kófe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu bois du thé ou du café ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты пьёшь чай или кофе?",
+    "Ty p'yosh chay íli kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il ne veut pas de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он не хочет кофе.",
+    "On ne khóchet kófe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme veut du thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Моя жена хочет чай.",
+    "Mayá zhená khóchet chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pierre veut du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Пьер хочет чай.",
+    "P'yer khóchet chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux du café ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты хочешь кофе?",
+    "Ty khóchesh kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Кофе, пожалуйста.",
+    "Kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Привет! Ты хочешь чай или кофе?",
+    "Privét! Ty khóchesh chay íli kófe?"
+   ],
+   [
+    "z",
+    "Кофе, пожалуйста.",
+    "Kófe, pazhálsta."
+   ],
+   [
+    "z",
+    "А она?",
+    "A aná?"
+   ],
+   [
+    "z",
+    "Она хочет чай.",
+    "Aná khóchet chay."
+   ],
+   [
+    "z",
+    "Спасибо!",
+    "Spasíba!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Привет! Ты хочешь чай или кофе?",
+    "Privét! Ty khóchesh chay íli kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut ! Tu veux du thé ou du café ?"
+   ],
+   [
+    "z",
+    "Кофе, пожалуйста.",
+    "Kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "z",
+    "А она?",
+    "A aná?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et elle ?"
+   ],
+   [
+    "z",
+    "Она хочет чай.",
+    "Aná khóchet chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle veut du thé."
+   ],
+   [
+    "z",
+    "Спасибо!",
+    "Spasíba!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "Je veux du thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я хочу чай.",
+    "Ya khachú chay."
+   ],
+   [
+    "f",
+    "Je bois de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я пью воду.",
+    "Ya p'yu vódu."
+   ],
+   [
+    "f",
+    "Du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Чай, пожалуйста.",
+    "Chay, pazhálsta."
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я не пью кофе.",
+    "Ya ne p'yu kófe."
+   ],
+   [
+    "f",
+    "J'ai soif."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я хочу пить.",
+    "Ya khachú pit'."
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Кофе, пожалуйста.",
+    "Kófe, pazhálsta."
+   ],
+   [
+    "f",
+    "C'est ma femme."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это моя жена.",
+    "Éta mayá zhená."
+   ],
+   [
+    "f",
+    "Nous allons au centre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мы едем в центр.",
+    "My yédem f tsentr."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon six."
+   ],
+   [
+    "f",
+    "Demain, la leçon sept commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-6": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon sept. C'est cher, c'est bon."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire si c'est cher, si c'est bon, et à demander comment ça va."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Ma femme veut du thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Моя жена хочет чай.",
+    "Mayá zhená khóchet chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я хочу чай.",
+    "Ya khachú chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu bois du thé ou du café ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты пьёшь чай или кофе?",
+    "Ty p'yosh chay íli kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je ne vais pas au centre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Нет, я не еду в центр.",
+    "Net, ya ne yédu f tsentr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est ma femme."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это моя жена.",
+    "Éta mayá zhená."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci, je veux de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Спасибо, я хочу воду.",
+    "Spasíba, ya khachú vódu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'ai soif."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я хочу пить.",
+    "Ya khachú pit'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son o."
+   ],
+   [
+    "f",
+    "La table : un vrai o."
+   ],
+   [
+    "z",
+    "стол",
+    "stól"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Les tables : la force part à la fin, plus de son o."
+   ],
+   [
+    "z",
+    "столы",
+    "stalý"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends un vrai son o."
+   ],
+   [
+    "z",
+    "котлета",
+    "katléta"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "вокзал",
+    "vagzál"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "мост",
+    "móst"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "дом",
+    "dóm"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "Москва",
+    "Maskvá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "воду",
+    "vódu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "C'est cher"
+   ],
+   [
+    "f",
+    "Pour décrire, le russe a des mots tout prêts, qui ne changent jamais. Rien à accorder."
+   ],
+   [
+    "f",
+    "C'est cher :"
+   ],
+   [
+    "z",
+    "дорого",
+    "dóraga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "дорого",
+    "dóraga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la force est au début. Les deux autres sons ressemblent à a."
+   ],
+   [
+    "f",
+    "C'est cher."
+   ],
+   [
+    "z",
+    "Это дорого.",
+    "Éta dóraga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это дорого.",
+    "Éta dóraga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "c'est"
+   ],
+   [
+    "z",
+    "это",
+    "éta"
+   ],
+   [
+    "fw",
+    "cher"
+   ],
+   [
+    "z",
+    "дорого",
+    "dóraga"
+   ],
+   [
+    "f",
+    "Mot à mot : ça, cher. Toujours pas de verbe être."
+   ],
+   [
+    "f",
+    "Et c'est bon marché :"
+   ],
+   [
+    "z",
+    "дёшево",
+    "dyósheva"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "дёшево",
+    "dyósheva"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ici, c'est bon marché."
+   ],
+   [
+    "z",
+    "Здесь дёшево.",
+    "Zdes' dyósheva."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здесь дёшево.",
+    "Zdes' dyósheva."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À Moscou, c'est cher."
+   ],
+   [
+    "z",
+    "В Москве дорого.",
+    "V Maskvé dóraga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "В Москве дорого.",
+    "V Maskvé dóraga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À Moscou, cher : on commence par le lieu."
+   ],
+   [
+    "f",
+    "À toi. C'est cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это дорого.",
+    "Éta dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ici, c'est bon marché."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здесь дёшево.",
+    "Zdes' dyósheva."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À Moscou, c'est cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "В Москве дорого.",
+    "V Maskvé dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À Paris, c'est cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "В Париже дорого.",
+    "F Parízhe dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Très"
+   ],
+   [
+    "f",
+    "Très se dit :"
+   ],
+   [
+    "z",
+    "очень",
+    "óchen'"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "очень",
+    "óchen'"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin mouillée."
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "z",
+    "Это очень дорого.",
+    "Éta óchen' dóraga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это очень дорого.",
+    "Éta óchen' dóraga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À Paris, c'est très cher aussi."
+   ],
+   [
+    "z",
+    "В Париже тоже очень дорого.",
+    "F Parízhe tózhe óchen' dóraga."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "В Париже тоже очень дорого.",
+    "F Parízhe tózhe óchen' dóraga."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. À Paris, c'est très cher aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "В Париже тоже очень дорого.",
+    "F Parízhe tózhe óchen' dóraga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ici, c'est très bon marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здесь очень дёшево.",
+    "Zdes' óchen' dyósheva."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est très cher ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это очень дорого?",
+    "Éta óchen' dóraga?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "C'est bon"
+   ],
+   [
+    "f",
+    "C'est bon, pour ce qu'on mange ou ce qu'on boit :"
+   ],
+   [
+    "z",
+    "вкусно",
+    "fkúsna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "вкусно",
+    "fkúsna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est très bon."
+   ],
+   [
+    "z",
+    "Это очень вкусно.",
+    "Éta óchen' fkúsna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это очень вкусно.",
+    "Éta óchen' fkúsna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "c'est"
+   ],
+   [
+    "z",
+    "это",
+    "éta"
+   ],
+   [
+    "fw",
+    "très"
+   ],
+   [
+    "z",
+    "очень",
+    "óchen'"
+   ],
+   [
+    "fw",
+    "bon"
+   ],
+   [
+    "z",
+    "вкусно",
+    "fkúsna"
+   ],
+   [
+    "f",
+    "C'est bon ?"
+   ],
+   [
+    "z",
+    "Это вкусно?",
+    "Éta fkúsna?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это вкусно?",
+    "Éta fkúsna?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ce n'est pas très bon."
+   ],
+   [
+    "z",
+    "Это не очень вкусно.",
+    "Éta ne óchen' fkúsna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это не очень вкусно.",
+    "Éta ne óchen' fkúsna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. C'est très bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это очень вкусно.",
+    "Éta óchen' fkúsna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est bon ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это вкусно?",
+    "Éta fkúsna?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est pas très bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это не очень вкусно.",
+    "Éta ne óchen' fkúsna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, c'est bon."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, вкусно.",
+    "Da, fkúsna."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Comment ça va ?"
+   ],
+   [
+    "f",
+    "Pour demander comment ça va, un bloc :"
+   ],
+   [
+    "z",
+    "как дела",
+    "kak delá"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "как дела",
+    "kak delá"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : comment, les affaires."
+   ],
+   [
+    "f",
+    "Comment ça va ?"
+   ],
+   [
+    "z",
+    "Как дела?",
+    "Kak delá?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Как дела?",
+    "Kak delá?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "comment ça va"
+   ],
+   [
+    "z",
+    "как дела",
+    "kak delá"
+   ],
+   [
+    "f",
+    "Bien se dit :"
+   ],
+   [
+    "z",
+    "хорошо",
+    "kharashó"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "хорошо",
+    "kharashó"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la force est sur la toute fin. Avant, les sons ressemblent à a."
+   ],
+   [
+    "f",
+    "Tout :"
+   ],
+   [
+    "z",
+    "всё",
+    "fsyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "всё",
+    "fsyo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tout va bien, merci."
+   ],
+   [
+    "z",
+    "Всё хорошо, спасибо.",
+    "Fsyo kharashó, spasíba."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Всё хорошо, спасибо.",
+    "Fsyo kharashó, spasíba."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "tout"
+   ],
+   [
+    "z",
+    "всё",
+    "fsyo"
+   ],
+   [
+    "fw",
+    "bien"
+   ],
+   [
+    "z",
+    "хорошо",
+    "kharashó"
+   ],
+   [
+    "fw",
+    "merci"
+   ],
+   [
+    "z",
+    "спасибо",
+    "spasíba"
+   ],
+   [
+    "f",
+    "Pour dire ça va, normal :"
+   ],
+   [
+    "z",
+    "нормально",
+    "narmál'na"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "нормально",
+    "narmál'na"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ça va, et toi ?"
+   ],
+   [
+    "z",
+    "Нормально, а ты?",
+    "Narmál'na, a ty?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Нормально, а ты?",
+    "Narmál'na, a ty?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Comment ça va ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Как дела?",
+    "Kak delá?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tout va bien, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Всё хорошо, спасибо.",
+    "Fsyo kharashó, spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ça va, et toi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Нормально, а ты?",
+    "Narmál'na, a ty?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bien, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Хорошо, спасибо.",
+    "Kharashó, spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Comment ça va, Pierre ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Как дела, Пьер?",
+    "Kak delá, P'yer?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ça va, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Нормально, спасибо.",
+    "Narmál'na, spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À Paris, c'est très cher aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "В Париже тоже очень дорого.",
+    "F Parízhe tózhe óchen' dóraga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ici, c'est bon marché."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здесь дёшево.",
+    "Zdes' dyósheva."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ici, c'est très cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здесь очень дорого.",
+    "Zdes' óchen' dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est pas très bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это не очень вкусно.",
+    "Éta ne óchen' fkúsna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tout va bien. Et toi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Всё хорошо. А ты?",
+    "Fsyo kharashó. A ty?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это дорого.",
+    "Éta dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est bon ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это вкусно?",
+    "Éta fkúsna?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Привет! Как дела?",
+    "Privét! Kak delá?"
+   ],
+   [
+    "z",
+    "Всё хорошо, спасибо. А ты?",
+    "Fsyo kharashó, spasíba. A ty?"
+   ],
+   [
+    "z",
+    "Нормально. Ты хочешь кофе?",
+    "Narmál'na. Ty khóchesh kófe?"
+   ],
+   [
+    "z",
+    "Нет, здесь очень дорого.",
+    "Net, zdes' óchen' dóraga."
+   ],
+   [
+    "z",
+    "Да. Я пью воду.",
+    "Da. Ya p'yu vódu."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Привет! Как дела?",
+    "Privét! Kak delá?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut ! Comment ça va ?"
+   ],
+   [
+    "z",
+    "Всё хорошо, спасибо. А ты?",
+    "Fsyo kharashó, spasíba. A ty?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tout va bien, merci. Et toi ?"
+   ],
+   [
+    "z",
+    "Нормально. Ты хочешь кофе?",
+    "Narmál'na. Ty khóchesh kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ça va. Tu veux du café ?"
+   ],
+   [
+    "z",
+    "Нет, здесь очень дорого.",
+    "Net, zdes' óchen' dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ici, c'est très cher."
+   ],
+   [
+    "z",
+    "Да. Я пью воду.",
+    "Da. Ya p'yu vódu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. Moi, je bois de l'eau."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "C'est cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это дорого.",
+    "Éta dóraga."
+   ],
+   [
+    "f",
+    "Ici, c'est bon marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здесь дёшево.",
+    "Zdes' dyósheva."
+   ],
+   [
+    "f",
+    "Tout va bien, merci."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Всё хорошо, спасибо.",
+    "Fsyo kharashó, spasíba."
+   ],
+   [
+    "f",
+    "À Moscou, c'est cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "В Москве дорого.",
+    "V Maskvé dóraga."
+   ],
+   [
+    "f",
+    "Ce n'est pas très bon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Это не очень вкусно.",
+    "Éta ne óchen' fkúsna."
+   ],
+   [
+    "f",
+    "Ça va, et toi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Нормально, а ты?",
+    "Narmál'na, a ty?"
+   ],
+   [
+    "f",
+    "Je bois de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я пью воду.",
+    "Ya p'yu vódu."
+   ],
+   [
+    "f",
+    "Je m'appelle Pierre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Меня зовут Пьер.",
+    "Menyá zavút P'yer."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon sept."
+   ],
+   [
+    "f",
+    "Demain, la leçon huit commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-7": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon huit. Ça coûte combien ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à acheter : demander le prix, demander quelque chose, et payer par carte."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Ce n'est pas très bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это не очень вкусно.",
+    "Éta ne óchen' fkúsna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est très bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это очень вкусно.",
+    "Éta óchen' fkúsna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tout va bien, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Всё хорошо, спасибо.",
+    "Fsyo kharashó, spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme est ici aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Моя жена тоже здесь.",
+    "Mayá zhená tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Я здесь.",
+    "Ya zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je bois de l'eau."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я пью воду.",
+    "Ya p'yu vódu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À Moscou, c'est cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "В Москве дорого.",
+    "V Maskvé dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son dur ou mouillé, à la fin du mot."
+   ],
+   [
+    "f",
+    "Le poids : la fin est dure."
+   ],
+   [
+    "z",
+    "вес",
+    "ves"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Tout entier : la fin est mouillée."
+   ],
+   [
+    "z",
+    "весь",
+    "ves'"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la fin est mouillée, ou dure."
+   ],
+   [
+    "z",
+    "суп",
+    "sup"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "брат",
+    "brat"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "конь",
+    "kon'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "гость",
+    "gost'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "стол",
+    "stol"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "мать",
+    "mat'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "соль",
+    "sol'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Combien ?"
+   ],
+   [
+    "f",
+    "Combien se dit :"
+   ],
+   [
+    "z",
+    "сколько",
+    "skól'ka"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "сколько",
+    "skól'ka"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin : un son mouillé au milieu."
+   ],
+   [
+    "f",
+    "Coûter se dit :"
+   ],
+   [
+    "z",
+    "стоит",
+    "stóit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "стоит",
+    "stóit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deux sons bien séparés."
+   ],
+   [
+    "f",
+    "Ça coûte combien ?"
+   ],
+   [
+    "z",
+    "Сколько это стоит?",
+    "Skól'ka éta stóit?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько это стоит?",
+    "Skól'ka éta stóit?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "combien"
+   ],
+   [
+    "z",
+    "сколько",
+    "skól'ka"
+   ],
+   [
+    "fw",
+    "ça"
+   ],
+   [
+    "z",
+    "это",
+    "éta"
+   ],
+   [
+    "fw",
+    "coûter"
+   ],
+   [
+    "z",
+    "стоит",
+    "stóit"
+   ],
+   [
+    "f",
+    "Mot à mot : combien, ça, coûte."
+   ],
+   [
+    "f",
+    "À toi. Ça coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько это стоит?",
+    "Skól'ka éta stóit?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Un billet, du pain"
+   ],
+   [
+    "f",
+    "Un billet."
+   ],
+   [
+    "z",
+    "билет",
+    "bilét"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "билет",
+    "bilét"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour le métro, le train ou le musée."
+   ],
+   [
+    "f",
+    "Combien coûte le billet ?"
+   ],
+   [
+    "z",
+    "Сколько стоит билет?",
+    "Skól'ka stóit bilét?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько стоит билет?",
+    "Skól'ka stóit bilét?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "combien"
+   ],
+   [
+    "z",
+    "сколько",
+    "skól'ka"
+   ],
+   [
+    "fw",
+    "coûter"
+   ],
+   [
+    "z",
+    "стоит",
+    "stóit"
+   ],
+   [
+    "fw",
+    "billet"
+   ],
+   [
+    "z",
+    "билет",
+    "bilét"
+   ],
+   [
+    "f",
+    "Du pain."
+   ],
+   [
+    "z",
+    "хлеб",
+    "khleb"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "хлеб",
+    "khleb"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Combien coûte le pain ?"
+   ],
+   [
+    "z",
+    "Сколько стоит хлеб?",
+    "Skól'ka stóit khleb?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько стоит хлеб?",
+    "Skól'ka stóit khleb?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Combien coûte le billet ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько стоит билет?",
+    "Skól'ka stóit bilét?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Combien coûte le pain ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько стоит хлеб?",
+    "Skól'ka stóit khleb?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Combien coûte le thé ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько стоит чай?",
+    "Skól'ka stóit chay?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Acheter"
+   ],
+   [
+    "f",
+    "Acheter, après vouloir :"
+   ],
+   [
+    "z",
+    "купить",
+    "kupít'"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "купить",
+    "kupít'"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ce verbe ne change pas : c'est vouloir qui change."
+   ],
+   [
+    "f",
+    "Je veux acheter un billet."
+   ],
+   [
+    "z",
+    "Я хочу купить билет.",
+    "Ya khachú kupít' bilét."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я хочу купить билет.",
+    "Ya khachú kupít' bilét."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "vouloir"
+   ],
+   [
+    "z",
+    "хочу",
+    "khachú"
+   ],
+   [
+    "fw",
+    "acheter"
+   ],
+   [
+    "z",
+    "купить",
+    "kupít'"
+   ],
+   [
+    "fw",
+    "billet"
+   ],
+   [
+    "z",
+    "билет",
+    "bilét"
+   ],
+   [
+    "f",
+    "Tu veux acheter du pain ?"
+   ],
+   [
+    "z",
+    "Ты хочешь купить хлеб?",
+    "Ty khóchesh kupít' khleb?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты хочешь купить хлеб?",
+    "Ty khóchesh kupít' khleb?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle veut acheter de l'eau."
+   ],
+   [
+    "z",
+    "Она хочет купить воду.",
+    "Aná khóchet kupít' vódu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она хочет купить воду.",
+    "Aná khóchet kupít' vódu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je veux acheter un billet."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я хочу купить билет.",
+    "Ya khachú kupít' bilét."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux acheter du pain ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты хочешь купить хлеб?",
+    "Ty khóchesh kupít' khleb?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle veut acheter de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она хочет купить воду.",
+    "Aná khóchet kupít' vódu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux acheter du pain."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я хочу купить хлеб.",
+    "Ya khachú kupít' khleb."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Donnez-moi"
+   ],
+   [
+    "f",
+    "Pour demander poliment, donnez-moi :"
+   ],
+   [
+    "z",
+    "дайте",
+    "dáyte"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "дайте",
+    "dáyte"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Donnez-moi du pain, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Дайте хлеб, пожалуйста.",
+    "Dáyte khleb, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Дайте хлеб, пожалуйста.",
+    "Dáyte khleb, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "donnez"
+   ],
+   [
+    "z",
+    "дайте",
+    "dáyte"
+   ],
+   [
+    "fw",
+    "pain"
+   ],
+   [
+    "z",
+    "хлеб",
+    "khleb"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "пожалуйста",
+    "pazhálsta"
+   ],
+   [
+    "f",
+    "Donnez-moi un billet, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Дайте билет, пожалуйста.",
+    "Dáyte bilét, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Дайте билет, пожалуйста.",
+    "Dáyte bilét, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour tendre quelque chose, voici :"
+   ],
+   [
+    "z",
+    "вот",
+    "vot"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "вот",
+    "vot"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Voici le billet."
+   ],
+   [
+    "z",
+    "Вот билет.",
+    "Vot bilét."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Вот билет.",
+    "Vot bilét."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici. Merci."
+   ],
+   [
+    "z",
+    "Вот. Спасибо.",
+    "Vot. Spasíba."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот. Спасибо.",
+    "Vot. Spasíba."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Donnez-moi du pain, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Дайте хлеб, пожалуйста.",
+    "Dáyte khleb, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici le billet."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот билет.",
+    "Vot bilét."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Voici. Merci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот. Спасибо.",
+    "Vot. Spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Donnez-moi de l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Дайте воду, пожалуйста.",
+    "Dáyte vódu, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Par carte"
+   ],
+   [
+    "f",
+    "Pour demander si c'est possible, un seul mot :"
+   ],
+   [
+    "z",
+    "можно",
+    "mózhna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "можно",
+    "mózhna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : c'est possible."
+   ],
+   [
+    "f",
+    "Par carte, un bloc :"
+   ],
+   [
+    "z",
+    "картой",
+    "kártay"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "картой",
+    "kártay"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je peux payer par carte ?"
+   ],
+   [
+    "z",
+    "Можно картой?",
+    "Mózhna kártay?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Можно картой?",
+    "Mózhna kártay?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "on peut"
+   ],
+   [
+    "z",
+    "можно",
+    "mózhna"
+   ],
+   [
+    "fw",
+    "par carte"
+   ],
+   [
+    "z",
+    "картой",
+    "kártay"
+   ],
+   [
+    "f",
+    "Ici, on peut payer par carte ?"
+   ],
+   [
+    "z",
+    "Здесь можно картой?",
+    "Zdes' mózhna kártay?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здесь можно картой?",
+    "Zdes' mózhna kártay?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je peux payer par carte ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Можно картой?",
+    "Mózhna kártay?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ici, on peut payer par carte ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здесь можно картой?",
+    "Zdes' mózhna kártay?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, on peut."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, можно.",
+    "Da, mózhna."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On peut ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Можно?",
+    "Mózhna?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Je veux acheter du thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я хочу купить чай.",
+    "Ya khachú kupít' chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Combien coûte le billet ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько стоит билет?",
+    "Skól'ka stóit bilét?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est cher ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это дорого?",
+    "Éta dóraga?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je peux payer par carte ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Можно картой?",
+    "Mózhna kártay?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Donnez-moi du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Дайте чай, пожалуйста.",
+    "Dáyte chay, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle veut acheter de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она хочет купить воду.",
+    "Aná khóchet kupít' vódu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici le pain. Merci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот хлеб. Спасибо.",
+    "Vot khleb. Spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ça coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько это стоит?",
+    "Skól'ka éta stóit?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Здравствуйте. Я хочу купить билет.",
+    "Zdrástvuyte. Ya khachú kupít' bilét."
+   ],
+   [
+    "z",
+    "Вот билет.",
+    "Vot bilét."
+   ],
+   [
+    "z",
+    "Сколько это стоит?",
+    "Skól'ka éta stóit?"
+   ],
+   [
+    "z",
+    "Можно картой?",
+    "Mózhna kártay?"
+   ],
+   [
+    "z",
+    "Да, можно.",
+    "Da, mózhna."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Здравствуйте. Я хочу купить билет.",
+    "Zdrástvuyte. Ya khachú kupít' bilét."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Je veux acheter un billet."
+   ],
+   [
+    "z",
+    "Вот билет.",
+    "Vot bilét."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici le billet."
+   ],
+   [
+    "z",
+    "Сколько это стоит?",
+    "Skól'ka éta stóit?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ça coûte combien ?"
+   ],
+   [
+    "z",
+    "Можно картой?",
+    "Mózhna kártay?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je peux payer par carte ?"
+   ],
+   [
+    "z",
+    "Да, можно.",
+    "Da, mózhna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, on peut."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "Ça coûte combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сколько это стоит?",
+    "Skól'ka éta stóit?"
+   ],
+   [
+    "f",
+    "Donnez-moi du pain, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Дайте хлеб, пожалуйста.",
+    "Dáyte khleb, pazhálsta."
+   ],
+   [
+    "f",
+    "Voici le billet."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Вот билет.",
+    "Vot bilét."
+   ],
+   [
+    "f",
+    "Tu veux acheter du pain ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Ты хочешь купить хлеб?",
+    "Ty khóchesh kupít' khleb?"
+   ],
+   [
+    "f",
+    "Ici, on peut payer par carte ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здесь можно картой?",
+    "Zdes' mózhna kártay?"
+   ],
+   [
+    "f",
+    "Elle veut acheter de l'eau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Она хочет купить воду.",
+    "Aná khóchet kupít' vódu."
+   ],
+   [
+    "f",
+    "Comment ça va ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Как дела?",
+    "Kak delá?"
+   ],
+   [
+    "f",
+    "Merci, je veux de l'eau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Спасибо, я хочу воду.",
+    "Spasíba, ya khachú vódu."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon huit."
+   ],
+   [
+    "f",
+    "Demain, la leçon neuf commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-8": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon neuf. Un, deux, trois roubles."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à compter jusqu'à cinq, et à dire des prix en roubles."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Elle veut acheter de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она хочет купить воду.",
+    "Aná khóchet kupít' vódu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Donnez-moi du pain, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Дайте хлеб, пожалуйста.",
+    "Dáyte khleb, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Combien coûte le billet ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько стоит билет?",
+    "Skól'ka stóit bilét?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я хочу чай.",
+    "Ya khachú chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я из Франции.",
+    "Ya iz Frántsii."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment ça va ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Как дела?",
+    "Kak delá?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici. Merci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот. Спасибо.",
+    "Vot. Spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la syllabe forte."
+   ],
+   [
+    "f",
+    "Le poisson : sur la première."
+   ],
+   [
+    "z",
+    "рыба",
+    "rýba"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le vin : sur la dernière."
+   ],
+   [
+    "z",
+    "вино",
+    "vinó"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la force est sur la première syllabe, ou sur la dernière."
+   ],
+   [
+    "z",
+    "рука",
+    "ruká"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "z",
+    "кафе",
+    "kafé"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "z",
+    "книга",
+    "kníga"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "звезда",
+    "zvezdá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "z",
+    "море",
+    "móre"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "утро",
+    "útra"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "окно",
+    "aknó"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Un, deux, trois"
+   ],
+   [
+    "f",
+    "Un."
+   ],
+   [
+    "z",
+    "один",
+    "adín"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "один",
+    "adín"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est sur la fin."
+   ],
+   [
+    "f",
+    "Deux."
+   ],
+   [
+    "z",
+    "два",
+    "dva"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "два",
+    "dva"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Trois."
+   ],
+   [
+    "z",
+    "три",
+    "tri"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "три",
+    "tri"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un, deux, trois."
+   ],
+   [
+    "z",
+    "Один, два, три.",
+    "Adín, dva, tri."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Один, два, три.",
+    "Adín, dva, tri."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Un, deux, trois."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Один, два, три.",
+    "Adín, dva, tri."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Один.",
+    "Adín."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deux."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Два.",
+    "Dva."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Trois."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Три.",
+    "Tri."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Quatre, cinq"
+   ],
+   [
+    "f",
+    "Quatre."
+   ],
+   [
+    "z",
+    "четыре",
+    "chetýre"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "четыре",
+    "chetýre"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la force est au milieu."
+   ],
+   [
+    "f",
+    "Cinq."
+   ],
+   [
+    "z",
+    "пять",
+    "pyat'"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "пять",
+    "pyat'"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin mouillée."
+   ],
+   [
+    "f",
+    "Un, deux, trois, quatre, cinq."
+   ],
+   [
+    "z",
+    "Один, два, три, четыре, пять.",
+    "Adín, dva, tri, chetýre, pyat'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Один, два, три, четыре, пять.",
+    "Adín, dva, tri, chetýre, pyat'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Quatre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Четыре.",
+    "Chetýre."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cinq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Пять.",
+    "Pyat'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un, deux, trois, quatre, cinq."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Один, два, три, четыре, пять.",
+    "Adín, dva, tri, chetýre, pyat'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Deux cafés"
+   ],
+   [
+    "f",
+    "Pour compter les cafés, c'est facile : le mot café ne change jamais. On dit le nombre, puis café."
+   ],
+   [
+    "f",
+    "Deux cafés, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Два кофе, пожалуйста.",
+    "Dva kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Два кофе, пожалуйста.",
+    "Dva kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "deux"
+   ],
+   [
+    "z",
+    "два",
+    "dva"
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "пожалуйста",
+    "pazhálsta"
+   ],
+   [
+    "f",
+    "Et, pour relier deux choses :"
+   ],
+   [
+    "z",
+    "и",
+    "i"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "и",
+    "i"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un café et un thé."
+   ],
+   [
+    "z",
+    "Один кофе и один чай.",
+    "Adín kófe i adín chay."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Один кофе и один чай.",
+    "Adín kófe i adín chay."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "un"
+   ],
+   [
+    "z",
+    "один",
+    "adín"
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "fw",
+    "et"
+   ],
+   [
+    "z",
+    "и",
+    "i"
+   ],
+   [
+    "fw",
+    "un"
+   ],
+   [
+    "z",
+    "один",
+    "adín"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "чай",
+    "chay"
+   ],
+   [
+    "f",
+    "Quatre cafés ? Non, cinq."
+   ],
+   [
+    "z",
+    "Четыре кофе? Нет, пять.",
+    "Chetýre kófe? Net, pyat'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Четыре кофе? Нет, пять.",
+    "Chetýre kófe? Net, pyat'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Deux cafés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Два кофе, пожалуйста.",
+    "Dva kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café et un thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Один кофе и один чай.",
+    "Adín kófe i adín chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quatre cafés ? Non, cinq."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Четыре кофе? Нет, пять.",
+    "Chetýre kófe? Net, pyat'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Trois cafés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Три кофе, пожалуйста.",
+    "Tri kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Les roubles"
+   ],
+   [
+    "f",
+    "Pour les prix, on prend des prix ronds. Ils se disent tous avec la même fin."
+   ],
+   [
+    "f",
+    "Cent roubles."
+   ],
+   [
+    "z",
+    "сто рублей",
+    "sto rubléy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "сто рублей",
+    "sto rubléy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ça coûte cent roubles."
+   ],
+   [
+    "z",
+    "Это стоит сто рублей.",
+    "Éta stóit sto rubléy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это стоит сто рублей.",
+    "Éta stóit sto rubléy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ça"
+   ],
+   [
+    "z",
+    "это",
+    "éta"
+   ],
+   [
+    "fw",
+    "coûter"
+   ],
+   [
+    "z",
+    "стоит",
+    "stóit"
+   ],
+   [
+    "fw",
+    "cent roubles"
+   ],
+   [
+    "z",
+    "сто рублей",
+    "sto rubléy"
+   ],
+   [
+    "f",
+    "Deux cents roubles."
+   ],
+   [
+    "z",
+    "двести рублей",
+    "dvésti rubléy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "двести рублей",
+    "dvésti rubléy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le billet coûte deux cents roubles."
+   ],
+   [
+    "z",
+    "Билет стоит двести рублей.",
+    "Bilét stóit dvésti rubléy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Билет стоит двести рублей.",
+    "Bilét stóit dvésti rubléy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Cinq cents roubles."
+   ],
+   [
+    "z",
+    "пятьсот рублей",
+    "pyat'sót rubléy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "пятьсот рублей",
+    "pyat'sót rubléy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cinq cents roubles."
+   ],
+   [
+    "z",
+    "Пятьсот рублей.",
+    "Pyat'sót rubléy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Пятьсот рублей.",
+    "Pyat'sót rubléy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ça fait cinq cents roubles ?"
+   ],
+   [
+    "z",
+    "Это пятьсот рублей?",
+    "Éta pyat'sót rubléy?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это пятьсот рублей?",
+    "Éta pyat'sót rubléy?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Ça coûte cent roubles."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это стоит сто рублей.",
+    "Éta stóit sto rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le billet coûte deux cents roubles."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Билет стоит двести рублей.",
+    "Bilét stóit dvésti rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq cents roubles."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Пятьсот рублей.",
+    "Pyat'sót rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le pain coûte cent roubles."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Хлеб стоит сто рублей.",
+    "Khleb stóit sto rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ça fait cinq cents roubles ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это пятьсот рублей?",
+    "Éta pyat'sót rubléy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Combien coûtent…"
+   ],
+   [
+    "f",
+    "Quand on parle de plusieurs choses, coûter change un peu :"
+   ],
+   [
+    "z",
+    "стоят",
+    "stóyat"
+   ],
+   [
+    "f",
+    "Combien coûtent trois cafés ?"
+   ],
+   [
+    "z",
+    "Сколько стоят три кофе?",
+    "Skól'ka stóyat tri kófe?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько стоят три кофе?",
+    "Skól'ka stóyat tri kófe?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "combien"
+   ],
+   [
+    "z",
+    "сколько",
+    "skól'ka"
+   ],
+   [
+    "fw",
+    "coûter"
+   ],
+   [
+    "z",
+    "стоят",
+    "stóyat"
+   ],
+   [
+    "fw",
+    "trois"
+   ],
+   [
+    "z",
+    "три",
+    "tri"
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "f",
+    "À toi. Combien coûtent trois cafés ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сколько стоят три кофе?",
+    "Skól'ka stóyat tri kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Combien coûtent deux cafés ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сколько стоят два кофе?",
+    "Skól'ka stóyat dva kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Один чай, пожалуйста.",
+    "Adín chay, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le billet coûte deux cents roubles."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Билет стоит двести рублей.",
+    "Bilét stóit dvésti rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux cafés et un thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Два кофе и один чай.",
+    "Dva kófe i adín chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le pain coûte cent roubles."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Хлеб стоит сто рублей.",
+    "Khleb stóit sto rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ça coûte cinq cents roubles ? C'est cher !"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Это стоит пятьсот рублей? Это дорого!",
+    "Éta stóit pyat'sót rubléy? Éta dóraga!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Quatre cafés ? Non, cinq."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Четыре кофе? Нет, пять.",
+    "Chetýre kófe? Net, pyat'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici deux cents roubles."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот двести рублей.",
+    "Vot dvésti rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Combien coûtent trois cafés ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сколько стоят три кофе?",
+    "Skól'ka stóyat tri kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Здравствуйте. Два кофе, пожалуйста.",
+    "Zdrástvuyte. Dva kófe, pazhálsta."
+   ],
+   [
+    "z",
+    "Вот. Двести рублей.",
+    "Vot. Dvésti rubléy."
+   ],
+   [
+    "z",
+    "Двести рублей? Это дёшево!",
+    "Dvésti rubléy? Éta dyósheva!"
+   ],
+   [
+    "z",
+    "Можно картой?",
+    "Mózhna kártay?"
+   ],
+   [
+    "z",
+    "Да. Спасибо!",
+    "Da. Spasíba!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Здравствуйте. Два кофе, пожалуйста.",
+    "Zdrástvuyte. Dva kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Deux cafés, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Вот. Двести рублей.",
+    "Vot. Dvésti rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici. Deux cents roubles."
+   ],
+   [
+    "z",
+    "Двести рублей? Это дёшево!",
+    "Dvésti rubléy? Éta dyósheva!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux cents roubles ? C'est bon marché !"
+   ],
+   [
+    "z",
+    "Можно картой?",
+    "Mózhna kártay?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je peux payer par carte ?"
+   ],
+   [
+    "z",
+    "Да. Спасибо!",
+    "Da. Spasíba!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. Merci !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "Deux cafés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Два кофе, пожалуйста.",
+    "Dva kófe, pazhálsta."
+   ],
+   [
+    "f",
+    "Combien coûtent trois cafés ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Сколько стоят три кофе?",
+    "Skól'ka stóyat tri kófe?"
+   ],
+   [
+    "f",
+    "Le billet coûte deux cents roubles."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Билет стоит двести рублей.",
+    "Bilét stóit dvésti rubléy."
+   ],
+   [
+    "f",
+    "Quatre cafés ? Non, cinq."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Четыре кофе? Нет, пять.",
+    "Chetýre kófe? Net, pyat'."
+   ],
+   [
+    "f",
+    "Le pain coûte cent roubles."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Хлеб стоит сто рублей.",
+    "Khleb stóit sto rubléy."
+   ],
+   [
+    "f",
+    "Ça fait cinq cents roubles ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Это пятьсот рублей?",
+    "Éta pyat'sót rubléy?"
+   ],
+   [
+    "f",
+    "Voici le billet."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Вот билет.",
+    "Vot bilét."
+   ],
+   [
+    "f",
+    "À Moscou, c'est cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "В Москве дорого.",
+    "V Maskvé dóraga."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon neuf."
+   ],
+   [
+    "f",
+    "Demain, la leçon dix commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-9": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon dix. Au café."
+   ],
+   [
+    "f",
+    "Aujourd'hui, on va au café : demander le menu, commander, et demander l'addition."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Deux cafés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Два кофе, пожалуйста.",
+    "Dva kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq cents roubles."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Пятьсот рублей.",
+    "Pyat'sót rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quatre cafés ? Non, cinq."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Четыре кофе? Нет, пять.",
+    "Chetýre kófe? Net, pyat'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est très bon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это очень вкусно.",
+    "Éta óchen' fkúsna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он живёт в Париже.",
+    "On zhivyót f Parízhe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici le billet."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот билет.",
+    "Vot bilét."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le pain coûte cent roubles."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Хлеб стоит сто рублей.",
+    "Khleb stóit sto rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son o."
+   ],
+   [
+    "f",
+    "Le nez : un vrai o."
+   ],
+   [
+    "z",
+    "нос",
+    "nós"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Les nez : plus de son o."
+   ],
+   [
+    "z",
+    "носы",
+    "nasý"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends un vrai son o."
+   ],
+   [
+    "z",
+    "кровать",
+    "kravát'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "море",
+    "móre"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "сок",
+    "sók"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "вокзал",
+    "vagzál"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "доска",
+    "daská"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "ложка",
+    "lózhka"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "столы",
+    "stalý"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Le menu"
+   ],
+   [
+    "f",
+    "Le menu."
+   ],
+   [
+    "z",
+    "меню",
+    "menyú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "меню",
+    "menyú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le même mot qu'en français, avec la force sur la fin."
+   ],
+   [
+    "f",
+    "Le menu, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Меню, пожалуйста.",
+    "Menyú, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Меню, пожалуйста.",
+    "Menyú, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "menu"
+   ],
+   [
+    "z",
+    "меню",
+    "menyú"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "пожалуйста",
+    "pazhálsta"
+   ],
+   [
+    "f",
+    "À toi. Le menu, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Меню, пожалуйста.",
+    "Menyú, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le menu, merci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Меню, спасибо.",
+    "Menyú, spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Qu'est-ce que tu prends ?"
+   ],
+   [
+    "f",
+    "Quoi se dit :"
+   ],
+   [
+    "z",
+    "что",
+    "shto"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "что",
+    "shto"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au café, pour demander ce que tu prends, on dit mot à mot : tu seras."
+   ],
+   [
+    "z",
+    "будешь",
+    "búdesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "будешь",
+    "búdesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Qu'est-ce que tu prends ?"
+   ],
+   [
+    "z",
+    "Что ты будешь?",
+    "Shto ty búdesh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Что ты будешь?",
+    "Shto ty búdesh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "quoi"
+   ],
+   [
+    "z",
+    "что",
+    "shto"
+   ],
+   [
+    "fw",
+    "tu"
+   ],
+   [
+    "z",
+    "ты",
+    "ty"
+   ],
+   [
+    "fw",
+    "prendre"
+   ],
+   [
+    "z",
+    "будешь",
+    "búdesh"
+   ],
+   [
+    "f",
+    "Mot à mot : quoi, toi, seras."
+   ],
+   [
+    "f",
+    "Pour répondre :"
+   ],
+   [
+    "z",
+    "буду",
+    "búdu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "буду",
+    "búdu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je prends un thé."
+   ],
+   [
+    "z",
+    "Я буду чай.",
+    "Ya búdu chay."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я буду чай.",
+    "Ya búdu chay."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "prendre"
+   ],
+   [
+    "z",
+    "буду",
+    "búdu"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "чай",
+    "chay"
+   ],
+   [
+    "f",
+    "À toi. Qu'est-ce que tu prends ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Что ты будешь?",
+    "Shto ty búdesh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends un thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я буду чай.",
+    "Ya búdu chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends un café."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я буду кофе.",
+    "Ya búdu kófe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu prends du thé ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты будешь чай?",
+    "Ty búdesh chay?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Pour moi"
+   ],
+   [
+    "f",
+    "Pour moi, un mot très court :"
+   ],
+   [
+    "z",
+    "мне",
+    "mne"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "мне",
+    "mne"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le met au début : la commande vient après."
+   ],
+   [
+    "f",
+    "Pour moi, un café, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Мне кофе, пожалуйста.",
+    "Mne kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мне кофе, пожалуйста.",
+    "Mne kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "pour moi"
+   ],
+   [
+    "z",
+    "мне",
+    "mne"
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "пожалуйста",
+    "pazhálsta"
+   ],
+   [
+    "f",
+    "Pour moi aussi, un café au lait."
+   ],
+   [
+    "z",
+    "Мне тоже кофе с молоком.",
+    "Mne tózhe kófe s malakóm."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мне тоже кофе с молоком.",
+    "Mne tózhe kófe s malakóm."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Pour moi, un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мне кофе, пожалуйста.",
+    "Mne kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pour moi aussi, un café au lait."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мне тоже кофе с молоком.",
+    "Mne tózhe kófe s malakóm."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pour moi, du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мне чай, пожалуйста.",
+    "Mne chay, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Avec, sans"
+   ],
+   [
+    "f",
+    "Avec du lait, un bloc :"
+   ],
+   [
+    "z",
+    "с молоком",
+    "s malakóm"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "с молоком",
+    "s malakóm"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un café au lait."
+   ],
+   [
+    "z",
+    "Кофе с молоком.",
+    "Kófe s malakóm."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Кофе с молоком.",
+    "Kófe s malakóm."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "fw",
+    "avec du lait"
+   ],
+   [
+    "z",
+    "с молоком",
+    "s malakóm"
+   ],
+   [
+    "f",
+    "Avec du sucre :"
+   ],
+   [
+    "z",
+    "с сахаром",
+    "s sákharam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "с сахаром",
+    "s sákharam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et sans sucre :"
+   ],
+   [
+    "z",
+    "без сахара",
+    "bez sákhara"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "без сахара",
+    "bez sákhara"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Du thé sans sucre, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Чай без сахара, пожалуйста.",
+    "Chay bez sákhara, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Чай без сахара, пожалуйста.",
+    "Chay bez sákhara, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu prends ton thé avec du sucre ?"
+   ],
+   [
+    "z",
+    "Ты будешь чай с сахаром?",
+    "Ty búdesh chay s sákharam?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты будешь чай с сахаром?",
+    "Ty búdesh chay s sákharam?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Un café au lait."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Кофе с молоком.",
+    "Kófe s malakóm."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du thé sans sucre, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Чай без сахара, пожалуйста.",
+    "Chay bez sákhara, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu prends ton thé avec du sucre ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты будешь чай с сахаром?",
+    "Ty búdesh chay s sákharam?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café sans sucre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Кофе без сахара.",
+    "Kófe bez sákhara."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du thé au lait."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Чай с молоком.",
+    "Chay s malakóm."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Encore, l'addition"
+   ],
+   [
+    "f",
+    "Encore se dit :"
+   ],
+   [
+    "z",
+    "ещё",
+    "yeshchó"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ещё",
+    "yeshchó"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est sur la fin."
+   ],
+   [
+    "f",
+    "Encore un café, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Ещё кофе, пожалуйста.",
+    "Yeshchó kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ещё кофе, пожалуйста.",
+    "Yeshchó kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "encore"
+   ],
+   [
+    "z",
+    "ещё",
+    "yeshchó"
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "пожалуйста",
+    "pazhálsta"
+   ],
+   [
+    "f",
+    "L'addition :"
+   ],
+   [
+    "z",
+    "счёт",
+    "shchot"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "счёт",
+    "shchot"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Счёт, пожалуйста.",
+    "Shchot, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Счёт, пожалуйста.",
+    "Shchot, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Encore un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ещё кофе, пожалуйста.",
+    "Yeshchó kófe, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Счёт, пожалуйста.",
+    "Shchot, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Encore du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ещё чай, пожалуйста.",
+    "Yeshchó chay, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu prends quoi ? Du thé ou du café ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Что ты будешь? Чай или кофе?",
+    "Shto ty búdesh? Chay íli kófe?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Du thé sans sucre, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Чай без сахара, пожалуйста.",
+    "Chay bez sákhara, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pour moi, du thé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Мне чай.",
+    "Mne chay."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour moi aussi, un café au lait."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мне тоже кофе с молоком.",
+    "Mne tózhe kófe s malakóm."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux cafés au lait, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Два кофе с молоком, пожалуйста.",
+    "Dva kófe s malakóm, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Счёт, пожалуйста.",
+    "Shchot, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ça coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сколько это стоит?",
+    "Skól'ka éta stóit?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un café au lait."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Кофе с молоком.",
+    "Kófe s malakóm."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Здравствуйте. Меню, пожалуйста.",
+    "Zdrástvuyte. Menyú, pazhálsta."
+   ],
+   [
+    "z",
+    "Вот меню.",
+    "Vot menyú."
+   ],
+   [
+    "z",
+    "Мне кофе с молоком. А ты?",
+    "Mne kófe s malakóm. A ty?"
+   ],
+   [
+    "z",
+    "Я буду чай без сахара.",
+    "Ya búdu chay bez sákhara."
+   ],
+   [
+    "z",
+    "И счёт, пожалуйста!",
+    "I shchot, pazhálsta!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Здравствуйте. Меню, пожалуйста.",
+    "Zdrástvuyte. Menyú, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Le menu, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Вот меню.",
+    "Vot menyú."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici le menu."
+   ],
+   [
+    "z",
+    "Мне кофе с молоком. А ты?",
+    "Mne kófe s malakóm. A ty?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pour moi, un café au lait. Et toi ?"
+   ],
+   [
+    "z",
+    "Я буду чай без сахара.",
+    "Ya búdu chay bez sákhara."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends un thé sans sucre."
+   ],
+   [
+    "z",
+    "И счёт, пожалуйста!",
+    "I shchot, pazhálsta!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et l'addition, s'il vous plaît !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "Qu'est-ce que tu prends ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Что ты будешь?",
+    "Shto ty búdesh?"
+   ],
+   [
+    "f",
+    "Pour moi, un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Мне кофе, пожалуйста.",
+    "Mne kófe, pazhálsta."
+   ],
+   [
+    "f",
+    "Du thé sans sucre, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Чай без сахара, пожалуйста.",
+    "Chay bez sákhara, pazhálsta."
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Счёт, пожалуйста.",
+    "Shchot, pazhálsta."
+   ],
+   [
+    "f",
+    "Tu prends ton thé avec du sucre ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Ты будешь чай с сахаром?",
+    "Ty búdesh chay s sákharam?"
+   ],
+   [
+    "f",
+    "Pour moi aussi, un café au lait."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Мне тоже кофе с молоком.",
+    "Mne tózhe kófe s malakóm."
+   ],
+   [
+    "f",
+    "Un café et un thé."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Один кофе и один чай.",
+    "Adín kófe i adín chay."
+   ],
+   [
+    "f",
+    "Voici. Merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Вот. Спасибо.",
+    "Vot. Spasíba."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon dix."
+   ],
+   [
+    "f",
+    "Demain, la leçon onze commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
   ]
  },
  "vocab": {
@@ -21450,6 +28256,166 @@
     "fr": "avec un ami",
     "tgt": "с другом",
     "ro": "s drúgam"
+   }
+  ],
+  "0-0-5": [
+   {
+    "fr": "vouloir",
+    "tgt": "хочу",
+    "ro": "khachú"
+   },
+   {
+    "fr": "vouloir",
+    "tgt": "хочешь",
+    "ro": "khóchesh"
+   },
+   {
+    "fr": "boire",
+    "tgt": "пью",
+    "ro": "p'yu"
+   },
+   {
+    "fr": "boire",
+    "tgt": "пьёшь",
+    "ro": "p'yosh"
+   },
+   {
+    "fr": "du thé",
+    "tgt": "чай",
+    "ro": "chay"
+   },
+   {
+    "fr": "du café",
+    "tgt": "кофе",
+    "ro": "kófe"
+   }
+  ],
+  "0-0-6": [
+   {
+    "fr": "c'est cher",
+    "tgt": "дорого",
+    "ro": "dóraga"
+   },
+   {
+    "fr": "c'est bon marché",
+    "tgt": "дёшево",
+    "ro": "dyósheva"
+   },
+   {
+    "fr": "c'est bon",
+    "tgt": "вкусно",
+    "ro": "fkúsna"
+   },
+   {
+    "fr": "bien",
+    "tgt": "хорошо",
+    "ro": "kharashó"
+   },
+   {
+    "fr": "comment ça va",
+    "tgt": "как дела",
+    "ro": "kak delá"
+   },
+   {
+    "fr": "tout",
+    "tgt": "всё",
+    "ro": "fsyo"
+   }
+  ],
+  "0-0-7": [
+   {
+    "fr": "combien",
+    "tgt": "сколько",
+    "ro": "skól'ka"
+   },
+   {
+    "fr": "coûter",
+    "tgt": "стоит",
+    "ro": "stóit"
+   },
+   {
+    "fr": "acheter",
+    "tgt": "купить",
+    "ro": "kupít'"
+   },
+   {
+    "fr": "donnez-moi",
+    "tgt": "дайте",
+    "ro": "dáyte"
+   },
+   {
+    "fr": "du pain",
+    "tgt": "хлеб",
+    "ro": "khleb"
+   },
+   {
+    "fr": "un billet",
+    "tgt": "билет",
+    "ro": "bilét"
+   }
+  ],
+  "0-0-8": [
+   {
+    "fr": "un",
+    "tgt": "один",
+    "ro": "adín"
+   },
+   {
+    "fr": "deux",
+    "tgt": "два",
+    "ro": "dva"
+   },
+   {
+    "fr": "trois",
+    "tgt": "три",
+    "ro": "tri"
+   },
+   {
+    "fr": "quatre",
+    "tgt": "четыре",
+    "ro": "chetýre"
+   },
+   {
+    "fr": "cinq",
+    "tgt": "пять",
+    "ro": "pyat'"
+   },
+   {
+    "fr": "cent roubles",
+    "tgt": "сто рублей",
+    "ro": "sto rubléy"
+   }
+  ],
+  "0-0-9": [
+   {
+    "fr": "je vais prendre",
+    "tgt": "буду",
+    "ro": "búdu"
+   },
+   {
+    "fr": "tu vas prendre",
+    "tgt": "будешь",
+    "ro": "búdesh"
+   },
+   {
+    "fr": "encore",
+    "tgt": "ещё",
+    "ro": "yeshchó"
+   },
+   {
+    "fr": "l'addition",
+    "tgt": "счёт",
+    "ro": "shchot"
+   },
+   {
+    "fr": "le menu",
+    "tgt": "меню",
+    "ro": "menyú"
+   },
+   {
+    "fr": "avec du sucre",
+    "tgt": "с сахаром",
+    "ro": "s sákharam"
    }
   ]
  }

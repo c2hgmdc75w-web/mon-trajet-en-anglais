@@ -313,5 +313,320 @@
   "tgt": "Моя жена тоже здесь.",
   "ro": "Mayá zhená tózhe zdes'.",
   "lit": "ma femme · aussi · ici"
+ },
+ "0-0-5": {
+  "title": "Du thé ou du café ?"
+ },
+ "0-0-5#0": {
+  "fr": "Je veux du thé.",
+  "tgt": "Я хочу чай.",
+  "ro": "Ya khachú chay.",
+  "lit": "je · vouloir · thé"
+ },
+ "0-0-5#1": {
+  "fr": "Tu veux du café ?",
+  "tgt": "Ты хочешь кофе?",
+  "ro": "Ty khóchesh kófe?",
+  "lit": "tu · vouloir · café"
+ },
+ "0-0-5#2": {
+  "fr": "Je bois de l'eau.",
+  "tgt": "Я пью воду.",
+  "ro": "Ya p'yu vódu.",
+  "lit": "je · boire · eau"
+ },
+ "0-0-5#3": {
+  "fr": "Tu bois du thé ou du café ?",
+  "tgt": "Ты пьёшь чай или кофе?",
+  "ro": "Ty p'yosh chay íli kófe?",
+  "lit": "tu · boire · thé · ou · café"
+ },
+ "0-0-5#4": {
+  "fr": "Du thé, s'il vous plaît.",
+  "tgt": "Чай, пожалуйста.",
+  "ro": "Chay, pazhálsta.",
+  "lit": "thé · s'il vous plaît"
+ },
+ "0-0-5#5": {
+  "fr": "Merci, je veux de l'eau.",
+  "tgt": "Спасибо, я хочу воду.",
+  "ro": "Spasíba, ya khachú vódu.",
+  "lit": "merci · je · vouloir · eau"
+ },
+ "0-0-5#6": {
+  "fr": "Je ne bois pas de café.",
+  "tgt": "Я не пью кофе.",
+  "ro": "Ya ne p'yu kófe.",
+  "lit": "je · ne pas · boire · café"
+ },
+ "0-0-5#7": {
+  "fr": "Ma femme veut du thé.",
+  "tgt": "Моя жена хочет чай.",
+  "ro": "Mayá zhená khóchet chay.",
+  "lit": "ma femme · vouloir · thé"
+ },
+ "0-0-5#8": {
+  "fr": "J'ai soif.",
+  "tgt": "Я хочу пить.",
+  "ro": "Ya khachú pit'.",
+  "lit": "je · vouloir · boire"
+ },
+ "0-0-5#9": {
+  "fr": "Un café, s'il vous plaît.",
+  "tgt": "Кофе, пожалуйста.",
+  "ro": "Kófe, pazhálsta.",
+  "lit": "café · s'il vous plaît"
+ },
+ "0-0-6": {
+  "title": "C'est cher, c'est bon"
+ },
+ "0-0-6#0": {
+  "fr": "C'est cher.",
+  "tgt": "Это дорого.",
+  "ro": "Éta dóraga.",
+  "lit": "c'est · cher"
+ },
+ "0-0-6#1": {
+  "fr": "C'est très bon.",
+  "tgt": "Это очень вкусно.",
+  "ro": "Éta óchen' fkúsna.",
+  "lit": "c'est · très · bon"
+ },
+ "0-0-6#2": {
+  "fr": "Ici, c'est bon marché.",
+  "tgt": "Здесь дёшево.",
+  "ro": "Zdes' dyósheva.",
+  "lit": "ici · bon marché"
+ },
+ "0-0-6#3": {
+  "fr": "Comment ça va ?",
+  "tgt": "Как дела?",
+  "ro": "Kak delá?",
+  "lit": "comment ça va"
+ },
+ "0-0-6#4": {
+  "fr": "Tout va bien, merci.",
+  "tgt": "Всё хорошо, спасибо.",
+  "ro": "Fsyo kharashó, spasíba.",
+  "lit": "tout · bien · merci"
+ },
+ "0-0-6#5": {
+  "fr": "C'est bon ?",
+  "tgt": "Это вкусно?",
+  "ro": "Éta fkúsna?",
+  "lit": "c'est · bon"
+ },
+ "0-0-6#6": {
+  "fr": "À Moscou, c'est cher.",
+  "tgt": "В Москве дорого.",
+  "ro": "V Maskvé dóraga.",
+  "lit": "à Moscou · cher"
+ },
+ "0-0-6#7": {
+  "fr": "À Paris, c'est très cher aussi.",
+  "tgt": "В Париже тоже очень дорого.",
+  "ro": "F Parízhe tózhe óchen' dóraga.",
+  "lit": "à Paris · aussi · très · cher"
+ },
+ "0-0-6#8": {
+  "fr": "Ce n'est pas très bon.",
+  "tgt": "Это не очень вкусно.",
+  "ro": "Éta ne óchen' fkúsna.",
+  "lit": "c'est · ne pas · très · bon"
+ },
+ "0-0-6#9": {
+  "fr": "Ça va, et toi ?",
+  "tgt": "Нормально, а ты?",
+  "ro": "Narmál'na, a ty?",
+  "lit": "ça va · et · toi"
+ },
+ "0-0-7": {
+  "title": "Ça coûte combien ?"
+ },
+ "0-0-7#0": {
+  "fr": "Ça coûte combien ?",
+  "tgt": "Сколько это стоит?",
+  "ro": "Skól'ka éta stóit?",
+  "lit": "combien · ça · coûter"
+ },
+ "0-0-7#1": {
+  "fr": "Je veux acheter un billet.",
+  "tgt": "Я хочу купить билет.",
+  "ro": "Ya khachú kupít' bilét.",
+  "lit": "je · vouloir · acheter · billet"
+ },
+ "0-0-7#2": {
+  "fr": "Donnez-moi du pain, s'il vous plaît.",
+  "tgt": "Дайте хлеб, пожалуйста.",
+  "ro": "Dáyte khleb, pazhálsta.",
+  "lit": "donnez · pain · s'il vous plaît"
+ },
+ "0-0-7#3": {
+  "fr": "Je peux payer par carte ?",
+  "tgt": "Можно картой?",
+  "ro": "Mózhna kártay?",
+  "lit": "on peut · par carte"
+ },
+ "0-0-7#4": {
+  "fr": "Voici le billet.",
+  "tgt": "Вот билет.",
+  "ro": "Vot bilét.",
+  "lit": "voici · billet"
+ },
+ "0-0-7#5": {
+  "fr": "Combien coûte le billet ?",
+  "tgt": "Сколько стоит билет?",
+  "ro": "Skól'ka stóit bilét?",
+  "lit": "combien · coûter · billet"
+ },
+ "0-0-7#6": {
+  "fr": "Tu veux acheter du pain ?",
+  "tgt": "Ты хочешь купить хлеб?",
+  "ro": "Ty khóchesh kupít' khleb?",
+  "lit": "tu · vouloir · acheter · pain"
+ },
+ "0-0-7#7": {
+  "fr": "Voici. Merci.",
+  "tgt": "Вот. Спасибо.",
+  "ro": "Vot. Spasíba.",
+  "lit": "voici · merci"
+ },
+ "0-0-7#8": {
+  "fr": "Ici, on peut payer par carte ?",
+  "tgt": "Здесь можно картой?",
+  "ro": "Zdes' mózhna kártay?",
+  "lit": "ici · on peut · par carte"
+ },
+ "0-0-7#9": {
+  "fr": "Elle veut acheter de l'eau.",
+  "tgt": "Она хочет купить воду.",
+  "ro": "Aná khóchet kupít' vódu.",
+  "lit": "elle · vouloir · acheter · eau"
+ },
+ "0-0-8": {
+  "title": "Un, deux, trois roubles"
+ },
+ "0-0-8#0": {
+  "fr": "Deux cafés, s'il vous plaît.",
+  "tgt": "Два кофе, пожалуйста.",
+  "ro": "Dva kófe, pazhálsta.",
+  "lit": "deux · café · s'il vous plaît"
+ },
+ "0-0-8#1": {
+  "fr": "Ça coûte cent roubles.",
+  "tgt": "Это стоит сто рублей.",
+  "ro": "Éta stóit sto rubléy.",
+  "lit": "ça · coûter · cent roubles"
+ },
+ "0-0-8#2": {
+  "fr": "Combien coûtent trois cafés ?",
+  "tgt": "Сколько стоят три кофе?",
+  "ro": "Skól'ka stóyat tri kófe?",
+  "lit": "combien · coûter · trois · café"
+ },
+ "0-0-8#3": {
+  "fr": "Cinq cents roubles.",
+  "tgt": "Пятьсот рублей.",
+  "ro": "Pyat'sót rubléy.",
+  "lit": "cinq cents roubles"
+ },
+ "0-0-8#4": {
+  "fr": "Le billet coûte deux cents roubles.",
+  "tgt": "Билет стоит двести рублей.",
+  "ro": "Bilét stóit dvésti rubléy.",
+  "lit": "billet · coûter · deux cents roubles"
+ },
+ "0-0-8#5": {
+  "fr": "Un café et un thé.",
+  "tgt": "Один кофе и один чай.",
+  "ro": "Adín kófe i adín chay.",
+  "lit": "un · café · et · un · thé"
+ },
+ "0-0-8#6": {
+  "fr": "Quatre cafés ? Non, cinq.",
+  "tgt": "Четыре кофе? Нет, пять.",
+  "ro": "Chetýre kófe? Net, pyat'.",
+  "lit": "quatre · café · non · cinq"
+ },
+ "0-0-8#7": {
+  "fr": "Un, deux, trois.",
+  "tgt": "Один, два, три.",
+  "ro": "Adín, dva, tri.",
+  "lit": "un · deux · trois"
+ },
+ "0-0-8#8": {
+  "fr": "Le pain coûte cent roubles.",
+  "tgt": "Хлеб стоит сто рублей.",
+  "ro": "Khleb stóit sto rubléy.",
+  "lit": "pain · coûter · cent roubles"
+ },
+ "0-0-8#9": {
+  "fr": "Ça fait cinq cents roubles ?",
+  "tgt": "Это пятьсот рублей?",
+  "ro": "Éta pyat'sót rubléy?",
+  "lit": "ça · cinq cents roubles"
+ },
+ "0-0-9": {
+  "title": "Au café"
+ },
+ "0-0-9#0": {
+  "fr": "Qu'est-ce que tu prends ?",
+  "tgt": "Что ты будешь?",
+  "ro": "Shto ty búdesh?",
+  "lit": "quoi · tu · prendre"
+ },
+ "0-0-9#1": {
+  "fr": "Je prends un thé.",
+  "tgt": "Я буду чай.",
+  "ro": "Ya búdu chay.",
+  "lit": "je · prendre · thé"
+ },
+ "0-0-9#2": {
+  "fr": "Pour moi, un café, s'il vous plaît.",
+  "tgt": "Мне кофе, пожалуйста.",
+  "ro": "Mne kófe, pazhálsta.",
+  "lit": "pour moi · café · s'il vous plaît"
+ },
+ "0-0-9#3": {
+  "fr": "Un café au lait.",
+  "tgt": "Кофе с молоком.",
+  "ro": "Kófe s malakóm.",
+  "lit": "café · avec du lait"
+ },
+ "0-0-9#4": {
+  "fr": "Du thé sans sucre, s'il vous plaît.",
+  "tgt": "Чай без сахара, пожалуйста.",
+  "ro": "Chay bez sákhara, pazhálsta.",
+  "lit": "thé · sans sucre · s'il vous plaît"
+ },
+ "0-0-9#5": {
+  "fr": "Encore un café, s'il vous plaît.",
+  "tgt": "Ещё кофе, пожалуйста.",
+  "ro": "Yeshchó kófe, pazhálsta.",
+  "lit": "encore · café · s'il vous plaît"
+ },
+ "0-0-9#6": {
+  "fr": "L'addition, s'il vous plaît.",
+  "tgt": "Счёт, пожалуйста.",
+  "ro": "Shchot, pazhálsta.",
+  "lit": "addition · s'il vous plaît"
+ },
+ "0-0-9#7": {
+  "fr": "Le menu, s'il vous plaît.",
+  "tgt": "Меню, пожалуйста.",
+  "ro": "Menyú, pazhálsta.",
+  "lit": "menu · s'il vous plaît"
+ },
+ "0-0-9#8": {
+  "fr": "Tu prends ton thé avec du sucre ?",
+  "tgt": "Ты будешь чай с сахаром?",
+  "ro": "Ty búdesh chay s sákharam?",
+  "lit": "tu · prendre · thé · avec du sucre"
+ },
+ "0-0-9#9": {
+  "fr": "Pour moi aussi, un café au lait.",
+  "tgt": "Мне тоже кофе с молоком.",
+  "ro": "Mne tózhe kófe s malakóm.",
+  "lit": "pour moi · aussi · café · avec du lait"
  }
 }
