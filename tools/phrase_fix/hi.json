@@ -628,5 +628,320 @@
   "tgt": "थोड़ा चावल दीजिए।",
   "ro": "Thoṛā chāval dījie.",
   "lit": "un peu · riz · donnez"
+ },
+ "0-0-10": {
+  "title": "Que faites-vous ?"
+ },
+ "0-0-10#0": {
+  "fr": "Je suis touriste.",
+  "tgt": "मैं पर्यटक हूँ।",
+  "ro": "Maiṃ paryaṭak hūṃ.",
+  "lit": "je · touriste · suis"
+ },
+ "0-0-10#1": {
+  "fr": "Que faites-vous ?",
+  "tgt": "आप क्या करते हैं?",
+  "ro": "Āp kyā karte haiṃ?",
+  "lit": "vous · quoi · faire"
+ },
+ "0-0-10#2": {
+  "fr": "Je suis médecin.",
+  "tgt": "मैं डॉक्टर हूँ।",
+  "ro": "Maiṃ ḍôkṭar hūṃ.",
+  "lit": "je · médecin · suis"
+ },
+ "0-0-10#3": {
+  "fr": "Ma femme est ingénieure.",
+  "tgt": "मेरी पत्नी इंजीनियर है।",
+  "ro": "Merī patnī injīniyar hai.",
+  "lit": "ma · épouse · ingénieur · est"
+ },
+ "0-0-10#4": {
+  "fr": "Je travaille à Paris.",
+  "tgt": "मैं पेरिस में काम करता हूँ।",
+  "ro": "Maiṃ Peris meṃ kām kartā hūṃ.",
+  "lit": "je · Paris · dans · travail · faire"
+ },
+ "0-0-10#5": {
+  "fr": "Aujourd'hui, je suis en vacances.",
+  "tgt": "आज मैं छुट्टी पर हूँ।",
+  "ro": "Āj maiṃ chhuṭṭī par hūṃ.",
+  "lit": "aujourd'hui · je · en vacances · suis"
+ },
+ "0-0-10#6": {
+  "fr": "Mon ami travaille dans un bureau.",
+  "tgt": "मेरा दोस्त दफ़्तर में काम करता है।",
+  "ro": "Merā dost daftar meṃ kām kartā hai.",
+  "lit": "mon · ami · bureau · dans · travail · faire"
+ },
+ "0-0-10#7": {
+  "fr": "Vous êtes en vacances ?",
+  "tgt": "क्या आप छुट्टी पर हैं?",
+  "ro": "Kyā āp chhuṭṭī par haiṃ?",
+  "lit": "petit mot de question · vous · en vacances · êtes"
+ },
+ "0-0-10#8": {
+  "fr": "Lui aussi est médecin.",
+  "tgt": "वह भी डॉक्टर है।",
+  "ro": "Vah bhī ḍôkṭar hai.",
+  "lit": "il · aussi · médecin · est"
+ },
+ "0-0-10#9": {
+  "fr": "Je ne travaille pas à Delhi.",
+  "tgt": "मैं दिल्ली में काम नहीं करता।",
+  "ro": "Maiṃ Dillī meṃ kām nahīṃ kartā.",
+  "lit": "je · Delhi · dans · travail · ne pas · faire"
+ },
+ "0-0-11": {
+  "title": "Il y a, j'ai"
+ },
+ "0-0-11#0": {
+  "fr": "J'ai un billet.",
+  "tgt": "मेरे पास टिकट है।",
+  "ro": "Mere pās ṭikaṭ hai.",
+  "lit": "près de moi · billet · est"
+ },
+ "0-0-11#1": {
+  "fr": "Vous avez un téléphone ?",
+  "tgt": "क्या आपके पास फ़ोन है?",
+  "ro": "Kyā āpke pās fon hai?",
+  "lit": "petit mot de question · près de vous · téléphone · est"
+ },
+ "0-0-11#2": {
+  "fr": "Il y a un café ici ?",
+  "tgt": "क्या यहाँ कैफ़े है?",
+  "ro": "Kyā yahāṃ kaife hai?",
+  "lit": "petit mot de question · ici · café · est"
+ },
+ "0-0-11#3": {
+  "fr": "L'hôtel est près d'ici.",
+  "tgt": "होटल यहाँ से नज़दीक है।",
+  "ro": "Hoṭal yahāṃ se nazdīk hai.",
+  "lit": "hôtel · ici · de · près · est"
+ },
+ "0-0-11#4": {
+  "fr": "Je n'ai pas d'argent.",
+  "tgt": "मेरे पास पैसे नहीं हैं।",
+  "ro": "Mere pās paise nahīṃ haiṃ.",
+  "lit": "près de moi · argent · ne pas · sont"
+ },
+ "0-0-11#5": {
+  "fr": "Vous avez une chambre ?",
+  "tgt": "क्या आपके पास कमरा है?",
+  "ro": "Kyā āpke pās kamrā hai?",
+  "lit": "petit mot de question · près de vous · chambre · est"
+ },
+ "0-0-11#6": {
+  "fr": "Il n'y a pas de café ici.",
+  "tgt": "यहाँ कैफ़े नहीं है।",
+  "ro": "Yahāṃ kaife nahīṃ hai.",
+  "lit": "ici · café · ne pas · est"
+ },
+ "0-0-11#7": {
+  "fr": "J'ai un téléphone.",
+  "tgt": "मेरे पास फ़ोन है।",
+  "ro": "Mere pās fon hai.",
+  "lit": "près de moi · téléphone · est"
+ },
+ "0-0-11#8": {
+  "fr": "La chambre est très bien.",
+  "tgt": "कमरा बहुत अच्छा है।",
+  "ro": "Kamrā bahut achchhā hai.",
+  "lit": "chambre · très · bien · est"
+ },
+ "0-0-11#9": {
+  "fr": "Oui, j'ai de l'argent.",
+  "tgt": "हाँ, मेरे पास पैसे हैं।",
+  "ro": "Hāṃ, mere pās paise haiṃ.",
+  "lit": "oui · près de moi · argent · sont"
+ },
+ "0-0-12": {
+  "title": "Où est le Fort Rouge ?"
+ },
+ "0-0-12#0": {
+  "fr": "Où est la gare ?",
+  "tgt": "स्टेशन कहाँ है?",
+  "ro": "Sṭeshan kahāṃ hai?",
+  "lit": "gare · où · est"
+ },
+ "0-0-12#1": {
+  "fr": "Excusez-moi, où sont les toilettes ?",
+  "tgt": "माफ़ कीजिए, टॉयलेट कहाँ है?",
+  "ro": "Māf kījie, ṭôyleṭ kahāṃ hai?",
+  "lit": "excusez-moi · toilettes · où · est"
+ },
+ "0-0-12#2": {
+  "fr": "Le musée est là-bas.",
+  "tgt": "म्यूज़ियम वहाँ है।",
+  "ro": "Myūziyam vahāṃ hai.",
+  "lit": "musée · là-bas · est"
+ },
+ "0-0-12#3": {
+  "fr": "Allez tout droit.",
+  "tgt": "सीधे जाइए।",
+  "ro": "Sīdhe jāie.",
+  "lit": "tout droit · allez"
+ },
+ "0-0-12#4": {
+  "fr": "Allez à droite.",
+  "tgt": "दाएँ जाइए।",
+  "ro": "Dāeṃ jāie.",
+  "lit": "à droite · allez"
+ },
+ "0-0-12#5": {
+  "fr": "Le Fort Rouge est loin ?",
+  "tgt": "क्या लाल क़िला दूर है?",
+  "ro": "Kyā Lāl Qilā dūr hai?",
+  "lit": "petit mot de question · Fort Rouge · loin · est"
+ },
+ "0-0-12#6": {
+  "fr": "Non, ce n'est pas loin.",
+  "tgt": "नहीं, दूर नहीं है।",
+  "ro": "Nahīṃ, dūr nahīṃ hai.",
+  "lit": "non · loin · ne pas · est"
+ },
+ "0-0-12#7": {
+  "fr": "Allez à gauche.",
+  "tgt": "बाएँ जाइए।",
+  "ro": "Bāeṃ jāie.",
+  "lit": "à gauche · allez"
+ },
+ "0-0-12#8": {
+  "fr": "Le marché est loin d'ici ?",
+  "tgt": "क्या बाज़ार यहाँ से दूर है?",
+  "ro": "Kyā bāzār yahāṃ se dūr hai?",
+  "lit": "petit mot de question · marché · ici · de · loin · est"
+ },
+ "0-0-12#9": {
+  "fr": "Excusez-moi, où est le Fort Rouge ?",
+  "tgt": "माफ़ कीजिए, लाल क़िला कहाँ है?",
+  "ro": "Māf kījie, Lāl Qilā kahāṃ hai?",
+  "lit": "excusez-moi · Fort Rouge · où · est"
+ },
+ "0-0-13": {
+  "title": "Allons-y !"
+ },
+ "0-0-13#0": {
+  "fr": "Allons-y !",
+  "tgt": "चलिए!",
+  "ro": "Chalie!",
+  "lit": "allons-y"
+ },
+ "0-0-13#1": {
+  "fr": "Allons au parc.",
+  "tgt": "पार्क चलते हैं।",
+  "ro": "Pārk chalte haiṃ.",
+  "lit": "parc · on va"
+ },
+ "0-0-13#2": {
+  "fr": "Demain, allons au marché.",
+  "tgt": "कल बाज़ार चलते हैं।",
+  "ro": "Kal bāzār chalte haiṃ.",
+  "lit": "demain · marché · on va"
+ },
+ "0-0-13#3": {
+  "fr": "Ce soir, allons voir un film.",
+  "tgt": "आज शाम को फ़िल्म देखने चलते हैं।",
+  "ro": "Āj shām ko film dekhne chalte haiṃ.",
+  "lit": "aujourd'hui · le soir · film · voir · on va"
+ },
+ "0-0-13#4": {
+  "fr": "Allons nous promener.",
+  "tgt": "घूमने चलते हैं।",
+  "ro": "Ghūmne chalte haiṃ.",
+  "lit": "se promener · on va"
+ },
+ "0-0-13#5": {
+  "fr": "Demain matin, je vais à la gare.",
+  "tgt": "कल सुबह मैं स्टेशन जा रहा हूँ।",
+  "ro": "Kal subah maiṃ sṭeshan jā rahā hūṃ.",
+  "lit": "demain · matin · je · gare · aller"
+ },
+ "0-0-13#6": {
+  "fr": "Allons au parc avec Priya.",
+  "tgt": "प्रिया के साथ पार्क चलते हैं।",
+  "ro": "Priyā ke sāth pārk chalte haiṃ.",
+  "lit": "Priya · avec · parc · on va"
+ },
+ "0-0-13#7": {
+  "fr": "Allons-y, on y va en rickshaw.",
+  "tgt": "चलिए, रिक्शा से चलते हैं।",
+  "ro": "Chalie, rikshā se chalte haiṃ.",
+  "lit": "allons-y · rickshaw · avec · on va"
+ },
+ "0-0-13#8": {
+  "fr": "Le soir, je bois du thé.",
+  "tgt": "शाम को मैं चाय पीता हूँ।",
+  "ro": "Shām ko maiṃ chāy pītā hūṃ.",
+  "lit": "le soir · je · thé · boire"
+ },
+ "0-0-13#9": {
+  "fr": "Demain, allons au Fort Rouge.",
+  "tgt": "कल लाल क़िला चलते हैं।",
+  "ro": "Kal Lāl Qilā chalte haiṃ.",
+  "lit": "demain · Fort Rouge · on va"
+ },
+ "0-0-14": {
+  "title": "Ce que j'aime manger"
+ },
+ "0-0-14#0": {
+  "fr": "J'aime le thé.",
+  "tgt": "मुझे चाय पसंद है।",
+  "ro": "Mujhe chāy pasand hai.",
+  "lit": "à moi · thé · plaire"
+ },
+ "0-0-14#1": {
+  "fr": "Vous aimez la cuisine indienne ?",
+  "tgt": "क्या आपको भारतीय खाना पसंद है?",
+  "ro": "Kyā āpko bhāratīy khānā pasand hai?",
+  "lit": "petit mot de question · à vous · indien · nourriture · plaire"
+ },
+ "0-0-14#2": {
+  "fr": "J'aime beaucoup le panir.",
+  "tgt": "मुझे पनीर बहुत पसंद है।",
+  "ro": "Mujhe panīr bahut pasand hai.",
+  "lit": "à moi · panir · très · plaire"
+ },
+ "0-0-14#3": {
+  "fr": "Je n'aime pas le piment.",
+  "tgt": "मुझे मिर्च पसंद नहीं है।",
+  "ro": "Mujhe mirch pasand nahīṃ hai.",
+  "lit": "à moi · piment · plaire · ne pas · est"
+ },
+ "0-0-14#4": {
+  "fr": "Les légumes sont épicés.",
+  "tgt": "सब्ज़ी मसालेदार है।",
+  "ro": "Sabzī masāledār hai.",
+  "lit": "légumes · épicé · est"
+ },
+ "0-0-14#5": {
+  "fr": "Un lassi, s'il vous plaît.",
+  "tgt": "एक लस्सी दीजिए।",
+  "ro": "Ek lassī dījie.",
+  "lit": "un · lassi · donnez"
+ },
+ "0-0-14#6": {
+  "fr": "Ma femme aime les desserts.",
+  "tgt": "मेरी पत्नी को मिठाई पसंद है।",
+  "ro": "Merī patnī ko miṭhāī pasand hai.",
+  "lit": "ma · épouse · à · desserts · plaire"
+ },
+ "0-0-14#7": {
+  "fr": "Qu'est-ce que vous aimez ?",
+  "tgt": "आपको क्या पसंद है?",
+  "ro": "Āpko kyā pasand hai?",
+  "lit": "à vous · quoi · plaire"
+ },
+ "0-0-14#8": {
+  "fr": "Je mange du panir avec des rotis.",
+  "tgt": "मैं रोटी के साथ पनीर खाता हूँ।",
+  "ro": "Maiṃ roṭī ke sāth panīr khātā hūṃ.",
+  "lit": "je · roti · avec · panir · manger"
+ },
+ "0-0-14#9": {
+  "fr": "Le yaourt est froid.",
+  "tgt": "दही ठंडा है।",
+  "ro": "Dahī ṭhaṇḍā hai.",
+  "lit": "yaourt · froid · est"
  }
 }
