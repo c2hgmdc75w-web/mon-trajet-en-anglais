@@ -1,0 +1,1262 @@
+{
+ "0-0-0": {
+  "title": "On arrive à Moscou !"
+ },
+ "0-0-0#0": {
+  "fr": "Je suis ici.",
+  "tgt": "Я здесь.",
+  "ro": "Ya zdes'.",
+  "lit": "je · ici"
+ },
+ "0-0-0#1": {
+  "fr": "Tu es ici ?",
+  "tgt": "Ты здесь?",
+  "ro": "Ty zdes'?",
+  "lit": "tu · ici"
+ },
+ "0-0-0#2": {
+  "fr": "Il est ici.",
+  "tgt": "Он здесь.",
+  "ro": "On zdes'.",
+  "lit": "il · ici"
+ },
+ "0-0-0#3": {
+  "fr": "Elle est ici aussi.",
+  "tgt": "Она тоже здесь.",
+  "ro": "Aná tózhe zdes'.",
+  "lit": "elle · aussi · ici"
+ },
+ "0-0-0#4": {
+  "fr": "Nous sommes ici.",
+  "tgt": "Мы здесь.",
+  "ro": "My zdes'.",
+  "lit": "nous · ici"
+ },
+ "0-0-0#5": {
+  "fr": "Oui, je suis ici.",
+  "tgt": "Да, я здесь.",
+  "ro": "Da, ya zdes'.",
+  "lit": "oui · je · ici"
+ },
+ "0-0-0#6": {
+  "fr": "Bonjour, nous sommes ici.",
+  "tgt": "Здравствуйте, мы здесь.",
+  "ro": "Zdrástvuyte, my zdes'.",
+  "lit": "bonjour · nous · ici"
+ },
+ "0-0-0#7": {
+  "fr": "Salut, tu es ici ?",
+  "tgt": "Привет, ты здесь?",
+  "ro": "Privét, ty zdes'?",
+  "lit": "salut · tu · ici"
+ },
+ "0-0-0#8": {
+  "fr": "Il est ici aussi ?",
+  "tgt": "Он тоже здесь?",
+  "ro": "On tózhe zdes'?",
+  "lit": "il · aussi · ici"
+ },
+ "0-0-0#9": {
+  "fr": "Oui, nous sommes ici aussi.",
+  "tgt": "Да, мы тоже здесь.",
+  "ro": "Da, my tózhe zdes'.",
+  "lit": "oui · nous · aussi · ici"
+ },
+ "0-0-1": {
+  "title": "D'où viens-tu ?"
+ },
+ "0-0-1#0": {
+  "fr": "D'où viens-tu ?",
+  "tgt": "Откуда ты?",
+  "ro": "Atkúda ty?",
+  "lit": "d'où · tu"
+ },
+ "0-0-1#1": {
+  "fr": "Je viens de France.",
+  "tgt": "Я из Франции.",
+  "ro": "Ya iz Frántsii.",
+  "lit": "je · de France"
+ },
+ "0-0-1#2": {
+  "fr": "Il vient de Paris.",
+  "tgt": "Он из Парижа.",
+  "ro": "On iz Parízha.",
+  "lit": "il · de Paris"
+ },
+ "0-0-1#3": {
+  "fr": "Elle vient de Moscou.",
+  "tgt": "Она из Москвы.",
+  "ro": "Aná iz Maskvý.",
+  "lit": "elle · de Moscou"
+ },
+ "0-0-1#4": {
+  "fr": "Je suis français.",
+  "tgt": "Я француз.",
+  "ro": "Ya frantsúz.",
+  "lit": "je · Français"
+ },
+ "0-0-1#5": {
+  "fr": "Elle est française.",
+  "tgt": "Она француженка.",
+  "ro": "Aná frantsúzhenka.",
+  "lit": "elle · Française"
+ },
+ "0-0-1#6": {
+  "fr": "Et toi, tu viens d'où ?",
+  "tgt": "А ты откуда?",
+  "ro": "A ty atkúda?",
+  "lit": "et · toi · d'où"
+ },
+ "0-0-1#7": {
+  "fr": "D'où venez-vous ?",
+  "tgt": "Откуда вы?",
+  "ro": "Atkúda vy?",
+  "lit": "d'où · vous"
+ },
+ "0-0-1#8": {
+  "fr": "Nous venons aussi de France.",
+  "tgt": "Мы тоже из Франции.",
+  "ro": "My tózhe iz Frántsii.",
+  "lit": "nous · aussi · de France"
+ },
+ "0-0-1#9": {
+  "fr": "Non, je viens de Moscou.",
+  "tgt": "Нет, я из Москвы.",
+  "ro": "Net, ya iz Maskvý.",
+  "lit": "non · je · de Moscou"
+ },
+ "0-0-2": {
+  "title": "Où habites-tu ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Moscou.",
+  "tgt": "Я живу в Москве.",
+  "ro": "Ya zhivú v Maskvé.",
+  "lit": "je · habiter · à Moscou"
+ },
+ "0-0-2#1": {
+  "fr": "Tu habites où ?",
+  "tgt": "Где ты живёшь?",
+  "ro": "Gde ty zhivyósh?",
+  "lit": "où · tu · habiter"
+ },
+ "0-0-2#2": {
+  "fr": "Il habite à Paris.",
+  "tgt": "Он живёт в Париже.",
+  "ro": "On zhivyót f Parízhe.",
+  "lit": "il · habiter · à Paris"
+ },
+ "0-0-2#3": {
+  "fr": "Nous habitons en France.",
+  "tgt": "Мы живём во Франции.",
+  "ro": "My zhivyóm va Frántsii.",
+  "lit": "nous · habiter · en France"
+ },
+ "0-0-2#4": {
+  "fr": "Elle habite à Saint-Pétersbourg.",
+  "tgt": "Она живёт в Петербурге.",
+  "ro": "Aná zhivyót f Peterbúrge.",
+  "lit": "elle · habiter · à Saint-Pétersbourg"
+ },
+ "0-0-2#5": {
+  "fr": "Maintenant, j'habite à Moscou.",
+  "tgt": "Сейчас я живу в Москве.",
+  "ro": "Seychás ya zhivú v Maskvé.",
+  "lit": "maintenant · je · habiter · à Moscou"
+ },
+ "0-0-2#6": {
+  "fr": "Il habite où ?",
+  "tgt": "Где он живёт?",
+  "ro": "Gde on zhivyót?",
+  "lit": "où · il · habiter"
+ },
+ "0-0-2#7": {
+  "fr": "Tu habites à Moscou ?",
+  "tgt": "Ты живёшь в Москве?",
+  "ro": "Ty zhivyósh v Maskvé?",
+  "lit": "tu · habiter · à Moscou"
+ },
+ "0-0-2#8": {
+  "fr": "Oui, j'habite ici.",
+  "tgt": "Да, я живу здесь.",
+  "ro": "Da, ya zhivú zdes'.",
+  "lit": "oui · je · habiter · ici"
+ },
+ "0-0-2#9": {
+  "fr": "Elle habite aussi à Moscou.",
+  "tgt": "Она тоже живёт в Москве.",
+  "ro": "Aná tózhe zhivyót v Maskvé.",
+  "lit": "elle · aussi · habiter · à Moscou"
+ },
+ "0-0-3": {
+  "title": "Métro, bus ou taxi ?"
+ },
+ "0-0-3#0": {
+  "fr": "Je vais en métro.",
+  "tgt": "Я еду на метро.",
+  "ro": "Ya yédu na metró.",
+  "lit": "je · aller · en métro"
+ },
+ "0-0-3#1": {
+  "fr": "Elle va au centre en taxi.",
+  "tgt": "Она едет в центр на такси.",
+  "ro": "Aná yédet f tsentr na taksí.",
+  "lit": "elle · aller · au centre · en taxi"
+ },
+ "0-0-3#2": {
+  "fr": "Tu rentres à la maison ?",
+  "tgt": "Ты едешь домой?",
+  "ro": "Ty yédesh damóy?",
+  "lit": "tu · aller · à la maison"
+ },
+ "0-0-3#3": {
+  "fr": "Nous allons au centre.",
+  "tgt": "Мы едем в центр.",
+  "ro": "My yédem f tsentr.",
+  "lit": "nous · aller · au centre"
+ },
+ "0-0-3#4": {
+  "fr": "Je ne vais pas en bus.",
+  "tgt": "Я не еду на автобусе.",
+  "ro": "Ya ne yédu na aftóbuse.",
+  "lit": "je · ne pas · aller · en bus"
+ },
+ "0-0-3#5": {
+  "fr": "Il ne rentre pas à la maison.",
+  "tgt": "Он не едет домой.",
+  "ro": "On ne yédet damóy.",
+  "lit": "il · ne pas · aller · à la maison"
+ },
+ "0-0-3#6": {
+  "fr": "Tu vas au centre en métro ?",
+  "tgt": "Ты едешь в центр на метро?",
+  "ro": "Ty yédesh f tsentr na metró?",
+  "lit": "tu · aller · au centre · en métro"
+ },
+ "0-0-3#7": {
+  "fr": "Nous rentrons en taxi.",
+  "tgt": "Мы едем домой на такси.",
+  "ro": "My yédem damóy na taksí.",
+  "lit": "nous · aller · à la maison · en taxi"
+ },
+ "0-0-3#8": {
+  "fr": "Non, je ne vais pas au centre.",
+  "tgt": "Нет, я не еду в центр.",
+  "ro": "Net, ya ne yédu f tsentr.",
+  "lit": "non · je · ne pas · aller · au centre"
+ },
+ "0-0-3#9": {
+  "fr": "Elle n'habite pas à Moscou.",
+  "tgt": "Она не живёт в Москве.",
+  "ro": "Aná ne zhivyót v Maskvé.",
+  "lit": "elle · ne pas · habiter · à Moscou"
+ },
+ "0-0-4": {
+  "title": "Ma femme, mon ami"
+ },
+ "0-0-4#0": {
+  "fr": "C'est mon ami.",
+  "tgt": "Это мой друг.",
+  "ro": "Éta moy drug.",
+  "lit": "c'est · mon ami"
+ },
+ "0-0-4#1": {
+  "fr": "C'est ma femme.",
+  "tgt": "Это моя жена.",
+  "ro": "Éta mayá zhená.",
+  "lit": "c'est · ma femme"
+ },
+ "0-0-4#2": {
+  "fr": "Voici mon mari.",
+  "tgt": "Это мой муж.",
+  "ro": "Éta moy muzh.",
+  "lit": "voici · mon mari"
+ },
+ "0-0-4#3": {
+  "fr": "Comment tu t'appelles ?",
+  "tgt": "Как тебя зовут?",
+  "ro": "Kak tebyá zavút?",
+  "lit": "comment · toi · on appelle"
+ },
+ "0-0-4#4": {
+  "fr": "Je m'appelle Pierre.",
+  "tgt": "Меня зовут Пьер.",
+  "ro": "Menyá zavút P'yer.",
+  "lit": "moi · on appelle · Pierre"
+ },
+ "0-0-4#5": {
+  "fr": "Je vais au centre avec ma femme.",
+  "tgt": "Я еду в центр с женой.",
+  "ro": "Ya yédu f tsentr s zhenóy.",
+  "lit": "je · aller · au centre · avec ma femme"
+ },
+ "0-0-4#6": {
+  "fr": "Elle habite à Moscou avec un ami.",
+  "tgt": "Она живёт в Москве с другом.",
+  "ro": "Aná zhivyót v Maskvé s drúgam.",
+  "lit": "elle · habiter · à Moscou · avec un ami"
+ },
+ "0-0-4#7": {
+  "fr": "C'est mon amie, elle vient de Paris.",
+  "tgt": "Это моя подруга, она из Парижа.",
+  "ro": "Éta mayá padrúga, aná iz Parízha.",
+  "lit": "c'est · mon amie · elle · de Paris"
+ },
+ "0-0-4#8": {
+  "fr": "Mon ami habite à Saint-Pétersbourg.",
+  "tgt": "Мой друг живёт в Петербурге.",
+  "ro": "Moy drug zhivyót f Peterbúrge.",
+  "lit": "mon ami · habiter · à Saint-Pétersbourg"
+ },
+ "0-0-4#9": {
+  "fr": "Ma femme est ici aussi.",
+  "tgt": "Моя жена тоже здесь.",
+  "ro": "Mayá zhená tózhe zdes'.",
+  "lit": "ma femme · aussi · ici"
+ },
+ "0-0-5": {
+  "title": "Du thé ou du café ?"
+ },
+ "0-0-5#0": {
+  "fr": "Je veux du thé.",
+  "tgt": "Я хочу чай.",
+  "ro": "Ya khachú chay.",
+  "lit": "je · vouloir · thé"
+ },
+ "0-0-5#1": {
+  "fr": "Tu veux du café ?",
+  "tgt": "Ты хочешь кофе?",
+  "ro": "Ty khóchesh kófe?",
+  "lit": "tu · vouloir · café"
+ },
+ "0-0-5#2": {
+  "fr": "Je bois de l'eau.",
+  "tgt": "Я пью воду.",
+  "ro": "Ya p'yu vódu.",
+  "lit": "je · boire · eau"
+ },
+ "0-0-5#3": {
+  "fr": "Tu bois du thé ou du café ?",
+  "tgt": "Ты пьёшь чай или кофе?",
+  "ro": "Ty p'yosh chay íli kófe?",
+  "lit": "tu · boire · thé · ou · café"
+ },
+ "0-0-5#4": {
+  "fr": "Du thé, s'il vous plaît.",
+  "tgt": "Чай, пожалуйста.",
+  "ro": "Chay, pazhálsta.",
+  "lit": "thé · s'il vous plaît"
+ },
+ "0-0-5#5": {
+  "fr": "Merci, je veux de l'eau.",
+  "tgt": "Спасибо, я хочу воду.",
+  "ro": "Spasíba, ya khachú vódu.",
+  "lit": "merci · je · vouloir · eau"
+ },
+ "0-0-5#6": {
+  "fr": "Je ne bois pas de café.",
+  "tgt": "Я не пью кофе.",
+  "ro": "Ya ne p'yu kófe.",
+  "lit": "je · ne pas · boire · café"
+ },
+ "0-0-5#7": {
+  "fr": "Ma femme veut du thé.",
+  "tgt": "Моя жена хочет чай.",
+  "ro": "Mayá zhená khóchet chay.",
+  "lit": "ma femme · vouloir · thé"
+ },
+ "0-0-5#8": {
+  "fr": "J'ai soif.",
+  "tgt": "Я хочу пить.",
+  "ro": "Ya khachú pit'.",
+  "lit": "je · vouloir · boire"
+ },
+ "0-0-5#9": {
+  "fr": "Un café, s'il vous plaît.",
+  "tgt": "Кофе, пожалуйста.",
+  "ro": "Kófe, pazhálsta.",
+  "lit": "café · s'il vous plaît"
+ },
+ "0-0-6": {
+  "title": "C'est cher, c'est bon"
+ },
+ "0-0-6#0": {
+  "fr": "C'est cher.",
+  "tgt": "Это дорого.",
+  "ro": "Éta dóraga.",
+  "lit": "c'est · cher"
+ },
+ "0-0-6#1": {
+  "fr": "C'est très bon.",
+  "tgt": "Это очень вкусно.",
+  "ro": "Éta óchen' fkúsna.",
+  "lit": "c'est · très · bon"
+ },
+ "0-0-6#2": {
+  "fr": "Ici, c'est bon marché.",
+  "tgt": "Здесь дёшево.",
+  "ro": "Zdes' dyósheva.",
+  "lit": "ici · bon marché"
+ },
+ "0-0-6#3": {
+  "fr": "Comment ça va ?",
+  "tgt": "Как дела?",
+  "ro": "Kak delá?",
+  "lit": "comment ça va"
+ },
+ "0-0-6#4": {
+  "fr": "Tout va bien, merci.",
+  "tgt": "Всё хорошо, спасибо.",
+  "ro": "Fsyo kharashó, spasíba.",
+  "lit": "tout · bien · merci"
+ },
+ "0-0-6#5": {
+  "fr": "C'est bon ?",
+  "tgt": "Это вкусно?",
+  "ro": "Éta fkúsna?",
+  "lit": "c'est · bon"
+ },
+ "0-0-6#6": {
+  "fr": "À Moscou, c'est cher.",
+  "tgt": "В Москве дорого.",
+  "ro": "V Maskvé dóraga.",
+  "lit": "à Moscou · cher"
+ },
+ "0-0-6#7": {
+  "fr": "À Paris, c'est très cher aussi.",
+  "tgt": "В Париже тоже очень дорого.",
+  "ro": "F Parízhe tózhe óchen' dóraga.",
+  "lit": "à Paris · aussi · très · cher"
+ },
+ "0-0-6#8": {
+  "fr": "Ce n'est pas très bon.",
+  "tgt": "Это не очень вкусно.",
+  "ro": "Éta ne óchen' fkúsna.",
+  "lit": "c'est · ne pas · très · bon"
+ },
+ "0-0-6#9": {
+  "fr": "Ça va, et toi ?",
+  "tgt": "Нормально, а ты?",
+  "ro": "Narmál'na, a ty?",
+  "lit": "ça va · et · toi"
+ },
+ "0-0-7": {
+  "title": "Ça coûte combien ?"
+ },
+ "0-0-7#0": {
+  "fr": "Ça coûte combien ?",
+  "tgt": "Сколько это стоит?",
+  "ro": "Skól'ka éta stóit?",
+  "lit": "combien · ça · coûter"
+ },
+ "0-0-7#1": {
+  "fr": "Je veux acheter un billet.",
+  "tgt": "Я хочу купить билет.",
+  "ro": "Ya khachú kupít' bilét.",
+  "lit": "je · vouloir · acheter · billet"
+ },
+ "0-0-7#2": {
+  "fr": "Donnez-moi du pain, s'il vous plaît.",
+  "tgt": "Дайте хлеб, пожалуйста.",
+  "ro": "Dáyte khleb, pazhálsta.",
+  "lit": "donnez · pain · s'il vous plaît"
+ },
+ "0-0-7#3": {
+  "fr": "Je peux payer par carte ?",
+  "tgt": "Можно картой?",
+  "ro": "Mózhna kártay?",
+  "lit": "on peut · par carte"
+ },
+ "0-0-7#4": {
+  "fr": "Voici le billet.",
+  "tgt": "Вот билет.",
+  "ro": "Vot bilét.",
+  "lit": "voici · billet"
+ },
+ "0-0-7#5": {
+  "fr": "Combien coûte le billet ?",
+  "tgt": "Сколько стоит билет?",
+  "ro": "Skól'ka stóit bilét?",
+  "lit": "combien · coûter · billet"
+ },
+ "0-0-7#6": {
+  "fr": "Tu veux acheter du pain ?",
+  "tgt": "Ты хочешь купить хлеб?",
+  "ro": "Ty khóchesh kupít' khleb?",
+  "lit": "tu · vouloir · acheter · pain"
+ },
+ "0-0-7#7": {
+  "fr": "Voici. Merci.",
+  "tgt": "Вот. Спасибо.",
+  "ro": "Vot. Spasíba.",
+  "lit": "voici · merci"
+ },
+ "0-0-7#8": {
+  "fr": "Ici, on peut payer par carte ?",
+  "tgt": "Здесь можно картой?",
+  "ro": "Zdes' mózhna kártay?",
+  "lit": "ici · on peut · par carte"
+ },
+ "0-0-7#9": {
+  "fr": "Elle veut acheter de l'eau.",
+  "tgt": "Она хочет купить воду.",
+  "ro": "Aná khóchet kupít' vódu.",
+  "lit": "elle · vouloir · acheter · eau"
+ },
+ "0-0-8": {
+  "title": "Un, deux, trois roubles"
+ },
+ "0-0-8#0": {
+  "fr": "Deux cafés, s'il vous plaît.",
+  "tgt": "Два кофе, пожалуйста.",
+  "ro": "Dva kófe, pazhálsta.",
+  "lit": "deux · café · s'il vous plaît"
+ },
+ "0-0-8#1": {
+  "fr": "Ça coûte cent roubles.",
+  "tgt": "Это стоит сто рублей.",
+  "ro": "Éta stóit sto rubléy.",
+  "lit": "ça · coûter · cent roubles"
+ },
+ "0-0-8#2": {
+  "fr": "Combien coûtent trois cafés ?",
+  "tgt": "Сколько стоят три кофе?",
+  "ro": "Skól'ka stóyat tri kófe?",
+  "lit": "combien · coûter · trois · café"
+ },
+ "0-0-8#3": {
+  "fr": "Cinq cents roubles.",
+  "tgt": "Пятьсот рублей.",
+  "ro": "Pyat'sót rubléy.",
+  "lit": "cinq cents roubles"
+ },
+ "0-0-8#4": {
+  "fr": "Le billet coûte deux cents roubles.",
+  "tgt": "Билет стоит двести рублей.",
+  "ro": "Bilét stóit dvésti rubléy.",
+  "lit": "billet · coûter · deux cents roubles"
+ },
+ "0-0-8#5": {
+  "fr": "Un café et un thé.",
+  "tgt": "Один кофе и один чай.",
+  "ro": "Adín kófe i adín chay.",
+  "lit": "un · café · et · un · thé"
+ },
+ "0-0-8#6": {
+  "fr": "Quatre cafés ? Non, cinq.",
+  "tgt": "Четыре кофе? Нет, пять.",
+  "ro": "Chetýre kófe? Net, pyat'.",
+  "lit": "quatre · café · non · cinq"
+ },
+ "0-0-8#7": {
+  "fr": "Un, deux, trois.",
+  "tgt": "Один, два, три.",
+  "ro": "Adín, dva, tri.",
+  "lit": "un · deux · trois"
+ },
+ "0-0-8#8": {
+  "fr": "Le pain coûte cent roubles.",
+  "tgt": "Хлеб стоит сто рублей.",
+  "ro": "Khleb stóit sto rubléy.",
+  "lit": "pain · coûter · cent roubles"
+ },
+ "0-0-8#9": {
+  "fr": "Ça fait cinq cents roubles ?",
+  "tgt": "Это пятьсот рублей?",
+  "ro": "Éta pyat'sót rubléy?",
+  "lit": "ça · cinq cents roubles"
+ },
+ "0-0-9": {
+  "title": "Au café"
+ },
+ "0-0-9#0": {
+  "fr": "Qu'est-ce que tu prends ?",
+  "tgt": "Что ты будешь?",
+  "ro": "Shto ty búdesh?",
+  "lit": "quoi · tu · prendre"
+ },
+ "0-0-9#1": {
+  "fr": "Je prends un thé.",
+  "tgt": "Я буду чай.",
+  "ro": "Ya búdu chay.",
+  "lit": "je · prendre · thé"
+ },
+ "0-0-9#2": {
+  "fr": "Pour moi, un café, s'il vous plaît.",
+  "tgt": "Мне кофе, пожалуйста.",
+  "ro": "Mne kófe, pazhálsta.",
+  "lit": "pour moi · café · s'il vous plaît"
+ },
+ "0-0-9#3": {
+  "fr": "Un café au lait.",
+  "tgt": "Кофе с молоком.",
+  "ro": "Kófe s malakóm.",
+  "lit": "café · avec du lait"
+ },
+ "0-0-9#4": {
+  "fr": "Du thé sans sucre, s'il vous plaît.",
+  "tgt": "Чай без сахара, пожалуйста.",
+  "ro": "Chay bez sákhara, pazhálsta.",
+  "lit": "thé · sans sucre · s'il vous plaît"
+ },
+ "0-0-9#5": {
+  "fr": "Encore un café, s'il vous plaît.",
+  "tgt": "Ещё кофе, пожалуйста.",
+  "ro": "Yeshchó kófe, pazhálsta.",
+  "lit": "encore · café · s'il vous plaît"
+ },
+ "0-0-9#6": {
+  "fr": "L'addition, s'il vous plaît.",
+  "tgt": "Счёт, пожалуйста.",
+  "ro": "Shchot, pazhálsta.",
+  "lit": "addition · s'il vous plaît"
+ },
+ "0-0-9#7": {
+  "fr": "Le menu, s'il vous plaît.",
+  "tgt": "Меню, пожалуйста.",
+  "ro": "Menyú, pazhálsta.",
+  "lit": "menu · s'il vous plaît"
+ },
+ "0-0-9#8": {
+  "fr": "Tu prends ton thé avec du sucre ?",
+  "tgt": "Ты будешь чай с сахаром?",
+  "ro": "Ty búdesh chay s sákharam?",
+  "lit": "tu · prendre · thé · avec du sucre"
+ },
+ "0-0-9#9": {
+  "fr": "Pour moi aussi, un café au lait.",
+  "tgt": "Мне тоже кофе с молоком.",
+  "ro": "Mne tózhe kófe s malakóm.",
+  "lit": "pour moi · aussi · café · avec du lait"
+ },
+ "0-0-10": {
+  "title": "Je suis touriste"
+ },
+ "0-0-10#0": {
+  "fr": "Je suis touriste.",
+  "tgt": "Я турист.",
+  "ro": "Ya turíst.",
+  "lit": "je · touriste"
+ },
+ "0-0-10#1": {
+  "fr": "Elle est étudiante.",
+  "tgt": "Она студентка.",
+  "ro": "Aná studéntka.",
+  "lit": "elle · étudiante"
+ },
+ "0-0-10#2": {
+  "fr": "Qui c'est ?",
+  "tgt": "Кто это?",
+  "ro": "Kto éta?",
+  "lit": "qui · c'est"
+ },
+ "0-0-10#3": {
+  "fr": "C'est mon ami, il est médecin.",
+  "tgt": "Это мой друг, он врач.",
+  "ro": "Éta moy drug, on vrach.",
+  "lit": "c'est · mon ami · il · médecin"
+ },
+ "0-0-10#4": {
+  "fr": "Tu es étudiant ?",
+  "tgt": "Ты студент?",
+  "ro": "Ty studént?",
+  "lit": "tu · étudiant"
+ },
+ "0-0-10#5": {
+  "fr": "Non, je ne suis pas touriste.",
+  "tgt": "Нет, я не турист.",
+  "ro": "Net, ya ne turíst.",
+  "lit": "non · je · ne pas · touriste"
+ },
+ "0-0-10#6": {
+  "fr": "Je travaille à Moscou.",
+  "tgt": "Я работаю в Москве.",
+  "ro": "Ya rabótayu v Maskvé.",
+  "lit": "je · travailler · à Moscou"
+ },
+ "0-0-10#7": {
+  "fr": "Tu travailles où ?",
+  "tgt": "Где ты работаешь?",
+  "ro": "Gde ty rabótayesh?",
+  "lit": "où · tu · travailler"
+ },
+ "0-0-10#8": {
+  "fr": "Ma femme travaille dans une banque.",
+  "tgt": "Моя жена работает в банке.",
+  "ro": "Mayá zhená rabótayet v bánke.",
+  "lit": "ma femme · travailler · dans une banque"
+ },
+ "0-0-10#9": {
+  "fr": "Il travaille dans un café.",
+  "tgt": "Он работает в кафе.",
+  "ro": "On rabótayet f kafé.",
+  "lit": "il · travailler · dans un café"
+ },
+ "0-0-11": {
+  "title": "Il y a un café ?"
+ },
+ "0-0-11#0": {
+  "fr": "Il y a un café ici ?",
+  "tgt": "Здесь есть кафе?",
+  "ro": "Zdes' yest' kafé?",
+  "lit": "ici · il y a · café"
+ },
+ "0-0-11#1": {
+  "fr": "Oui, il y a un café à côté.",
+  "tgt": "Да, рядом есть кафе.",
+  "ro": "Da, ryádam yest' kafé.",
+  "lit": "oui · à côté · il y a · café"
+ },
+ "0-0-11#2": {
+  "fr": "Il n'y a pas de métro ici.",
+  "tgt": "Здесь нет метро.",
+  "ro": "Zdes' net metró.",
+  "lit": "ici · il n'y a pas · métro"
+ },
+ "0-0-11#3": {
+  "fr": "Il y a une pharmacie à côté ?",
+  "tgt": "Рядом есть аптека?",
+  "ro": "Ryádam yest' aptéka?",
+  "lit": "à côté · il y a · pharmacie"
+ },
+ "0-0-11#4": {
+  "fr": "Il y a des toilettes ici ?",
+  "tgt": "Здесь есть туалет?",
+  "ro": "Zdes' yest' tualét?",
+  "lit": "ici · il y a · toilettes"
+ },
+ "0-0-11#5": {
+  "fr": "J'ai un billet.",
+  "tgt": "У меня есть билет.",
+  "ro": "U menyá yest' bilét.",
+  "lit": "j'ai · billet"
+ },
+ "0-0-11#6": {
+  "fr": "Tu as une voiture ?",
+  "tgt": "У тебя есть машина?",
+  "ro": "U tebyá yest' mashína?",
+  "lit": "tu as · voiture"
+ },
+ "0-0-11#7": {
+  "fr": "Il y a un magasin à côté.",
+  "tgt": "Рядом есть магазин.",
+  "ro": "Ryádam yest' magazín.",
+  "lit": "à côté · il y a · magasin"
+ },
+ "0-0-11#8": {
+  "fr": "J'ai une voiture.",
+  "tgt": "У меня есть машина.",
+  "ro": "U menyá yest' mashína.",
+  "lit": "j'ai · voiture"
+ },
+ "0-0-11#9": {
+  "fr": "Il n'y a pas de taxi ici ?",
+  "tgt": "Здесь нет такси?",
+  "ro": "Zdes' net taksí?",
+  "lit": "ici · il n'y a pas · taxi"
+ },
+ "0-0-12": {
+  "title": "Où est la place Rouge ?"
+ },
+ "0-0-12#0": {
+  "fr": "Où est la gare ?",
+  "tgt": "Где вокзал?",
+  "ro": "Gde vagzál?",
+  "lit": "où · gare"
+ },
+ "0-0-12#1": {
+  "fr": "Le métro, c'est loin ?",
+  "tgt": "Метро далеко?",
+  "ro": "Metró dalekó?",
+  "lit": "métro · loin"
+ },
+ "0-0-12#2": {
+  "fr": "Non, c'est tout près.",
+  "tgt": "Нет, близко.",
+  "ro": "Net, blízka.",
+  "lit": "non · près"
+ },
+ "0-0-12#3": {
+  "fr": "Tout droit, et à droite.",
+  "tgt": "Прямо и направо.",
+  "ro": "Pryáma i napráva.",
+  "lit": "tout droit · et · à droite"
+ },
+ "0-0-12#4": {
+  "fr": "Les toilettes sont à gauche.",
+  "tgt": "Туалет налево.",
+  "ro": "Tualét naléva.",
+  "lit": "toilettes · à gauche"
+ },
+ "0-0-12#5": {
+  "fr": "Le musée est là-bas.",
+  "tgt": "Музей там.",
+  "ro": "Muzéy tam.",
+  "lit": "musée · là-bas"
+ },
+ "0-0-12#6": {
+  "fr": "Où est la place Rouge ?",
+  "tgt": "Где Красная площадь?",
+  "ro": "Gde Krásnaya plóshchad'?",
+  "lit": "où · place Rouge"
+ },
+ "0-0-12#7": {
+  "fr": "Le Kremlin est tout près.",
+  "tgt": "Кремль близко.",
+  "ro": "Kreml' blízka.",
+  "lit": "Kremlin · près"
+ },
+ "0-0-12#8": {
+  "fr": "Le café est là-bas, à gauche.",
+  "tgt": "Кафе там, налево.",
+  "ro": "Kafé tam, naléva.",
+  "lit": "café · là-bas · à gauche"
+ },
+ "0-0-12#9": {
+  "fr": "La pharmacie est à droite.",
+  "tgt": "Аптека направо.",
+  "ro": "Aptéka napráva.",
+  "lit": "pharmacie · à droite"
+ },
+ "0-0-13": {
+  "title": "Allons au parc !"
+ },
+ "0-0-13#0": {
+  "fr": "Allons au parc !",
+  "tgt": "Пойдём в парк!",
+  "ro": "Paydyóm f park!",
+  "lit": "allons · au parc"
+ },
+ "0-0-13#1": {
+  "fr": "Allons-y ensemble.",
+  "tgt": "Пойдём вместе.",
+  "ro": "Paydyóm vméste.",
+  "lit": "allons · ensemble"
+ },
+ "0-0-13#2": {
+  "fr": "Allons nous promener !",
+  "tgt": "Пойдём погулять!",
+  "ro": "Paydyóm pagulyát'!",
+  "lit": "allons · se promener"
+ },
+ "0-0-13#3": {
+  "fr": "Demain, allons au musée.",
+  "tgt": "Завтра пойдём в музей.",
+  "ro": "Záftra paydyóm v muzéy.",
+  "lit": "demain · allons · au musée"
+ },
+ "0-0-13#4": {
+  "fr": "Oui, bien sûr.",
+  "tgt": "Да, конечно.",
+  "ro": "Da, kanéshna.",
+  "lit": "oui · bien sûr"
+ },
+ "0-0-13#5": {
+  "fr": "D'accord, allons-y.",
+  "tgt": "Хорошо, пойдём.",
+  "ro": "Kharashó, paydyóm.",
+  "lit": "bien · allons"
+ },
+ "0-0-13#6": {
+  "fr": "Tu veux te promener ?",
+  "tgt": "Ты хочешь погулять?",
+  "ro": "Ty khóchesh pagulyát'?",
+  "lit": "tu · vouloir · se promener"
+ },
+ "0-0-13#7": {
+  "fr": "Aujourd'hui, allons au parc.",
+  "tgt": "Сегодня пойдём в парк.",
+  "ro": "Sevódnya paydyóm f park.",
+  "lit": "aujourd'hui · allons · au parc"
+ },
+ "0-0-13#8": {
+  "fr": "Allez, allons ensemble au musée.",
+  "tgt": "Давай пойдём вместе в музей.",
+  "ro": "Daváy paydyóm vméste v muzéy.",
+  "lit": "allez · allons · ensemble · au musée"
+ },
+ "0-0-13#9": {
+  "fr": "Demain ? Bien sûr !",
+  "tgt": "Завтра? Конечно!",
+  "ro": "Záftra? Kanéshna!",
+  "lit": "demain · bien sûr"
+ },
+ "0-0-14": {
+  "title": "Bon appétit !"
+ },
+ "0-0-14#0": {
+  "fr": "J'ai faim.",
+  "tgt": "Я хочу есть.",
+  "ro": "Ya khachú yest'.",
+  "lit": "je · vouloir · manger"
+ },
+ "0-0-14#1": {
+  "fr": "Je mange du bortsch.",
+  "tgt": "Я ем борщ.",
+  "ro": "Ya yem borshch.",
+  "lit": "je · manger · bortsch"
+ },
+ "0-0-14#2": {
+  "fr": "Tu manges des blinis ?",
+  "tgt": "Ты ешь блины?",
+  "ro": "Ty yesh bliný?",
+  "lit": "tu · manger · blinis"
+ },
+ "0-0-14#3": {
+  "fr": "Bon appétit !",
+  "tgt": "Приятного аппетита!",
+  "ro": "Priyátnava appetíta!",
+  "lit": "bon appétit"
+ },
+ "0-0-14#4": {
+  "fr": "Au déjeuner, je mange des pelmeni.",
+  "tgt": "На обед я ем пельмени.",
+  "ro": "Na abéd ya yem pel'méni.",
+  "lit": "au déjeuner · je · manger · pelmeni"
+ },
+ "0-0-14#5": {
+  "fr": "Je ne mange pas de viande.",
+  "tgt": "Я не ем мясо.",
+  "ro": "Ya ne yem myása.",
+  "lit": "je · ne pas · manger · viande"
+ },
+ "0-0-14#6": {
+  "fr": "Les pelmeni, c'est très bon.",
+  "tgt": "Пельмени — это очень вкусно.",
+  "ro": "Pel'méni — éta óchen' fkúsna.",
+  "lit": "pelmeni · c'est · très · bon"
+ },
+ "0-0-14#7": {
+  "fr": "Tu veux du bortsch ?",
+  "tgt": "Ты хочешь борщ?",
+  "ro": "Ty khóchesh borshch?",
+  "lit": "tu · vouloir · bortsch"
+ },
+ "0-0-14#8": {
+  "fr": "Au déjeuner, nous mangeons du bortsch.",
+  "tgt": "На обед мы едим борщ.",
+  "ro": "Na abéd my yedím borshch.",
+  "lit": "au déjeuner · nous · manger · bortsch"
+ },
+ "0-0-14#9": {
+  "fr": "C'est bon, merci.",
+  "tgt": "Вкусно, спасибо.",
+  "ro": "Fkúsna, spasíba.",
+  "lit": "bon · merci"
+ },
+ "0-0-15": {
+  "title": "C'est trop cher !"
+ },
+ "0-0-15#0": {
+  "fr": "C'est trop cher.",
+  "tgt": "Это слишком дорого.",
+  "ro": "Éta slíshkam dóraga.",
+  "lit": "c'est · trop · cher"
+ },
+ "0-0-15#1": {
+  "fr": "C'est trop épicé.",
+  "tgt": "Это слишком остро.",
+  "ro": "Éta slíshkam óstra.",
+  "lit": "c'est · trop · épicé"
+ },
+ "0-0-15#2": {
+  "fr": "C'est un peu sucré.",
+  "tgt": "Немного сладко.",
+  "ro": "Nemnóga slátka.",
+  "lit": "un peu · sucré"
+ },
+ "0-0-15#3": {
+  "fr": "Il est déjà tard.",
+  "tgt": "Уже поздно.",
+  "ro": "Uzhé pózna.",
+  "lit": "déjà · tard"
+ },
+ "0-0-15#4": {
+  "fr": "C'est trop tôt.",
+  "tgt": "Слишком рано.",
+  "ro": "Slíshkam rána.",
+  "lit": "trop · tôt"
+ },
+ "0-0-15#5": {
+  "fr": "Je mange peu.",
+  "tgt": "Я мало ем.",
+  "ro": "Ya mála yem.",
+  "lit": "je · peu · manger"
+ },
+ "0-0-15#6": {
+  "fr": "Tu bois beaucoup de café.",
+  "tgt": "Ты пьёшь много кофе.",
+  "ro": "Ty p'yosh mnóga kófe.",
+  "lit": "tu · boire · beaucoup · café"
+ },
+ "0-0-15#7": {
+  "fr": "Ce n'est pas trop loin ?",
+  "tgt": "Это не слишком далеко?",
+  "ro": "Éta ne slíshkam dalekó?",
+  "lit": "c'est · ne pas · trop · loin"
+ },
+ "0-0-15#8": {
+  "fr": "Il travaille beaucoup.",
+  "tgt": "Он много работает.",
+  "ro": "On mnóga rabótayet.",
+  "lit": "il · beaucoup · travailler"
+ },
+ "0-0-15#9": {
+  "fr": "Il est déjà trop tard ?",
+  "tgt": "Уже слишком поздно?",
+  "ro": "Uzhé slíshkam pózna?",
+  "lit": "déjà · trop · tard"
+ },
+ "0-0-16": {
+  "title": "Celui-ci ou celui-là ?"
+ },
+ "0-0-16#0": {
+  "fr": "Lequel tu veux ?",
+  "tgt": "Какой ты хочешь?",
+  "ro": "Kakóy ty khóchesh?",
+  "lit": "lequel · tu · vouloir"
+ },
+ "0-0-16#1": {
+  "fr": "Je prends celui-ci.",
+  "tgt": "Я возьму этот.",
+  "ro": "Ya vaz'mú état.",
+  "lit": "je · prendre · celui-ci"
+ },
+ "0-0-16#2": {
+  "fr": "Celui-là, c'est mieux.",
+  "tgt": "Тот лучше.",
+  "ro": "Tot lútshe.",
+  "lit": "celui-là · mieux"
+ },
+ "0-0-16#3": {
+  "fr": "Tu choisis quoi ?",
+  "tgt": "Что ты выбираешь?",
+  "ro": "Shto ty vybiráyesh?",
+  "lit": "quoi · tu · choisir"
+ },
+ "0-0-16#4": {
+  "fr": "Je choisis le bortsch.",
+  "tgt": "Я выбираю борщ.",
+  "ro": "Ya vybiráyu borshch.",
+  "lit": "je · choisir · bortsch"
+ },
+ "0-0-16#5": {
+  "fr": "Ce thé ou ce café ?",
+  "tgt": "Этот чай или этот кофе?",
+  "ro": "État chay íli état kófe?",
+  "lit": "ce · thé · ou · ce · café"
+ },
+ "0-0-16#6": {
+  "fr": "Quelle soupe ?",
+  "tgt": "Какой суп?",
+  "ro": "Kakóy sup?",
+  "lit": "quel · soupe"
+ },
+ "0-0-16#7": {
+  "fr": "Je prends cette soupe.",
+  "tgt": "Я возьму этот суп.",
+  "ro": "Ya vaz'mú état sup.",
+  "lit": "je · prendre · ce · soupe"
+ },
+ "0-0-16#8": {
+  "fr": "Le thé, c'est mieux.",
+  "tgt": "Чай лучше.",
+  "ro": "Chay lútshe.",
+  "lit": "thé · mieux"
+ },
+ "0-0-16#9": {
+  "fr": "Je prends celui-là, merci.",
+  "tgt": "Я возьму тот, спасибо.",
+  "ro": "Ya vaz'mú tot, spasíba.",
+  "lit": "je · prendre · celui-là · merci"
+ },
+ "0-0-17": {
+  "title": "J'aime Moscou, j'aime l'hôtel"
+ },
+ "0-0-17#0": {
+  "fr": "J'aime le thé.",
+  "tgt": "Я люблю чай.",
+  "ro": "Ya lyublyú chay.",
+  "lit": "je · aimer · thé"
+ },
+ "0-0-17#1": {
+  "fr": "Tu aimes le café ?",
+  "tgt": "Ты любишь кофе?",
+  "ro": "Ty lyúbish kófe?",
+  "lit": "tu · aimer · café"
+ },
+ "0-0-17#2": {
+  "fr": "J'habite à l'hôtel.",
+  "tgt": "Я живу в гостинице.",
+  "ro": "Ya zhivú v gastínitse.",
+  "lit": "je · habiter · à l'hôtel"
+ },
+ "0-0-17#3": {
+  "fr": "À l'hôtel, c'est calme ?",
+  "tgt": "В гостинице тихо?",
+  "ro": "V gastínitse tíkha?",
+  "lit": "à l'hôtel · calme"
+ },
+ "0-0-17#4": {
+  "fr": "Ici, c'est bruyant.",
+  "tgt": "Здесь шумно.",
+  "ro": "Zdes' shúmna.",
+  "lit": "ici · bruyant"
+ },
+ "0-0-17#5": {
+  "fr": "Elle habite dans un appartement.",
+  "tgt": "Она живёт в квартире.",
+  "ro": "Aná zhivyót f kvartíre.",
+  "lit": "elle · habiter · dans un appartement"
+ },
+ "0-0-17#6": {
+  "fr": "C'est très pratique.",
+  "tgt": "Это очень удобно.",
+  "ro": "Éta óchen' udóbna.",
+  "lit": "c'est · très · pratique"
+ },
+ "0-0-17#7": {
+  "fr": "Voici la chambre.",
+  "tgt": "Вот комната.",
+  "ro": "Vot kómnata.",
+  "lit": "voici · chambre"
+ },
+ "0-0-17#8": {
+  "fr": "Où est l'hôtel ?",
+  "tgt": "Где гостиница?",
+  "ro": "Gde gastínitsa?",
+  "lit": "où · hôtel"
+ },
+ "0-0-17#9": {
+  "fr": "Elle aime le bortsch.",
+  "tgt": "Она любит борщ.",
+  "ro": "Aná lyúbit borshch.",
+  "lit": "elle · aimer · bortsch"
+ },
+ "0-0-18": {
+  "title": "Il fait froid à Moscou"
+ },
+ "0-0-18#0": {
+  "fr": "Quel temps fait-il aujourd'hui ?",
+  "tgt": "Какая погода сегодня?",
+  "ro": "Kakáya pagóda sevódnya?",
+  "lit": "quel · temps · aujourd'hui"
+ },
+ "0-0-18#1": {
+  "fr": "Aujourd'hui, il fait froid.",
+  "tgt": "Сегодня холодно.",
+  "ro": "Sevódnya khóladna.",
+  "lit": "aujourd'hui · froid"
+ },
+ "0-0-18#2": {
+  "fr": "En hiver, il fait très froid à Moscou.",
+  "tgt": "Зимой в Москве очень холодно.",
+  "ro": "Zimóy v Maskvé óchen' khóladna.",
+  "lit": "en hiver · à Moscou · très · froid"
+ },
+ "0-0-18#3": {
+  "fr": "En été, il fait chaud.",
+  "tgt": "Летом жарко.",
+  "ro": "Létam zhárka.",
+  "lit": "en été · chaud"
+ },
+ "0-0-18#4": {
+  "fr": "Il pleut.",
+  "tgt": "Идёт дождь.",
+  "ro": "Idyót dozhd'.",
+  "lit": "il pleut"
+ },
+ "0-0-18#5": {
+  "fr": "Il neige à Saint-Pétersbourg.",
+  "tgt": "В Петербурге идёт снег.",
+  "ro": "F Peterbúrge idyót sneg.",
+  "lit": "à Saint-Pétersbourg · il neige"
+ },
+ "0-0-18#6": {
+  "fr": "Demain, il fera doux.",
+  "tgt": "Завтра будет тепло.",
+  "ro": "Záftra búdet tepló.",
+  "lit": "demain · il fera · doux"
+ },
+ "0-0-18#7": {
+  "fr": "Il fait froid ? Non, il fait doux.",
+  "tgt": "Холодно? Нет, тепло.",
+  "ro": "Khóladna? Net, tepló.",
+  "lit": "froid · non · doux"
+ },
+ "0-0-18#8": {
+  "fr": "Demain, il va pleuvoir ?",
+  "tgt": "Завтра будет дождь?",
+  "ro": "Záftra búdet dozhd'?",
+  "lit": "demain · il y aura · pluie"
+ },
+ "0-0-18#9": {
+  "fr": "Il fait trop chaud.",
+  "tgt": "Слишком жарко.",
+  "ro": "Slíshkam zhárka.",
+  "lit": "trop · chaud"
+ },
+ "0-0-19": {
+  "title": "Je parle un peu russe"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu russe.",
+  "tgt": "Я немного говорю по-русски.",
+  "ro": "Ya nemnóga gavaryú pa-rússki.",
+  "lit": "je · un peu · parler · en russe"
+ },
+ "0-0-19#1": {
+  "fr": "Tu parles français ?",
+  "tgt": "Ты говоришь по-французски?",
+  "ro": "Ty gavarísh pa-frantsúski?",
+  "lit": "tu · parler · en français"
+ },
+ "0-0-19#2": {
+  "fr": "Je ne comprends pas.",
+  "tgt": "Я не понимаю.",
+  "ro": "Ya ne panimáyu.",
+  "lit": "je · ne pas · comprendre"
+ },
+ "0-0-19#3": {
+  "fr": "Plus lentement, s'il vous plaît.",
+  "tgt": "Медленнее, пожалуйста.",
+  "ro": "Médlenneye, pazhálsta.",
+  "lit": "plus lentement · s'il vous plaît"
+ },
+ "0-0-19#4": {
+  "fr": "Excusez-moi, répétez, s'il vous plaît.",
+  "tgt": "Извините, повторите, пожалуйста.",
+  "ro": "Izviníte, paftaríte, pazhálsta.",
+  "lit": "excusez-moi · répétez · s'il vous plaît"
+ },
+ "0-0-19#5": {
+  "fr": "Tu comprends ?",
+  "tgt": "Ты понимаешь?",
+  "ro": "Ty panimáyesh?",
+  "lit": "tu · comprendre"
+ },
+ "0-0-19#6": {
+  "fr": "Oui, je comprends un peu.",
+  "tgt": "Да, я немного понимаю.",
+  "ro": "Da, ya nemnóga panimáyu.",
+  "lit": "oui · je · un peu · comprendre"
+ },
+ "0-0-19#7": {
+  "fr": "Ma femme parle russe.",
+  "tgt": "Моя жена говорит по-русски.",
+  "ro": "Mayá zhená gavarít pa-rússki.",
+  "lit": "ma femme · parler · en russe"
+ },
+ "0-0-19#8": {
+  "fr": "Au revoir !",
+  "tgt": "До свидания!",
+  "ro": "Da svidániya!",
+  "lit": "au revoir"
+ },
+ "0-0-19#9": {
+  "fr": "Merci, au revoir !",
+  "tgt": "Спасибо, до свидания!",
+  "ro": "Spasíba, da svidániya!",
+  "lit": "merci · au revoir"
+ }
+}
