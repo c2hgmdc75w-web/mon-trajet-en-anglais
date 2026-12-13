@@ -793,5 +793,270 @@
   "fr": "Je vais bien, merci.",
   "tgt": "İyiyim, teşekkürler.",
   "lit": "je vais bien · merci"
+ },
+ "0-0-15": {
+  "title": "Ce que j'ai"
+ },
+ "0-0-15#0": {
+  "fr": "J'ai une maison à Moda.",
+  "tgt": "Moda'da evim var.",
+  "lit": "à Moda · ma maison · il y a"
+ },
+ "0-0-15#1": {
+  "fr": "Vous avez une voiture ?",
+  "tgt": "Arabanız var mı?",
+  "lit": "votre voiture · il y a · petit mot de question"
+ },
+ "0-0-15#2": {
+  "fr": "Non, j'ai un vélo.",
+  "tgt": "Hayır, bisikletim var.",
+  "lit": "non · mon vélo · il y a"
+ },
+ "0-0-15#3": {
+  "fr": "La maison est petite.",
+  "tgt": "Ev küçük.",
+  "lit": "la maison · petit"
+ },
+ "0-0-15#4": {
+  "fr": "J'ai le temps.",
+  "tgt": "Zamanım var.",
+  "lit": "mon temps · il y a"
+ },
+ "0-0-15#5": {
+  "fr": "Pardon, je n'ai pas le temps.",
+  "tgt": "Affedersiniz, zamanım yok.",
+  "lit": "pardon · mon temps · il n'y a pas"
+ },
+ "0-0-15#6": {
+  "fr": "Ma maison est grande.",
+  "tgt": "Evim büyük.",
+  "lit": "ma maison · grand"
+ },
+ "0-0-15#7": {
+  "fr": "Vous avez le temps aujourd'hui ?",
+  "tgt": "Bugün zamanınız var mı?",
+  "lit": "aujourd'hui · votre temps · il y a · petit mot de question"
+ },
+ "0-0-15#8": {
+  "fr": "Il y a du thé ?",
+  "tgt": "Çay var mı?",
+  "lit": "du thé · il y a · petit mot de question"
+ },
+ "0-0-15#9": {
+  "fr": "Demain, je n'ai pas le temps.",
+  "tgt": "Yarın zamanım yok.",
+  "lit": "demain · mon temps · il n'y a pas"
+ },
+ "0-0-16": {
+  "title": "Quand ?"
+ },
+ "0-0-16#0": {
+  "fr": "Vous venez quand ?",
+  "tgt": "Ne zaman geliyorsunuz?",
+  "lit": "quand · vous venez"
+ },
+ "0-0-16#1": {
+  "fr": "J'ai le temps samedi.",
+  "tgt": "Cumartesi zamanım var.",
+  "lit": "samedi · mon temps · il y a"
+ },
+ "0-0-16#2": {
+  "fr": "Dimanche, je vais au parc.",
+  "tgt": "Pazar parka gidiyorum.",
+  "lit": "dimanche · au parc · je vais"
+ },
+ "0-0-16#3": {
+  "fr": "Vous rentrez à la maison quand ?",
+  "tgt": "Ne zaman eve gidiyorsunuz?",
+  "lit": "quand · à la maison · vous allez"
+ },
+ "0-0-16#4": {
+  "fr": "J'y vais vendredi.",
+  "tgt": "Cuma gidiyorum.",
+  "lit": "vendredi · je vais"
+ },
+ "0-0-16#5": {
+  "fr": "Le matin, je bois du thé.",
+  "tgt": "Sabah çay içiyorum.",
+  "lit": "le matin · du thé · je bois"
+ },
+ "0-0-16#6": {
+  "fr": "Le soir, je mange des boulettes.",
+  "tgt": "Akşam köfte yiyorum.",
+  "lit": "le soir · des boulettes · je mange"
+ },
+ "0-0-16#7": {
+  "fr": "Ce soir, je n'ai pas le temps.",
+  "tgt": "Bu akşam zamanım yok.",
+  "lit": "ce · le soir · mon temps · il n'y a pas"
+ },
+ "0-0-16#8": {
+  "fr": "À samedi !",
+  "tgt": "Cumartesi görüşürüz!",
+  "lit": "samedi · à bientôt"
+ },
+ "0-0-16#9": {
+  "fr": "Quand ? Demain matin.",
+  "tgt": "Ne zaman? Yarın sabah.",
+  "lit": "quand · demain · le matin"
+ },
+ "0-0-17": {
+  "title": "Visiter Istanbul"
+ },
+ "0-0-17#0": {
+  "fr": "Je veux voir le Bosphore.",
+  "tgt": "Boğaz'ı görmek istiyorum.",
+  "lit": "le Bosphore · voir · je veux"
+ },
+ "0-0-17#1": {
+  "fr": "Le Bosphore est très beau.",
+  "tgt": "Boğaz çok güzel.",
+  "lit": "le Bosphore · très · beau"
+ },
+ "0-0-17#2": {
+  "fr": "Vous voulez voir le musée ?",
+  "tgt": "Müzeyi görmek istiyor musunuz?",
+  "lit": "le musée · voir · vouloir · petit mot de question pour vous"
+ },
+ "0-0-17#3": {
+  "fr": "Demain, je veux voir le musée.",
+  "tgt": "Yarın müzeyi görmek istiyorum.",
+  "lit": "demain · le musée · voir · je veux"
+ },
+ "0-0-17#4": {
+  "fr": "Le musée est très beau.",
+  "tgt": "Müze çok güzel.",
+  "lit": "le musée · très · beau"
+ },
+ "0-0-17#5": {
+  "fr": "Je veux aller à Izmir.",
+  "tgt": "İzmir'e gitmek istiyorum.",
+  "lit": "à Izmir · aller · je veux"
+ },
+ "0-0-17#6": {
+  "fr": "Samedi, je vais à Izmir.",
+  "tgt": "Cumartesi İzmir'e gidiyorum.",
+  "lit": "samedi · à Izmir · je vais"
+ },
+ "0-0-17#7": {
+  "fr": "Vous voulez aller à Izmir ?",
+  "tgt": "İzmir'e gitmek istiyor musunuz?",
+  "lit": "à Izmir · aller · vouloir · petit mot de question pour vous"
+ },
+ "0-0-17#8": {
+  "fr": "Le musée est près.",
+  "tgt": "Müze yakın.",
+  "lit": "le musée · près"
+ },
+ "0-0-17#9": {
+  "fr": "Izmir est belle.",
+  "tgt": "İzmir güzel.",
+  "lit": "Izmir · beau"
+ },
+ "0-0-18": {
+  "title": "Hier"
+ },
+ "0-0-18#0": {
+  "fr": "Hier, je suis allé à Izmir.",
+  "tgt": "Dün İzmir'e gittim.",
+  "lit": "hier · à Izmir · je suis allé"
+ },
+ "0-0-18#1": {
+  "fr": "Vous êtes allé où ?",
+  "tgt": "Nereye gittiniz?",
+  "lit": "vers où · vous êtes allé"
+ },
+ "0-0-18#2": {
+  "fr": "Je suis allé au musée.",
+  "tgt": "Müzeye gittim.",
+  "lit": "au musée · je suis allé"
+ },
+ "0-0-18#3": {
+  "fr": "Il est allé au parc.",
+  "tgt": "O parka gitti.",
+  "lit": "il · au parc · il est allé"
+ },
+ "0-0-18#4": {
+  "fr": "Hier, j'ai bu du thé.",
+  "tgt": "Dün çay içtim.",
+  "lit": "hier · du thé · j'ai bu"
+ },
+ "0-0-18#5": {
+  "fr": "J'ai mangé un kebab.",
+  "tgt": "Kebap yedim.",
+  "lit": "un kebab · j'ai mangé"
+ },
+ "0-0-18#6": {
+  "fr": "C'était très beau.",
+  "tgt": "Çok güzeldi.",
+  "lit": "très · c'était beau"
+ },
+ "0-0-18#7": {
+  "fr": "Vous êtes allé à Izmir ?",
+  "tgt": "İzmir'e gittiniz mi?",
+  "lit": "à Izmir · vous êtes allé · petit mot de question"
+ },
+ "0-0-18#8": {
+  "fr": "Elle est allée au bord de la mer.",
+  "tgt": "O sahile gitti.",
+  "lit": "elle · au bord de la mer · elle est allée"
+ },
+ "0-0-18#9": {
+  "fr": "Hier, il faisait beau.",
+  "tgt": "Dün hava güzeldi.",
+  "lit": "hier · le temps qu'il fait · c'était beau"
+ },
+ "0-0-19": {
+  "title": "Je parle turc !"
+ },
+ "0-0-19#0": {
+  "fr": "J'apprends le turc.",
+  "tgt": "Türkçe öğreniyorum.",
+  "lit": "le turc · j'apprends"
+ },
+ "0-0-19#1": {
+  "fr": "Maintenant, je parle un peu turc.",
+  "tgt": "Artık biraz Türkçe konuşuyorum.",
+  "lit": "désormais · un peu · le turc · je parle"
+ },
+ "0-0-19#2": {
+  "fr": "Vous parlez très bien turc !",
+  "tgt": "Çok iyi Türkçe konuşuyorsunuz!",
+  "lit": "très · bien · le turc · vous parlez"
+ },
+ "0-0-19#3": {
+  "fr": "Encore une fois, s'il vous plaît.",
+  "tgt": "Tekrar, lütfen.",
+  "lit": "encore une fois · s'il vous plaît"
+ },
+ "0-0-19#4": {
+  "fr": "Plus lentement, s'il vous plaît.",
+  "tgt": "Daha yavaş, lütfen.",
+  "lit": "encore · lentement · s'il vous plaît"
+ },
+ "0-0-19#5": {
+  "fr": "Oui, maintenant je comprends.",
+  "tgt": "Evet, artık anlıyorum.",
+  "lit": "oui · désormais · je comprends"
+ },
+ "0-0-19#6": {
+  "fr": "Elle apprend le turc.",
+  "tgt": "O Türkçe öğreniyor.",
+  "lit": "elle · le turc · apprendre"
+ },
+ "0-0-19#7": {
+  "fr": "Vous apprenez le turc ?",
+  "tgt": "Türkçe öğreniyor musunuz?",
+  "lit": "le turc · apprendre · petit mot de question pour vous"
+ },
+ "0-0-19#8": {
+  "fr": "À bientôt à Izmir !",
+  "tgt": "İzmir'de görüşürüz!",
+  "lit": "à Izmir · à bientôt"
+ },
+ "0-0-19#9": {
+  "fr": "Merci, au revoir !",
+  "tgt": "Teşekkürler, hoşça kalın!",
+  "lit": "merci · au revoir"
  }
 }

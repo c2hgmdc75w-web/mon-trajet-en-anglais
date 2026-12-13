@@ -15,7 +15,7 @@
 //    travaillée dans la partie Oreille (oreille_tr.js), avec les sons ı, ü, ö ;
 //  - UN SEUL NIVEAU DE POLITESSE : le vouvoiement (siz, -sınız), celui qu'on emploie avec le
 //    serveur, le marchand, le passant, et celui des modules 2 et 3 (qui présentent le tutoiement
-//    en leçon 3.8, « Tutoyer ses nouveaux amis »). Aucune forme de « sen » (contrôlé) ;
+//    au module 3, leçon 8, « Tutoyer ses nouveaux amis »). Aucune forme de « sen » (contrôlé) ;
 //  - un seul mot pour il et elle (« o ») ; pas d'article ; pas de genre, même au passé ;
 //  - aucune lettre turque dans une ligne française (elle serait lue par la voix française) :
 //    Istanbul, Izmir, Moda s'écrivent sans lettre turque en français.
