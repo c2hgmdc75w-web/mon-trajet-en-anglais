@@ -943,5 +943,320 @@
   "tgt": "दही ठंडा है।",
   "ro": "Dahī ṭhaṇḍā hai.",
   "lit": "yaourt · froid · est"
+ },
+ "0-0-15": {
+  "title": "Trop de monde !"
+ },
+ "0-0-15#0": {
+  "fr": "C'est trop cher.",
+  "tgt": "यह बहुत ज़्यादा महँगा है।",
+  "ro": "Yah bahut zyādā mahaṃgā hai.",
+  "lit": "ceci · très · trop · cher · est"
+ },
+ "0-0-15#1": {
+  "fr": "La chambre est petite.",
+  "tgt": "कमरा छोटा है।",
+  "ro": "Kamrā chhoṭā hai.",
+  "lit": "chambre · petit · est"
+ },
+ "0-0-15#2": {
+  "fr": "Le kourta est trop grand.",
+  "tgt": "कुर्ता बहुत ज़्यादा बड़ा है।",
+  "ro": "Kurtā bahut zyādā baṛā hai.",
+  "lit": "kourta · très · trop · grand · est"
+ },
+ "0-0-15#3": {
+  "fr": "Il y a beaucoup de monde.",
+  "tgt": "बहुत भीड़ है।",
+  "ro": "Bahut bhīṛ hai.",
+  "lit": "très · foule · est"
+ },
+ "0-0-15#4": {
+  "fr": "À Chandni Chowk, il y a trop de monde.",
+  "tgt": "चाँदनी चौक में बहुत ज़्यादा भीड़ है।",
+  "ro": "Chāṃdnī Chauk meṃ bahut zyādā bhīṛ hai.",
+  "lit": "Chandni Chowk · dans · très · trop · foule · est"
+ },
+ "0-0-15#5": {
+  "fr": "C'est petit, mais c'est bien.",
+  "tgt": "छोटा है, लेकिन अच्छा है।",
+  "ro": "Chhoṭā hai, lekin achchhā hai.",
+  "lit": "petit · est · mais · bien · est"
+ },
+ "0-0-15#6": {
+  "fr": "Il y a trop de bruit.",
+  "tgt": "बहुत ज़्यादा शोर है।",
+  "ro": "Bahut zyādā shor hai.",
+  "lit": "très · trop · bruit · est"
+ },
+ "0-0-15#7": {
+  "fr": "La ruelle est calme.",
+  "tgt": "गली शांत है।",
+  "ro": "Galī shānt hai.",
+  "lit": "ruelle · calme · est"
+ },
+ "0-0-15#8": {
+  "fr": "L'hôtel est grand, mais il est cher.",
+  "tgt": "होटल बड़ा है, लेकिन महँगा है।",
+  "ro": "Hoṭal baṛā hai, lekin mahaṃgā hai.",
+  "lit": "hôtel · grand · est · mais · cher · est"
+ },
+ "0-0-15#9": {
+  "fr": "Le parc est très calme.",
+  "tgt": "पार्क बहुत शांत है।",
+  "ro": "Pārk bahut shānt hai.",
+  "lit": "parc · très · calme · est"
+ },
+ "0-0-16": {
+  "title": "Celui-ci ou celui-là ?"
+ },
+ "0-0-16#0": {
+  "fr": "Je prends celui-ci.",
+  "tgt": "मैं यह वाला लूँगा।",
+  "ro": "Maiṃ yah vālā lūṃgā.",
+  "lit": "je · ce · celui · prendre"
+ },
+ "0-0-16#1": {
+  "fr": "Lequel voulez-vous ?",
+  "tgt": "आपको कौन सा चाहिए?",
+  "ro": "Āpko kaun sā chāhie?",
+  "lit": "à vous · lequel · il faut"
+ },
+ "0-0-16#2": {
+  "fr": "Celui-là est rouge.",
+  "tgt": "वह वाला लाल है।",
+  "ro": "Vah vālā lāl hai.",
+  "lit": "ce · celui · rouge · est"
+ },
+ "0-0-16#3": {
+  "fr": "Montrez celui-là, s'il vous plaît.",
+  "tgt": "वह वाला दिखाइए।",
+  "ro": "Vah vālā dikhāie.",
+  "lit": "ce · celui · montrez"
+ },
+ "0-0-16#4": {
+  "fr": "Vous avez un kourta bleu ?",
+  "tgt": "क्या आपके पास नीला कुर्ता है?",
+  "ro": "Kyā āpke pās nīlā kurtā hai?",
+  "lit": "petit mot de question · près de vous · bleu · kourta · est"
+ },
+ "0-0-16#5": {
+  "fr": "Montrez un autre kourta, s'il vous plaît.",
+  "tgt": "दूसरा कुर्ता दिखाइए।",
+  "ro": "Dūsrā kurtā dikhāie.",
+  "lit": "un autre · kourta · montrez"
+ },
+ "0-0-16#6": {
+  "fr": "Le kourta blanc coûte combien ?",
+  "tgt": "सफ़ेद कुर्ता कितने का है?",
+  "ro": "Safed kurtā kitne kā hai?",
+  "lit": "blanc · kourta · combien · est"
+ },
+ "0-0-16#7": {
+  "fr": "Je prends le rouge.",
+  "tgt": "मैं लाल वाला लूँगा।",
+  "ro": "Maiṃ lāl vālā lūṃgā.",
+  "lit": "je · rouge · celui · prendre"
+ },
+ "0-0-16#8": {
+  "fr": "Celui-ci est trop cher.",
+  "tgt": "यह वाला बहुत ज़्यादा महँगा है।",
+  "ro": "Yah vālā bahut zyādā mahaṃgā hai.",
+  "lit": "ce · celui · très · trop · cher · est"
+ },
+ "0-0-16#9": {
+  "fr": "Quelle couleur ?",
+  "tgt": "कौन सा रंग?",
+  "ro": "Kaun sā rang?",
+  "lit": "lequel · couleur"
+ },
+ "0-0-17": {
+  "title": "À l'hôtel, avant Agra"
+ },
+ "0-0-17#0": {
+  "fr": "Je reste deux nuits.",
+  "tgt": "मैं दो रात रुकूँगा।",
+  "ro": "Maiṃ do rāt rukūṃgā.",
+  "lit": "je · deux · nuit · rester"
+ },
+ "0-0-17#1": {
+  "fr": "Il y a le petit-déjeuner ?",
+  "tgt": "क्या नाश्ता है?",
+  "ro": "Kyā nāshtā hai?",
+  "lit": "petit mot de question · petit-déjeuner · est"
+ },
+ "0-0-17#2": {
+  "fr": "La clé, s'il vous plaît.",
+  "tgt": "चाबी दीजिए।",
+  "ro": "Chābī dījie.",
+  "lit": "clé · donnez"
+ },
+ "0-0-17#3": {
+  "fr": "Il y a le wifi dans la chambre ?",
+  "tgt": "क्या कमरे में वाई-फ़ाई है?",
+  "ro": "Kyā kamre meṃ vāī-fāī hai?",
+  "lit": "petit mot de question · dans la chambre · wifi · est"
+ },
+ "0-0-17#4": {
+  "fr": "Il me faut une chambre.",
+  "tgt": "मुझे एक कमरा चाहिए।",
+  "ro": "Mujhe ek kamrā chāhie.",
+  "lit": "à moi · un · chambre · il faut"
+ },
+ "0-0-17#5": {
+  "fr": "Après, je vais à Agra.",
+  "tgt": "बाद में मैं आगरा जा रहा हूँ।",
+  "ro": "Bād meṃ maiṃ Āgrā jā rahā hūṃ.",
+  "lit": "après · je · Agra · aller"
+ },
+ "0-0-17#6": {
+  "fr": "Le petit-déjeuner est délicieux.",
+  "tgt": "नाश्ता स्वादिष्ट है।",
+  "ro": "Nāshtā svādiṣṭ hai.",
+  "lit": "petit-déjeuner · délicieux · est"
+ },
+ "0-0-17#7": {
+  "fr": "Il n'y a pas de wifi.",
+  "tgt": "वाई-फ़ाई नहीं है।",
+  "ro": "Vāī-fāī nahīṃ hai.",
+  "lit": "wifi · ne pas · est"
+ },
+ "0-0-17#8": {
+  "fr": "Nous restons trois nuits.",
+  "tgt": "हम तीन रात रुकेंगे।",
+  "ro": "Ham tīn rāt rukeṃge.",
+  "lit": "nous · trois · nuit · rester"
+ },
+ "0-0-17#9": {
+  "fr": "Demain, nous allons à Agra.",
+  "tgt": "कल हम आगरा जा रहे हैं।",
+  "ro": "Kal ham Āgrā jā rahe haiṃ.",
+  "lit": "demain · nous · Agra · aller"
+ },
+ "0-0-18": {
+  "title": "La pluie et la chaleur"
+ },
+ "0-0-18#0": {
+  "fr": "Quel temps fait-il ?",
+  "tgt": "मौसम कैसा है?",
+  "ro": "Mausam kaisā hai?",
+  "lit": "temps · comment · est"
+ },
+ "0-0-18#1": {
+  "fr": "Il fait très chaud.",
+  "tgt": "बहुत गर्मी है।",
+  "ro": "Bahut garmī hai.",
+  "lit": "très · chaleur · est"
+ },
+ "0-0-18#2": {
+  "fr": "Il pleut.",
+  "tgt": "बारिश हो रही है।",
+  "ro": "Bārish ho rahī hai.",
+  "lit": "pluie · se fait"
+ },
+ "0-0-18#3": {
+  "fr": "Aujourd'hui, il fait froid.",
+  "tgt": "आज ठंड है।",
+  "ro": "Āj ṭhaṇḍ hai.",
+  "lit": "aujourd'hui · froid · est"
+ },
+ "0-0-18#4": {
+  "fr": "Il y a du soleil.",
+  "tgt": "धूप है।",
+  "ro": "Dhūp hai.",
+  "lit": "soleil · est"
+ },
+ "0-0-18#5": {
+  "fr": "J'ai un parapluie.",
+  "tgt": "मेरे पास छाता है।",
+  "ro": "Mere pās chhātā hai.",
+  "lit": "près de moi · parapluie · est"
+ },
+ "0-0-18#6": {
+  "fr": "Aujourd'hui aussi, il pleut.",
+  "tgt": "आज भी बारिश हो रही है।",
+  "ro": "Āj bhī bārish ho rahī hai.",
+  "lit": "aujourd'hui · aussi · pluie · se fait"
+ },
+ "0-0-18#7": {
+  "fr": "Aujourd'hui, il fait beau.",
+  "tgt": "आज मौसम अच्छा है।",
+  "ro": "Āj mausam achchhā hai.",
+  "lit": "aujourd'hui · temps · bien · est"
+ },
+ "0-0-18#8": {
+  "fr": "Vous avez un parapluie ?",
+  "tgt": "क्या आपके पास छाता है?",
+  "ro": "Kyā āpke pās chhātā hai?",
+  "lit": "petit mot de question · près de vous · parapluie · est"
+ },
+ "0-0-18#9": {
+  "fr": "Il fait chaud, mais il pleut.",
+  "tgt": "गर्मी है, लेकिन बारिश हो रही है।",
+  "ro": "Garmī hai, lekin bārish ho rahī hai.",
+  "lit": "chaleur · est · mais · pluie · se fait"
+ },
+ "0-0-19": {
+  "title": "Parler hindi"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu hindi.",
+  "tgt": "मैं थोड़ी हिंदी बोलता हूँ।",
+  "ro": "Maiṃ thoṛī hindī boltā hūṃ.",
+  "lit": "je · un peu · hindi · parler"
+ },
+ "0-0-19#1": {
+  "fr": "Vous parlez anglais ?",
+  "tgt": "क्या आप अंग्रेज़ी बोलते हैं?",
+  "ro": "Kyā āp angrezī bolte haiṃ?",
+  "lit": "petit mot de question · vous · anglais · parler"
+ },
+ "0-0-19#2": {
+  "fr": "Parlez lentement, s'il vous plaît.",
+  "tgt": "धीरे बोलिए।",
+  "ro": "Dhīre bolie.",
+  "lit": "lentement · parlez"
+ },
+ "0-0-19#3": {
+  "fr": "Encore une fois, s'il vous plaît.",
+  "tgt": "फिर से बोलिए।",
+  "ro": "Phir se bolie.",
+  "lit": "encore une fois · parlez"
+ },
+ "0-0-19#4": {
+  "fr": "Je comprends un peu.",
+  "tgt": "मैं थोड़ा समझता हूँ।",
+  "ro": "Maiṃ thoṛā samajhtā hūṃ.",
+  "lit": "je · un peu · comprendre"
+ },
+ "0-0-19#5": {
+  "fr": "Ma femme parle anglais.",
+  "tgt": "मेरी पत्नी अंग्रेज़ी बोलती है।",
+  "ro": "Merī patnī angrezī boltī hai.",
+  "lit": "ma · épouse · anglais · parler"
+ },
+ "0-0-19#6": {
+  "fr": "Vous comprenez ?",
+  "tgt": "क्या आप समझते हैं?",
+  "ro": "Kyā āp samajhte haiṃ?",
+  "lit": "petit mot de question · vous · comprendre"
+ },
+ "0-0-19#7": {
+  "fr": "Je ne parle pas anglais.",
+  "tgt": "मैं अंग्रेज़ी नहीं बोलता।",
+  "ro": "Maiṃ angrezī nahīṃ boltā.",
+  "lit": "je · anglais · ne pas · parler"
+ },
+ "0-0-19#8": {
+  "fr": "Merci beaucoup, à bientôt !",
+  "tgt": "बहुत धन्यवाद, फिर मिलेंगे!",
+  "ro": "Bahut dhanyavād, phir mileṃge!",
+  "lit": "très · merci · à bientôt"
+ },
+ "0-0-19#9": {
+  "fr": "Je parle hindi avec Priya.",
+  "tgt": "मैं प्रिया के साथ हिंदी बोलता हूँ।",
+  "ro": "Maiṃ Priyā ke sāth hindī boltā hūṃ.",
+  "lit": "je · Priya · avec · hindi · parler"
  }
 }

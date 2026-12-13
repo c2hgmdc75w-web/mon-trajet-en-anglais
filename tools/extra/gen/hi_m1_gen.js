@@ -67,7 +67,7 @@ function build(n) {
     for (const st of part.s) {
       const [k, ...a] = st;
       if (k === 'w') { const [ja, intro, ...rem] = a; F(intro || `${ORD[wordNo]} mot nouveau.`); wordNo++; J(ja, ro(ja)); W(2.5); J(ja, ro(ja)); W(2.5); rem.forEach(F); }
-      else if (k === 'j') { for (const ja of a) J(ja, ro(ja)); }
+      else if (k === 'j') { for (const ja of a) J(ja, roOf(D, ja) || tr(ja)); }
       else if (k === 'm') model(ref(a[0]), true, a[1]);
       else if (k === 'M') model(ref(a[0]), false, a[1]);
       else if (k === 'd') drill(a);
