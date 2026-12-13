@@ -313,5 +313,320 @@
   "tgt": "पॉल प्रिया के साथ स्टेशन जा रहा है।",
   "ro": "Pôl Priyā ke sāth sṭeshan jā rahā hai.",
   "lit": "Paul · Priya · avec · gare · aller"
+ },
+ "0-0-5": {
+  "title": "Un thé, s'il vous plaît"
+ },
+ "0-0-5#0": {
+  "fr": "Je bois du thé.",
+  "tgt": "मैं चाय पीता हूँ।",
+  "ro": "Maiṃ chāy pītā hūṃ.",
+  "lit": "je · thé · boire"
+ },
+ "0-0-5#1": {
+  "fr": "Vous buvez du café ?",
+  "tgt": "क्या आप कॉफ़ी पीते हैं?",
+  "ro": "Kyā āp kôfī pīte haiṃ?",
+  "lit": "petit mot de question · vous · café · boire"
+ },
+ "0-0-5#2": {
+  "fr": "Je veux de l'eau.",
+  "tgt": "मुझे पानी चाहिए।",
+  "ro": "Mujhe pānī chāhie.",
+  "lit": "à moi · eau · il faut"
+ },
+ "0-0-5#3": {
+  "fr": "Un thé, s'il vous plaît.",
+  "tgt": "एक चाय दीजिए।",
+  "ro": "Ek chāy dījie.",
+  "lit": "un · thé · donnez"
+ },
+ "0-0-5#4": {
+  "fr": "Non merci, je ne veux pas de café.",
+  "tgt": "नहीं, धन्यवाद। मुझे कॉफ़ी नहीं चाहिए।",
+  "ro": "Nahīṃ, dhanyavād. Mujhe kôfī nahīṃ chāhie.",
+  "lit": "non · merci · à moi · café · ne pas · il faut"
+ },
+ "0-0-5#5": {
+  "fr": "Nous buvons du thé.",
+  "tgt": "हम चाय पीते हैं।",
+  "ro": "Ham chāy pīte haiṃ.",
+  "lit": "nous · thé · boire"
+ },
+ "0-0-5#6": {
+  "fr": "De l'eau, s'il vous plaît.",
+  "tgt": "पानी दीजिए।",
+  "ro": "Pānī dījie.",
+  "lit": "eau · donnez"
+ },
+ "0-0-5#7": {
+  "fr": "Vous voulez du thé ?",
+  "tgt": "क्या आपको चाय चाहिए?",
+  "ro": "Kyā āpko chāy chāhie?",
+  "lit": "petit mot de question · à vous · thé · il faut"
+ },
+ "0-0-5#8": {
+  "fr": "Je ne bois pas de café.",
+  "tgt": "मैं कॉफ़ी नहीं पीता।",
+  "ro": "Maiṃ kôfī nahīṃ pītā.",
+  "lit": "je · café · ne pas · boire"
+ },
+ "0-0-5#9": {
+  "fr": "Ma femme veut un café.",
+  "tgt": "मेरी पत्नी को एक कॉफ़ी चाहिए।",
+  "ro": "Merī patnī ko ek kôfī chāhie.",
+  "lit": "ma · épouse · à · un · café · il faut"
+ },
+ "0-0-6": {
+  "title": "C'est chaud, c'est cher"
+ },
+ "0-0-6#0": {
+  "fr": "Le thé est très chaud.",
+  "tgt": "चाय बहुत गरम है।",
+  "ro": "Chāy bahut garam hai.",
+  "lit": "thé · très · chaud · est"
+ },
+ "0-0-6#1": {
+  "fr": "L'eau est froide.",
+  "tgt": "पानी ठंडा है।",
+  "ro": "Pānī ṭhaṇḍā hai.",
+  "lit": "eau · froid · est"
+ },
+ "0-0-6#2": {
+  "fr": "C'est cher.",
+  "tgt": "यह महँगा है।",
+  "ro": "Yah mahaṃgā hai.",
+  "lit": "ceci · cher · est"
+ },
+ "0-0-6#3": {
+  "fr": "Ce n'est pas cher.",
+  "tgt": "यह महँगा नहीं है।",
+  "ro": "Yah mahaṃgā nahīṃ hai.",
+  "lit": "ceci · cher · ne pas · est"
+ },
+ "0-0-6#4": {
+  "fr": "C'est bon marché.",
+  "tgt": "यह सस्ता है।",
+  "ro": "Yah sastā hai.",
+  "lit": "ceci · bon marché · est"
+ },
+ "0-0-6#5": {
+  "fr": "Le repas est délicieux.",
+  "tgt": "खाना स्वादिष्ट है।",
+  "ro": "Khānā svādiṣṭ hai.",
+  "lit": "repas · délicieux · est"
+ },
+ "0-0-6#6": {
+  "fr": "C'est très bien.",
+  "tgt": "यह बहुत अच्छा है।",
+  "ro": "Yah bahut achchhā hai.",
+  "lit": "ceci · très · bien · est"
+ },
+ "0-0-6#7": {
+  "fr": "Le café est chaud ?",
+  "tgt": "क्या कॉफ़ी गरम है?",
+  "ro": "Kyā kôfī garam hai?",
+  "lit": "petit mot de question · café · chaud · est"
+ },
+ "0-0-6#8": {
+  "fr": "D'accord, merci.",
+  "tgt": "ठीक है, धन्यवाद।",
+  "ro": "Ṭhīk hai, dhanyavād.",
+  "lit": "bien · est · merci"
+ },
+ "0-0-6#9": {
+  "fr": "Le repas n'est pas cher.",
+  "tgt": "खाना महँगा नहीं है।",
+  "ro": "Khānā mahaṃgā nahīṃ hai.",
+  "lit": "repas · cher · ne pas · est"
+ },
+ "0-0-7": {
+  "title": "Au marché de Chandni Chowk"
+ },
+ "0-0-7#0": {
+  "fr": "Ça coûte combien ?",
+  "tgt": "यह कितने का है?",
+  "ro": "Yah kitne kā hai?",
+  "lit": "ceci · combien · est"
+ },
+ "0-0-7#1": {
+  "fr": "Cent roupies.",
+  "tgt": "सौ रुपये।",
+  "ro": "Sau rupaye.",
+  "lit": "cent · roupies"
+ },
+ "0-0-7#2": {
+  "fr": "Le kourta coûte combien ?",
+  "tgt": "कुर्ता कितने का है?",
+  "ro": "Kurtā kitne kā hai?",
+  "lit": "kourta · combien · est"
+ },
+ "0-0-7#3": {
+  "fr": "Je prends ce kourta.",
+  "tgt": "मैं यह कुर्ता लूँगा।",
+  "ro": "Maiṃ yah kurtā lūṃgā.",
+  "lit": "je · ce · kourta · prendre"
+ },
+ "0-0-7#4": {
+  "fr": "C'est très cher.",
+  "tgt": "यह बहुत महँगा है।",
+  "ro": "Yah bahut mahaṃgā hai.",
+  "lit": "ceci · très · cher · est"
+ },
+ "0-0-7#5": {
+  "fr": "La mangue coûte combien ?",
+  "tgt": "आम कितने का है?",
+  "ro": "Ām kitne kā hai?",
+  "lit": "mangue · combien · est"
+ },
+ "0-0-7#6": {
+  "fr": "Je prends la mangue.",
+  "tgt": "मैं आम लूँगा।",
+  "ro": "Maiṃ ām lūṃgā.",
+  "lit": "je · mangue · prendre"
+ },
+ "0-0-7#7": {
+  "fr": "La boutique est à Chandni Chowk.",
+  "tgt": "दुकान चाँदनी चौक में है।",
+  "ro": "Dukān Chāṃdnī Chauk meṃ hai.",
+  "lit": "boutique · Chandni Chowk · dans · est"
+ },
+ "0-0-7#8": {
+  "fr": "Ce kourta est beau.",
+  "tgt": "यह कुर्ता सुंदर है।",
+  "ro": "Yah kurtā sundar hai.",
+  "lit": "ce · kourta · beau · est"
+ },
+ "0-0-7#9": {
+  "fr": "Non merci, je ne prends pas.",
+  "tgt": "नहीं, धन्यवाद। मैं नहीं लूँगा।",
+  "ro": "Nahīṃ, dhanyavād. Maiṃ nahīṃ lūṃgā.",
+  "lit": "non · merci · je · ne pas · prendre"
+ },
+ "0-0-8": {
+  "title": "Compter : deux thés et trois samosas"
+ },
+ "0-0-8#0": {
+  "fr": "Deux thés, s'il vous plaît.",
+  "tgt": "दो चाय दीजिए।",
+  "ro": "Do chāy dījie.",
+  "lit": "deux · thé · donnez"
+ },
+ "0-0-8#1": {
+  "fr": "Trois samosas, s'il vous plaît.",
+  "tgt": "तीन समोसे दीजिए।",
+  "ro": "Tīn samose dījie.",
+  "lit": "trois · samosas · donnez"
+ },
+ "0-0-8#2": {
+  "fr": "Un samosa coûte combien ?",
+  "tgt": "एक समोसा कितने का है?",
+  "ro": "Ek samosā kitne kā hai?",
+  "lit": "un · samosa · combien · est"
+ },
+ "0-0-8#3": {
+  "fr": "Dix roupies.",
+  "tgt": "दस रुपये।",
+  "ro": "Das rupaye.",
+  "lit": "dix · roupies"
+ },
+ "0-0-8#4": {
+  "fr": "Deux thés et quatre samosas.",
+  "tgt": "दो चाय और चार समोसे।",
+  "ro": "Do chāy aur chār samose.",
+  "lit": "deux · thé · et · quatre · samosas"
+ },
+ "0-0-8#5": {
+  "fr": "Vingt roupies, s'il vous plaît.",
+  "tgt": "बीस रुपये दीजिए।",
+  "ro": "Bīs rupaye dījie.",
+  "lit": "vingt · roupies · donnez"
+ },
+ "0-0-8#6": {
+  "fr": "Cinquante roupies.",
+  "tgt": "पचास रुपये।",
+  "ro": "Pachās rupaye.",
+  "lit": "cinquante · roupies"
+ },
+ "0-0-8#7": {
+  "fr": "Seulement cinq roupies ?",
+  "tgt": "सिर्फ़ पाँच रुपये?",
+  "ro": "Sirf pāṃch rupaye?",
+  "lit": "seulement · cinq · roupies"
+ },
+ "0-0-8#8": {
+  "fr": "Je prends deux mangues.",
+  "tgt": "मैं दो आम लूँगा।",
+  "ro": "Maiṃ do ām lūṃgā.",
+  "lit": "je · deux · mangue · prendre"
+ },
+ "0-0-8#9": {
+  "fr": "Cinq thés, s'il vous plaît.",
+  "tgt": "पाँच चाय दीजिए।",
+  "ro": "Pāṃch chāy dījie.",
+  "lit": "cinq · thé · donnez"
+ },
+ "0-0-9": {
+  "title": "Dal et roti au restaurant"
+ },
+ "0-0-9#0": {
+  "fr": "Je mange du dal.",
+  "tgt": "मैं दाल खाता हूँ।",
+  "ro": "Maiṃ dāl khātā hūṃ.",
+  "lit": "je · dal · manger"
+ },
+ "0-0-9#1": {
+  "fr": "Une roti, s'il vous plaît.",
+  "tgt": "एक रोटी दीजिए।",
+  "ro": "Ek roṭī dījie.",
+  "lit": "un · roti · donnez"
+ },
+ "0-0-9#2": {
+  "fr": "Du riz et du dal, s'il vous plaît.",
+  "tgt": "चावल और दाल दीजिए।",
+  "ro": "Chāval aur dāl dījie.",
+  "lit": "riz · et · dal · donnez"
+ },
+ "0-0-9#3": {
+  "fr": "Je ne mange pas de piment.",
+  "tgt": "मैं मिर्च नहीं खाता।",
+  "ro": "Maiṃ mirch nahīṃ khātā.",
+  "lit": "je · piment · ne pas · manger"
+ },
+ "0-0-9#4": {
+  "fr": "L'addition, s'il vous plaît.",
+  "tgt": "बिल लाइए।",
+  "ro": "Bil lāie.",
+  "lit": "addition · apportez"
+ },
+ "0-0-9#5": {
+  "fr": "Apportez de l'eau, s'il vous plaît.",
+  "tgt": "पानी लाइए।",
+  "ro": "Pānī lāie.",
+  "lit": "eau · apportez"
+ },
+ "0-0-9#6": {
+  "fr": "Vous mangez du riz ?",
+  "tgt": "क्या आप चावल खाते हैं?",
+  "ro": "Kyā āp chāval khāte haiṃ?",
+  "lit": "petit mot de question · vous · riz · manger"
+ },
+ "0-0-9#7": {
+  "fr": "Le dal est délicieux.",
+  "tgt": "दाल स्वादिष्ट है।",
+  "ro": "Dāl svādiṣṭ hai.",
+  "lit": "dal · délicieux · est"
+ },
+ "0-0-9#8": {
+  "fr": "Encore une roti, s'il vous plaît.",
+  "tgt": "एक और रोटी दीजिए।",
+  "ro": "Ek aur roṭī dījie.",
+  "lit": "un · encore · roti · donnez"
+ },
+ "0-0-9#9": {
+  "fr": "Un peu de riz, s'il vous plaît.",
+  "tgt": "थोड़ा चावल दीजिए।",
+  "ro": "Thoṛā chāval dījie.",
+  "lit": "un peu · riz · donnez"
  }
 }
