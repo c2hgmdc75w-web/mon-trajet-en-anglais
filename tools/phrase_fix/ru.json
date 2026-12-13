@@ -943,5 +943,320 @@
   "tgt": "Вкусно, спасибо.",
   "ro": "Fkúsna, spasíba.",
   "lit": "bon · merci"
+ },
+ "0-0-15": {
+  "title": "C'est trop cher !"
+ },
+ "0-0-15#0": {
+  "fr": "C'est trop cher.",
+  "tgt": "Это слишком дорого.",
+  "ro": "Éta slíshkam dóraga.",
+  "lit": "c'est · trop · cher"
+ },
+ "0-0-15#1": {
+  "fr": "C'est trop épicé.",
+  "tgt": "Это слишком остро.",
+  "ro": "Éta slíshkam óstra.",
+  "lit": "c'est · trop · épicé"
+ },
+ "0-0-15#2": {
+  "fr": "C'est un peu sucré.",
+  "tgt": "Немного сладко.",
+  "ro": "Nemnóga slátka.",
+  "lit": "un peu · sucré"
+ },
+ "0-0-15#3": {
+  "fr": "Il est déjà tard.",
+  "tgt": "Уже поздно.",
+  "ro": "Uzhé pózna.",
+  "lit": "déjà · tard"
+ },
+ "0-0-15#4": {
+  "fr": "C'est trop tôt.",
+  "tgt": "Слишком рано.",
+  "ro": "Slíshkam rána.",
+  "lit": "trop · tôt"
+ },
+ "0-0-15#5": {
+  "fr": "Je mange peu.",
+  "tgt": "Я мало ем.",
+  "ro": "Ya mála yem.",
+  "lit": "je · peu · manger"
+ },
+ "0-0-15#6": {
+  "fr": "Tu bois beaucoup de café.",
+  "tgt": "Ты пьёшь много кофе.",
+  "ro": "Ty p'yosh mnóga kófe.",
+  "lit": "tu · boire · beaucoup · café"
+ },
+ "0-0-15#7": {
+  "fr": "Ce n'est pas trop loin ?",
+  "tgt": "Это не слишком далеко?",
+  "ro": "Éta ne slíshkam dalekó?",
+  "lit": "c'est · ne pas · trop · loin"
+ },
+ "0-0-15#8": {
+  "fr": "Il travaille beaucoup.",
+  "tgt": "Он много работает.",
+  "ro": "On mnóga rabótayet.",
+  "lit": "il · beaucoup · travailler"
+ },
+ "0-0-15#9": {
+  "fr": "Il est déjà trop tard ?",
+  "tgt": "Уже слишком поздно?",
+  "ro": "Uzhé slíshkam pózna?",
+  "lit": "déjà · trop · tard"
+ },
+ "0-0-16": {
+  "title": "Celui-ci ou celui-là ?"
+ },
+ "0-0-16#0": {
+  "fr": "Lequel tu veux ?",
+  "tgt": "Какой ты хочешь?",
+  "ro": "Kakóy ty khóchesh?",
+  "lit": "lequel · tu · vouloir"
+ },
+ "0-0-16#1": {
+  "fr": "Je prends celui-ci.",
+  "tgt": "Я возьму этот.",
+  "ro": "Ya vaz'mú état.",
+  "lit": "je · prendre · celui-ci"
+ },
+ "0-0-16#2": {
+  "fr": "Celui-là, c'est mieux.",
+  "tgt": "Тот лучше.",
+  "ro": "Tot lútshe.",
+  "lit": "celui-là · mieux"
+ },
+ "0-0-16#3": {
+  "fr": "Tu choisis quoi ?",
+  "tgt": "Что ты выбираешь?",
+  "ro": "Shto ty vybiráyesh?",
+  "lit": "quoi · tu · choisir"
+ },
+ "0-0-16#4": {
+  "fr": "Je choisis le bortsch.",
+  "tgt": "Я выбираю борщ.",
+  "ro": "Ya vybiráyu borshch.",
+  "lit": "je · choisir · bortsch"
+ },
+ "0-0-16#5": {
+  "fr": "Ce thé ou ce café ?",
+  "tgt": "Этот чай или этот кофе?",
+  "ro": "État chay íli état kófe?",
+  "lit": "ce · thé · ou · ce · café"
+ },
+ "0-0-16#6": {
+  "fr": "Quelle soupe ?",
+  "tgt": "Какой суп?",
+  "ro": "Kakóy sup?",
+  "lit": "quel · soupe"
+ },
+ "0-0-16#7": {
+  "fr": "Je prends cette soupe.",
+  "tgt": "Я возьму этот суп.",
+  "ro": "Ya vaz'mú état sup.",
+  "lit": "je · prendre · ce · soupe"
+ },
+ "0-0-16#8": {
+  "fr": "Le thé, c'est mieux.",
+  "tgt": "Чай лучше.",
+  "ro": "Chay lútshe.",
+  "lit": "thé · mieux"
+ },
+ "0-0-16#9": {
+  "fr": "Je prends celui-là, merci.",
+  "tgt": "Я возьму тот, спасибо.",
+  "ro": "Ya vaz'mú tot, spasíba.",
+  "lit": "je · prendre · celui-là · merci"
+ },
+ "0-0-17": {
+  "title": "J'aime Moscou, j'aime l'hôtel"
+ },
+ "0-0-17#0": {
+  "fr": "J'aime le thé.",
+  "tgt": "Я люблю чай.",
+  "ro": "Ya lyublyú chay.",
+  "lit": "je · aimer · thé"
+ },
+ "0-0-17#1": {
+  "fr": "Tu aimes le café ?",
+  "tgt": "Ты любишь кофе?",
+  "ro": "Ty lyúbish kófe?",
+  "lit": "tu · aimer · café"
+ },
+ "0-0-17#2": {
+  "fr": "J'habite à l'hôtel.",
+  "tgt": "Я живу в гостинице.",
+  "ro": "Ya zhivú v gastínitse.",
+  "lit": "je · habiter · à l'hôtel"
+ },
+ "0-0-17#3": {
+  "fr": "À l'hôtel, c'est calme ?",
+  "tgt": "В гостинице тихо?",
+  "ro": "V gastínitse tíkha?",
+  "lit": "à l'hôtel · calme"
+ },
+ "0-0-17#4": {
+  "fr": "Ici, c'est bruyant.",
+  "tgt": "Здесь шумно.",
+  "ro": "Zdes' shúmna.",
+  "lit": "ici · bruyant"
+ },
+ "0-0-17#5": {
+  "fr": "Elle habite dans un appartement.",
+  "tgt": "Она живёт в квартире.",
+  "ro": "Aná zhivyót f kvartíre.",
+  "lit": "elle · habiter · dans un appartement"
+ },
+ "0-0-17#6": {
+  "fr": "C'est très pratique.",
+  "tgt": "Это очень удобно.",
+  "ro": "Éta óchen' udóbna.",
+  "lit": "c'est · très · pratique"
+ },
+ "0-0-17#7": {
+  "fr": "Voici la chambre.",
+  "tgt": "Вот комната.",
+  "ro": "Vot kómnata.",
+  "lit": "voici · chambre"
+ },
+ "0-0-17#8": {
+  "fr": "Où est l'hôtel ?",
+  "tgt": "Где гостиница?",
+  "ro": "Gde gastínitsa?",
+  "lit": "où · hôtel"
+ },
+ "0-0-17#9": {
+  "fr": "Elle aime le bortsch.",
+  "tgt": "Она любит борщ.",
+  "ro": "Aná lyúbit borshch.",
+  "lit": "elle · aimer · bortsch"
+ },
+ "0-0-18": {
+  "title": "Il fait froid à Moscou"
+ },
+ "0-0-18#0": {
+  "fr": "Quel temps fait-il aujourd'hui ?",
+  "tgt": "Какая погода сегодня?",
+  "ro": "Kakáya pagóda sevódnya?",
+  "lit": "quel · temps · aujourd'hui"
+ },
+ "0-0-18#1": {
+  "fr": "Aujourd'hui, il fait froid.",
+  "tgt": "Сегодня холодно.",
+  "ro": "Sevódnya khóladna.",
+  "lit": "aujourd'hui · froid"
+ },
+ "0-0-18#2": {
+  "fr": "En hiver, il fait très froid à Moscou.",
+  "tgt": "Зимой в Москве очень холодно.",
+  "ro": "Zimóy v Maskvé óchen' khóladna.",
+  "lit": "en hiver · à Moscou · très · froid"
+ },
+ "0-0-18#3": {
+  "fr": "En été, il fait chaud.",
+  "tgt": "Летом жарко.",
+  "ro": "Létam zhárka.",
+  "lit": "en été · chaud"
+ },
+ "0-0-18#4": {
+  "fr": "Il pleut.",
+  "tgt": "Идёт дождь.",
+  "ro": "Idyót dozhd'.",
+  "lit": "il pleut"
+ },
+ "0-0-18#5": {
+  "fr": "Il neige à Saint-Pétersbourg.",
+  "tgt": "В Петербурге идёт снег.",
+  "ro": "F Peterbúrge idyót sneg.",
+  "lit": "à Saint-Pétersbourg · il neige"
+ },
+ "0-0-18#6": {
+  "fr": "Demain, il fera doux.",
+  "tgt": "Завтра будет тепло.",
+  "ro": "Záftra búdet tepló.",
+  "lit": "demain · il fera · doux"
+ },
+ "0-0-18#7": {
+  "fr": "Il fait froid ? Non, il fait doux.",
+  "tgt": "Холодно? Нет, тепло.",
+  "ro": "Khóladna? Net, tepló.",
+  "lit": "froid · non · doux"
+ },
+ "0-0-18#8": {
+  "fr": "Demain, il va pleuvoir ?",
+  "tgt": "Завтра будет дождь?",
+  "ro": "Záftra búdet dozhd'?",
+  "lit": "demain · il y aura · pluie"
+ },
+ "0-0-18#9": {
+  "fr": "Il fait trop chaud.",
+  "tgt": "Слишком жарко.",
+  "ro": "Slíshkam zhárka.",
+  "lit": "trop · chaud"
+ },
+ "0-0-19": {
+  "title": "Je parle un peu russe"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu russe.",
+  "tgt": "Я немного говорю по-русски.",
+  "ro": "Ya nemnóga gavaryú pa-rússki.",
+  "lit": "je · un peu · parler · en russe"
+ },
+ "0-0-19#1": {
+  "fr": "Tu parles français ?",
+  "tgt": "Ты говоришь по-французски?",
+  "ro": "Ty gavarísh pa-frantsúski?",
+  "lit": "tu · parler · en français"
+ },
+ "0-0-19#2": {
+  "fr": "Je ne comprends pas.",
+  "tgt": "Я не понимаю.",
+  "ro": "Ya ne panimáyu.",
+  "lit": "je · ne pas · comprendre"
+ },
+ "0-0-19#3": {
+  "fr": "Plus lentement, s'il vous plaît.",
+  "tgt": "Медленнее, пожалуйста.",
+  "ro": "Médlenneye, pazhálsta.",
+  "lit": "plus lentement · s'il vous plaît"
+ },
+ "0-0-19#4": {
+  "fr": "Excusez-moi, répétez, s'il vous plaît.",
+  "tgt": "Извините, повторите, пожалуйста.",
+  "ro": "Izviníte, paftaríte, pazhálsta.",
+  "lit": "excusez-moi · répétez · s'il vous plaît"
+ },
+ "0-0-19#5": {
+  "fr": "Tu comprends ?",
+  "tgt": "Ты понимаешь?",
+  "ro": "Ty panimáyesh?",
+  "lit": "tu · comprendre"
+ },
+ "0-0-19#6": {
+  "fr": "Oui, je comprends un peu.",
+  "tgt": "Да, я немного понимаю.",
+  "ro": "Da, ya nemnóga panimáyu.",
+  "lit": "oui · je · un peu · comprendre"
+ },
+ "0-0-19#7": {
+  "fr": "Ma femme parle russe.",
+  "tgt": "Моя жена говорит по-русски.",
+  "ro": "Mayá zhená gavarít pa-rússki.",
+  "lit": "ma femme · parler · en russe"
+ },
+ "0-0-19#8": {
+  "fr": "Au revoir !",
+  "tgt": "До свидания!",
+  "ro": "Da svidániya!",
+  "lit": "au revoir"
+ },
+ "0-0-19#9": {
+  "fr": "Merci, au revoir !",
+  "tgt": "Спасибо, до свидания!",
+  "ro": "Spasíba, da svidániya!",
+  "lit": "merci · au revoir"
  }
 }

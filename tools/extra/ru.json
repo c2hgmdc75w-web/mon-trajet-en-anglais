@@ -1,1235 +1,5 @@
 {
  "notes": {
-  "0-0-15": [
-   {
-    "words": [
-     [
-      "pardon",
-      "Извините"
-     ],
-     [
-      "quelle",
-      "который"
-     ],
-     [
-      "heure",
-      "час"
-     ]
-    ],
-    "note": "Quelle heure est-il se dit « katóryy chas ». Mot à mot, quelle heure.",
-    "say": {
-     "katóryy chas": "который час"
-    }
-   },
-   {
-    "words": [
-     [
-      "maintenant",
-      "Сейчас"
-     ],
-     [
-      "pile",
-      "ровно"
-     ],
-     [
-      "heure",
-      "час"
-     ]
-    ],
-    "note": "Pile se dit « róvna ». Pour une heure, on dit juste heure, sans le mot un.",
-    "say": {
-     "róvna": "ровно"
-    }
-   },
-   {
-    "words": [
-     [
-      "maintenant",
-      "Сейчас"
-     ],
-     [
-      "deux",
-      "два"
-     ],
-     [
-      "heures",
-      "часа"
-     ]
-    ],
-    "note": "Deux heures se dit « dva chasá ». Après deux, trois et quatre, heure prend un a.",
-    "say": {
-     "dva chasá": "два часа"
-    }
-   },
-   {
-    "words": [
-     [
-      "déjà",
-      "Уже"
-     ],
-     [
-      "cinq",
-      "пять"
-     ],
-     [
-      "heures",
-      "часов"
-     ]
-    ],
-    "note": "À partir de cinq, heures se dit « chasóv ». C'est la forme après les grands nombres.",
-    "say": {
-     "chasóv": "часов"
-    }
-   },
-   {
-    "words": [
-     [
-      "le matin",
-      "Утром"
-     ],
-     [
-      "je",
-      "я"
-     ],
-     [
-      "se lever",
-      "встаю"
-     ],
-     [
-      "à",
-      "в"
-     ],
-     [
-      "sept",
-      "семь"
-     ],
-     [
-      "heures",
-      "часов"
-     ]
-    ],
-    "note": "Je me lève se dit « vstayú ». En russe, ce verbe n'a pas de petit mot me.",
-    "say": {
-     "vstayú": "встаю"
-    }
-   },
-   {
-    "words": [
-     [
-      "boulangerie",
-      "Пекарня"
-     ],
-     [
-      "s'ouvrir",
-      "открывается"
-     ],
-     [
-      "à",
-      "в"
-     ],
-     [
-      "huit",
-      "восемь"
-     ]
-    ],
-    "note": "S'ouvrir se dit « atkryváyetsa ». La fin du verbe remplace le petit mot se.",
-    "say": {
-     "atkryváyetsa": "открывается"
-    }
-   },
-   {
-    "words": [
-     [
-      "dans",
-      "В"
-     ],
-     [
-      "bureau",
-      "офисе"
-     ],
-     [
-      "je",
-      "я"
-     ],
-     [
-      "commencer",
-      "начинаю"
-     ],
-     [
-      "à",
-      "в"
-     ],
-     [
-      "neuf",
-      "девять"
-     ]
-    ],
-    "note": "Je commence se dit « nachináyu ». Le mot heures est souvent sous-entendu.",
-    "say": {
-     "nachináyu": "начинаю"
-    }
-   },
-   {
-    "words": [
-     [
-      "à",
-      "Во"
-     ],
-     [
-      "combien",
-      "сколько"
-     ],
-     [
-      "vous",
-      "вы"
-     ],
-     [
-      "fermer",
-      "закрываетесь"
-     ]
-    ],
-    "note": "À quelle heure se dit « va skól'ka ». Mot à mot, à combien.",
-    "say": {
-     "va skól'ka": "Во сколько"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "Мы"
-     ],
-     [
-      "fermer",
-      "закрываемся"
-     ],
-     [
-      "à",
-      "в"
-     ],
-     [
-      "dix",
-      "десять"
-     ],
-     [
-      "du soir",
-      "вечера"
-     ]
-    ],
-    "note": "Du soir se dit « véchera ». On l'ajoute après l'heure, comme en français.",
-    "say": {
-     "véchera": "вечера"
-    }
-   },
-   {
-    "words": [
-     [
-      "déjà",
-      "Уже"
-     ],
-     [
-      "presque",
-      "почти"
-     ],
-     [
-      "quatre",
-      "четыре"
-     ],
-     [
-      "heures",
-      "часа"
-     ]
-    ],
-    "note": "Presque se dit « pachtí ». Après quatre, heure prend la même forme qu'après deux.",
-    "say": {
-     "pachtí": "почти"
-    }
-   }
-  ],
-  "0-0-16": [
-   {
-    "words": [
-     [
-      "quoi",
-      "Что"
-     ],
-     [
-      "vous",
-      "вы"
-     ],
-     [
-      "boire",
-      "пьёте"
-     ]
-    ],
-    "note": "Quoi se dit « shto ». Il se place en tête de la question.",
-    "say": {
-     "shto": "Что"
-    }
-   },
-   {
-    "words": [
-     [
-      "qui",
-      "Кто"
-     ],
-     [
-      "là-bas",
-      "вон"
-     ],
-     [
-      "ce",
-      "тот"
-     ],
-     [
-      "homme",
-      "мужчина"
-     ]
-    ],
-    "note": "Qui se dit « kto ». Pas besoin de verbe être, on dit qui ce monsieur.",
-    "say": {
-     "kto": "Кто"
-    }
-   },
-   {
-    "words": [
-     [
-      "c'est",
-      "Это"
-     ],
-     [
-      "notre",
-      "наш"
-     ],
-     [
-      "nouveau",
-      "новый"
-     ],
-     [
-      "directeur",
-      "директор"
-     ]
-    ],
-    "note": "Directeur se dit « diréktar ». Beaucoup de mots du bureau ressemblent au français.",
-    "say": {
-     "diréktar": "директор"
-    }
-   },
-   {
-    "words": [
-     [
-      "comment",
-      "Как"
-     ],
-     [
-      "c'est",
-      "это"
-     ],
-     [
-      "en russe",
-      "по-русски"
-     ]
-    ],
-    "note": "Pour demander un mot, on dit « kak éta pa-rússki ». Mot à mot, comment ça à la russe.",
-    "say": {
-     "kak éta pa-rússki": "Как это по-русски"
-    }
-   },
-   {
-    "words": [
-     [
-      "quand",
-      "Когда"
-     ],
-     [
-      "réunion",
-      "собрание"
-     ]
-    ],
-    "note": "Quand se dit « kagdá ». Le verbe avoir lieu disparaît, on dit juste quand réunion.",
-    "say": {
-     "kagdá": "Когда"
-    }
-   },
-   {
-    "words": [
-     [
-      "réunion",
-      "Собрание"
-     ],
-     [
-      "à",
-      "в"
-     ],
-     [
-      "onze",
-      "одиннадцать"
-     ]
-    ],
-    "note": "Onze se dit « adínnatsat' ». Mot à mot, un sur dix.",
-    "say": {
-     "adínnatsat'": "одиннадцать"
-    }
-   },
-   {
-    "words": [
-     [
-      "qui",
-      "Кто"
-     ],
-     [
-      "vouloir",
-      "хочет"
-     ],
-     [
-      "thé",
-      "чаю"
-     ]
-    ],
-    "note": "Qui veut se dit « kto khóchet ». Le verbe prend la même forme qu'avec il.",
-    "say": {
-     "kto khóchet": "Кто хочет"
-    }
-   },
-   {
-    "words": [
-     [
-      "comment",
-      "Как"
-     ],
-     [
-      "votre",
-      "ваша"
-     ],
-     [
-      "famille",
-      "семья"
-     ]
-    ],
-    "note": "Famille se dit « sem'yá ». Comment va se dit juste comment, sans verbe.",
-    "say": {
-     "sem'yá": "семья"
-    }
-   },
-   {
-    "words": [
-     [
-      "quoi",
-      "Что"
-     ],
-     [
-      "vous",
-      "вы"
-     ],
-     [
-      "faire",
-      "делаете"
-     ],
-     [
-      "aujourd'hui",
-      "сегодня"
-     ],
-     [
-      "le soir",
-      "вечером"
-     ]
-    ],
-    "note": "Pour parler de ce soir, on dit aujourd'hui le soir. Le soir se dit « vécheram ».",
-    "say": {
-     "vécheram": "вечером"
-    }
-   },
-   {
-    "words": [
-     [
-      "quand",
-      "Когда"
-     ],
-     [
-      "vous",
-      "вы"
-     ],
-     [
-      "aller",
-      "идёте"
-     ],
-     [
-      "à la maison",
-      "домой"
-     ]
-    ],
-    "note": "À la maison, avec un mouvement, se dit « damóy ». Sans mouvement, on emploie un autre mot.",
-    "say": {
-     "damóy": "домой"
-    }
-   }
-  ],
-  "0-0-17": [
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "vouloir",
-      "хочу"
-     ],
-     [
-      "froide",
-      "холодную"
-     ],
-     [
-      "eau",
-      "воду"
-     ]
-    ],
-    "note": "Je veux se dit « khachú ». L'eau, objet du verbe, change sa fin en ou.",
-    "say": {
-     "khachú": "хочу"
-    }
-   },
-   {
-    "words": [
-     [
-      "vouloir",
-      "Хочешь"
-     ],
-     [
-      "bortsch",
-      "борщ"
-     ]
-    ],
-    "note": "Le bortsch est une soupe à la betterave. Tu veux se dit « khóchesh' ».",
-    "say": {
-     "khóchesh'": "Хочешь"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "Моя"
-     ],
-     [
-      "femme",
-      "жена"
-     ],
-     [
-      "vouloir",
-      "хочет"
-     ],
-     [
-      "salade",
-      "салат"
-     ]
-    ],
-    "note": "Elle veut se dit « khóchet ». Salade est masculin en russe et ne change pas ici.",
-    "say": {
-     "khóchet": "хочет"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "Мы"
-     ],
-     [
-      "vouloir",
-      "хотим"
-     ],
-     [
-      "regarder",
-      "посмотреть"
-     ],
-     [
-      "film",
-      "фильм"
-     ]
-    ],
-    "note": "Nous voulons se dit « khatím ». Attention, l'accent passe à la fin.",
-    "say": {
-     "khatím": "хотим"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "vouloir",
-      "хочу"
-     ],
-     [
-      "acheter",
-      "купить"
-     ],
-     [
-      "nouvelle",
-      "новую"
-     ],
-     [
-      "lampe",
-      "лампу"
-     ]
-    ],
-    "note": "Acheter se dit « kupít' ». Après vouloir, le verbe reste à l'infinitif, comme en français.",
-    "say": {
-     "kupít'": "купить"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "Вы"
-     ],
-     [
-      "vouloir",
-      "хотите"
-     ],
-     [
-      "thé",
-      "чай"
-     ],
-     [
-      "ou",
-      "или"
-     ],
-     [
-      "café",
-      "кофе"
-     ]
-    ],
-    "note": "Ou se dit « íli ». Café ne change jamais de forme en russe.",
-    "say": {
-     "íli": "или"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "vouloir",
-      "хочу"
-     ],
-     [
-      "lire jusqu'au bout",
-      "прочитать"
-     ],
-     [
-      "ce",
-      "эту"
-     ],
-     [
-      "livre",
-      "книгу"
-     ]
-    ],
-    "note": "Finir de lire se dit en un seul verbe, « prachitát' ». Le petit début du verbe montre qu'on va jusqu'au bout.",
-    "say": {
-     "prachitát'": "прочитать"
-    }
-   },
-   {
-    "words": [
-     [
-      "enfants",
-      "Дети"
-     ],
-     [
-      "vouloir",
-      "хотят"
-     ],
-     [
-      "glace",
-      "мороженое"
-     ]
-    ],
-    "note": "Glace se dit « marózhenaye ». Mot à mot, la chose gelée.",
-    "say": {
-     "marózhenaye": "мороженое"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "vouloir",
-      "хочу"
-     ],
-     [
-      "noir",
-      "чёрный"
-     ],
-     [
-      "pain",
-      "хлеб"
-     ],
-     [
-      "et",
-      "и"
-     ],
-     [
-      "fromage",
-      "сыр"
-     ]
-    ],
-    "note": "Fromage se dit « syr ». Le son du milieu est un i sourd, très russe.",
-    "say": {
-     "syr": "сыр"
-    }
-   },
-   {
-    "words": [
-     [
-      "vouloir",
-      "Хочешь"
-     ],
-     [
-      "venir",
-      "прийти"
-     ],
-     [
-      "chez",
-      "к"
-     ],
-     [
-      "nous",
-      "нам"
-     ],
-     [
-      "pour",
-      "на"
-     ],
-     [
-      "dîner",
-      "ужин"
-     ]
-    ],
-    "note": "Chez nous, avec venir, se dit « k nam ». Mot à mot, vers nous.",
-    "say": {
-     "k nam": "к нам"
-    }
-   }
-  ],
-  "0-0-18": [
-   {
-    "words": [
-     [
-      "soirée",
-      "Вечер"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "calme",
-      "тихий"
-     ]
-    ],
-    "note": "Soirée se dit « vécher ». Ce mot est masculin en russe.",
-    "say": {
-     "vécher": "Вечер"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "aussi",
-      "тоже"
-     ],
-     [
-      "aimer",
-      "люблю"
-     ],
-     [
-      "silence",
-      "тишину"
-     ]
-    ],
-    "note": "Aussi se dit « tózhe ». Il se place juste avant le verbe.",
-    "say": {
-     "tózhe": "тоже"
-    }
-   },
-   {
-    "words": [
-     [
-      "thé",
-      "Чай"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "chaud",
-      "горячий"
-     ]
-    ],
-    "note": "Pour une boisson brûlante, chaud se dit « garyáchiy ». Pour tiède, on emploie un autre mot.",
-    "say": {
-     "garyáchiy": "горячий"
-    }
-   },
-   {
-    "words": [
-     [
-      "femme",
-      "Жена"
-     ],
-     [
-      "lire",
-      "читает"
-     ],
-     [
-      "et",
-      "и"
-     ],
-     [
-      "je",
-      "я"
-     ],
-     [
-      "aussi",
-      "тоже"
-     ]
-    ],
-    "note": "Moi aussi se dit « ya tózhe ». Mot à mot, je aussi.",
-    "say": {
-     "ya tózhe": "я тоже"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "Этот"
-     ],
-     [
-      "film",
-      "фильм"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "drôle",
-      "смешной"
-     ]
-    ],
-    "note": "Drôle se dit « smeshnóy ». L'accent tombe sur la dernière syllabe.",
-    "say": {
-     "smeshnóy": "смешной"
-    }
-   },
-   {
-    "words": [
-     [
-      "chat",
-      "Кот"
-     ],
-     [
-      "aussi",
-      "тоже"
-     ],
-     [
-      "dormir",
-      "спит"
-     ]
-    ],
-    "note": "Il dort se dit « spit ». Aussi vient avant le verbe, pas à la fin.",
-    "say": {
-     "spit": "спит"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "aimer",
-      "люблю"
-     ],
-     [
-      "calmes",
-      "тихие"
-     ],
-     [
-      "soirées",
-      "вечера"
-     ],
-     [
-      "à la maison",
-      "дома"
-     ]
-    ],
-    "note": "Avec aimer, très veut dire beaucoup. J'aime beaucoup se dit « óchen' lyublyú ».",
-    "say": {
-     "óchen' lyublyú": "очень люблю"
-    }
-   },
-   {
-    "words": [
-     [
-      "à nous",
-      "Нам"
-     ],
-     [
-      "ici",
-      "здесь"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "bien",
-      "хорошо"
-     ]
-    ],
-    "note": "Bien se dit « kharashó ». Mot à mot, à nous ici très bien.",
-    "say": {
-     "kharashó": "хорошо"
-    }
-   },
-   {
-    "words": [
-     [
-      "voisins",
-      "Соседи"
-     ],
-     [
-      "aujourd'hui",
-      "сегодня"
-     ],
-     [
-      "aussi",
-      "тоже"
-     ],
-     [
-      "calmes",
-      "тихие"
-     ]
-    ],
-    "note": "Calmes, au pluriel, se dit « tíkhiye ». Le pluriel est le même pour tous les genres.",
-    "say": {
-     "tíkhiye": "тихие"
-    }
-   },
-   {
-    "words": [
-     [
-      "cette",
-      "Эта"
-     ],
-     [
-      "musique",
-      "музыка"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "belle",
-      "красивая"
-     ]
-    ],
-    "note": "Belle se dit « krasívaya ». Ce mot sert pour la musique comme pour un paysage.",
-    "say": {
-     "krasívaya": "красивая"
-    }
-   }
-  ],
-  "0-0-19": [
-   {
-    "words": [
-     [
-      "grand",
-      "Большое"
-     ],
-     [
-      "merci",
-      "спасибо"
-     ],
-     [
-      "pour",
-      "за"
-     ],
-     [
-      "aide",
-      "помощь"
-     ]
-    ],
-    "note": "Merci beaucoup se dit « bal'shóye spasíba ». Mot à mot, grand merci.",
-    "say": {
-     "bal'shóye spasíba": "Большое спасибо"
-    }
-   },
-   {
-    "words": [
-     [
-      "je vous en prie",
-      "Пожалуйста"
-     ],
-     [
-      "avec",
-      "с"
-     ],
-     [
-      "plaisir",
-      "удовольствием"
-     ]
-    ],
-    "note": "Avec plaisir se dit « s udavól'stviyem ». C'est la réponse chaleureuse à un merci.",
-    "say": {
-     "s udavól'stviyem": "с удовольствием"
-    }
-   },
-   {
-    "words": [
-     [
-      "excuser",
-      "Извините"
-     ],
-     [
-      "je",
-      "я"
-     ],
-     [
-      "être en retard",
-      "опаздываю"
-     ]
-    ],
-    "note": "Je suis en retard se dit en un seul verbe, « apázdyvayu ». Mot à mot, je retarde.",
-    "say": {
-     "apázdyvayu": "опаздываю"
-    }
-   },
-   {
-    "words": [
-     [
-      "rien",
-      "Ничего"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "s'inquiéter",
-      "волнуйтесь"
-     ]
-    ],
-    "note": "Ce n'est rien se dit « nichevó ». C'est la réponse classique à une excuse.",
-    "say": {
-     "nichevó": "Ничего"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "apprendre",
-      "учу"
-     ],
-     [
-      "russe",
-      "русский"
-     ],
-     [
-      "langue",
-      "язык"
-     ],
-     [
-      "déjà",
-      "уже"
-     ],
-     [
-      "mois",
-      "месяц"
-     ]
-    ],
-    "note": "Depuis un mois se dit « uzhé mésyats ». Mot à mot, déjà un mois.",
-    "say": {
-     "uzhé mésyats": "уже месяц"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "déjà",
-      "уже"
-     ],
-     [
-      "un peu",
-      "немного"
-     ],
-     [
-      "parler",
-      "говорю"
-     ],
-     [
-      "en russe",
-      "по-русски"
-     ]
-    ],
-    "note": "Un peu se dit « nemnóga ». Il se place avant le verbe parler.",
-    "say": {
-     "nemnóga": "немного"
-    }
-   },
-   {
-    "words": [
-     [
-      "russe",
-      "Русский"
-     ],
-     [
-      "langue",
-      "язык"
-     ],
-     [
-      "ne pas",
-      "не"
-     ],
-     [
-      "si",
-      "такой"
-     ],
-     [
-      "vraiment",
-      "уж"
-     ],
-     [
-      "difficile",
-      "трудный"
-     ]
-    ],
-    "note": "Difficile se dit « trúdnyy ». Mot à mot, pas tel vraiment difficile.",
-    "say": {
-     "trúdnyy": "трудный"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "connaître",
-      "знаю"
-     ],
-     [
-      "salutations",
-      "приветствия"
-     ],
-     [
-      "et",
-      "и"
-     ],
-     [
-      "chiffres",
-      "цифры"
-     ]
-    ],
-    "note": "Je connais se dit « znáyu ». Le même verbe sert aussi pour savoir.",
-    "say": {
-     "znáyu": "знаю"
-    }
-   },
-   {
-    "words": [
-     [
-      "encore",
-      "Ещё"
-     ],
-     [
-      "fois",
-      "раз"
-     ],
-     [
-      "s'il vous plaît",
-      "пожалуйста"
-     ],
-     [
-      "plus lentement",
-      "помедленнее"
-     ]
-    ],
-    "note": "Plus lentement se dit « pamédlenneye ». Une phrase précieuse pour suivre une conversation.",
-    "say": {
-     "pamédlenneye": "помедленнее"
-    }
-   },
-   {
-    "words": [
-     [
-      "merci",
-      "Спасибо"
-     ],
-     [
-      "et",
-      "и"
-     ],
-     [
-      "jusqu'à",
-      "до"
-     ],
-     [
-      "proche",
-      "скорой"
-     ],
-     [
-      "rencontre",
-      "встречи"
-     ],
-     [
-      "à",
-      "в"
-     ],
-     [
-      "Moscou",
-      "Москве"
-     ]
-    ],
-    "note": "À bientôt se dit « da skóray vstréchi ». Mot à mot, jusqu'à la proche rencontre.",
-    "say": {
-     "da skóray vstréchi": "до скорой встречи"
-    }
-   }
-  ],
   "0-1-0": [
    {
     "words": [
@@ -34467,6 +33237,7431 @@
     "w",
     3000
    ]
+  ],
+  "0-0-15": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon seize. C'est trop cher !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas dire que c'est trop, un peu, beaucoup ou peu."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Les pelmeni, c'est très bon."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Пельмени — это очень вкусно.",
+    "Pel'méni — éta óchen' fkúsna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est bon, merci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вкусно, спасибо.",
+    "Fkúsna, spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu manges des blinis ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты ешь блины?",
+    "Ty yesh bliný?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le Kremlin est tout près."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Кремль близко.",
+    "Kreml' blízka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le pain coûte cent roubles."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Хлеб стоит сто рублей.",
+    "Khleb stóit sto rubléy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allons au parc !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Пойдём в парк!",
+    "Paydyóm f park!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Au déjeuner, je mange des pelmeni."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "На обед я ем пельмени.",
+    "Na abéd ya yem pel'méni."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son o."
+   ],
+   [
+    "f",
+    "La table : un vrai o."
+   ],
+   [
+    "z",
+    "стол",
+    "stól"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Les tables : la force part à la fin, plus de son o."
+   ],
+   [
+    "z",
+    "столы",
+    "stalý"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends un vrai son o."
+   ],
+   [
+    "z",
+    "конфета",
+    "kanféta"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "сосиска",
+    "sasíska"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "поле",
+    "póle"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "вода",
+    "vadá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "нос",
+    "nós"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "Москва",
+    "Maskvá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "сок",
+    "sók"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Trop"
+   ],
+   [
+    "f",
+    "Trop se dit :"
+   ],
+   [
+    "z",
+    "слишком",
+    "slíshkam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "слишком",
+    "slíshkam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il se place juste devant le mot qui décrit."
+   ],
+   [
+    "f",
+    "C'est trop cher."
+   ],
+   [
+    "z",
+    "Это слишком дорого.",
+    "Éta slíshkam dóraga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это слишком дорого.",
+    "Éta slíshkam dóraga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "c'est"
+   ],
+   [
+    "z",
+    "это",
+    "éta"
+   ],
+   [
+    "fw",
+    "trop"
+   ],
+   [
+    "z",
+    "слишком",
+    "slíshkam"
+   ],
+   [
+    "fw",
+    "cher"
+   ],
+   [
+    "z",
+    "дорого",
+    "dóraga"
+   ],
+   [
+    "f",
+    "C'est épicé :"
+   ],
+   [
+    "z",
+    "остро",
+    "óstra"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "остро",
+    "óstra"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est trop épicé."
+   ],
+   [
+    "z",
+    "Это слишком остро.",
+    "Éta slíshkam óstra."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это слишком остро.",
+    "Éta slíshkam óstra."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. C'est trop cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это слишком дорого.",
+    "Éta slíshkam dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est trop épicé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это слишком остро.",
+    "Éta slíshkam óstra."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est trop loin."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это слишком далеко.",
+    "Éta slíshkam dalekó."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ici, c'est trop cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здесь слишком дорого.",
+    "Zdes' slíshkam dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Un peu"
+   ],
+   [
+    "f",
+    "Un peu :"
+   ],
+   [
+    "z",
+    "немного",
+    "nemnóga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "немного",
+    "nemnóga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est sucré :"
+   ],
+   [
+    "z",
+    "сладко",
+    "slátka"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "сладко",
+    "slátka"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est un peu sucré."
+   ],
+   [
+    "z",
+    "Немного сладко.",
+    "Nemnóga slátka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Немного сладко.",
+    "Nemnóga slátka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "un peu"
+   ],
+   [
+    "z",
+    "немного",
+    "nemnóga"
+   ],
+   [
+    "fw",
+    "sucré"
+   ],
+   [
+    "z",
+    "сладко",
+    "slátka"
+   ],
+   [
+    "f",
+    "À toi. C'est un peu sucré."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Немного сладко.",
+    "Nemnóga slátka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est un peu cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Немного дорого.",
+    "Nemnóga dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est un peu épicé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Немного остро.",
+    "Nemnóga óstra."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Déjà tard"
+   ],
+   [
+    "f",
+    "Déjà :"
+   ],
+   [
+    "z",
+    "уже",
+    "uzhé"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "уже",
+    "uzhé"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est sur la fin."
+   ],
+   [
+    "f",
+    "C'est tard :"
+   ],
+   [
+    "z",
+    "поздно",
+    "pózna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "поздно",
+    "pózna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est déjà tard."
+   ],
+   [
+    "z",
+    "Уже поздно.",
+    "Uzhé pózna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Уже поздно.",
+    "Uzhé pózna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "déjà"
+   ],
+   [
+    "z",
+    "уже",
+    "uzhé"
+   ],
+   [
+    "fw",
+    "tard"
+   ],
+   [
+    "z",
+    "поздно",
+    "pózna"
+   ],
+   [
+    "f",
+    "C'est tôt :"
+   ],
+   [
+    "z",
+    "рано",
+    "rána"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "рано",
+    "rána"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est trop tôt."
+   ],
+   [
+    "z",
+    "Слишком рано.",
+    "Slíshkam rána."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Слишком рано.",
+    "Slíshkam rána."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il est déjà trop tard ?"
+   ],
+   [
+    "z",
+    "Уже слишком поздно?",
+    "Uzhé slíshkam pózna?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Уже слишком поздно?",
+    "Uzhé slíshkam pózna?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Il est déjà tard."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Уже поздно.",
+    "Uzhé pózna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est trop tôt."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Слишком рано.",
+    "Slíshkam rána."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est déjà trop tard ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Уже слишком поздно?",
+    "Uzhé slíshkam pózna?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Aujourd'hui, c'est trop tard."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сегодня слишком поздно.",
+    "Sevódnya slíshkam pózna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Beaucoup, peu"
+   ],
+   [
+    "f",
+    "Beaucoup :"
+   ],
+   [
+    "z",
+    "много",
+    "mnóga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "много",
+    "mnóga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu bois beaucoup de café."
+   ],
+   [
+    "z",
+    "Ты пьёшь много кофе.",
+    "Ty p'yosh mnóga kófe."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты пьёшь много кофе.",
+    "Ty p'yosh mnóga kófe."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "tu"
+   ],
+   [
+    "z",
+    "ты",
+    "ty"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "пьёшь",
+    "p'yosh"
+   ],
+   [
+    "fw",
+    "beaucoup"
+   ],
+   [
+    "z",
+    "много",
+    "mnóga"
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "f",
+    "Après beaucoup, le mot café ne change pas."
+   ],
+   [
+    "f",
+    "Il travaille beaucoup."
+   ],
+   [
+    "z",
+    "Он много работает.",
+    "On mnóga rabótayet."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он много работает.",
+    "On mnóga rabótayet."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ici, beaucoup se met juste devant le verbe."
+   ],
+   [
+    "f",
+    "Peu :"
+   ],
+   [
+    "z",
+    "мало",
+    "mála"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "мало",
+    "mála"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je mange peu."
+   ],
+   [
+    "z",
+    "Я мало ем.",
+    "Ya mála yem."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я мало ем.",
+    "Ya mála yem."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Tu bois beaucoup de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты пьёшь много кофе.",
+    "Ty p'yosh mnóga kófe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il travaille beaucoup."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он много работает.",
+    "On mnóga rabótayet."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je mange peu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я мало ем.",
+    "Ya mála yem."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu manges peu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты мало ешь.",
+    "Ty mála yesh."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je travaille beaucoup."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я много работаю.",
+    "Ya mnóga rabótayu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Pas trop ?"
+   ],
+   [
+    "f",
+    "Ce n'est pas trop loin ?"
+   ],
+   [
+    "z",
+    "Это не слишком далеко?",
+    "Éta ne slíshkam dalekó?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это не слишком далеко?",
+    "Éta ne slíshkam dalekó?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Ce n'est pas trop loin ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это не слишком далеко?",
+    "Éta ne slíshkam dalekó?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est pas trop cher ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это не слишком дорого?",
+    "Éta ne slíshkam dóraga?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu travailles beaucoup ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты много работаешь?",
+    "Ty mnóga rabótayesh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est trop épicé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это слишком остро.",
+    "Éta slíshkam óstra."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est déjà tard. Rentrons à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Уже поздно. Пойдём домой.",
+    "Uzhé pózna. Paydyóm damóy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu bois beaucoup de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты пьёшь много кофе.",
+    "Ty p'yosh mnóga kófe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est un peu loin."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Немного далеко.",
+    "Nemnóga dalekó."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est déjà tard."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Уже поздно.",
+    "Uzhé pózna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je bois peu de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я пью мало кофе.",
+    "Ya p'yu mála kófe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est déjà trop tard ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Уже слишком поздно?",
+    "Uzhé slíshkam pózna?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est trop cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это слишком дорого.",
+    "Éta slíshkam dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Пойдём в музей!",
+    "Paydyóm v muzéy!"
+   ],
+   [
+    "z",
+    "Сегодня? Уже поздно.",
+    "Sevódnya? Uzhé pózna."
+   ],
+   [
+    "z",
+    "Нет, не слишком поздно.",
+    "Net, ne slíshkam pózna."
+   ],
+   [
+    "z",
+    "Музей далеко?",
+    "Muzéy dalekó?"
+   ],
+   [
+    "z",
+    "Немного далеко. Я еду на метро.",
+    "Nemnóga dalekó. Ya yédu na metró."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Пойдём в музей!",
+    "Paydyóm v muzéy!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allons au musée !"
+   ],
+   [
+    "z",
+    "Сегодня? Уже поздно.",
+    "Sevódnya? Uzhé pózna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Aujourd'hui ? Il est déjà tard."
+   ],
+   [
+    "z",
+    "Нет, не слишком поздно.",
+    "Net, ne slíshkam pózna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas trop tard."
+   ],
+   [
+    "z",
+    "Музей далеко?",
+    "Muzéy dalekó?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le musée, c'est loin ?"
+   ],
+   [
+    "z",
+    "Немного далеко. Я еду на метро.",
+    "Nemnóga dalekó. Ya yédu na metró."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un peu loin. Je vais en métro."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "C'est trop cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Это слишком дорого.",
+    "Éta slíshkam dóraga."
+   ],
+   [
+    "f",
+    "C'est un peu sucré."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Немного сладко.",
+    "Nemnóga slátka."
+   ],
+   [
+    "f",
+    "C'est trop tôt."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Слишком рано.",
+    "Slíshkam rána."
+   ],
+   [
+    "f",
+    "Tu bois beaucoup de café."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Ты пьёшь много кофе.",
+    "Ty p'yosh mnóga kófe."
+   ],
+   [
+    "f",
+    "Il travaille beaucoup."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Он много работает.",
+    "On mnóga rabótayet."
+   ],
+   [
+    "f",
+    "Il est déjà trop tard ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Уже слишком поздно?",
+    "Uzhé slíshkam pózna?"
+   ],
+   [
+    "f",
+    "Je mange du bortsch."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я ем борщ.",
+    "Ya yem borshch."
+   ],
+   [
+    "f",
+    "Demain, allons au musée."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Завтра пойдём в музей.",
+    "Záftra paydyóm v muzéy."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon seize."
+   ],
+   [
+    "f",
+    "Demain, la leçon dix-sept commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-16": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon dix-sept. Celui-ci ou celui-là ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas choisir : celui-ci, celui-là, et dire ce que tu prends."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Ce n'est pas trop loin ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это не слишком далеко?",
+    "Éta ne slíshkam dalekó?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est trop cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это слишком дорого.",
+    "Éta slíshkam dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est déjà tard."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Уже поздно.",
+    "Uzhé pózna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allez, allons ensemble au musée."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Давай пойдём вместе в музей.",
+    "Daváy paydyóm vméste v muzéy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pour moi aussi, un café au lait."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мне тоже кофе с молоком.",
+    "Mne tózhe kófe s malakóm."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je mange du bortsch."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я ем борщ.",
+    "Ya yem borshch."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je mange peu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я мало ем.",
+    "Ya mála yem."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son dur ou mouillé, à la fin du mot."
+   ],
+   [
+    "f",
+    "Le poids : la fin est dure."
+   ],
+   [
+    "z",
+    "вес",
+    "ves"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Tout entier : la fin est mouillée."
+   ],
+   [
+    "z",
+    "весь",
+    "ves'"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la fin est mouillée, ou dure."
+   ],
+   [
+    "z",
+    "шесть",
+    "shest'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "суп",
+    "sup"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "кот",
+    "kot"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "боль",
+    "bol'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "был",
+    "byl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "гость",
+    "gost'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "пыль",
+    "pyl'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Choisir"
+   ],
+   [
+    "f",
+    "Choisir, quand c'est moi :"
+   ],
+   [
+    "z",
+    "выбираю",
+    "vybiráyu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "выбираю",
+    "vybiráyu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un mot long. La force est vers la fin."
+   ],
+   [
+    "f",
+    "Je choisis le bortsch."
+   ],
+   [
+    "z",
+    "Я выбираю борщ.",
+    "Ya vybiráyu borshch."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я выбираю борщ.",
+    "Ya vybiráyu borshch."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "choisir"
+   ],
+   [
+    "z",
+    "выбираю",
+    "vybiráyu"
+   ],
+   [
+    "fw",
+    "bortsch"
+   ],
+   [
+    "z",
+    "борщ",
+    "borshch"
+   ],
+   [
+    "f",
+    "Avec tu :"
+   ],
+   [
+    "z",
+    "выбираешь",
+    "vybiráyesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "выбираешь",
+    "vybiráyesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu choisis quoi ?"
+   ],
+   [
+    "z",
+    "Что ты выбираешь?",
+    "Shto ty vybiráyesh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Что ты выбираешь?",
+    "Shto ty vybiráyesh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je choisis le bortsch."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я выбираю борщ.",
+    "Ya vybiráyu borshch."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu choisis quoi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Что ты выбираешь?",
+    "Shto ty vybiráyesh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je choisis le thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я выбираю чай.",
+    "Ya vybiráyu chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Quelle soupe ?"
+   ],
+   [
+    "f",
+    "La soupe."
+   ],
+   [
+    "z",
+    "суп",
+    "sup"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "суп",
+    "sup"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Lequel, ou quel :"
+   ],
+   [
+    "z",
+    "какой",
+    "kakóy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "какой",
+    "kakóy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est sur la fin."
+   ],
+   [
+    "f",
+    "Quelle soupe ?"
+   ],
+   [
+    "z",
+    "Какой суп?",
+    "Kakóy sup?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Какой суп?",
+    "Kakóy sup?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "quel"
+   ],
+   [
+    "z",
+    "какой",
+    "kakóy"
+   ],
+   [
+    "fw",
+    "soupe"
+   ],
+   [
+    "z",
+    "суп",
+    "sup"
+   ],
+   [
+    "f",
+    "Lequel tu veux ?"
+   ],
+   [
+    "z",
+    "Какой ты хочешь?",
+    "Kakóy ty khóchesh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Какой ты хочешь?",
+    "Kakóy ty khóchesh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Quelle soupe ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Какой суп?",
+    "Kakóy sup?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Lequel tu veux ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Какой ты хочешь?",
+    "Kakóy ty khóchesh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quel thé ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Какой чай?",
+    "Kakóy chay?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Celui-ci, celui-là"
+   ],
+   [
+    "f",
+    "Celui-ci, ou ce :"
+   ],
+   [
+    "z",
+    "этот",
+    "état"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "этот",
+    "état"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Celui-là :"
+   ],
+   [
+    "z",
+    "тот",
+    "tot"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "тот",
+    "tot"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ce thé ou ce café ?"
+   ],
+   [
+    "z",
+    "Этот чай или этот кофе?",
+    "État chay íli état kófe?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Этот чай или этот кофе?",
+    "État chay íli état kófe?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Ce thé ou ce café ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Этот чай или этот кофе?",
+    "État chay íli état kófe?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ce café ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Этот кофе?",
+    "État kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Celui-ci ou celui-là ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Этот или тот?",
+    "État íli tot?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Je vais prendre"
+   ],
+   [
+    "f",
+    "Pour dire ce que tu prends, quand c'est décidé, le russe a un mot tout fait. Il parle de ce qui va se passer tout de suite."
+   ],
+   [
+    "f",
+    "Je vais prendre :"
+   ],
+   [
+    "z",
+    "возьму",
+    "vaz'mú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "возьму",
+    "vaz'mú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je prends celui-ci."
+   ],
+   [
+    "z",
+    "Я возьму этот.",
+    "Ya vaz'mú état."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я возьму этот.",
+    "Ya vaz'mú état."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "prendre"
+   ],
+   [
+    "z",
+    "возьму",
+    "vaz'mú"
+   ],
+   [
+    "fw",
+    "celui-ci"
+   ],
+   [
+    "z",
+    "этот",
+    "état"
+   ],
+   [
+    "f",
+    "Je prends cette soupe."
+   ],
+   [
+    "z",
+    "Я возьму этот суп.",
+    "Ya vaz'mú état sup."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я возьму этот суп.",
+    "Ya vaz'mú état sup."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je prends celui-là, merci."
+   ],
+   [
+    "z",
+    "Я возьму тот, спасибо.",
+    "Ya vaz'mú tot, spasíba."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я возьму тот, спасибо.",
+    "Ya vaz'mú tot, spasíba."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je prends celui-ci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я возьму этот.",
+    "Ya vaz'mú état."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends cette soupe."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я возьму этот суп.",
+    "Ya vaz'mú état sup."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends celui-là, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я возьму тот, спасибо.",
+    "Ya vaz'mú tot, spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends ce thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я возьму этот чай.",
+    "Ya vaz'mú état chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Mieux"
+   ],
+   [
+    "f",
+    "C'est mieux :"
+   ],
+   [
+    "z",
+    "лучше",
+    "lútshe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "лучше",
+    "lútshe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Celui-là, c'est mieux."
+   ],
+   [
+    "z",
+    "Тот лучше.",
+    "Tot lútshe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Тот лучше.",
+    "Tot lútshe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "celui-là"
+   ],
+   [
+    "z",
+    "тот",
+    "tot"
+   ],
+   [
+    "fw",
+    "mieux"
+   ],
+   [
+    "z",
+    "лучше",
+    "lútshe"
+   ],
+   [
+    "f",
+    "Le thé, c'est mieux."
+   ],
+   [
+    "z",
+    "Чай лучше.",
+    "Chay lútshe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Чай лучше.",
+    "Chay lútshe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À toi. Celui-là, c'est mieux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Тот лучше.",
+    "Tot lútshe."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le thé, c'est mieux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Чай лучше.",
+    "Chay lútshe."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ici, c'est mieux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здесь лучше.",
+    "Zdes' lútshe."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu choisis quoi ? Du bortsch ou des blinis ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Что ты выбираешь? Борщ или блины?",
+    "Shto ty vybiráyesh? Borshch íli bliný?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je prends cette soupe."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я возьму этот суп.",
+    "Ya vaz'mú état sup."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Lequel est mieux ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Какой лучше?",
+    "Kakóy lútshe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Celui-là, c'est mieux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Тот лучше.",
+    "Tot lútshe."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je prends des pelmeni."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я возьму пельмени.",
+    "Ya vaz'mú pel'méni."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quelle soupe ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Какой суп?",
+    "Kakóy sup?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Celui-ci ou celui-là ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Этот или тот?",
+    "État íli tot?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends celui-là, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я возьму тот, спасибо.",
+    "Ya vaz'mú tot, spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Что ты выбираешь?",
+    "Shto ty vybiráyesh?"
+   ],
+   [
+    "z",
+    "Какой суп лучше?",
+    "Kakóy sup lútshe?"
+   ],
+   [
+    "z",
+    "Этот, борщ.",
+    "État, borshch."
+   ],
+   [
+    "z",
+    "Хорошо. Я возьму борщ.",
+    "Kharashó. Ya vaz'mú borshch."
+   ],
+   [
+    "z",
+    "Я тоже.",
+    "Ya tózhe."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Что ты выбираешь?",
+    "Shto ty vybiráyesh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu choisis quoi ?"
+   ],
+   [
+    "z",
+    "Какой суп лучше?",
+    "Kakóy sup lútshe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quelle soupe est la meilleure ?"
+   ],
+   [
+    "z",
+    "Этот, борщ.",
+    "État, borshch."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Celle-ci, le bortsch."
+   ],
+   [
+    "z",
+    "Хорошо. Я возьму борщ.",
+    "Kharashó. Ya vaz'mú borshch."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bien. Je prends le bortsch."
+   ],
+   [
+    "z",
+    "Я тоже.",
+    "Ya tózhe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "Lequel tu veux ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Какой ты хочешь?",
+    "Kakóy ty khóchesh?"
+   ],
+   [
+    "f",
+    "Celui-là, c'est mieux."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Тот лучше.",
+    "Tot lútshe."
+   ],
+   [
+    "f",
+    "Je choisis le bortsch."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я выбираю борщ.",
+    "Ya vybiráyu borshch."
+   ],
+   [
+    "f",
+    "Quelle soupe ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Какой суп?",
+    "Kakóy sup?"
+   ],
+   [
+    "f",
+    "Le thé, c'est mieux."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Чай лучше.",
+    "Chay lútshe."
+   ],
+   [
+    "f",
+    "Je prends celui-là, merci."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Я возьму тот, спасибо.",
+    "Ya vaz'mú tot, spasíba."
+   ],
+   [
+    "f",
+    "C'est un peu sucré."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Немного сладко.",
+    "Nemnóga slátka."
+   ],
+   [
+    "f",
+    "Au déjeuner, je mange des pelmeni."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "На обед я ем пельмени.",
+    "Na abéd ya yem pel'méni."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon dix-sept."
+   ],
+   [
+    "f",
+    "Demain, la leçon dix-huit commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-17": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon dix-huit. J'aime Moscou, j'aime l'hôtel."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas parler de ton logement, et dire ce que tu aimes."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Le thé, c'est mieux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Чай лучше.",
+    "Chay lútshe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends celui-ci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я возьму этот.",
+    "Ya vaz'mú état."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je choisis le bortsch."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я выбираю борщ.",
+    "Ya vybiráyu borshch."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est bon, merci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вкусно, спасибо.",
+    "Fkúsna, spasíba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis touriste."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я турист.",
+    "Ya turíst."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est un peu sucré."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Немного сладко.",
+    "Nemnóga slátka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quelle soupe ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Какой суп?",
+    "Kakóy sup?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la syllabe forte."
+   ],
+   [
+    "f",
+    "Le poisson : sur la première."
+   ],
+   [
+    "z",
+    "рыба",
+    "rýba"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le vin : sur la dernière."
+   ],
+   [
+    "z",
+    "вино",
+    "vinó"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la force est sur la première syllabe, ou sur la dernière."
+   ],
+   [
+    "z",
+    "сахар",
+    "sákhar"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "рука",
+    "ruká"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "z",
+    "звезда",
+    "zvezdá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "z",
+    "утро",
+    "útra"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "кафе",
+    "kafé"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "z",
+    "книга",
+    "kníga"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "кошка",
+    "kóshka"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Aimer"
+   ],
+   [
+    "f",
+    "Aimer, quand c'est moi :"
+   ],
+   [
+    "z",
+    "люблю",
+    "lyublyú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "люблю",
+    "lyublyú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute les deux sons mouillés."
+   ],
+   [
+    "f",
+    "J'aime le thé."
+   ],
+   [
+    "z",
+    "Я люблю чай.",
+    "Ya lyublyú chay."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я люблю чай.",
+    "Ya lyublyú chay."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "aimer"
+   ],
+   [
+    "z",
+    "люблю",
+    "lyublyú"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "чай",
+    "chay"
+   ],
+   [
+    "f",
+    "Avec tu, et la force passe au début :"
+   ],
+   [
+    "z",
+    "любишь",
+    "lyúbish"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "любишь",
+    "lyúbish"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu aimes le café ?"
+   ],
+   [
+    "z",
+    "Ты любишь кофе?",
+    "Ty lyúbish kófe?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты любишь кофе?",
+    "Ty lyúbish kófe?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Avec il ou elle :"
+   ],
+   [
+    "z",
+    "любит",
+    "lyúbit"
+   ],
+   [
+    "f",
+    "Elle aime le bortsch."
+   ],
+   [
+    "z",
+    "Она любит борщ.",
+    "Aná lyúbit borshch."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она любит борщ.",
+    "Aná lyúbit borshch."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. J'aime le thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я люблю чай.",
+    "Ya lyublyú chay."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu aimes le café ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты любишь кофе?",
+    "Ty lyúbish kófe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aime le bortsch."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она любит борщ.",
+    "Aná lyúbit borshch."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu aimes les blinis ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты любишь блины?",
+    "Ty lyúbish bliný?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "L'hôtel"
+   ],
+   [
+    "f",
+    "L'hôtel :"
+   ],
+   [
+    "z",
+    "гостиница",
+    "gastínitsa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "гостиница",
+    "gastínitsa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Où est l'hôtel ?"
+   ],
+   [
+    "z",
+    "Где гостиница?",
+    "Gde gastínitsa?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Где гостиница?",
+    "Gde gastínitsa?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À l'hôtel, un bloc :"
+   ],
+   [
+    "z",
+    "в гостинице",
+    "v gastínitse"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "в гостинице",
+    "v gastínitse"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "J'habite à l'hôtel."
+   ],
+   [
+    "z",
+    "Я живу в гостинице.",
+    "Ya zhivú v gastínitse."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я живу в гостинице.",
+    "Ya zhivú v gastínitse."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "живу",
+    "zhivú"
+   ],
+   [
+    "fw",
+    "à l'hôtel"
+   ],
+   [
+    "z",
+    "в гостинице",
+    "v gastínitse"
+   ],
+   [
+    "f",
+    "À toi. Où est l'hôtel ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Где гостиница?",
+    "Gde gastínitsa?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я живу в гостинице.",
+    "Ya zhivú v gastínitse."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites à l'hôtel ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты живёшь в гостинице?",
+    "Ty zhivyósh v gastínitse?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Un appartement, une chambre"
+   ],
+   [
+    "f",
+    "Dans un appartement :"
+   ],
+   [
+    "z",
+    "в квартире",
+    "f kvartíre"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "в квартире",
+    "f kvartíre"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle habite dans un appartement."
+   ],
+   [
+    "z",
+    "Она живёт в квартире.",
+    "Aná zhivyót f kvartíre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она живёт в квартире.",
+    "Aná zhivyót f kvartíre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La chambre :"
+   ],
+   [
+    "z",
+    "комната",
+    "kómnata"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "комната",
+    "kómnata"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est au début."
+   ],
+   [
+    "f",
+    "Voici la chambre."
+   ],
+   [
+    "z",
+    "Вот комната.",
+    "Vot kómnata."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот комната.",
+    "Vot kómnata."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Elle habite dans un appartement."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она живёт в квартире.",
+    "Aná zhivyót f kvartíre."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici la chambre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот комната.",
+    "Vot kómnata."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite dans un appartement."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я живу в квартире.",
+    "Ya zhivú f kvartíre."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Calme, bruyant, pratique"
+   ],
+   [
+    "f",
+    "C'est calme :"
+   ],
+   [
+    "z",
+    "тихо",
+    "tíkha"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "тихо",
+    "tíkha"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À l'hôtel, c'est calme ?"
+   ],
+   [
+    "z",
+    "В гостинице тихо?",
+    "V gastínitse tíkha?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "В гостинице тихо?",
+    "V gastínitse tíkha?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est bruyant :"
+   ],
+   [
+    "z",
+    "шумно",
+    "shúmna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "шумно",
+    "shúmna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ici, c'est bruyant."
+   ],
+   [
+    "z",
+    "Здесь шумно.",
+    "Zdes' shúmna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Здесь шумно.",
+    "Zdes' shúmna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est pratique :"
+   ],
+   [
+    "z",
+    "удобно",
+    "udóbna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "удобно",
+    "udóbna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est très pratique."
+   ],
+   [
+    "z",
+    "Это очень удобно.",
+    "Éta óchen' udóbna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это очень удобно.",
+    "Éta óchen' udóbna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. À l'hôtel, c'est calme ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "В гостинице тихо?",
+    "V gastínitse tíkha?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ici, c'est bruyant."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здесь шумно.",
+    "Zdes' shúmna."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est très pratique."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это очень удобно.",
+    "Éta óchen' udóbna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dans l'appartement, c'est calme."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "В квартире тихо.",
+    "F kvartíre tíkha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À l'hôtel, c'est très bruyant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "В гостинице очень шумно.",
+    "V gastínitse óchen' shúmna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "J'aime le café."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я люблю кофе.",
+    "Ya lyublyú kófe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À l'hôtel, c'est calme ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "В гостинице тихо?",
+    "V gastínitse tíkha?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites dans un appartement ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты живёшь в квартире?",
+    "Ty zhivyósh f kvartíre?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici la chambre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот комната.",
+    "Vot kómnata."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ici, c'est calme et pratique."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здесь тихо и удобно.",
+    "Zdes' tíkha i udóbna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Où est l'hôtel ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Где гостиница?",
+    "Gde gastínitsa?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aime les pelmeni."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она любит пельмени.",
+    "Aná lyúbit pel'méni."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ici, c'est bruyant."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здесь шумно.",
+    "Zdes' shúmna."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Ты живёшь в гостинице?",
+    "Ty zhivyósh v gastínitse?"
+   ],
+   [
+    "z",
+    "Нет, я живу в квартире.",
+    "Net, ya zhivú f kvartíre."
+   ],
+   [
+    "z",
+    "Там тихо?",
+    "Tam tíkha?"
+   ],
+   [
+    "z",
+    "Да, и очень удобно. Метро рядом.",
+    "Da, i óchen' udóbna. Metró ryádam."
+   ],
+   [
+    "z",
+    "А я живу в гостинице. Там шумно.",
+    "A ya zhivú v gastínitse. Tam shúmna."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Ты живёшь в гостинице?",
+    "Ty zhivyósh v gastínitse?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites à l'hôtel ?"
+   ],
+   [
+    "z",
+    "Нет, я живу в квартире.",
+    "Net, ya zhivú f kvartíre."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, j'habite dans un appartement."
+   ],
+   [
+    "z",
+    "Там тихо?",
+    "Tam tíkha?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est calme, là-bas ?"
+   ],
+   [
+    "z",
+    "Да, и очень удобно. Метро рядом.",
+    "Da, i óchen' udóbna. Metró ryádam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, et c'est très pratique. Le métro est à côté."
+   ],
+   [
+    "z",
+    "А я живу в гостинице. Там шумно.",
+    "A ya zhivú v gastínitse. Tam shúmna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, j'habite à l'hôtel. Là-bas, c'est bruyant."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "J'aime le thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я люблю чай.",
+    "Ya lyublyú chay."
+   ],
+   [
+    "f",
+    "J'habite à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Я живу в гостинице.",
+    "Ya zhivú v gastínitse."
+   ],
+   [
+    "f",
+    "Ici, c'est bruyant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здесь шумно.",
+    "Zdes' shúmna."
+   ],
+   [
+    "f",
+    "C'est très pratique."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Это очень удобно.",
+    "Éta óchen' udóbna."
+   ],
+   [
+    "f",
+    "Où est l'hôtel ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Где гостиница?",
+    "Gde gastínitsa?"
+   ],
+   [
+    "f",
+    "Elle aime le bortsch."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она любит борщ.",
+    "Aná lyúbit borshch."
+   ],
+   [
+    "f",
+    "Tu choisis quoi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Что ты выбираешь?",
+    "Shto ty vybiráyesh?"
+   ],
+   [
+    "f",
+    "Je mange peu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я мало ем.",
+    "Ya mála yem."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon dix-huit."
+   ],
+   [
+    "f",
+    "Demain, la leçon dix-neuf commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-18": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon dix-neuf. Il fait froid à Moscou."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas parler du temps qu'il fait, à Moscou et à Pétersbourg."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Elle aime le bortsch."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она любит борщ.",
+    "Aná lyúbit borshch."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я живу в гостинице.",
+    "Ya zhivú v gastínitse."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite dans un appartement."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она живёт в квартире.",
+    "Aná zhivyót f kvartíre."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est trop cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это слишком дорого.",
+    "Éta slíshkam dóraga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il y a un café à côté."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Да, рядом есть кафе.",
+    "Da, ryádam yest' kafé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu choisis quoi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Что ты выбираешь?",
+    "Shto ty vybiráyesh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici la chambre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Вот комната.",
+    "Vot kómnata."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son o."
+   ],
+   [
+    "f",
+    "Le nez : un vrai o."
+   ],
+   [
+    "z",
+    "нос",
+    "nós"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Les nez : plus de son o."
+   ],
+   [
+    "z",
+    "носы",
+    "nasý"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends un vrai son o."
+   ],
+   [
+    "z",
+    "ложка",
+    "lózhka"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "конфета",
+    "kanféta"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "вокзал",
+    "vagzál"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "сок",
+    "sók"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "кровать",
+    "kravát'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "воду",
+    "vódu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "кофе",
+    "kófe"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Quel temps ?"
+   ],
+   [
+    "f",
+    "Le temps qu'il fait :"
+   ],
+   [
+    "z",
+    "погода",
+    "pagóda"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "погода",
+    "pagóda"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Quel, devant ce mot :"
+   ],
+   [
+    "z",
+    "какая",
+    "kakáya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "какая",
+    "kakáya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Quel temps fait-il aujourd'hui ?"
+   ],
+   [
+    "z",
+    "Какая погода сегодня?",
+    "Kakáya pagóda sevódnya?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Какая погода сегодня?",
+    "Kakáya pagóda sevódnya?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "quel"
+   ],
+   [
+    "z",
+    "какая",
+    "kakáya"
+   ],
+   [
+    "fw",
+    "temps"
+   ],
+   [
+    "z",
+    "погода",
+    "pagóda"
+   ],
+   [
+    "fw",
+    "aujourd'hui"
+   ],
+   [
+    "z",
+    "сегодня",
+    "sevódnya"
+   ],
+   [
+    "f",
+    "À toi. Quel temps fait-il aujourd'hui ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Какая погода сегодня?",
+    "Kakáya pagóda sevódnya?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quel temps fait-il à Moscou ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Какая погода в Москве?",
+    "Kakáya pagóda v Maskvé?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Froid, chaud, doux"
+   ],
+   [
+    "f",
+    "Pour le temps, un seul mot, qui ne change jamais."
+   ],
+   [
+    "f",
+    "Il fait froid :"
+   ],
+   [
+    "z",
+    "холодно",
+    "khóladna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "холодно",
+    "khóladna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est au début."
+   ],
+   [
+    "f",
+    "Aujourd'hui, il fait froid."
+   ],
+   [
+    "z",
+    "Сегодня холодно.",
+    "Sevódnya khóladna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сегодня холодно.",
+    "Sevódnya khóladna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "aujourd'hui"
+   ],
+   [
+    "z",
+    "сегодня",
+    "sevódnya"
+   ],
+   [
+    "fw",
+    "froid"
+   ],
+   [
+    "z",
+    "холодно",
+    "khóladna"
+   ],
+   [
+    "f",
+    "Il fait chaud :"
+   ],
+   [
+    "z",
+    "жарко",
+    "zhárka"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "жарко",
+    "zhárka"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il fait trop chaud."
+   ],
+   [
+    "z",
+    "Слишком жарко.",
+    "Slíshkam zhárka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Слишком жарко.",
+    "Slíshkam zhárka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il fait doux :"
+   ],
+   [
+    "z",
+    "тепло",
+    "tepló"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "тепло",
+    "tepló"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est sur la fin."
+   ],
+   [
+    "f",
+    "Il fait froid ? Non, il fait doux."
+   ],
+   [
+    "z",
+    "Холодно? Нет, тепло.",
+    "Khóladna? Net, tepló."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Холодно? Нет, тепло.",
+    "Khóladna? Net, tepló."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Aujourd'hui, il fait froid."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сегодня холодно.",
+    "Sevódnya khóladna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il fait trop chaud."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Слишком жарко.",
+    "Slíshkam zhárka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il fait froid ? Non, il fait doux."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Холодно? Нет, тепло.",
+    "Khóladna? Net, tepló."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Aujourd'hui, il fait chaud."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сегодня жарко.",
+    "Sevódnya zhárka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Hiver, été"
+   ],
+   [
+    "f",
+    "En hiver :"
+   ],
+   [
+    "z",
+    "зимой",
+    "zimóy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "зимой",
+    "zimóy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En hiver, il fait très froid à Moscou."
+   ],
+   [
+    "z",
+    "Зимой в Москве очень холодно.",
+    "Zimóy v Maskvé óchen' khóladna."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Зимой в Москве очень холодно.",
+    "Zimóy v Maskvé óchen' khóladna."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "en hiver"
+   ],
+   [
+    "z",
+    "зимой",
+    "zimóy"
+   ],
+   [
+    "fw",
+    "à Moscou"
+   ],
+   [
+    "z",
+    "в Москве",
+    "v Maskvé"
+   ],
+   [
+    "fw",
+    "très"
+   ],
+   [
+    "z",
+    "очень",
+    "óchen'"
+   ],
+   [
+    "fw",
+    "froid"
+   ],
+   [
+    "z",
+    "холодно",
+    "khóladna"
+   ],
+   [
+    "f",
+    "En été :"
+   ],
+   [
+    "z",
+    "летом",
+    "létam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "летом",
+    "létam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En été, il fait chaud."
+   ],
+   [
+    "z",
+    "Летом жарко.",
+    "Létam zhárka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Летом жарко.",
+    "Létam zhárka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. En hiver, il fait très froid à Moscou."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Зимой в Москве очень холодно.",
+    "Zimóy v Maskvé óchen' khóladna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "En été, il fait chaud."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Летом жарко.",
+    "Létam zhárka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En été, il fait doux à Saint-Pétersbourg."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Летом в Петербурге тепло.",
+    "Létam f Peterbúrge tepló."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Pluie, neige"
+   ],
+   [
+    "f",
+    "Il pleut, un bloc :"
+   ],
+   [
+    "z",
+    "идёт дождь",
+    "idyót dozhd'"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "идёт дождь",
+    "idyót dozhd'"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : la pluie marche."
+   ],
+   [
+    "f",
+    "Il pleut."
+   ],
+   [
+    "z",
+    "Идёт дождь.",
+    "Idyót dozhd'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Идёт дождь.",
+    "Idyót dozhd'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il neige :"
+   ],
+   [
+    "z",
+    "идёт снег",
+    "idyót sneg"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "идёт снег",
+    "idyót sneg"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : la neige marche."
+   ],
+   [
+    "f",
+    "Il neige à Saint-Pétersbourg."
+   ],
+   [
+    "z",
+    "В Петербурге идёт снег.",
+    "F Peterbúrge idyót sneg."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "В Петербурге идёт снег.",
+    "F Peterbúrge idyót sneg."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Il pleut."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Идёт дождь.",
+    "Idyót dozhd'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il neige à Saint-Pétersbourg."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "В Петербурге идёт снег.",
+    "F Peterbúrge idyót sneg."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En hiver, il neige."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Зимой идёт снег.",
+    "Zimóy idyót sneg."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Demain"
+   ],
+   [
+    "f",
+    "Pour demain, il fera :"
+   ],
+   [
+    "z",
+    "будет",
+    "búdet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "будет",
+    "búdet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour plus tard, on ajoute ce mot, juste avant le temps."
+   ],
+   [
+    "f",
+    "Demain, il fera doux."
+   ],
+   [
+    "z",
+    "Завтра будет тепло.",
+    "Záftra búdet tepló."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Завтра будет тепло.",
+    "Záftra búdet tepló."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "demain"
+   ],
+   [
+    "z",
+    "завтра",
+    "záftra"
+   ],
+   [
+    "fw",
+    "il fera"
+   ],
+   [
+    "z",
+    "будет",
+    "búdet"
+   ],
+   [
+    "fw",
+    "doux"
+   ],
+   [
+    "z",
+    "тепло",
+    "tepló"
+   ],
+   [
+    "z",
+    "дождь",
+    "dozhd'"
+   ],
+   [
+    "f",
+    "Demain, il va pleuvoir ?"
+   ],
+   [
+    "z",
+    "Завтра будет дождь?",
+    "Záftra búdet dozhd'?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Завтра будет дождь?",
+    "Záftra búdet dozhd'?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Demain, il fera doux."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Завтра будет тепло.",
+    "Záftra búdet tepló."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, il va pleuvoir ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Завтра будет дождь?",
+    "Záftra búdet dozhd'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, il fera froid."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Завтра будет холодно.",
+    "Záftra búdet khóladna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Quel temps fait-il à Moscou ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Какая погода в Москве?",
+    "Kakáya pagóda v Maskvé?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En hiver, il fait très froid à Moscou."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Зимой в Москве очень холодно.",
+    "Zimóy v Maskvé óchen' khóladna."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Aujourd'hui, il pleut."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сегодня идёт дождь.",
+    "Sevódnya idyót dozhd'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, il fera doux."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Завтра будет тепло.",
+    "Záftra búdet tepló."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il fait trop froid. Rentrons à la maison."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Слишком холодно. Пойдём домой.",
+    "Slíshkam khóladna. Paydyóm damóy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "En été, il fait chaud."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Летом жарко.",
+    "Létam zhárka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il fait froid aujourd'hui ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сегодня холодно?",
+    "Sevódnya khóladna?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, il va pleuvoir ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Завтра будет дождь?",
+    "Záftra búdet dozhd'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Привет! Какая погода в Петербурге?",
+    "Privét! Kakáya pagóda f Peterbúrge?"
+   ],
+   [
+    "z",
+    "Идёт дождь. Холодно.",
+    "Idyót dozhd'. Khóladna."
+   ],
+   [
+    "z",
+    "В Москве сегодня тепло.",
+    "V Maskvé sevódnya tepló."
+   ],
+   [
+    "z",
+    "А завтра?",
+    "A záftra?"
+   ],
+   [
+    "z",
+    "Завтра в Москве тоже будет холодно.",
+    "Záftra v Maskvé tózhe búdet khóladna."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Привет! Какая погода в Петербурге?",
+    "Privét! Kakáya pagóda f Peterbúrge?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut ! Quel temps fait-il à Saint-Pétersbourg ?"
+   ],
+   [
+    "z",
+    "Идёт дождь. Холодно.",
+    "Idyót dozhd'. Khóladna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il pleut. Il fait froid."
+   ],
+   [
+    "z",
+    "В Москве сегодня тепло.",
+    "V Maskvé sevódnya tepló."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À Moscou, il fait doux aujourd'hui."
+   ],
+   [
+    "z",
+    "А завтра?",
+    "A záftra?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et demain ?"
+   ],
+   [
+    "z",
+    "Завтра в Москве тоже будет холодно.",
+    "Záftra v Maskvé tózhe búdet khóladna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, il fera froid à Moscou aussi."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "Quel temps fait-il aujourd'hui ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Какая погода сегодня?",
+    "Kakáya pagóda sevódnya?"
+   ],
+   [
+    "f",
+    "En hiver, il fait très froid à Moscou."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Зимой в Москве очень холодно.",
+    "Zimóy v Maskvé óchen' khóladna."
+   ],
+   [
+    "f",
+    "Il pleut."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Идёт дождь.",
+    "Idyót dozhd'."
+   ],
+   [
+    "f",
+    "Demain, il fera doux."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Завтра будет тепло.",
+    "Záftra búdet tepló."
+   ],
+   [
+    "f",
+    "Demain, il va pleuvoir ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Завтра будет дождь?",
+    "Záftra búdet dozhd'?"
+   ],
+   [
+    "f",
+    "Il fait trop chaud."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Слишком жарко.",
+    "Slíshkam zhárka."
+   ],
+   [
+    "f",
+    "Ici, c'est bruyant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здесь шумно.",
+    "Zdes' shúmna."
+   ],
+   [
+    "f",
+    "Quelle soupe ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Какой суп?",
+    "Kakóy sup?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon dix-neuf."
+   ],
+   [
+    "f",
+    "Demain, la leçon vingt commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-19": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon vingt. Je parle un peu russe."
+   ],
+   [
+    "f",
+    "Dernière leçon du module : tu vas dire que tu parles un peu russe, et demander de répéter."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Quel temps fait-il aujourd'hui ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Какая погода сегодня?",
+    "Kakáya pagóda sevódnya?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En été, il fait chaud."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Летом жарко.",
+    "Létam zhárka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, il fera doux."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Завтра будет тепло.",
+    "Záftra búdet tepló."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends celui-ci."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я возьму этот.",
+    "Ya vaz'mú état."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, c'est tout près."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Нет, близко.",
+    "Net, blízka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ici, c'est bruyant."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здесь шумно.",
+    "Zdes' shúmna."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, il va pleuvoir ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Завтра будет дождь?",
+    "Záftra búdet dozhd'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son dur ou mouillé, à la fin du mot."
+   ],
+   [
+    "f",
+    "Le frère : la fin est dure."
+   ],
+   [
+    "z",
+    "брат",
+    "brat"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Prendre : la fin est mouillée."
+   ],
+   [
+    "z",
+    "брать",
+    "brat'"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la fin est mouillée, ou dure."
+   ],
+   [
+    "z",
+    "мост",
+    "most"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "шесть",
+    "shest'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "конь",
+    "kon'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "бал",
+    "bal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "путь",
+    "put'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "уголь",
+    "úgal'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "зал",
+    "zal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Parler russe"
+   ],
+   [
+    "f",
+    "Parler, quand c'est moi :"
+   ],
+   [
+    "z",
+    "говорю",
+    "gavaryú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "говорю",
+    "gavaryú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est sur la fin."
+   ],
+   [
+    "f",
+    "En russe :"
+   ],
+   [
+    "z",
+    "по-русски",
+    "pa-rússki"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "по-русски",
+    "pa-rússki"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : à la russe."
+   ],
+   [
+    "f",
+    "Je parle un peu russe."
+   ],
+   [
+    "z",
+    "Я немного говорю по-русски.",
+    "Ya nemnóga gavaryú pa-rússki."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я немного говорю по-русски.",
+    "Ya nemnóga gavaryú pa-rússki."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "un peu"
+   ],
+   [
+    "z",
+    "немного",
+    "nemnóga"
+   ],
+   [
+    "fw",
+    "parler"
+   ],
+   [
+    "z",
+    "говорю",
+    "gavaryú"
+   ],
+   [
+    "fw",
+    "en russe"
+   ],
+   [
+    "z",
+    "по-русски",
+    "pa-rússki"
+   ],
+   [
+    "f",
+    "Avec tu :"
+   ],
+   [
+    "z",
+    "говоришь",
+    "gavarísh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "говоришь",
+    "gavarísh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En français :"
+   ],
+   [
+    "z",
+    "по-французски",
+    "pa-frantsúski"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "по-французски",
+    "pa-frantsúski"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu parles français ?"
+   ],
+   [
+    "z",
+    "Ты говоришь по-французски?",
+    "Ty gavarísh pa-frantsúski?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты говоришь по-французски?",
+    "Ty gavarísh pa-frantsúski?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Avec il ou elle :"
+   ],
+   [
+    "z",
+    "говорит",
+    "gavarít"
+   ],
+   [
+    "f",
+    "Ma femme parle russe."
+   ],
+   [
+    "z",
+    "Моя жена говорит по-русски.",
+    "Mayá zhená gavarít pa-rússki."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Моя жена говорит по-русски.",
+    "Mayá zhená gavarít pa-rússki."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je parle un peu russe."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Я немного говорю по-русски.",
+    "Ya nemnóga gavaryú pa-rússki."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu parles français ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты говоришь по-французски?",
+    "Ty gavarísh pa-frantsúski?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme parle russe."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Моя жена говорит по-русски.",
+    "Mayá zhená gavarít pa-rússki."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je parle français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я говорю по-французски.",
+    "Ya gavaryú pa-frantsúski."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Comprendre"
+   ],
+   [
+    "f",
+    "Comprendre, quand c'est moi :"
+   ],
+   [
+    "z",
+    "понимаю",
+    "panimáyu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "понимаю",
+    "panimáyu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je ne comprends pas."
+   ],
+   [
+    "z",
+    "Я не понимаю.",
+    "Ya ne panimáyu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я не понимаю.",
+    "Ya ne panimáyu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "не",
+    "ne"
+   ],
+   [
+    "fw",
+    "comprendre"
+   ],
+   [
+    "z",
+    "понимаю",
+    "panimáyu"
+   ],
+   [
+    "f",
+    "Avec tu :"
+   ],
+   [
+    "z",
+    "понимаешь",
+    "panimáyesh"
+   ],
+   [
+    "f",
+    "Tu comprends ?"
+   ],
+   [
+    "z",
+    "Ты понимаешь?",
+    "Ty panimáyesh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты понимаешь?",
+    "Ty panimáyesh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, je comprends un peu."
+   ],
+   [
+    "z",
+    "Да, я немного понимаю.",
+    "Da, ya nemnóga panimáyu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, я немного понимаю.",
+    "Da, ya nemnóga panimáyu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je ne comprends pas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я не понимаю.",
+    "Ya ne panimáyu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu comprends ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты понимаешь?",
+    "Ty panimáyesh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je comprends un peu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Да, я немного понимаю.",
+    "Da, ya nemnóga panimáyu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Plus lentement"
+   ],
+   [
+    "f",
+    "Plus lentement :"
+   ],
+   [
+    "z",
+    "медленнее",
+    "médlenneye"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "медленнее",
+    "médlenneye"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est au début."
+   ],
+   [
+    "f",
+    "Plus lentement, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Медленнее, пожалуйста.",
+    "Médlenneye, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Медленнее, пожалуйста.",
+    "Médlenneye, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour s'excuser poliment :"
+   ],
+   [
+    "z",
+    "извините",
+    "izviníte"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "извините",
+    "izviníte"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour demander de répéter :"
+   ],
+   [
+    "z",
+    "повторите",
+    "paftaríte"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "повторите",
+    "paftaríte"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Excusez-moi, répétez, s'il vous plaît."
+   ],
+   [
+    "z",
+    "Извините, повторите, пожалуйста.",
+    "Izviníte, paftaríte, pazhálsta."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Извините, повторите, пожалуйста.",
+    "Izviníte, paftaríte, pazhálsta."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "excusez-moi"
+   ],
+   [
+    "z",
+    "извините",
+    "izviníte"
+   ],
+   [
+    "fw",
+    "répétez"
+   ],
+   [
+    "z",
+    "повторите",
+    "paftaríte"
+   ],
+   [
+    "fw",
+    "s'il vous plaît"
+   ],
+   [
+    "z",
+    "пожалуйста",
+    "pazhálsta"
+   ],
+   [
+    "f",
+    "À toi. Plus lentement, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Медленнее, пожалуйста.",
+    "Médlenneye, pazhálsta."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Excusez-moi, répétez, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Извините, повторите, пожалуйста.",
+    "Izviníte, paftaríte, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Excusez-moi, je ne comprends pas."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Извините, я не понимаю.",
+    "Izviníte, ya ne panimáyu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Au revoir"
+   ],
+   [
+    "f",
+    "Pour dire au revoir :"
+   ],
+   [
+    "z",
+    "до свидания",
+    "da svidániya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "до свидания",
+    "da svidániya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : jusqu'à se revoir."
+   ],
+   [
+    "f",
+    "Au revoir !"
+   ],
+   [
+    "z",
+    "До свидания!",
+    "Da svidániya!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "До свидания!",
+    "Da svidániya!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Merci, au revoir !"
+   ],
+   [
+    "z",
+    "Спасибо, до свидания!",
+    "Spasíba, da svidániya!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Спасибо, до свидания!",
+    "Spasíba, da svidániya!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Au revoir !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "До свидания!",
+    "Da svidániya!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci, au revoir !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Спасибо, до свидания!",
+    "Spasíba, da svidániya!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Au revoir, Pierre !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "До свидания, Пьер!",
+    "Da svidániya, P'yer!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu parles russe ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты говоришь по-русски?",
+    "Ty gavarísh pa-rússki?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je comprends un peu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Да, я немного понимаю.",
+    "Da, ya nemnóga panimáyu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Excusez-moi, plus lentement, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Извините, медленнее, пожалуйста.",
+    "Izviníte, médlenneye, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne comprends pas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я не понимаю.",
+    "Ya ne panimáyu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je parle un peu français."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Я немного говорю по-французски.",
+    "Ya nemnóga gavaryú pa-frantsúski."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Excusez-moi, répétez, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Извините, повторите, пожалуйста.",
+    "Izviníte, paftaríte, pazhálsta."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il parle russe et français."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Он говорит по-русски и по-французски.",
+    "On gavarít pa-rússki i pa-frantsúski."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Merci, au revoir !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Спасибо, до свидания!",
+    "Spasíba, da svidániya!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Привет! Ты говоришь по-русски?",
+    "Privét! Ty gavarísh pa-rússki?"
+   ],
+   [
+    "z",
+    "Да, немного. А ты говоришь по-французски?",
+    "Da, nemnóga. A ty gavarísh pa-frantsúski?"
+   ],
+   [
+    "z",
+    "Нет. Я говорю по-русски.",
+    "Net. Ya gavaryú pa-rússki."
+   ],
+   [
+    "z",
+    "Медленнее, пожалуйста. Я не понимаю.",
+    "Médlenneye, pazhálsta. Ya ne panimáyu."
+   ],
+   [
+    "z",
+    "Хорошо. До свидания!",
+    "Kharashó. Da svidániya!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Привет! Ты говоришь по-русски?",
+    "Privét! Ty gavarísh pa-rússki?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut ! Tu parles russe ?"
+   ],
+   [
+    "z",
+    "Да, немного. А ты говоришь по-французски?",
+    "Da, nemnóga. A ty gavarísh pa-frantsúski?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, un peu. Et toi, tu parles français ?"
+   ],
+   [
+    "z",
+    "Нет. Я говорю по-русски.",
+    "Net. Ya gavaryú pa-rússki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non. Je parle russe."
+   ],
+   [
+    "z",
+    "Медленнее, пожалуйста. Я не понимаю.",
+    "Médlenneye, pazhálsta. Ya ne panimáyu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Plus lentement, s'il te plaît. Je ne comprends pas."
+   ],
+   [
+    "z",
+    "Хорошо. До свидания!",
+    "Kharashó. Da svidániya!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'accord. Au revoir !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "Je parle un peu russe."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Я немного говорю по-русски.",
+    "Ya nemnóga gavaryú pa-rússki."
+   ],
+   [
+    "f",
+    "Je ne comprends pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я не понимаю.",
+    "Ya ne panimáyu."
+   ],
+   [
+    "f",
+    "Excusez-moi, répétez, s'il vous plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Извините, повторите, пожалуйста.",
+    "Izviníte, paftaríte, pazhálsta."
+   ],
+   [
+    "f",
+    "Oui, je comprends un peu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Да, я немного понимаю.",
+    "Da, ya nemnóga panimáyu."
+   ],
+   [
+    "f",
+    "Au revoir !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "До свидания!",
+    "Da svidániya!"
+   ],
+   [
+    "f",
+    "Merci, au revoir !"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Спасибо, до свидания!",
+    "Spasíba, da svidániya!"
+   ],
+   [
+    "f",
+    "Il neige à Saint-Pétersbourg."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "В Петербурге идёт снег.",
+    "F Peterbúrge idyót sneg."
+   ],
+   [
+    "f",
+    "Voici la chambre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Вот комната.",
+    "Vot kómnata."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini les vingt leçons du premier module. Tu sais te présenter, te déplacer, commander, acheter et parler du temps, en russe."
+   ],
+   [
+    "f",
+    "Pas besoin de tout réécouter : reviens de temps en temps sur une leçon, et pratique chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
   ]
  },
  "vocab": {
@@ -34948,6 +41143,166 @@
     "fr": "de la viande",
     "tgt": "мясо",
     "ro": "myása"
+   }
+  ],
+  "0-0-15": [
+   {
+    "fr": "trop",
+    "tgt": "слишком",
+    "ro": "slíshkam"
+   },
+   {
+    "fr": "beaucoup",
+    "tgt": "много",
+    "ro": "mnóga"
+   },
+   {
+    "fr": "peu",
+    "tgt": "мало",
+    "ro": "mála"
+   },
+   {
+    "fr": "un peu",
+    "tgt": "немного",
+    "ro": "nemnóga"
+   },
+   {
+    "fr": "c'est épicé",
+    "tgt": "остро",
+    "ro": "óstra"
+   },
+   {
+    "fr": "c'est sucré",
+    "tgt": "сладко",
+    "ro": "slátka"
+   }
+  ],
+  "0-0-16": [
+   {
+    "fr": "choisir",
+    "tgt": "выбираю",
+    "ro": "vybiráyu"
+   },
+   {
+    "fr": "choisir",
+    "tgt": "выбираешь",
+    "ro": "vybiráyesh"
+   },
+   {
+    "fr": "je vais prendre",
+    "tgt": "возьму",
+    "ro": "vaz'mú"
+   },
+   {
+    "fr": "c'est mieux",
+    "tgt": "лучше",
+    "ro": "lútshe"
+   },
+   {
+    "fr": "la soupe",
+    "tgt": "суп",
+    "ro": "sup"
+   },
+   {
+    "fr": "trop",
+    "tgt": "слишком",
+    "ro": "slíshkam"
+   }
+  ],
+  "0-0-17": [
+   {
+    "fr": "aimer",
+    "tgt": "люблю",
+    "ro": "lyublyú"
+   },
+   {
+    "fr": "aimer",
+    "tgt": "любишь",
+    "ro": "lyúbish"
+   },
+   {
+    "fr": "l'hôtel",
+    "tgt": "гостиница",
+    "ro": "gastínitsa"
+   },
+   {
+    "fr": "à l'hôtel",
+    "tgt": "в гостинице",
+    "ro": "v gastínitse"
+   },
+   {
+    "fr": "dans un appartement",
+    "tgt": "в квартире",
+    "ro": "f kvartíre"
+   },
+   {
+    "fr": "la chambre",
+    "tgt": "комната",
+    "ro": "kómnata"
+   }
+  ],
+  "0-0-18": [
+   {
+    "fr": "le temps qu'il fait",
+    "tgt": "погода",
+    "ro": "pagóda"
+   },
+   {
+    "fr": "il fait froid",
+    "tgt": "холодно",
+    "ro": "khóladna"
+   },
+   {
+    "fr": "il fait doux",
+    "tgt": "тепло",
+    "ro": "tepló"
+   },
+   {
+    "fr": "il fait chaud",
+    "tgt": "жарко",
+    "ro": "zhárka"
+   },
+   {
+    "fr": "il pleut",
+    "tgt": "идёт дождь",
+    "ro": "idyót dozhd'"
+   },
+   {
+    "fr": "il neige",
+    "tgt": "идёт снег",
+    "ro": "idyót sneg"
+   }
+  ],
+  "0-0-19": [
+   {
+    "fr": "parler",
+    "tgt": "говорю",
+    "ro": "gavaryú"
+   },
+   {
+    "fr": "parler",
+    "tgt": "говоришь",
+    "ro": "gavarísh"
+   },
+   {
+    "fr": "en russe",
+    "tgt": "по-русски",
+    "ro": "pa-rússki"
+   },
+   {
+    "fr": "en français",
+    "tgt": "по-французски",
+    "ro": "pa-frantsúski"
+   },
+   {
+    "fr": "comprendre",
+    "tgt": "понимаю",
+    "ro": "panimáyu"
+   },
+   {
+    "fr": "plus lentement",
+    "tgt": "медленнее",
+    "ro": "médlenneye"
    }
   ]
  }
