@@ -1,0 +1,317 @@
+{
+ "0-0-0": {
+  "title": "On arrive à Moscou !"
+ },
+ "0-0-0#0": {
+  "fr": "Je suis ici.",
+  "tgt": "Я здесь.",
+  "ro": "Ya zdes'.",
+  "lit": "je · ici"
+ },
+ "0-0-0#1": {
+  "fr": "Tu es ici ?",
+  "tgt": "Ты здесь?",
+  "ro": "Ty zdes'?",
+  "lit": "tu · ici"
+ },
+ "0-0-0#2": {
+  "fr": "Il est ici.",
+  "tgt": "Он здесь.",
+  "ro": "On zdes'.",
+  "lit": "il · ici"
+ },
+ "0-0-0#3": {
+  "fr": "Elle est ici aussi.",
+  "tgt": "Она тоже здесь.",
+  "ro": "Aná tózhe zdes'.",
+  "lit": "elle · aussi · ici"
+ },
+ "0-0-0#4": {
+  "fr": "Nous sommes ici.",
+  "tgt": "Мы здесь.",
+  "ro": "My zdes'.",
+  "lit": "nous · ici"
+ },
+ "0-0-0#5": {
+  "fr": "Oui, je suis ici.",
+  "tgt": "Да, я здесь.",
+  "ro": "Da, ya zdes'.",
+  "lit": "oui · je · ici"
+ },
+ "0-0-0#6": {
+  "fr": "Bonjour, nous sommes ici.",
+  "tgt": "Здравствуйте, мы здесь.",
+  "ro": "Zdrástvuyte, my zdes'.",
+  "lit": "bonjour · nous · ici"
+ },
+ "0-0-0#7": {
+  "fr": "Salut, tu es ici ?",
+  "tgt": "Привет, ты здесь?",
+  "ro": "Privét, ty zdes'?",
+  "lit": "salut · tu · ici"
+ },
+ "0-0-0#8": {
+  "fr": "Il est ici aussi ?",
+  "tgt": "Он тоже здесь?",
+  "ro": "On tózhe zdes'?",
+  "lit": "il · aussi · ici"
+ },
+ "0-0-0#9": {
+  "fr": "Oui, nous sommes ici aussi.",
+  "tgt": "Да, мы тоже здесь.",
+  "ro": "Da, my tózhe zdes'.",
+  "lit": "oui · nous · aussi · ici"
+ },
+ "0-0-1": {
+  "title": "D'où viens-tu ?"
+ },
+ "0-0-1#0": {
+  "fr": "D'où viens-tu ?",
+  "tgt": "Откуда ты?",
+  "ro": "Atkúda ty?",
+  "lit": "d'où · tu"
+ },
+ "0-0-1#1": {
+  "fr": "Je viens de France.",
+  "tgt": "Я из Франции.",
+  "ro": "Ya iz Frántsii.",
+  "lit": "je · de France"
+ },
+ "0-0-1#2": {
+  "fr": "Il vient de Paris.",
+  "tgt": "Он из Парижа.",
+  "ro": "On iz Parízha.",
+  "lit": "il · de Paris"
+ },
+ "0-0-1#3": {
+  "fr": "Elle vient de Moscou.",
+  "tgt": "Она из Москвы.",
+  "ro": "Aná iz Maskvý.",
+  "lit": "elle · de Moscou"
+ },
+ "0-0-1#4": {
+  "fr": "Je suis français.",
+  "tgt": "Я француз.",
+  "ro": "Ya frantsúz.",
+  "lit": "je · Français"
+ },
+ "0-0-1#5": {
+  "fr": "Elle est française.",
+  "tgt": "Она француженка.",
+  "ro": "Aná frantsúzhenka.",
+  "lit": "elle · Française"
+ },
+ "0-0-1#6": {
+  "fr": "Et toi, tu viens d'où ?",
+  "tgt": "А ты откуда?",
+  "ro": "A ty atkúda?",
+  "lit": "et · toi · d'où"
+ },
+ "0-0-1#7": {
+  "fr": "D'où venez-vous ?",
+  "tgt": "Откуда вы?",
+  "ro": "Atkúda vy?",
+  "lit": "d'où · vous"
+ },
+ "0-0-1#8": {
+  "fr": "Nous venons aussi de France.",
+  "tgt": "Мы тоже из Франции.",
+  "ro": "My tózhe iz Frántsii.",
+  "lit": "nous · aussi · de France"
+ },
+ "0-0-1#9": {
+  "fr": "Non, je viens de Moscou.",
+  "tgt": "Нет, я из Москвы.",
+  "ro": "Net, ya iz Maskvý.",
+  "lit": "non · je · de Moscou"
+ },
+ "0-0-2": {
+  "title": "Où habites-tu ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Moscou.",
+  "tgt": "Я живу в Москве.",
+  "ro": "Ya zhivú v Maskvé.",
+  "lit": "je · habiter · à Moscou"
+ },
+ "0-0-2#1": {
+  "fr": "Tu habites où ?",
+  "tgt": "Где ты живёшь?",
+  "ro": "Gde ty zhivyósh?",
+  "lit": "où · tu · habiter"
+ },
+ "0-0-2#2": {
+  "fr": "Il habite à Paris.",
+  "tgt": "Он живёт в Париже.",
+  "ro": "On zhivyót f Parízhe.",
+  "lit": "il · habiter · à Paris"
+ },
+ "0-0-2#3": {
+  "fr": "Nous habitons en France.",
+  "tgt": "Мы живём во Франции.",
+  "ro": "My zhivyóm va Frántsii.",
+  "lit": "nous · habiter · en France"
+ },
+ "0-0-2#4": {
+  "fr": "Elle habite à Saint-Pétersbourg.",
+  "tgt": "Она живёт в Петербурге.",
+  "ro": "Aná zhivyót f Peterbúrge.",
+  "lit": "elle · habiter · à Saint-Pétersbourg"
+ },
+ "0-0-2#5": {
+  "fr": "Maintenant, j'habite à Moscou.",
+  "tgt": "Сейчас я живу в Москве.",
+  "ro": "Seychás ya zhivú v Maskvé.",
+  "lit": "maintenant · je · habiter · à Moscou"
+ },
+ "0-0-2#6": {
+  "fr": "Il habite où ?",
+  "tgt": "Где он живёт?",
+  "ro": "Gde on zhivyót?",
+  "lit": "où · il · habiter"
+ },
+ "0-0-2#7": {
+  "fr": "Tu habites à Moscou ?",
+  "tgt": "Ты живёшь в Москве?",
+  "ro": "Ty zhivyósh v Maskvé?",
+  "lit": "tu · habiter · à Moscou"
+ },
+ "0-0-2#8": {
+  "fr": "Oui, j'habite ici.",
+  "tgt": "Да, я живу здесь.",
+  "ro": "Da, ya zhivú zdes'.",
+  "lit": "oui · je · habiter · ici"
+ },
+ "0-0-2#9": {
+  "fr": "Elle habite aussi à Moscou.",
+  "tgt": "Она тоже живёт в Москве.",
+  "ro": "Aná tózhe zhivyót v Maskvé.",
+  "lit": "elle · aussi · habiter · à Moscou"
+ },
+ "0-0-3": {
+  "title": "Métro, bus ou taxi ?"
+ },
+ "0-0-3#0": {
+  "fr": "Je vais en métro.",
+  "tgt": "Я еду на метро.",
+  "ro": "Ya yédu na metró.",
+  "lit": "je · aller · en métro"
+ },
+ "0-0-3#1": {
+  "fr": "Elle va au centre en taxi.",
+  "tgt": "Она едет в центр на такси.",
+  "ro": "Aná yédet f tsentr na taksí.",
+  "lit": "elle · aller · au centre · en taxi"
+ },
+ "0-0-3#2": {
+  "fr": "Tu rentres à la maison ?",
+  "tgt": "Ты едешь домой?",
+  "ro": "Ty yédesh damóy?",
+  "lit": "tu · aller · à la maison"
+ },
+ "0-0-3#3": {
+  "fr": "Nous allons au centre.",
+  "tgt": "Мы едем в центр.",
+  "ro": "My yédem f tsentr.",
+  "lit": "nous · aller · au centre"
+ },
+ "0-0-3#4": {
+  "fr": "Je ne vais pas en bus.",
+  "tgt": "Я не еду на автобусе.",
+  "ro": "Ya ne yédu na aftóbuse.",
+  "lit": "je · ne pas · aller · en bus"
+ },
+ "0-0-3#5": {
+  "fr": "Il ne rentre pas à la maison.",
+  "tgt": "Он не едет домой.",
+  "ro": "On ne yédet damóy.",
+  "lit": "il · ne pas · aller · à la maison"
+ },
+ "0-0-3#6": {
+  "fr": "Tu vas au centre en métro ?",
+  "tgt": "Ты едешь в центр на метро?",
+  "ro": "Ty yédesh f tsentr na metró?",
+  "lit": "tu · aller · au centre · en métro"
+ },
+ "0-0-3#7": {
+  "fr": "Nous rentrons en taxi.",
+  "tgt": "Мы едем домой на такси.",
+  "ro": "My yédem damóy na taksí.",
+  "lit": "nous · aller · à la maison · en taxi"
+ },
+ "0-0-3#8": {
+  "fr": "Non, je ne vais pas au centre.",
+  "tgt": "Нет, я не еду в центр.",
+  "ro": "Net, ya ne yédu f tsentr.",
+  "lit": "non · je · ne pas · aller · au centre"
+ },
+ "0-0-3#9": {
+  "fr": "Elle n'habite pas à Moscou.",
+  "tgt": "Она не живёт в Москве.",
+  "ro": "Aná ne zhivyót v Maskvé.",
+  "lit": "elle · ne pas · habiter · à Moscou"
+ },
+ "0-0-4": {
+  "title": "Ma femme, mon ami"
+ },
+ "0-0-4#0": {
+  "fr": "C'est mon ami.",
+  "tgt": "Это мой друг.",
+  "ro": "Éta moy drug.",
+  "lit": "c'est · mon ami"
+ },
+ "0-0-4#1": {
+  "fr": "C'est ma femme.",
+  "tgt": "Это моя жена.",
+  "ro": "Éta mayá zhená.",
+  "lit": "c'est · ma femme"
+ },
+ "0-0-4#2": {
+  "fr": "Voici mon mari.",
+  "tgt": "Это мой муж.",
+  "ro": "Éta moy muzh.",
+  "lit": "voici · mon mari"
+ },
+ "0-0-4#3": {
+  "fr": "Comment tu t'appelles ?",
+  "tgt": "Как тебя зовут?",
+  "ro": "Kak tebyá zavút?",
+  "lit": "comment · toi · on appelle"
+ },
+ "0-0-4#4": {
+  "fr": "Je m'appelle Pierre.",
+  "tgt": "Меня зовут Пьер.",
+  "ro": "Menyá zavút P'yer.",
+  "lit": "moi · on appelle · Pierre"
+ },
+ "0-0-4#5": {
+  "fr": "Je vais au centre avec ma femme.",
+  "tgt": "Я еду в центр с женой.",
+  "ro": "Ya yédu f tsentr s zhenóy.",
+  "lit": "je · aller · au centre · avec ma femme"
+ },
+ "0-0-4#6": {
+  "fr": "Elle habite à Moscou avec un ami.",
+  "tgt": "Она живёт в Москве с другом.",
+  "ro": "Aná zhivyót v Maskvé s drúgam.",
+  "lit": "elle · habiter · à Moscou · avec un ami"
+ },
+ "0-0-4#7": {
+  "fr": "C'est mon amie, elle vient de Paris.",
+  "tgt": "Это моя подруга, она из Парижа.",
+  "ro": "Éta mayá padrúga, aná iz Parízha.",
+  "lit": "c'est · mon amie · elle · de Paris"
+ },
+ "0-0-4#8": {
+  "fr": "Mon ami habite à Saint-Pétersbourg.",
+  "tgt": "Мой друг живёт в Петербурге.",
+  "ro": "Moy drug zhivyót f Peterbúrge.",
+  "lit": "mon ami · habiter · à Saint-Pétersbourg"
+ },
+ "0-0-4#9": {
+  "fr": "Ma femme est ici aussi.",
+  "tgt": "Моя жена тоже здесь.",
+  "ro": "Mayá zhená tózhe zdes'.",
+  "lit": "ma femme · aussi · ici"
+ }
+}

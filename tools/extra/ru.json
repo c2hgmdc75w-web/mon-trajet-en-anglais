@@ -1,1115 +1,5 @@
 {
  "notes": {
-  "0-0-0": [
-   {
-    "words": [
-     [
-      "bonjour",
-      "Здравствуйте"
-     ],
-     [
-      "Anna",
-      "Анна"
-     ],
-     [
-      "Petrovna",
-      "Петровна"
-     ]
-    ],
-    "note": "Le salut poli se dit « zdrávstvuyte ». Avec une personne plus âgée, on ajoute le prénom et le patronyme. C'est la forme de respect habituelle.",
-    "say": {
-     "zdrávstvuyte": "Здравствуйте"
-    }
-   },
-   {
-    "words": [
-     [
-      "salut",
-      "Привет"
-     ],
-     [
-      "Micha",
-      "Миша"
-     ]
-    ],
-    "note": "Entre amis, on dit simplement « privét ». C'est le salut familier, comme salut en français.",
-    "say": {
-     "privét": "Привет"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "Здравствуйте"
-     ],
-     [
-      "je",
-      "я"
-     ],
-     [
-      "votre",
-      "ваш"
-     ],
-     [
-      "nouveau",
-      "новый"
-     ],
-     [
-      "voisin",
-      "сосед"
-     ]
-    ],
-    "note": "Pour dire je suis, on dit seulement « ya ». Le verbe être disparaît au présent.",
-    "say": {
-     "ya": "я"
-    }
-   },
-   {
-    "words": [
-     [
-      "salut",
-      "Привет"
-     ],
-     [
-      "comment",
-      "как"
-     ],
-     [
-      "affaires",
-      "дела"
-     ]
-    ],
-    "note": "Pour demander comment ça va, on dit « kak delá ». Mot à mot, cela veut dire comment vont les affaires.",
-    "say": {
-     "kak delá": "как дела"
-    }
-   },
-   {
-    "words": [
-     [
-      "excellent",
-      "Отлично"
-     ],
-     [
-      "et",
-      "а"
-     ],
-     [
-      "chez",
-      "у"
-     ],
-     [
-      "toi",
-      "тебя"
-     ]
-    ],
-    "note": "Pour renvoyer la question, on dit « a u tebyá ». Mot à mot, et chez toi.",
-    "say": {
-     "a u tebyá": "а у тебя"
-    }
-   },
-   {
-    "words": [
-     [
-      "à tous",
-      "Всем"
-     ],
-     [
-      "salut",
-      "привет"
-     ]
-    ],
-    "note": "Pour saluer tout un groupe, on dit « vsem privét ». Mot à mot, à tous salut.",
-    "say": {
-     "vsem privét": "Всем привет"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "Здравствуйте"
-     ],
-     [
-      "passer",
-      "проходите"
-     ],
-     [
-      "s'il vous plaît",
-      "пожалуйста"
-     ]
-    ],
-    "note": "Pour inviter quelqu'un à entrer, on dit « prakhadíte ». Mot à mot, cela veut dire passez, avancez.",
-    "say": {
-     "prakhadíte": "проходите"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonne",
-      "Хорошего"
-     ],
-     [
-      "journée",
-      "дня"
-     ]
-    ],
-    "note": "Pour souhaiter une bonne journée, on dit « kharóshevo dnya ». C'est une formule figée, très courante en partant.",
-    "say": {
-     "kharóshevo dnya": "Хорошего дня"
-    }
-   },
-   {
-    "words": [
-     [
-      "jusqu'à",
-      "До"
-     ],
-     [
-      "revoir",
-      "свидания"
-     ],
-     [
-      "jusqu'à",
-      "до"
-     ],
-     [
-      "demain",
-      "завтра"
-     ]
-    ],
-    "note": "Au revoir se dit « da svidániya ». Mot à mot, c'est jusqu'au revoir.",
-    "say": {
-     "da svidániya": "До свидания"
-    }
-   },
-   {
-    "words": [
-     [
-      "bon",
-      "Ну"
-     ],
-     [
-      "salut",
-      "пока"
-     ],
-     [
-      "jusqu'à",
-      "до"
-     ],
-     [
-      "rencontre",
-      "встречи"
-     ]
-    ],
-    "note": "Entre amis, pour partir, on dit « paká ». C'est l'au revoir familier, à garder pour les proches.",
-    "say": {
-     "paká": "пока"
-    }
-   }
-  ],
-  "0-0-1": [
-   {
-    "words": [
-     [
-      "voilà",
-      "Вот"
-     ],
-     [
-      "mon",
-      "моя"
-     ],
-     [
-      "appartement",
-      "квартира"
-     ]
-    ],
-    "note": "Pour montrer quelque chose, on dit « vot ». C'est le voilà russe, très courant.",
-    "say": {
-     "vot": "Вот"
-    }
-   },
-   {
-    "words": [
-     [
-      "cuisine",
-      "Кухня"
-     ],
-     [
-      "tout à fait",
-      "совсем"
-     ],
-     [
-      "petite",
-      "маленькая"
-     ]
-    ],
-    "note": "Tout à fait se dit « savsém ». Dans chaque mot russe, une syllabe est plus forte, ici la dernière.",
-    "say": {
-     "savsém": "совсем"
-    }
-   },
-   {
-    "words": [
-     [
-      "pièce",
-      "Комната"
-     ],
-     [
-      "lumineuse",
-      "светлая"
-     ]
-    ],
-    "note": "Pièce se dit « kómnata ». On appuie sur la première syllabe, et les o faibles sonnent presque comme des a.",
-    "say": {
-     "kómnata": "Комната"
-    }
-   },
-   {
-    "words": [
-     [
-      "salon",
-      "Гостиная"
-     ],
-     [
-      "grand",
-      "большая"
-     ]
-    ],
-    "note": "Grand se dit ici « bal'sháya ». La syllabe forte est la deuxième, on appuie bien dessus.",
-    "say": {
-     "bal'sháya": "большая"
-    }
-   },
-   {
-    "words": [
-     [
-      "fenêtre",
-      "Окно"
-     ],
-     [
-      "sortir",
-      "выходит"
-     ],
-     [
-      "dans",
-      "во"
-     ],
-     [
-      "cour",
-      "двор"
-     ]
-    ],
-    "note": "Donner sur se dit « vykhódit ». Mot à mot, la fenêtre sort dans la cour.",
-    "say": {
-     "vykhódit": "выходит"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "vivre",
-      "живу"
-     ],
-     [
-      "sur",
-      "на"
-     ],
-     [
-      "cinquième",
-      "пятом"
-     ],
-     [
-      "étage",
-      "этаже"
-     ]
-    ],
-    "note": "Pour un étage, on emploie le mot sur, qui se dit « na ». Mot à mot, je vis sur le cinquième étage.",
-    "say": {
-     "na": "на"
-    }
-   },
-   {
-    "words": [
-     [
-      "appartement",
-      "Квартира"
-     ],
-     [
-      "douillet",
-      "уютная"
-     ]
-    ],
-    "note": "Douillet se dit « uyútnaya ». On appuie sur la deuxième syllabe.",
-    "say": {
-     "uyútnaya": "уютная"
-    }
-   },
-   {
-    "words": [
-     [
-      "métro",
-      "Метро"
-     ],
-     [
-      "tout à fait",
-      "совсем"
-     ],
-     [
-      "à côté",
-      "рядом"
-     ]
-    ],
-    "note": "À côté se dit « ryádam ». Le mot métro ne change jamais de forme en russe.",
-    "say": {
-     "ryádam": "рядом"
-    }
-   },
-   {
-    "words": [
-     [
-      "serrure",
-      "Замок"
-     ],
-     [
-      "neuve",
-      "новый"
-     ]
-    ],
-    "note": "Serrure se dit « zamók ». Avec l'accent sur la première syllabe, le même mot veut dire château.",
-    "say": {
-     "zamók": "Замок"
-    }
-   },
-   {
-    "words": [
-     [
-      "à moi",
-      "Мне"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "plaire",
-      "нравится"
-     ],
-     [
-      "cette",
-      "эта"
-     ],
-     [
-      "appartement",
-      "квартира"
-     ]
-    ],
-    "note": "Pour dire que quelque chose plaît, on dit « nrávitsa ». Mot à mot, à moi très plaît cet appartement. La chose qui plaît est le sujet.",
-    "say": {
-     "nrávitsa": "нравится"
-    }
-   }
-  ],
-  "0-0-2": [
-   {
-    "words": [
-     [
-      "il",
-      "Он"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "gentil",
-      "добрый"
-     ]
-    ],
-    "note": "Il se dit « on ». Attention, ce mot ne veut pas dire on, mais bien il.",
-    "say": {
-     "on": "Он"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "Она"
-     ],
-     [
-      "travailler",
-      "работает"
-     ],
-     [
-      "dans",
-      "в"
-     ],
-     [
-      "boulangerie",
-      "пекарне"
-     ]
-    ],
-    "note": "Elle se dit « aná ». On appuie sur la dernière syllabe.",
-    "say": {
-     "aná": "Она"
-    }
-   },
-   {
-    "words": [
-     [
-      "toi",
-      "Ты"
-     ],
-     [
-      "d'ici",
-      "отсюда"
-     ]
-    ],
-    "note": "Quand on tutoie, toi se dit « ty ». La question se fait juste avec la voix qui monte.",
-    "say": {
-     "ty": "Ты"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "Вы"
-     ],
-     [
-      "notre",
-      "наша"
-     ],
-     [
-      "nouvelle",
-      "новая"
-     ],
-     [
-      "voisine",
-      "соседка"
-     ]
-    ],
-    "note": "Vous se dit « vy ». Il sert à vouvoyer une personne, ou à parler à plusieurs.",
-    "say": {
-     "vy": "Вы"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "Да"
-     ],
-     [
-      "et",
-      "а"
-     ],
-     [
-      "c'est",
-      "это"
-     ],
-     [
-      "mon",
-      "мой"
-     ],
-     [
-      "mari",
-      "муж"
-     ]
-    ],
-    "note": "Mon mari se dit « moy muzh ». Pour présenter quelqu'un, pas de verbe être.",
-    "say": {
-     "moy muzh": "мой муж"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "Мы"
-     ],
-     [
-      "vivre",
-      "живём"
-     ],
-     [
-      "sur",
-      "на"
-     ],
-     [
-      "troisième",
-      "третьем"
-     ],
-     [
-      "étage",
-      "этаже"
-     ]
-    ],
-    "note": "Nous se dit « my ». Mot à mot, nous vivons sur le troisième étage.",
-    "say": {
-     "my": "Мы"
-    }
-   },
-   {
-    "words": [
-     [
-      "ils",
-      "Они"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "agréables",
-      "приятные"
-     ]
-    ],
-    "note": "Ils se dit « aní ». Le même mot sert pour ils et pour elles.",
-    "say": {
-     "aní": "Они"
-    }
-   },
-   {
-    "words": [
-     [
-      "chez",
-      "У"
-     ],
-     [
-      "elle",
-      "неё"
-     ],
-     [
-      "roux",
-      "рыжий"
-     ],
-     [
-      "chat",
-      "кот"
-     ]
-    ],
-    "note": "Elle a se dit « u neyó ». Mot à mot, chez elle un chat roux.",
-    "say": {
-     "u neyó": "У неё"
-    }
-   },
-   {
-    "words": [
-     [
-      "il",
-      "Он"
-     ],
-     [
-      "étudiant",
-      "студент"
-     ]
-    ],
-    "note": "Étudiant se dit « studént ». Pas de verbe être ni d'article, on dit juste il étudiant.",
-    "say": {
-     "studént": "студент"
-    }
-   },
-   {
-    "words": [
-     [
-      "et",
-      "А"
-     ],
-     [
-      "vous",
-      "вы"
-     ],
-     [
-      "où",
-      "где"
-     ],
-     [
-      "vivre",
-      "живёте"
-     ]
-    ],
-    "note": "Où se dit « gde ». Le mot de question se place souvent juste avant le verbe.",
-    "say": {
-     "gde": "где"
-    }
-   }
-  ],
-  "0-0-3": [
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "Français",
-      "француз"
-     ],
-     [
-      "et",
-      "а"
-     ],
-     [
-      "vous",
-      "вы"
-     ]
-    ],
-    "note": "Français, pour un homme, se dit « frantsúz ». Au présent, pas de verbe être ni d'article.",
-    "say": {
-     "frantsúz": "француз"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "ingénieur",
-      "инженер"
-     ]
-    ],
-    "note": "Ingénieur se dit « inzhenér ». Mot à mot, on dit juste je ingénieur.",
-    "say": {
-     "inzhenér": "инженер"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "Моя"
-     ],
-     [
-      "femme",
-      "жена"
-     ],
-     [
-      "Française",
-      "француженка"
-     ]
-    ],
-    "note": "Française se dit « frantsúzhenka ». Pour une femme, le mot change de fin.",
-    "say": {
-     "frantsúzhenka": "француженка"
-    }
-   },
-   {
-    "words": [
-     [
-      "notre",
-      "Наш"
-     ],
-     [
-      "maison",
-      "дом"
-     ],
-     [
-      "neuve",
-      "новый"
-     ]
-    ],
-    "note": "Immeuble se dit ici « dom ». C'est le même mot que maison.",
-    "say": {
-     "dom": "дом"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "de",
-      "из"
-     ],
-     [
-      "Lyon",
-      "Лиона"
-     ]
-    ],
-    "note": "Pour dire d'où l'on vient, on dit « iz ». Après ce mot, le nom de la ville change un peu de fin.",
-    "say": {
-     "iz": "из"
-    }
-   },
-   {
-    "words": [
-     [
-      "notre",
-      "Наш"
-     ],
-     [
-      "quartier",
-      "район"
-     ],
-     [
-      "calme",
-      "тихий"
-     ]
-    ],
-    "note": "Calme se dit « tíkhiy ». On l'emploie aussi pour une voix douce, qui ne parle pas fort.",
-    "say": {
-     "tíkhiy": "тихий"
-    }
-   },
-   {
-    "words": [
-     [
-      "rue",
-      "Улица"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "longue",
-      "длинная"
-     ]
-    ],
-    "note": "Très se dit « óchen' ». Il se place juste avant le mot qu'il renforce.",
-    "say": {
-     "óchen'": "очень"
-    }
-   },
-   {
-    "words": [
-     [
-      "il",
-      "Он"
-     ],
-     [
-      "médecin",
-      "врач"
-     ],
-     [
-      "et",
-      "а"
-     ],
-     [
-      "elle",
-      "она"
-     ],
-     [
-      "institutrice",
-      "учительница"
-     ]
-    ],
-    "note": "Pour opposer deux personnes, on dit « a ». C'est un et qui marque le contraste.",
-    "say": {
-     "a": "а"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "Я"
-     ],
-     [
-      "ici",
-      "здесь"
-     ],
-     [
-      "pour",
-      "по"
-     ],
-     [
-      "travail",
-      "работе"
-     ]
-    ],
-    "note": "Pour le travail se dit « pa rabóte ». C'est la formule d'un séjour professionnel.",
-    "say": {
-     "pa rabóte": "по работе"
-    }
-   },
-   {
-    "words": [
-     [
-      "Moscou",
-      "Москва"
-     ],
-     [
-      "très",
-      "очень"
-     ],
-     [
-      "grande",
-      "большой"
-     ],
-     [
-      "ville",
-      "город"
-     ]
-    ],
-    "note": "Ville se dit « górad ». Ce mot est masculin, donc grande prend la forme du masculin.",
-    "say": {
-     "górad": "город"
-    }
-   }
-  ],
-  "0-0-4": [
-   {
-    "words": [
-     [
-      "moi",
-      "Меня"
-     ],
-     [
-      "on appelle",
-      "зовут"
-     ],
-     [
-      "Pierre",
-      "Пьер"
-     ]
-    ],
-    "note": "Pour se présenter, on dit « menyá zavút ». Mot à mot, moi, on appelle Pierre.",
-    "say": {
-     "menyá zavút": "Меня зовут"
-    }
-   },
-   {
-    "words": [
-     [
-      "et",
-      "А"
-     ],
-     [
-      "comment",
-      "как"
-     ],
-     [
-      "vous",
-      "вас"
-     ],
-     [
-      "on appelle",
-      "зовут"
-     ]
-    ],
-    "note": "Pour demander le nom poliment, on dit « kak vas zavút ». Mot à mot, comment vous on appelle.",
-    "say": {
-     "kak vas zavút": "как вас зовут"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "Меня"
-     ],
-     [
-      "on appelle",
-      "зовут"
-     ],
-     [
-      "Svetlana",
-      "Светлана"
-     ],
-     [
-      "et",
-      "а"
-     ],
-     [
-      "vous",
-      "вас"
-     ]
-    ],
-    "note": "Pour renvoyer la question, on dit simplement « a vas ». C'est la même forme que dans comment vous appelle-t-on.",
-    "say": {
-     "a vas": "а вас"
-    }
-   },
-   {
-    "words": [
-     [
-      "très",
-      "Очень"
-     ],
-     [
-      "content",
-      "рад"
-     ],
-     [
-      "faire connaissance",
-      "познакомиться"
-     ]
-    ],
-    "note": "Ravi se dit « rad ». Une femme ajoute un a à la fin de ce mot.",
-    "say": {
-     "rad": "рад"
-    }
-   },
-   {
-    "words": [
-     [
-      "comment",
-      "Как"
-     ],
-     [
-      "on appelle",
-      "зовут"
-     ],
-     [
-      "votre",
-      "вашего"
-     ],
-     [
-      "chat",
-      "кота"
-     ]
-    ],
-    "note": "Ici, le chat est l'objet du verbe appeler. Chat se dit alors « katá ».",
-    "say": {
-     "katá": "кота"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "Моего"
-     ],
-     [
-      "chat",
-      "кота"
-     ],
-     [
-      "on appelle",
-      "зовут"
-     ],
-     [
-      "Barsik",
-      "Барсик"
-     ]
-    ],
-    "note": "Barsik est un nom de chat très courant en Russie. Mon, ici, se dit « mayevó ».",
-    "say": {
-     "mayevó": "Моего"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "Мою"
-     ],
-     [
-      "voisine",
-      "соседку"
-     ],
-     [
-      "on appelle",
-      "зовут"
-     ],
-     [
-      "Olga",
-      "Ольга"
-     ]
-    ],
-    "note": "Ma voisine se dit ici « mayú sasédku ». La fin en ou montre que c'est l'objet du verbe appeler.",
-    "say": {
-     "mayú sasédku": "Мою соседку"
-    }
-   },
-   {
-    "words": [
-     [
-      "et",
-      "А"
-     ],
-     [
-      "lui",
-      "его"
-     ],
-     [
-      "comment",
-      "как"
-     ],
-     [
-      "on appelle",
-      "зовут"
-     ]
-    ],
-    "note": "Lui se dit ici « yevó ». C'est la forme de l'objet, comme dans on l'appelle.",
-    "say": {
-     "yevó": "его"
-    }
-   },
-   {
-    "words": [
-     [
-      "lui",
-      "Его"
-     ],
-     [
-      "on appelle",
-      "зовут"
-     ],
-     [
-      "Dmitri",
-      "Дмитрий"
-     ],
-     [
-      "mais",
-      "но"
-     ],
-     [
-      "tous",
-      "все"
-     ],
-     [
-      "dire",
-      "говорят"
-     ],
-     [
-      "Dima",
-      "Дима"
-     ]
-    ],
-    "note": "Les Russes ont un diminutif pour presque chaque prénom. Dmitri devient « Díma ».",
-    "say": {
-     "Díma": "Дима"
-    }
-   },
-   {
-    "words": [
-     [
-      "appeler",
-      "Зовите"
-     ],
-     [
-      "moi",
-      "меня"
-     ],
-     [
-      "simplement",
-      "просто"
-     ],
-     [
-      "Pierre",
-      "Пьер"
-     ]
-    ],
-    "note": "Simplement se dit « prósta ». C'est très naturel pour proposer un ton détendu.",
-    "say": {
-     "prósta": "просто"
-    }
-   }
-  ],
   "0-0-5": [
    {
     "words": [
@@ -14847,44 +13737,7720 @@
   "0-0-2": null,
   "0-0-3": null,
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Je m'appelle Pierre. — <b>Меня зовут</b> Пьер.",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, pour saluer, on dit « zdrávstvuyte » à un inconnu et « privét » à un ami. Deuxièmement, chaque mot a une syllabe forte, plus longue et plus appuyée : on dit « metró », avec la force sur la fin. Troisièmement, les pronoms sont courts : « ya », je, « ty », tu, « vy », vous. Quatrièmement, au présent, il n'y a ni verbe être ni article : « Ya frantsúz », mot à mot je, Français, veut dire je suis français. Enfin, pour dire son prénom, on dit on m'appelle : « Menyá zavút », suivi du prénom.",
-   "exampleRo": "Menyá zavút P'yer.",
-   "lit": "moi · on appelle · Pierre"
+   "title": "Ce que tu sais déjà sur les phrases russes",
+   "example": "Je vais au centre avec ma femme. — Я еду в центр <b>с женой</b>.",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, au présent, le verbe être ne se dit pas. Je suis ici se dit « ya zdes' ». Deuxièmement, pour poser une question, on garde la phrase telle quelle : seule la voix monte. Tu es ici ? se dit « ty zdes' ». Troisièmement, certains mots vont par blocs, et la fin du mot change avec le bloc. De Moscou se dit « iz Maskvý ». À Moscou se dit « v Maskvé ». Retiens les blocs tels quels, sans chercher de règle. Quatrièmement, la fin du verbe change avec la personne. J'habite se dit « ya zhivú ». Il habite se dit « on zhivyót ». Enfin, pour dire ne pas, un petit mot se place juste devant le verbe. Je ne vais pas en bus se dit « ya ne yédu na aftóbuse ».",
+   "exampleRo": "Ya yédu f tsentr s zhenóy.",
+   "lit": "je · aller · au centre · avec ma femme"
   },
   "0-0-5": null,
   "0-0-6": null,
   "0-0-7": null,
   "0-0-8": null,
   "0-0-9": {
-   "title": "Ce que tu sais déjà : leçons 6 à 10",
-   "example": "Où est ma tasse ? — Где <b>моя</b> чашка?",
-   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, « éta » veut dire c'est ou voici, et il ne change jamais : « Éta kúkhnya », c'est la cuisine. Deuxièmement, pour poser une question, on garde la phrase et seule la voix change : elle monte sur le mot important, comme dans « Metró dalekó ? ». Troisièmement, pour dire non, un seul petit mot, « ne », juste devant le verbe : « Ya ne panimáyu », je ne comprends pas. Quatrièmement, chaque nom est masculin, féminin ou neutre, et cela s'entend à la fin du mot : « khleb », le pain, est masculin, « búlka », la brioche, est féminin, « malakó », le lait, est neutre. Enfin, mon et ma s'accordent avec ce genre : « moy telefón », mon téléphone, « mayá cháshka », ma tasse, « mayó aknó », ma fenêtre.",
-   "exampleRo": "Gde mayá cháshka?",
-   "lit": "où · ma · tasse ?"
+   "title": "Vouloir, décrire, acheter, compter",
+   "example": "Pour moi, un café, s'il vous plaît. — <b>Мне</b> кофе, пожалуйста.",
+   "body": "Tu as fait dix leçons. Voici ce que tu as compris depuis la leçon six. Premièrement, pour dire ce que tu veux, on dit je, puis vouloir. Je veux du thé se dit « ya khachú chay ». Deuxièmement, pour décrire, on emploie des mots qui ne changent jamais. C'est cher se dit « éta dóraga ». C'est très bon se dit « éta óchen' fkúsna ». Troisièmement, pour demander un prix, on dit : combien, ça, coûte. Ça coûte combien se dit « skól'ka éta stóit ». Quatrièmement, au café, pour moi se dit au début. Pour moi, un café se dit « mne kófe ». Enfin, les prix ronds se disent toujours avec la même fin. Cent roubles se dit « sto rubléy ». Cinq cents roubles se dit « pyat'sót rubléy ». Et ton oreille compte : une fin dure ou mouillée, et la place de la syllabe forte, changent le mot.",
+   "exampleRo": "Mne kófe, pazhálsta.",
+   "lit": "pour moi · café · s'il vous plaît"
   },
   "0-0-10": null,
   "0-0-11": null,
   "0-0-12": null,
   "0-0-13": null,
   "0-0-14": {
-   "title": "Ce que tu sais déjà : leçons 11 à 15",
-   "example": "Une baguette et deux petites brioches. — <b>Один</b> батон и <b>две</b> булочки.",
-   "body": "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, pour dire j'ai, on dit chez moi il y a : « U menyá yest' chay », j'ai du thé. Deuxièmement, pour dire je n'ai pas, on remplace « yest' » par « net » : « U menyá net mélachi », je n'ai pas de monnaie. Troisièmement, le verbe change selon la personne : « ya rabótayu », je travaille, « vy rabótayete », vous travaillez, « on rabótayet », il travaille. Quatrièmement, pour demander où se trouve quelque chose, on commence par « gde » : « Gde aptéka ? », où est la pharmacie ? Enfin, pour compter de un à dix : « adín, dva, tri, chetýre, pyat', shest', sem', vósem', dévyat', désyat' ».",
-   "exampleRo": "Adín batón i dve búlachki.",
-   "lit": "un · baguette · et · deux · petites brioches [cas]"
+   "title": "Être, il y a, où, allons",
+   "example": "Au déjeuner, je mange des pelmeni. — <b>На обед</b> я ем пельмени.",
+   "body": "Tu as fait quinze leçons. Voici ce que tu as compris depuis la leçon onze. Premièrement, pour dire ce qu'est une personne, toujours pas de verbe être. Je suis touriste se dit « ya turíst ». Deuxièmement, pour dire il y a, on commence par le lieu. Il y a un café ici ? se dit « zdes' yest' kafé ». Pour dire j'ai, un bloc : mot à mot, chez moi, il y a. J'ai un billet se dit « u menyá yest' bilét ». Troisièmement, pour dire il n'y a pas, on dit non à la place de il y a. Il n'y a pas de métro ici se dit « zdes' net metró ». Quatrièmement, pour proposer d'y aller à pied, on dit allons. Allons au parc se dit « paydyóm f park ». Enfin, être quelque part et y aller ne se disent pas avec le même bloc. Elle habite à Moscou se dit « aná zhivyót v Maskvé ». Demain, allons au musée se dit « záftra paydyóm v muzéy ».",
+   "exampleRo": "Na abéd ya yem pel'méni.",
+   "lit": "au déjeuner · je · manger · pelmeni"
   },
   "0-0-15": null,
   "0-0-16": null,
   "0-0-17": null,
   "0-0-18": null,
   "0-0-19": {
-   "title": "Ce que tu sais déjà : leçons 16 à 20",
-   "example": "Merci beaucoup pour votre aide ! — Большое <b>спасибо</b> за помощь!",
-   "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, pour demander l'heure, on dit « Katóryy chas ? », et on répond par exemple « Seychás chas », il est une heure. Deuxièmement, les petits mots des questions : « shto », quoi, « kto », qui, « kak », comment, « kagdá », quand. Troisièmement, pour dire je veux, on dit « khachú », et l'objet change parfois sa fin : « Vadá », l'eau, devient « Ya khachú vódu », je veux de l'eau. Quatrièmement, « tózhe » veut dire aussi et « óchen' » veut dire très : « Ya tózhe », moi aussi. Enfin, les formules magiques : « spasíba », merci, « pazhálsta », s'il vous plaît, « izviníte », pardon. Tu as maintenant de quoi te débrouiller dans les situations de tous les jours.",
-   "exampleRo": "Bal'shóye spasíba za pómashch'!",
-   "lit": "grand · merci · pour · aide"
+   "title": "Trop, choisir, aimer, le temps, parler",
+   "example": "Je parle un peu russe. — Я немного говорю <b>по-русски</b>.",
+   "body": "Tu as fait vingt leçons. Voici ce que tu as compris depuis la leçon seize. Premièrement, trop se place juste devant le mot qui décrit. C'est trop cher se dit « éta slíshkam dóraga ». Deuxièmement, pour choisir, on dit celui-ci ou celui-là. Je prends celui-ci se dit « ya vaz'mú état ». Ce verbe veut dire : je vais le prendre, c'est décidé. Troisièmement, pour dire ce que tu aimes, on fait comme pour vouloir. J'aime le thé se dit « ya lyublyú chay ». Quatrièmement, pour le temps qu'il fait, un seul mot, qui ne change jamais. Il fait froid se dit « khóladna ». Demain, il fera doux se dit « záftra búdet tepló ». Enfin, pour parler russe, on dit mot à mot : je parle à la russe. Je parle un peu russe se dit « ya nemnóga gavaryú pa-rússki ». Tu as tout ce qu'il faut pour le module deux : des blocs à assembler, et une oreille qui s'affine.",
+   "exampleRo": "Ya nemnóga gavaryú pa-rússki.",
+   "lit": "je · un peu · parler · en russe"
   }
+ },
+ "scripts": {
+  "0-0-0": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon un. On arrive à Moscou !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases en russe."
+   ],
+   [
+    "f",
+    "Quand tu entends du russe, répète à voix haute pendant le silence."
+   ],
+   [
+    "f",
+    "Quand je te demande de traduire, essaie de répondre en russe avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+   ],
+   [
+    "sec",
+    "Je, ici"
+   ],
+   [
+    "f",
+    "Premier mot : je."
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deuxième mot : ici."
+   ],
+   [
+    "z",
+    "здесь",
+    "zdes'"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "здесь",
+    "zdes'"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin : un son mouillé, comme si un petit i se cachait derrière."
+   ],
+   [
+    "f",
+    "Pour dire je suis ici, le russe dit seulement : moi, ici. Au présent, le verbe être ne se dit pas."
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "z",
+    "Я здесь.",
+    "Ya zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Я здесь.",
+    "Ya zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "здесь",
+    "zdes'"
+   ],
+   [
+    "f",
+    "À toi. Je."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Я.",
+    "Ya."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Здесь.",
+    "Zdes'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Я здесь.",
+    "Ya zdes'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Tu, il, elle"
+   ],
+   [
+    "f",
+    "Pour dire tu, entre proches."
+   ],
+   [
+    "z",
+    "ты",
+    "ty"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ты",
+    "ty"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute bien ce son, au milieu de la bouche. Il n'existe pas en français."
+   ],
+   [
+    "f",
+    "Il."
+   ],
+   [
+    "z",
+    "он",
+    "on"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "он",
+    "on"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle."
+   ],
+   [
+    "z",
+    "она",
+    "aná"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "она",
+    "aná"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la force est sur la fin. Le premier son ressemble à un a."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "z",
+    "Он здесь.",
+    "On zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Он здесь.",
+    "On zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "он",
+    "on"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "здесь",
+    "zdes'"
+   ],
+   [
+    "f",
+    "Elle est ici."
+   ],
+   [
+    "z",
+    "Она здесь.",
+    "Aná zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Она здесь.",
+    "Aná zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici, il est ici, elle est ici : toujours aucun verbe."
+   ],
+   [
+    "f",
+    "À toi. Il est ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Он здесь.",
+    "On zdes'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle est ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она здесь.",
+    "Aná zdes'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu es ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Ты здесь.",
+    "Ty zdes'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Nous"
+   ],
+   [
+    "f",
+    "Nous."
+   ],
+   [
+    "z",
+    "мы",
+    "my"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "мы",
+    "my"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le même son qu'avec tu, au milieu de la bouche."
+   ],
+   [
+    "f",
+    "Nous sommes ici."
+   ],
+   [
+    "z",
+    "Мы здесь.",
+    "My zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Мы здесь.",
+    "My zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "мы",
+    "my"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "здесь",
+    "zdes'"
+   ],
+   [
+    "f",
+    "À toi. Nous sommes ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Мы здесь.",
+    "My zdes'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Я здесь.",
+    "Ya zdes'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Он здесь.",
+    "On zdes'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle est ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она здесь.",
+    "Aná zdes'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Poser une question"
+   ],
+   [
+    "f",
+    "Pour poser une question, rien de plus simple. On garde la phrase telle quelle. Seule la voix change : elle monte sur le mot important."
+   ],
+   [
+    "f",
+    "Tu es ici."
+   ],
+   [
+    "z",
+    "Ты здесь.",
+    "Ty zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Ты здесь.",
+    "Ty zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es ici ?"
+   ],
+   [
+    "z",
+    "Ты здесь?",
+    "Ty zdes'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Ты здесь?",
+    "Ty zdes'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Écoute : la voix monte sur ici."
+   ],
+   [
+    "f",
+    "À toi. Tu es ici ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Ты здесь?",
+    "Ty zdes'?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle est ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она здесь?",
+    "Aná zdes'?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous sommes ici ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Мы здесь?",
+    "My zdes'?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est ici ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Он здесь?",
+    "On zdes'?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Oui, aussi"
+   ],
+   [
+    "f",
+    "Oui se dit :"
+   ],
+   [
+    "z",
+    "да",
+    "da"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "да",
+    "da"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Oui, je suis ici."
+   ],
+   [
+    "z",
+    "Да, я здесь.",
+    "Da, ya zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Да, я здесь.",
+    "Da, ya zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "oui"
+   ],
+   [
+    "z",
+    "да",
+    "da"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "здесь",
+    "zdes'"
+   ],
+   [
+    "f",
+    "Pour dire aussi, un mot qui se place juste avant ici."
+   ],
+   [
+    "z",
+    "тоже",
+    "tózhe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "тоже",
+    "tózhe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la force est au début."
+   ],
+   [
+    "f",
+    "Elle est ici aussi."
+   ],
+   [
+    "z",
+    "Она тоже здесь.",
+    "Aná tózhe zdes'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она тоже здесь.",
+    "Aná tózhe zdes'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "elle"
+   ],
+   [
+    "z",
+    "она",
+    "aná"
+   ],
+   [
+    "fw",
+    "aussi"
+   ],
+   [
+    "z",
+    "тоже",
+    "tózhe"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "здесь",
+    "zdes'"
+   ],
+   [
+    "f",
+    "Mot à mot : elle, aussi, ici. L'ordre est presque le même qu'en français."
+   ],
+   [
+    "f",
+    "Il est ici aussi ?"
+   ],
+   [
+    "z",
+    "Он тоже здесь?",
+    "On tózhe zdes'?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он тоже здесь?",
+    "On tózhe zdes'?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, nous sommes ici aussi."
+   ],
+   [
+    "z",
+    "Да, мы тоже здесь.",
+    "Da, my tózhe zdes'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, мы тоже здесь.",
+    "Da, my tózhe zdes'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Elle est ici aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она тоже здесь.",
+    "Aná tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est ici aussi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он тоже здесь?",
+    "On tózhe zdes'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, nous sommes ici aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, мы тоже здесь.",
+    "Da, my tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я тоже здесь.",
+    "Ya tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, он здесь.",
+    "Da, on zdes'."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Bonjour, salut"
+   ],
+   [
+    "f",
+    "Pour saluer poliment une personne que tu ne connais pas :"
+   ],
+   [
+    "z",
+    "здравствуйте",
+    "zdrástvuyte"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "здравствуйте",
+    "zdrástvuyte"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le mot est long, mais on l'avale un peu. Écoute : la force est au début."
+   ],
+   [
+    "f",
+    "Entre amis, beaucoup plus court : salut."
+   ],
+   [
+    "z",
+    "привет",
+    "privét"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "привет",
+    "privét"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Bonjour, nous sommes ici."
+   ],
+   [
+    "z",
+    "Здравствуйте, мы здесь.",
+    "Zdrástvuyte, my zdes'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здравствуйте, мы здесь.",
+    "Zdrástvuyte, my zdes'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Salut, tu es ici ?"
+   ],
+   [
+    "z",
+    "Привет, ты здесь?",
+    "Privét, ty zdes'?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Привет, ты здесь?",
+    "Privét, ty zdes'?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Bonjour, nous sommes ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Здравствуйте, мы здесь.",
+    "Zdrástvuyte, my zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut, tu es ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Привет, ты здесь?",
+    "Privét, ty zdes'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut, je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Привет, я здесь.",
+    "Privét, ya zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, je suis ici aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здравствуйте, я тоже здесь.",
+    "Zdrástvuyte, ya tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Привет, ты здесь?",
+    "Privét, ty zdes'?"
+   ],
+   [
+    "z",
+    "Да, я здесь.",
+    "Da, ya zdes'."
+   ],
+   [
+    "z",
+    "Она тоже здесь?",
+    "Aná tózhe zdes'?"
+   ],
+   [
+    "z",
+    "Да, она тоже здесь.",
+    "Da, aná tózhe zdes'."
+   ],
+   [
+    "z",
+    "Да, мы тоже здесь.",
+    "Da, my tózhe zdes'."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Привет, ты здесь?",
+    "Privét, ty zdes'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut, tu es ici ?"
+   ],
+   [
+    "z",
+    "Да, я здесь.",
+    "Da, ya zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis ici."
+   ],
+   [
+    "z",
+    "Она тоже здесь?",
+    "Aná tózhe zdes'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est ici aussi ?"
+   ],
+   [
+    "z",
+    "Да, она тоже здесь.",
+    "Da, aná tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, elle est ici aussi."
+   ],
+   [
+    "z",
+    "Да, мы тоже здесь.",
+    "Da, my tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, nous sommes ici aussi."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я здесь.",
+    "Ya zdes'."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он здесь.",
+    "On zdes'."
+   ],
+   [
+    "f",
+    "Oui, je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Да, я здесь.",
+    "Da, ya zdes'."
+   ],
+   [
+    "f",
+    "Nous sommes ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мы здесь.",
+    "My zdes'."
+   ],
+   [
+    "f",
+    "Elle est ici aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она тоже здесь.",
+    "Aná tózhe zdes'."
+   ],
+   [
+    "f",
+    "Bonjour, nous sommes ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здравствуйте, мы здесь.",
+    "Zdrástvuyte, my zdes'."
+   ],
+   [
+    "f",
+    "Il est ici aussi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он тоже здесь?",
+    "On tózhe zdes'?"
+   ],
+   [
+    "f",
+    "Oui, nous sommes ici aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Да, мы тоже здесь.",
+    "Da, my tózhe zdes'."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire une dizaine de phrases en russe. Tu as fini la première leçon."
+   ],
+   [
+    "f",
+    "Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-1": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon deux. D'où viens-tu ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire d'où tu viens, et à le demander."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Он здесь.",
+    "On zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, я здесь.",
+    "Da, ya zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est ici aussi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он тоже здесь?",
+    "On tózhe zdes'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Я здесь.",
+    "Ya zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est ici aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она тоже здесь.",
+    "Aná tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut, tu es ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Привет, ты здесь?",
+    "Privét, ty zdes'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous sommes ici."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Мы здесь.",
+    "My zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Le russe n'a pas de tons, mais trois choses comptent beaucoup à l'oreille."
+   ],
+   [
+    "f",
+    "Premièrement, le son dur ou mouillé, à la fin du mot. Une consonne mouillée se dit la langue collée en haut, avec comme un petit i caché derrière. Une consonne dure, sans ce petit i."
+   ],
+   [
+    "f",
+    "Le frère : la fin est dure."
+   ],
+   [
+    "z",
+    "брат",
+    "brat"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Prendre : la fin est mouillée."
+   ],
+   [
+    "z",
+    "брать",
+    "brat'"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxièmement, la syllabe forte. Dans chaque mot russe, une syllabe est plus forte : plus longue et plus appuyée. Les autres passent vite."
+   ],
+   [
+    "f",
+    "Maman : la force sur la première syllabe."
+   ],
+   [
+    "z",
+    "мама",
+    "máma"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Moscou : la force sur la dernière."
+   ],
+   [
+    "z",
+    "Москва",
+    "Maskvá"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisièmement, le son o. En russe, on n'entend un vrai o que sur la syllabe forte. Ailleurs, il se dit presque comme a."
+   ],
+   [
+    "f",
+    "L'eau, quand on la boit : la force est sur le o, on l'entend bien."
+   ],
+   [
+    "z",
+    "воду",
+    "vódu"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "L'eau : la force est à la fin, et le o se dit presque a."
+   ],
+   [
+    "z",
+    "вода",
+    "vadá"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Aujourd'hui, on s'entraîne sur le son dur ou mouillé, à la fin du mot."
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si le mot finit par un son mouillé, ou par un son dur."
+   ],
+   [
+    "z",
+    "нос",
+    "nos"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "мост",
+    "most"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "быть",
+    "byt'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "весь",
+    "ves'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "сон",
+    "son"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "путь",
+    "put'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "шесть",
+    "shest'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
+   ],
+   [
+    "sec",
+    "De France"
+   ],
+   [
+    "f",
+    "Premier mot nouveau, un petit bloc : de France."
+   ],
+   [
+    "z",
+    "из Франции",
+    "iz Frántsii"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "из Франции",
+    "iz Frántsii"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Retiens-le d'un seul coup, comme un seul mot. La fin du mot a changé, mais tu n'as pas à y penser."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "z",
+    "Я из Франции.",
+    "Ya iz Frántsii."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я из Франции.",
+    "Ya iz Frántsii."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "de France"
+   ],
+   [
+    "z",
+    "из Франции",
+    "iz Frántsii"
+   ],
+   [
+    "f",
+    "Toujours pas de verbe : moi, de France."
+   ],
+   [
+    "f",
+    "De Paris."
+   ],
+   [
+    "z",
+    "из Парижа",
+    "iz Parízha"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "из Парижа",
+    "iz Parízha"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "De Moscou."
+   ],
+   [
+    "z",
+    "из Москвы",
+    "iz Maskvý"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "из Москвы",
+    "iz Maskvý"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la force est sur la toute fin."
+   ],
+   [
+    "f",
+    "À toi. Il vient de Paris."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он из Парижа.",
+    "On iz Parízha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient de Moscou."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она из Москвы.",
+    "Aná iz Maskvý."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu viens de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты из Франции?",
+    "Ty iz Frántsii?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de Paris."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я из Парижа.",
+    "Ya iz Parízha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "D'où ?"
+   ],
+   [
+    "f",
+    "Maintenant, la question. D'où se dit :"
+   ],
+   [
+    "z",
+    "откуда",
+    "atkúda"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "откуда",
+    "atkúda"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : le premier son ressemble à un a, et la force est au milieu."
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "z",
+    "Откуда ты?",
+    "Atkúda ty?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Откуда ты?",
+    "Atkúda ty?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "d'où"
+   ],
+   [
+    "z",
+    "откуда",
+    "atkúda"
+   ],
+   [
+    "fw",
+    "tu"
+   ],
+   [
+    "z",
+    "ты",
+    "ty"
+   ],
+   [
+    "f",
+    "Pas de verbe ici non plus : d'où, toi ?"
+   ],
+   [
+    "f",
+    "Pour vouvoyer quelqu'un, on dit vous :"
+   ],
+   [
+    "z",
+    "вы",
+    "vy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "вы",
+    "vy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "D'où venez-vous ?"
+   ],
+   [
+    "z",
+    "Откуда вы?",
+    "Atkúda vy?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Откуда вы?",
+    "Atkúda vy?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Avec une personne que tu ne connais pas, on dit toujours vous."
+   ],
+   [
+    "f",
+    "À toi. D'où viens-tu ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Откуда ты?",
+    "Atkúda ty?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'où venez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Откуда вы?",
+    "Atkúda vy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Откуда он?",
+    "Atkúda on?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Откуда она?",
+    "Atkúda aná?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Et toi ?"
+   ],
+   [
+    "f",
+    "Pour enchaîner, et toi, un tout petit mot :"
+   ],
+   [
+    "z",
+    "а",
+    "a"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "а",
+    "a"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et toi, tu viens d'où ?"
+   ],
+   [
+    "z",
+    "А ты откуда?",
+    "A ty atkúda?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "А ты откуда?",
+    "A ty atkúda?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "et"
+   ],
+   [
+    "z",
+    "а",
+    "a"
+   ],
+   [
+    "fw",
+    "toi"
+   ],
+   [
+    "z",
+    "ты",
+    "ty"
+   ],
+   [
+    "fw",
+    "d'où"
+   ],
+   [
+    "z",
+    "откуда",
+    "atkúda"
+   ],
+   [
+    "f",
+    "À toi. Et toi, tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "А ты откуда?",
+    "A ty atkúda?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et elle, elle vient d'où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "А она откуда?",
+    "A aná atkúda?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et vous, vous venez d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "А вы откуда?",
+    "A vy atkúda?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Français, française"
+   ],
+   [
+    "f",
+    "Un Français."
+   ],
+   [
+    "z",
+    "француз",
+    "frantsúz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "француз",
+    "frantsúz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "z",
+    "Я француз.",
+    "Ya frantsúz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Я француз.",
+    "Ya frantsúz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "Français"
+   ],
+   [
+    "z",
+    "француз",
+    "frantsúz"
+   ],
+   [
+    "f",
+    "Toujours pas de verbe : moi, Français."
+   ],
+   [
+    "f",
+    "Une Française."
+   ],
+   [
+    "z",
+    "француженка",
+    "frantsúzhenka"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "француженка",
+    "frantsúzhenka"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le mot est plus long : une fin s'ajoute, pour une femme."
+   ],
+   [
+    "f",
+    "Elle est française."
+   ],
+   [
+    "z",
+    "Она француженка.",
+    "Aná frantsúzhenka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она француженка.",
+    "Aná frantsúzhenka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Une femme dit donc :"
+   ],
+   [
+    "f",
+    "Je suis française."
+   ],
+   [
+    "z",
+    "Я француженка.",
+    "Ya frantsúzhenka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я француженка.",
+    "Ya frantsúzhenka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je suis français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я француз.",
+    "Ya frantsúz."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle est française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она француженка.",
+    "Aná frantsúzhenka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он француз.",
+    "On frantsúz."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu es français ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты француз?",
+    "Ty frantsúz?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Non"
+   ],
+   [
+    "f",
+    "Non se dit :"
+   ],
+   [
+    "z",
+    "нет",
+    "net"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "нет",
+    "net"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Non, je viens de Moscou."
+   ],
+   [
+    "z",
+    "Нет, я из Москвы.",
+    "Net, ya iz Maskvý."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Нет, я из Москвы.",
+    "Net, ya iz Maskvý."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "non"
+   ],
+   [
+    "z",
+    "нет",
+    "net"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "de Moscou"
+   ],
+   [
+    "z",
+    "из Москвы",
+    "iz Maskvý"
+   ],
+   [
+    "f",
+    "Nous venons aussi de France."
+   ],
+   [
+    "z",
+    "Мы тоже из Франции.",
+    "My tózhe iz Frántsii."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мы тоже из Франции.",
+    "My tózhe iz Frántsii."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Non, je viens de Moscou."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Нет, я из Москвы.",
+    "Net, ya iz Maskvý."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous venons aussi de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мы тоже из Франции.",
+    "My tózhe iz Frántsii."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je viens de Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Нет, я из Парижа.",
+    "Net, ya iz Parízha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il est français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Нет, он француз.",
+    "Net, on frantsúz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Salut ! Tu viens de Moscou ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Привет! Ты из Москвы?",
+    "Privét! Ty iz Maskvý?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je viens de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Нет, я из Франции.",
+    "Net, ya iz Frántsii."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et toi, tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "А ты откуда?",
+    "A ty atkúda?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est française ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она француженка?",
+    "Aná frantsúzhenka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient de Moscou."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она из Москвы.",
+    "Aná iz Maskvý."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous sommes ici aussi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мы тоже здесь.",
+    "My tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Откуда ты?",
+    "Atkúda ty?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, он француз.",
+    "Da, on frantsúz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Здравствуйте. Откуда вы?",
+    "Zdrástvuyte. Atkúda vy?"
+   ],
+   [
+    "z",
+    "Я из Франции. А вы?",
+    "Ya iz Frántsii. A vy?"
+   ],
+   [
+    "z",
+    "Я из Москвы.",
+    "Ya iz Maskvý."
+   ],
+   [
+    "z",
+    "Она тоже француженка?",
+    "Aná tózhe frantsúzhenka?"
+   ],
+   [
+    "z",
+    "Да, она из Парижа.",
+    "Da, aná iz Parízha."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Здравствуйте. Откуда вы?",
+    "Zdrástvuyte. Atkúda vy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Vous venez d'où ?"
+   ],
+   [
+    "z",
+    "Я из Франции. А вы?",
+    "Ya iz Frántsii. A vy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de France. Et vous ?"
+   ],
+   [
+    "z",
+    "Я из Москвы.",
+    "Ya iz Maskvý."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de Moscou."
+   ],
+   [
+    "z",
+    "Она тоже француженка?",
+    "Aná tózhe frantsúzhenka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est française aussi ?"
+   ],
+   [
+    "z",
+    "Да, она из Парижа.",
+    "Da, aná iz Parízha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, elle vient de Paris."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Откуда ты?",
+    "Atkúda ty?"
+   ],
+   [
+    "f",
+    "Il vient de Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он из Парижа.",
+    "On iz Parízha."
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я француз.",
+    "Ya frantsúz."
+   ],
+   [
+    "f",
+    "Et toi, tu viens d'où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "А ты откуда?",
+    "A ty atkúda?"
+   ],
+   [
+    "f",
+    "Nous venons aussi de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Мы тоже из Франции.",
+    "My tózhe iz Frántsii."
+   ],
+   [
+    "f",
+    "Non, je viens de Moscou."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Нет, я из Москвы.",
+    "Net, ya iz Maskvý."
+   ],
+   [
+    "f",
+    "Salut, tu es ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Привет, ты здесь?",
+    "Privét, ty zdes'?"
+   ],
+   [
+    "f",
+    "Oui, nous sommes ici aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Да, мы тоже здесь.",
+    "Da, my tózhe zdes'."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon deux."
+   ],
+   [
+    "f",
+    "Demain, la leçon trois commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-2": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon trois. Où habites-tu ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu habites, et à le demander."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Elle vient de Moscou."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она из Москвы.",
+    "Aná iz Maskvý."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et toi, tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "А ты откуда?",
+    "A ty atkúda?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je viens de Moscou."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Нет, я из Москвы.",
+    "Net, ya iz Maskvý."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut, tu es ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Привет, ты здесь?",
+    "Privét, ty zdes'?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я из Франции.",
+    "Ya iz Frántsii."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я француз.",
+    "Ya frantsúz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous venons aussi de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мы тоже из Франции.",
+    "My tózhe iz Frántsii."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, la syllabe forte. Dans chaque mot russe, une syllabe est plus forte : plus longue et plus appuyée. Les autres passent vite."
+   ],
+   [
+    "f",
+    "Maman : la force sur la première syllabe."
+   ],
+   [
+    "z",
+    "мама",
+    "máma"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Moscou : la force sur la dernière."
+   ],
+   [
+    "z",
+    "Москва",
+    "Maskvá"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement où est la force : sur la première syllabe, ou sur la dernière."
+   ],
+   [
+    "z",
+    "город",
+    "górad"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "книга",
+    "kníga"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "звезда",
+    "zvezdá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "z",
+    "папа",
+    "pápa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "кошка",
+    "kóshka"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la première."
+   ],
+   [
+    "z",
+    "жена",
+    "zhená"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "z",
+    "вода",
+    "vadá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sur la dernière."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "À Moscou"
+   ],
+   [
+    "f",
+    "Premier mot nouveau, un bloc : à Moscou."
+   ],
+   [
+    "z",
+    "в Москве",
+    "v Maskvé"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "в Москве",
+    "v Maskvé"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comme hier, retiens-le d'un coup. Écoute la fin : elle a encore changé."
+   ],
+   [
+    "f",
+    "Je viens de Moscou."
+   ],
+   [
+    "z",
+    "Я из Москвы.",
+    "Ya iz Maskvý."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я из Москвы.",
+    "Ya iz Maskvý."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "De Moscou."
+   ],
+   [
+    "f",
+    "Je suis à Moscou."
+   ],
+   [
+    "z",
+    "Я в Москве.",
+    "Ya v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Я в Москве.",
+    "Ya v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À Moscou. Deux blocs, deux sens : retiens-les tels quels."
+   ],
+   [
+    "f",
+    "À Paris."
+   ],
+   [
+    "z",
+    "в Париже",
+    "f Parízhe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "в Париже",
+    "f Parízhe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À Saint-Pétersbourg."
+   ],
+   [
+    "z",
+    "в Петербурге",
+    "f Peterbúrge"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "в Петербурге",
+    "f Peterbúrge"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Les Russes disent simplement : Pétersbourg."
+   ],
+   [
+    "f",
+    "En France."
+   ],
+   [
+    "z",
+    "во Франции",
+    "va Frántsii"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "во Франции",
+    "va Frántsii"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Habiter"
+   ],
+   [
+    "f",
+    "Le verbe habiter, quand c'est moi :"
+   ],
+   [
+    "z",
+    "живу",
+    "zhivú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "живу",
+    "zhivú"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la force est sur la fin."
+   ],
+   [
+    "f",
+    "J'habite à Moscou."
+   ],
+   [
+    "z",
+    "Я живу в Москве.",
+    "Ya zhivú v Maskvé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я живу в Москве.",
+    "Ya zhivú v Maskvé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "живу",
+    "zhivú"
+   ],
+   [
+    "fw",
+    "à Moscou"
+   ],
+   [
+    "z",
+    "в Москве",
+    "v Maskvé"
+   ],
+   [
+    "f",
+    "Moi, habite, à Moscou : le même ordre qu'en français."
+   ],
+   [
+    "f",
+    "Quand c'est il ou elle, la fin du verbe change :"
+   ],
+   [
+    "z",
+    "живёт",
+    "zhivyót"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "живёт",
+    "zhivyót"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "z",
+    "Он живёт в Париже.",
+    "On zhivyót f Parízhe."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он живёт в Париже.",
+    "On zhivyót f Parízhe."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "он",
+    "on"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "живёт",
+    "zhivyót"
+   ],
+   [
+    "fw",
+    "à Paris"
+   ],
+   [
+    "z",
+    "в Париже",
+    "f Parízhe"
+   ],
+   [
+    "f",
+    "Elle habite à Saint-Pétersbourg."
+   ],
+   [
+    "z",
+    "Она живёт в Петербурге.",
+    "Aná zhivyót f Peterbúrge."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она живёт в Петербурге.",
+    "Aná zhivyót f Peterbúrge."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. J'habite à Moscou."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я живу в Москве.",
+    "Ya zhivú v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он живёт в Париже.",
+    "On zhivyót f Parízhe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite à Saint-Pétersbourg."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она живёт в Петербурге.",
+    "Aná zhivyót f Peterbúrge."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она живёт в Париже.",
+    "Aná zhivyót f Parízhe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Tu, nous"
+   ],
+   [
+    "f",
+    "Avec tu, une autre fin :"
+   ],
+   [
+    "z",
+    "живёшь",
+    "zhivyósh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "живёшь",
+    "zhivyósh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu habites à Moscou ?"
+   ],
+   [
+    "z",
+    "Ты живёшь в Москве?",
+    "Ty zhivyósh v Maskvé?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты живёшь в Москве?",
+    "Ty zhivyósh v Maskvé?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et avec nous :"
+   ],
+   [
+    "z",
+    "живём",
+    "zhivyóm"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "живём",
+    "zhivyóm"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "z",
+    "Мы живём во Франции.",
+    "My zhivyóm va Frántsii."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мы живём во Франции.",
+    "My zhivyóm va Frántsii."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "мы",
+    "my"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "живём",
+    "zhivyóm"
+   ],
+   [
+    "fw",
+    "en France"
+   ],
+   [
+    "z",
+    "во Франции",
+    "va Frántsii"
+   ],
+   [
+    "f",
+    "À toi. Tu habites à Moscou ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты живёшь в Москве?",
+    "Ty zhivyósh v Maskvé?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мы живём во Франции.",
+    "My zhivyóm va Frántsii."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous habitons à Moscou."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мы живём в Москве.",
+    "My zhivyóm v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite aussi à Moscou."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она тоже живёт в Москве.",
+    "Aná tózhe zhivyót v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Où ?"
+   ],
+   [
+    "f",
+    "Où se dit :"
+   ],
+   [
+    "z",
+    "где",
+    "gde"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "где",
+    "gde"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le met au début de la question."
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "z",
+    "Где ты живёшь?",
+    "Gde ty zhivyósh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Где ты живёшь?",
+    "Gde ty zhivyósh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "où"
+   ],
+   [
+    "z",
+    "где",
+    "gde"
+   ],
+   [
+    "fw",
+    "tu"
+   ],
+   [
+    "z",
+    "ты",
+    "ty"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "живёшь",
+    "zhivyósh"
+   ],
+   [
+    "f",
+    "Il habite où ?"
+   ],
+   [
+    "z",
+    "Где он живёт?",
+    "Gde on zhivyót?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Где он живёт?",
+    "Gde on zhivyót?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Tu habites où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Где ты живёшь?",
+    "Gde ty zhivyósh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Где он живёт?",
+    "Gde on zhivyót?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Где она живёт?",
+    "Gde aná zhivyót?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Maintenant"
+   ],
+   [
+    "f",
+    "Maintenant se dit :"
+   ],
+   [
+    "z",
+    "сейчас",
+    "seychás"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "сейчас",
+    "seychás"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La force est sur la fin."
+   ],
+   [
+    "f",
+    "Maintenant, j'habite à Moscou."
+   ],
+   [
+    "z",
+    "Сейчас я живу в Москве.",
+    "Seychás ya zhivú v Maskvé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Сейчас я живу в Москве.",
+    "Seychás ya zhivú v Maskvé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "maintenant"
+   ],
+   [
+    "z",
+    "сейчас",
+    "seychás"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "живу",
+    "zhivú"
+   ],
+   [
+    "fw",
+    "à Moscou"
+   ],
+   [
+    "z",
+    "в Москве",
+    "v Maskvé"
+   ],
+   [
+    "f",
+    "Oui, j'habite ici."
+   ],
+   [
+    "z",
+    "Да, я живу здесь.",
+    "Da, ya zhivú zdes'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, я живу здесь.",
+    "Da, ya zhivú zdes'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Maintenant, j'habite à Moscou."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сейчас я живу в Москве.",
+    "Seychás ya zhivú v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, j'habite ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, я живу здесь.",
+    "Da, ya zhivú zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, nous habitons en France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сейчас мы живём во Франции.",
+    "Seychás my zhivyóm va Frántsii."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu habites à Paris ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты живёшь в Париже?",
+    "Ty zhivyósh f Parízhe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, j'habite à Saint-Pétersbourg."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Нет, я живу в Петербурге.",
+    "Net, ya zhivú f Peterbúrge."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite aussi à Moscou."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она тоже живёт в Москве.",
+    "Aná tózhe zhivyót v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он из Франции?",
+    "On iz Frántsii?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мы живём во Франции.",
+    "My zhivyóm va Frántsii."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et toi, tu habites où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "А ты где живёшь?",
+    "A ty gde zhivyósh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, j'habite à Moscou."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сейчас я живу в Москве.",
+    "Seychás ya zhivú v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Где ты живёшь?",
+    "Gde ty zhivyósh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Привет! Где ты живёшь?",
+    "Privét! Gde ty zhivyósh?"
+   ],
+   [
+    "z",
+    "Я живу в Москве. А ты?",
+    "Ya zhivú v Maskvé. A ty?"
+   ],
+   [
+    "z",
+    "Сейчас я живу в Петербурге.",
+    "Seychás ya zhivú f Peterbúrge."
+   ],
+   [
+    "z",
+    "Она тоже живёт в Петербурге?",
+    "Aná tózhe zhivyót f Peterbúrge?"
+   ],
+   [
+    "z",
+    "Нет, она живёт во Франции.",
+    "Net, aná zhivyót va Frántsii."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Привет! Где ты живёшь?",
+    "Privét! Gde ty zhivyósh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut ! Tu habites où ?"
+   ],
+   [
+    "z",
+    "Я живу в Москве. А ты?",
+    "Ya zhivú v Maskvé. A ty?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Moscou. Et toi ?"
+   ],
+   [
+    "z",
+    "Сейчас я живу в Петербурге.",
+    "Seychás ya zhivú f Peterbúrge."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, j'habite à Saint-Pétersbourg."
+   ],
+   [
+    "z",
+    "Она тоже живёт в Петербурге?",
+    "Aná tózhe zhivyót f Peterbúrge?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite aussi à Saint-Pétersbourg ?"
+   ],
+   [
+    "z",
+    "Нет, она живёт во Франции.",
+    "Net, aná zhivyót va Frántsii."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, elle habite en France."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "J'habite à Moscou."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я живу в Москве.",
+    "Ya zhivú v Maskvé."
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Он живёт в Париже.",
+    "On zhivyót f Parízhe."
+   ],
+   [
+    "f",
+    "Elle habite à Saint-Pétersbourg."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Она живёт в Петербурге.",
+    "Aná zhivyót f Peterbúrge."
+   ],
+   [
+    "f",
+    "Il habite où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Где он живёт?",
+    "Gde on zhivyót?"
+   ],
+   [
+    "f",
+    "Oui, j'habite ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Да, я живу здесь.",
+    "Da, ya zhivú zdes'."
+   ],
+   [
+    "f",
+    "Elle habite aussi à Moscou."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Она тоже живёт в Москве.",
+    "Aná tózhe zhivyót v Maskvé."
+   ],
+   [
+    "f",
+    "Nous venons aussi de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Мы тоже из Франции.",
+    "My tózhe iz Frántsii."
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я здесь.",
+    "Ya zdes'."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon trois."
+   ],
+   [
+    "f",
+    "Demain, la leçon quatre commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-3": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quatre. Métro, bus ou taxi ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire comment tu te déplaces, et à dire ne pas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Elle habite à Saint-Pétersbourg."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она живёт в Петербурге.",
+    "Aná zhivyót f Peterbúrge."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites à Moscou ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты живёшь в Москве?",
+    "Ty zhivyósh v Maskvé?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Moscou."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я живу в Москве.",
+    "Ya zhivú v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Да, я здесь.",
+    "Da, ya zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous venons aussi de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мы тоже из Франции.",
+    "My tózhe iz Frántsii."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он живёт в Париже.",
+    "On zhivyót f Parízhe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, j'habite à Moscou."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Сейчас я живу в Москве.",
+    "Seychás ya zhivú v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, le son o. En russe, on n'entend un vrai o que sur la syllabe forte. Ailleurs, il se dit presque comme a."
+   ],
+   [
+    "f",
+    "L'eau, quand on la boit : la force est sur le o, on l'entend bien."
+   ],
+   [
+    "z",
+    "воду",
+    "vódu"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "L'eau : la force est à la fin, et le o se dit presque a."
+   ],
+   [
+    "z",
+    "вода",
+    "vadá"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends un vrai son o, ou pas de son o."
+   ],
+   [
+    "z",
+    "дом",
+    "dóm"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "ночь",
+    "nóch'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "ответ",
+    "atvét"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "кошка",
+    "kóshka"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "море",
+    "móre"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un vrai o."
+   ],
+   [
+    "z",
+    "Москва",
+    "Maskvá"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "z",
+    "вокзал",
+    "vagzál"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son o."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Aller en métro"
+   ],
+   [
+    "f",
+    "En russe, aller se dit de deux façons : à pied, ou en véhicule. Aujourd'hui, en véhicule : en métro, en bus, en taxi."
+   ],
+   [
+    "f",
+    "Aller en véhicule, quand c'est moi :"
+   ],
+   [
+    "z",
+    "еду",
+    "yédu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "еду",
+    "yédu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En métro."
+   ],
+   [
+    "z",
+    "на метро",
+    "na metró"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "на метро",
+    "na metró"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le mot est le même qu'en français, mais la force est sur la fin."
+   ],
+   [
+    "f",
+    "Je vais en métro."
+   ],
+   [
+    "z",
+    "Я еду на метро.",
+    "Ya yédu na metró."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я еду на метро.",
+    "Ya yédu na metró."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "еду",
+    "yédu"
+   ],
+   [
+    "fw",
+    "en métro"
+   ],
+   [
+    "z",
+    "на метро",
+    "na metró"
+   ],
+   [
+    "f",
+    "En taxi."
+   ],
+   [
+    "z",
+    "на такси",
+    "na taksí"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "на такси",
+    "na taksí"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Là aussi, la force est sur la fin."
+   ],
+   [
+    "f",
+    "En bus, un bloc un peu plus long :"
+   ],
+   [
+    "z",
+    "на автобусе",
+    "na aftóbuse"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "на автобусе",
+    "na aftóbuse"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À toi. Je vais en métro."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я еду на метро.",
+    "Ya yédu na metró."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais en taxi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я еду на такси.",
+    "Ya yédu na taksí."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais en bus."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я еду на автобусе.",
+    "Ya yédu na aftóbuse."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Au centre, à la maison"
+   ],
+   [
+    "f",
+    "Au centre, quand on y va :"
+   ],
+   [
+    "z",
+    "в центр",
+    "f tsentr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "в центр",
+    "f tsentr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À la maison, quand on y rentre :"
+   ],
+   [
+    "z",
+    "домой",
+    "damóy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "домой",
+    "damóy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un seul mot."
+   ],
+   [
+    "f",
+    "Le verbe change avec la personne. Avec il ou elle :"
+   ],
+   [
+    "z",
+    "едет",
+    "yédet"
+   ],
+   [
+    "f",
+    "Elle va au centre en taxi."
+   ],
+   [
+    "z",
+    "Она едет в центр на такси.",
+    "Aná yédet f tsentr na taksí."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она едет в центр на такси.",
+    "Aná yédet f tsentr na taksí."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "elle"
+   ],
+   [
+    "z",
+    "она",
+    "aná"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "едет",
+    "yédet"
+   ],
+   [
+    "fw",
+    "au centre"
+   ],
+   [
+    "z",
+    "в центр",
+    "f tsentr"
+   ],
+   [
+    "fw",
+    "en taxi"
+   ],
+   [
+    "z",
+    "на такси",
+    "na taksí"
+   ],
+   [
+    "f",
+    "Avec tu :"
+   ],
+   [
+    "z",
+    "едешь",
+    "yédesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "едешь",
+    "yédesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu rentres à la maison ?"
+   ],
+   [
+    "z",
+    "Ты едешь домой?",
+    "Ty yédesh damóy?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты едешь домой?",
+    "Ty yédesh damóy?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Avec nous :"
+   ],
+   [
+    "z",
+    "едем",
+    "yédem"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "едем",
+    "yédem"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous allons au centre."
+   ],
+   [
+    "z",
+    "Мы едем в центр.",
+    "My yédem f tsentr."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мы едем в центр.",
+    "My yédem f tsentr."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Tu rentres à la maison ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты едешь домой?",
+    "Ty yédesh damóy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons au centre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мы едем в центр.",
+    "My yédem f tsentr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas au centre en métro ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты едешь в центр на метро?",
+    "Ty yédesh f tsentr na metró?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous rentrons en taxi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мы едем домой на такси.",
+    "My yédem damóy na taksí."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Ne pas"
+   ],
+   [
+    "f",
+    "Pour dire ne pas, un seul petit mot, juste devant le verbe :"
+   ],
+   [
+    "z",
+    "не",
+    "ne"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "не",
+    "ne"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je vais en métro."
+   ],
+   [
+    "z",
+    "Я еду на метро.",
+    "Ya yédu na metró."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я еду на метро.",
+    "Ya yédu na metró."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne vais pas en métro."
+   ],
+   [
+    "z",
+    "Я не еду на метро.",
+    "Ya ne yédu na metró."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я не еду на метро.",
+    "Ya ne yédu na metró."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne vais pas en bus."
+   ],
+   [
+    "z",
+    "Я не еду на автобусе.",
+    "Ya ne yédu na aftóbuse."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я не еду на автобусе.",
+    "Ya ne yédu na aftóbuse."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "не",
+    "ne"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "еду",
+    "yédu"
+   ],
+   [
+    "fw",
+    "en bus"
+   ],
+   [
+    "z",
+    "на автобусе",
+    "na aftóbuse"
+   ],
+   [
+    "f",
+    "Il ne rentre pas à la maison."
+   ],
+   [
+    "z",
+    "Он не едет домой.",
+    "On ne yédet damóy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Он не едет домой.",
+    "On ne yédet damóy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle n'habite pas à Moscou."
+   ],
+   [
+    "z",
+    "Она не живёт в Москве.",
+    "Aná ne zhivyót v Maskvé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она не живёт в Москве.",
+    "Aná ne zhivyót v Maskvé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ça marche avec tous les verbes."
+   ],
+   [
+    "f",
+    "À toi. Je ne vais pas en bus."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Я не еду на автобусе.",
+    "Ya ne yédu na aftóbuse."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il ne rentre pas à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он не едет домой.",
+    "On ne yédet damóy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je ne vais pas au centre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Нет, я не еду в центр.",
+    "Net, ya ne yédu f tsentr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle n'habite pas à Moscou."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она не живёт в Москве.",
+    "Aná ne zhivyót v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous ne rentrons pas à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мы не едем домой.",
+    "My ne yédem damóy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu vas au centre en bus ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Ты едешь в центр на автобусе?",
+    "Ty yédesh f tsentr na aftóbuse?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, j'y vais en métro."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Нет, я еду на метро.",
+    "Net, ya yédu na metró."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous rentrons en taxi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мы едем домой на такси.",
+    "My yédem damóy na taksí."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il n'habite pas à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он не живёт в Париже.",
+    "On ne zhivyót f Parízhe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu rentres à la maison ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ты едешь домой?",
+    "Ty yédesh damóy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient de Moscou ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она из Москвы?",
+    "Aná iz Maskvý?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne vais pas en bus."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Я не еду на автобусе.",
+    "Ya ne yédu na aftóbuse."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle va au centre en taxi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она едет в центр на такси.",
+    "Aná yédet f tsentr na taksí."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Привет! Ты едешь домой?",
+    "Privét! Ty yédesh damóy?"
+   ],
+   [
+    "z",
+    "Нет, я еду в центр.",
+    "Net, ya yédu f tsentr."
+   ],
+   [
+    "z",
+    "На метро?",
+    "Na metró?"
+   ],
+   [
+    "z",
+    "Нет, я не еду на метро. Я еду на такси.",
+    "Net, ya ne yédu na metró. Ya yédu na taksí."
+   ],
+   [
+    "z",
+    "Мы тоже едем в центр!",
+    "My tózhe yédem f tsentr!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Привет! Ты едешь домой?",
+    "Privét! Ty yédesh damóy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut ! Tu rentres à la maison ?"
+   ],
+   [
+    "z",
+    "Нет, я еду в центр.",
+    "Net, ya yédu f tsentr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je vais au centre."
+   ],
+   [
+    "z",
+    "На метро?",
+    "Na metró?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En métro ?"
+   ],
+   [
+    "z",
+    "Нет, я не еду на метро. Я еду на такси.",
+    "Net, ya ne yédu na metró. Ya yédu na taksí."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je ne vais pas en métro. J'y vais en taxi."
+   ],
+   [
+    "z",
+    "Мы тоже едем в центр!",
+    "My tózhe yédem f tsentr!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons au centre aussi !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "Je vais en métro."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Я еду на метро.",
+    "Ya yédu na metró."
+   ],
+   [
+    "f",
+    "Tu rentres à la maison ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты едешь домой?",
+    "Ty yédesh damóy?"
+   ],
+   [
+    "f",
+    "Je ne vais pas en bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Я не еду на автобусе.",
+    "Ya ne yédu na aftóbuse."
+   ],
+   [
+    "f",
+    "Tu vas au centre en métro ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Ты едешь в центр на метро?",
+    "Ty yédesh f tsentr na metró?"
+   ],
+   [
+    "f",
+    "Non, je ne vais pas au centre."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Нет, я не еду в центр.",
+    "Net, ya ne yédu f tsentr."
+   ],
+   [
+    "f",
+    "Elle n'habite pas à Moscou."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Она не живёт в Москве.",
+    "Aná ne zhivyót v Maskvé."
+   ],
+   [
+    "f",
+    "Elle habite aussi à Moscou."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Она тоже живёт в Москве.",
+    "Aná tózhe zhivyót v Maskvé."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я из Франции.",
+    "Ya iz Frántsii."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quatre."
+   ],
+   [
+    "f",
+    "Demain, la leçon cinq commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-4": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon cinq. Ma femme, mon ami."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas présenter tes proches, dire ton prénom, et dire avec qui tu y vas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en russe avant moi."
+   ],
+   [
+    "f",
+    "Il ne rentre pas à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он не едет домой.",
+    "On ne yédet damóy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je ne vais pas au centre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Нет, я не еду в центр.",
+    "Net, ya ne yédu f tsentr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle va au centre en taxi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она едет в центр на такси.",
+    "Aná yédet f tsentr na taksí."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et toi, tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "А ты откуда?",
+    "A ty atkúda?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite aussi à Moscou."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она тоже живёт в Москве.",
+    "Aná tózhe zhivyót v Maskvé."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons au centre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мы едем в центр.",
+    "My yédem f tsentr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas au centre en métro ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты едешь в центр на метро?",
+    "Ty yédesh f tsentr na metró?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son dur ou mouillé, à la fin du mot."
+   ],
+   [
+    "f",
+    "Le coin : la fin est dure."
+   ],
+   [
+    "z",
+    "угол",
+    "úgal"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le charbon : la fin est mouillée."
+   ],
+   [
+    "z",
+    "уголь",
+    "úgal'"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si la fin est mouillée, ou dure."
+   ],
+   [
+    "z",
+    "боль",
+    "bol'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "сон",
+    "son"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "быть",
+    "byt'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "был",
+    "byl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "z",
+    "путь",
+    "put'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "мать",
+    "mat'"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mouillé."
+   ],
+   [
+    "z",
+    "брат",
+    "brat"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dur."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "C'est mon ami"
+   ],
+   [
+    "f",
+    "Pour présenter, c'est ou voici, un mot qui ne change jamais :"
+   ],
+   [
+    "z",
+    "это",
+    "éta"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "это",
+    "éta"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la force est au début."
+   ],
+   [
+    "f",
+    "Mon ami."
+   ],
+   [
+    "z",
+    "мой друг",
+    "moy drug"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "мой друг",
+    "moy drug"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est mon ami."
+   ],
+   [
+    "z",
+    "Это мой друг.",
+    "Éta moy drug."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это мой друг.",
+    "Éta moy drug."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "c'est"
+   ],
+   [
+    "z",
+    "это",
+    "éta"
+   ],
+   [
+    "fw",
+    "mon ami"
+   ],
+   [
+    "z",
+    "мой друг",
+    "moy drug"
+   ],
+   [
+    "f",
+    "Pas de verbe être : voici, mon ami."
+   ],
+   [
+    "f",
+    "Ma femme."
+   ],
+   [
+    "z",
+    "моя жена",
+    "mayá zhená"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "моя жена",
+    "mayá zhená"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est ma femme."
+   ],
+   [
+    "z",
+    "Это моя жена.",
+    "Éta mayá zhená."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это моя жена.",
+    "Éta mayá zhená."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon mari."
+   ],
+   [
+    "z",
+    "мой муж",
+    "moy muzh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "мой муж",
+    "moy muzh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une femme dit donc :"
+   ],
+   [
+    "f",
+    "Voici mon mari."
+   ],
+   [
+    "z",
+    "Это мой муж.",
+    "Éta moy muzh."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это мой муж.",
+    "Éta moy muzh."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon amie."
+   ],
+   [
+    "z",
+    "моя подруга",
+    "mayá padrúga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "моя подруга",
+    "mayá padrúga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est mon amie."
+   ],
+   [
+    "z",
+    "Это моя подруга.",
+    "Éta mayá padrúga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это моя подруга.",
+    "Éta mayá padrúga."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. C'est mon ami."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это мой друг.",
+    "Éta moy drug."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est ma femme."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это моя жена.",
+    "Éta mayá zhená."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est mon amie."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это моя подруга.",
+    "Éta mayá padrúga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici mon mari."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это мой муж.",
+    "Éta moy muzh."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Comment tu t'appelles ?"
+   ],
+   [
+    "f",
+    "Pour demander le prénom, entre proches, un bloc :"
+   ],
+   [
+    "z",
+    "как тебя зовут",
+    "kak tebyá zavút"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "как тебя зовут",
+    "kak tebyá zavút"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comment tu t'appelles ?"
+   ],
+   [
+    "z",
+    "Как тебя зовут?",
+    "Kak tebyá zavút?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Как тебя зовут?",
+    "Kak tebyá zavút?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "comment"
+   ],
+   [
+    "z",
+    "как",
+    "kak"
+   ],
+   [
+    "fw",
+    "toi"
+   ],
+   [
+    "z",
+    "тебя",
+    "tebyá"
+   ],
+   [
+    "fw",
+    "on appelle"
+   ],
+   [
+    "z",
+    "зовут",
+    "zavút"
+   ],
+   [
+    "f",
+    "C'est comme si on disait : comment est-ce qu'on t'appelle ?"
+   ],
+   [
+    "f",
+    "Pour répondre : moi, on appelle."
+   ],
+   [
+    "z",
+    "меня зовут",
+    "menyá zavút"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "меня зовут",
+    "menyá zavút"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et un prénom, dit à la russe :"
+   ],
+   [
+    "z",
+    "Пьер",
+    "P'yer"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "Пьер",
+    "P'yer"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je m'appelle Pierre."
+   ],
+   [
+    "z",
+    "Меня зовут Пьер.",
+    "Menyá zavút P'yer."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Меня зовут Пьер.",
+    "Menyá zavút P'yer."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "moi"
+   ],
+   [
+    "z",
+    "меня",
+    "menyá"
+   ],
+   [
+    "fw",
+    "on appelle"
+   ],
+   [
+    "z",
+    "зовут",
+    "zavút"
+   ],
+   [
+    "fw",
+    "Pierre"
+   ],
+   [
+    "z",
+    "Пьер",
+    "P'yer"
+   ],
+   [
+    "f",
+    "À toi. Comment tu t'appelles ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Как тебя зовут?",
+    "Kak tebyá zavút?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Pierre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Меня зовут Пьер.",
+    "Menyá zavút P'yer."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, je m'appelle Pierre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Здравствуйте, меня зовут Пьер.",
+    "Zdrástvuyte, menyá zavút P'yer."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut ! Comment tu t'appelles ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Привет! Как тебя зовут?",
+    "Privét! Kak tebyá zavút?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Avec"
+   ],
+   [
+    "f",
+    "Avec ma femme, un bloc :"
+   ],
+   [
+    "z",
+    "с женой",
+    "s zhenóy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "с женой",
+    "s zhenóy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore une fin qui change. Retiens le bloc tel quel."
+   ],
+   [
+    "f",
+    "Je vais au centre avec ma femme."
+   ],
+   [
+    "z",
+    "Я еду в центр с женой.",
+    "Ya yédu f tsentr s zhenóy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Я еду в центр с женой.",
+    "Ya yédu f tsentr s zhenóy."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "я",
+    "ya"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "еду",
+    "yédu"
+   ],
+   [
+    "fw",
+    "au centre"
+   ],
+   [
+    "z",
+    "в центр",
+    "f tsentr"
+   ],
+   [
+    "fw",
+    "avec ma femme"
+   ],
+   [
+    "z",
+    "с женой",
+    "s zhenóy"
+   ],
+   [
+    "f",
+    "Avec un ami."
+   ],
+   [
+    "z",
+    "с другом",
+    "s drúgam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "с другом",
+    "s drúgam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle habite à Moscou avec un ami."
+   ],
+   [
+    "z",
+    "Она живёт в Москве с другом.",
+    "Aná zhivyót v Maskvé s drúgam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Она живёт в Москве с другом.",
+    "Aná zhivyót v Maskvé s drúgam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je vais au centre avec ma femme."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я еду в центр с женой.",
+    "Ya yédu f tsentr s zhenóy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite à Moscou avec un ami."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она живёт в Москве с другом.",
+    "Aná zhivyót v Maskvé s drúgam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite ici avec un ami."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Он живёт здесь с другом.",
+    "On zhivyót zdes' s drúgam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je rentre à la maison avec ma femme."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я еду домой с женой.",
+    "Ya yédu damóy s zhenóy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Mon ami habite à Pétersbourg"
+   ],
+   [
+    "f",
+    "Mon ami habite à Saint-Pétersbourg."
+   ],
+   [
+    "z",
+    "Мой друг живёт в Петербурге.",
+    "Moy drug zhivyót f Peterbúrge."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Мой друг живёт в Петербурге.",
+    "Moy drug zhivyót f Peterbúrge."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est mon amie, elle vient de Paris."
+   ],
+   [
+    "z",
+    "Это моя подруга, она из Парижа.",
+    "Éta mayá padrúga, aná iz Parízha."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это моя подруга, она из Парижа.",
+    "Éta mayá padrúga, aná iz Parízha."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ma femme est ici aussi."
+   ],
+   [
+    "z",
+    "Моя жена тоже здесь.",
+    "Mayá zhená tózhe zdes'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Моя жена тоже здесь.",
+    "Mayá zhená tózhe zdes'."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Mon ami habite à Saint-Pétersbourg."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мой друг живёт в Петербурге.",
+    "Moy drug zhivyót f Peterbúrge."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est mon amie, elle vient de Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Это моя подруга, она из Парижа.",
+    "Éta mayá padrúga, aná iz Parízha."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ma femme est ici aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Моя жена тоже здесь.",
+    "Mayá zhená tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma femme vient de Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Моя жена из Парижа.",
+    "Mayá zhená iz Parízha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Comment tu t'appelles ? D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Как тебя зовут? Откуда ты?",
+    "Kak tebyá zavút? Atkúda ty?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ma femme est ici aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Моя жена тоже здесь.",
+    "Mayá zhená tózhe zdes'."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est ma femme, elle est française."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Это моя жена, она француженка.",
+    "Éta mayá zhená, aná frantsúzhenka."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle habite à Moscou avec un ami."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Она живёт в Москве с другом.",
+    "Aná zhivyót v Maskvé s drúgam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami ne va pas au centre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Мой друг не едет в центр.",
+    "Moy drug ne yédet f tsentr."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au centre avec ma femme."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Я еду в центр с женой.",
+    "Ya yédu f tsentr s zhenóy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est ma femme."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Это моя жена.",
+    "Éta mayá zhená."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites ici avec ta femme ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ты живёшь здесь с женой?",
+    "Ty zhivyósh zdes' s zhenóy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Привет! Как тебя зовут?",
+    "Privét! Kak tebyá zavút?"
+   ],
+   [
+    "z",
+    "Меня зовут Пьер. А это моя жена.",
+    "Menyá zavút P'yer. A éta mayá zhená."
+   ],
+   [
+    "z",
+    "Ты живёшь в Москве?",
+    "Ty zhivyósh v Maskvé?"
+   ],
+   [
+    "z",
+    "Нет, мы живём в Петербурге с другом.",
+    "Net, my zhivyóm f Peterbúrge s drúgam."
+   ],
+   [
+    "z",
+    "Я тоже живу в Петербурге!",
+    "Ya tózhe zhivú f Peterbúrge!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Привет! Как тебя зовут?",
+    "Privét! Kak tebyá zavút?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Salut ! Comment tu t'appelles ?"
+   ],
+   [
+    "z",
+    "Меня зовут Пьер. А это моя жена.",
+    "Menyá zavút P'yer. A éta mayá zhená."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Pierre. Et voici ma femme."
+   ],
+   [
+    "z",
+    "Ты живёшь в Москве?",
+    "Ty zhivyósh v Maskvé?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites à Moscou ?"
+   ],
+   [
+    "z",
+    "Нет, мы живём в Петербурге с другом.",
+    "Net, my zhivyóm f Peterbúrge s drúgam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, nous habitons à Saint-Pétersbourg, avec un ami."
+   ],
+   [
+    "z",
+    "Я тоже живу в Петербурге!",
+    "Ya tózhe zhivú f Peterbúrge!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, j'habite à Saint-Pétersbourg !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en russe."
+   ],
+   [
+    "f",
+    "C'est mon ami."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это мой друг.",
+    "Éta moy drug."
+   ],
+   [
+    "f",
+    "Voici mon mari."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Это мой муж.",
+    "Éta moy muzh."
+   ],
+   [
+    "f",
+    "Je m'appelle Pierre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Меня зовут Пьер.",
+    "Menyá zavút P'yer."
+   ],
+   [
+    "f",
+    "Elle habite à Moscou avec un ami."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Она живёт в Москве с другом.",
+    "Aná zhivyót v Maskvé s drúgam."
+   ],
+   [
+    "f",
+    "Mon ami habite à Saint-Pétersbourg."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Мой друг живёт в Петербурге.",
+    "Moy drug zhivyót f Peterbúrge."
+   ],
+   [
+    "f",
+    "Ma femme est ici aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Моя жена тоже здесь.",
+    "Mayá zhená tózhe zdes'."
+   ],
+   [
+    "f",
+    "Je vais en métro."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Я еду на метро.",
+    "Ya yédu na metró."
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Он живёт в Париже.",
+    "On zhivyót f Parízhe."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon cinq."
+   ],
+   [
+    "f",
+    "Demain, la leçon six commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ]
+ },
+ "vocab": {
+  "0-0-0": [
+   {
+    "fr": "bonjour",
+    "tgt": "здравствуйте",
+    "ro": "zdrástvuyte"
+   },
+   {
+    "fr": "salut",
+    "tgt": "привет",
+    "ro": "privét"
+   },
+   {
+    "fr": "je",
+    "tgt": "я",
+    "ro": "ya"
+   },
+   {
+    "fr": "tu",
+    "tgt": "ты",
+    "ro": "ty"
+   },
+   {
+    "fr": "il",
+    "tgt": "он",
+    "ro": "on"
+   },
+   {
+    "fr": "elle",
+    "tgt": "она",
+    "ro": "aná"
+   }
+  ],
+  "0-0-1": [
+   {
+    "fr": "d'où",
+    "tgt": "откуда",
+    "ro": "atkúda"
+   },
+   {
+    "fr": "de France",
+    "tgt": "из Франции",
+    "ro": "iz Frántsii"
+   },
+   {
+    "fr": "de Paris",
+    "tgt": "из Парижа",
+    "ro": "iz Parízha"
+   },
+   {
+    "fr": "de Moscou",
+    "tgt": "из Москвы",
+    "ro": "iz Maskvý"
+   },
+   {
+    "fr": "un Français",
+    "tgt": "француз",
+    "ro": "frantsúz"
+   },
+   {
+    "fr": "une Française",
+    "tgt": "француженка",
+    "ro": "frantsúzhenka"
+   }
+  ],
+  "0-0-2": [
+   {
+    "fr": "habiter",
+    "tgt": "живу",
+    "ro": "zhivú"
+   },
+   {
+    "fr": "habiter",
+    "tgt": "живёшь",
+    "ro": "zhivyósh"
+   },
+   {
+    "fr": "habiter",
+    "tgt": "живёт",
+    "ro": "zhivyót"
+   },
+   {
+    "fr": "habiter",
+    "tgt": "живём",
+    "ro": "zhivyóm"
+   },
+   {
+    "fr": "à Moscou",
+    "tgt": "в Москве",
+    "ro": "v Maskvé"
+   },
+   {
+    "fr": "à Paris",
+    "tgt": "в Париже",
+    "ro": "f Parízhe"
+   }
+  ],
+  "0-0-3": [
+   {
+    "fr": "aller",
+    "tgt": "еду",
+    "ro": "yédu"
+   },
+   {
+    "fr": "aller en véhicule",
+    "tgt": "едешь",
+    "ro": "yédesh"
+   },
+   {
+    "fr": "aller en véhicule",
+    "tgt": "едем",
+    "ro": "yédem"
+   },
+   {
+    "fr": "en métro",
+    "tgt": "на метро",
+    "ro": "na metró"
+   },
+   {
+    "fr": "en taxi",
+    "tgt": "на такси",
+    "ro": "na taksí"
+   },
+   {
+    "fr": "en bus",
+    "tgt": "на автобусе",
+    "ro": "na aftóbuse"
+   }
+  ],
+  "0-0-4": [
+   {
+    "fr": "mon ami",
+    "tgt": "мой друг",
+    "ro": "moy drug"
+   },
+   {
+    "fr": "ma femme",
+    "tgt": "моя жена",
+    "ro": "mayá zhená"
+   },
+   {
+    "fr": "mon mari",
+    "tgt": "мой муж",
+    "ro": "moy muzh"
+   },
+   {
+    "fr": "mon amie",
+    "tgt": "моя подруга",
+    "ro": "mayá padrúga"
+   },
+   {
+    "fr": "avec ma femme",
+    "tgt": "с женой",
+    "ro": "s zhenóy"
+   },
+   {
+    "fr": "avec un ami",
+    "tgt": "с другом",
+    "ro": "s drúgam"
+   }
+  ]
  }
 }
