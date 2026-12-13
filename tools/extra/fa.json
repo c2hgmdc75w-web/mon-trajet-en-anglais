@@ -1,1219 +1,5 @@
 {
  "notes": {
-  "0-0-0": [
-   {
-    "words": [
-     [
-      "bonjour",
-      "سلام"
-     ],
-     [
-      "à",
-      "به"
-     ],
-     [
-      "Téhéran",
-      "تهران"
-     ],
-     [
-      "bien",
-      "خوش"
-     ],
-     [
-      "venir",
-      "آمدید"
-     ]
-    ],
-    "note": "Pour souhaiter la bienvenue, on dit vous êtes bien venus. Bienvenue se dit « khosh âmadid ».",
-    "say": {
-     "khosh âmadid": "خوش آمدید"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "سلام"
-     ],
-     [
-      "nom de",
-      "اسم"
-     ],
-     [
-      "moi",
-      "من"
-     ],
-     [
-      "Thomas",
-      "توماس"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Pour se présenter, on dit mon nom est Thomas. Nom se dit « esm ». Le verbe être arrive tout à la fin.",
-    "say": {
-     "esm": "اسم"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "سلام"
-     ],
-     [
-      "état de",
-      "حال"
-     ],
-     [
-      "vous",
-      "شما"
-     ],
-     [
-      "comment",
-      "چطور"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "On demande mot à mot comment est votre état. Comment se dit « chetor ».",
-    "say": {
-     "chetor": "چطور"
-    }
-   },
-   {
-    "words": [
-     [
-      "très",
-      "خیلی"
-     ],
-     [
-      "bien",
-      "خوب"
-     ],
-     [
-      "merci",
-      "ممنون"
-     ]
-    ],
-    "note": "Pour remercier, le mot le plus courant est « mamnun ». On l'entend partout, dans les magasins comme entre amis.",
-    "say": {
-     "mamnun": "ممنون"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "سلام"
-     ],
-     [
-      "monsieur",
-      "آقا"
-     ],
-     [
-      "je",
-      "من"
-     ],
-     [
-      "voisin",
-      "همسایه‌ی"
-     ],
-     [
-      "nouveau",
-      "جدید"
-     ],
-     [
-      "être",
-      "هستم"
-     ]
-    ],
-    "note": "Pour s'adresser poliment à un homme, on dit « âghâ ». Ce mot veut dire monsieur.",
-    "say": {
-     "âghâ": "آقا"
-    }
-   },
-   {
-    "words": [
-     [
-      "matin",
-      "صبح"
-     ],
-     [
-      "bon",
-      "بخیر"
-     ],
-     [
-      "monsieur",
-      "آقای"
-     ],
-     [
-      "Karimi",
-      "کریمی"
-     ]
-    ],
-    "note": "Le matin, on souhaite un bon matin avec « sobh bekheyr ». C'est un bonjour un peu plus soigné.",
-    "say": {
-     "sobh bekheyr": "صبح بخیر"
-    }
-   },
-   {
-    "words": [
-     [
-      "nuit",
-      "شب"
-     ],
-     [
-      "bonne",
-      "بخیر"
-     ],
-     [
-      "jusqu'à",
-      "تا"
-     ],
-     [
-      "demain",
-      "فردا"
-     ]
-    ],
-    "note": "Pour dire à demain, on dit jusqu'à demain. Jusqu'à se dit « tâ ».",
-    "say": {
-     "tâ": "تا"
-    }
-   },
-   {
-    "words": [
-     [
-      "au revoir",
-      "خداحافظ"
-     ],
-     [
-      "madame",
-      "خانم"
-     ],
-     [
-      "Rezaï",
-      "رضایی"
-     ]
-    ],
-    "note": "Au revoir se dit « khodâhâfez ». Mot à mot, cela veut dire que Dieu vous garde.",
-    "say": {
-     "khodâhâfez": "خداحافظ"
-    }
-   },
-   {
-    "words": [
-     [
-      "au revoir",
-      "خداحافظ"
-     ],
-     [
-      "à",
-      "به"
-     ],
-     [
-      "espoir de",
-      "امید"
-     ],
-     [
-      "revoir",
-      "دیدار"
-     ]
-    ],
-    "note": "Pour dire à bientôt, on dit dans l'espoir de se revoir. Espoir se dit « omid ».",
-    "say": {
-     "omid": "امید"
-    }
-   },
-   {
-    "words": [
-     [
-      "bonjour",
-      "سلام"
-     ],
-     [
-      "à",
-      "به"
-     ],
-     [
-      "tous",
-      "همه"
-     ]
-    ],
-    "note": "Pour saluer un groupe, on ajoute à tout le monde. Tout le monde se dit « hame ».",
-    "say": {
-     "hame": "همه"
-    }
-   }
-  ],
-  "0-0-1": [
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "étudiant",
-      "دانشجو"
-     ],
-     [
-      "être",
-      "هستم"
-     ]
-    ],
-    "note": "Je se dit « man ». Le verbe être vient à la fin de la phrase.",
-    "say": {
-     "man": "من"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "تو"
-     ],
-     [
-      "prêt",
-      "آماده"
-     ],
-     [
-      "être",
-      "هستی"
-     ]
-    ],
-    "note": "Pour tutoyer, on dit « to ». La question se fait juste avec la voix qui monte.",
-    "say": {
-     "to": "تو"
-    }
-   },
-   {
-    "words": [
-     [
-      "il",
-      "او"
-     ],
-     [
-      "voisin de",
-      "همسایه‌ی"
-     ],
-     [
-      "nous est",
-      "ماست"
-     ]
-    ],
-    "note": "Il et elle se disent pareil, « u ». Le persan ne fait aucune différence entre masculin et féminin.",
-    "say": {
-     "u": "او"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "او"
-     ],
-     [
-      "très",
-      "خیلی"
-     ],
-     [
-      "gentil",
-      "مهربان"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Gentil se dit « mehrabân ». L'adjectif ne change pas, que l'on parle d'un homme ou d'une femme.",
-    "say": {
-     "mehrabân": "مهربان"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "ما"
-     ],
-     [
-      "français",
-      "فرانسوی"
-     ],
-     [
-      "être",
-      "هستیم"
-     ]
-    ],
-    "note": "Nous se dit « mâ ». Le verbe être, à la fin, change pour aller avec nous.",
-    "say": {
-     "mâ": "ما"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "شما"
-     ],
-     [
-      "originaire de",
-      "اهل"
-     ],
-     [
-      "Téhéran",
-      "تهران"
-     ],
-     [
-      "être",
-      "هستید"
-     ]
-    ],
-    "note": "Pour dire d'où l'on vient, on utilise « ahl ». Ce mot veut dire originaire de.",
-    "say": {
-     "ahl": "اهل"
-    }
-   },
-   {
-    "words": [
-     [
-      "ils",
-      "آن‌ها"
-     ],
-     [
-      "sur",
-      "سر"
-     ],
-     [
-      "travail",
-      "کار"
-     ],
-     [
-      "être",
-      "هستند"
-     ]
-    ],
-    "note": "Ils se dit « ânhâ ». Mot à mot, cela veut dire ceux-là.",
-    "say": {
-     "ânhâ": "آن‌ها"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "Thomas",
-      "توماس"
-     ],
-     [
-      "être",
-      "هستم"
-     ],
-     [
-      "et",
-      "و"
-     ],
-     [
-      "vous",
-      "شما"
-     ]
-    ],
-    "note": "Pour renvoyer la question, on ajoute et vous à la fin. Vous se dit « shomâ ».",
-    "say": {
-     "shomâ": "شما"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "et",
-      "و"
-     ],
-     [
-      "toi",
-      "تو"
-     ],
-     [
-      "voisin",
-      "همسایه"
-     ],
-     [
-      "être",
-      "هستیم"
-     ]
-    ],
-    "note": "Dans la conversation, et se dit souvent « o ». C'est un petit son très court qui relie deux mots.",
-    "say": {
-     "o": "و"
-    }
-   },
-   {
-    "words": [
-     [
-      "ils",
-      "آن‌ها"
-     ],
-     [
-      "très",
-      "خیلی"
-     ],
-     [
-      "accueillant",
-      "مهمان‌نواز"
-     ],
-     [
-      "être",
-      "هستند"
-     ]
-    ],
-    "note": "Très se dit « kheyli ». On le place juste avant l'adjectif, comme en français.",
-    "say": {
-     "kheyli": "خیلی"
-    }
-   }
-  ],
-  "0-0-2": [
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "très",
-      "خیلی"
-     ],
-     [
-      "content",
-      "خوشحال"
-     ],
-     [
-      "être",
-      "هستم"
-     ]
-    ],
-    "note": "Content se dit « khoshhâl ». Mot à mot, cela veut dire bon état.",
-    "say": {
-     "khoshhâl": "خوشحال"
-    }
-   },
-   {
-    "words": [
-     [
-      "appartement",
-      "آپارتمان"
-     ],
-     [
-      "grand",
-      "بزرگ"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Pour il est ou elle est, on dit « ast ». Il n'y a pas d'article, on dit simplement appartement grand est.",
-    "say": {
-     "ast": "است"
-    }
-   },
-   {
-    "words": [
-     [
-      "cuisine",
-      "آشپزخانه"
-     ],
-     [
-      "très",
-      "خیلی"
-     ],
-     [
-      "petit",
-      "کوچک"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Petit se dit « kuchek ». Le persan n'a pas d'article le ou la.",
-    "say": {
-     "kuchek": "کوچک"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "تو"
-     ],
-     [
-      "à",
-      "در"
-     ],
-     [
-      "maison",
-      "خانه"
-     ],
-     [
-      "être",
-      "هستی"
-     ]
-    ],
-    "note": "Avec tu, le verbe être devient « hasti ». On reconnaît le tu au son i final.",
-    "say": {
-     "hasti": "هستی"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "بله"
-     ],
-     [
-      "à",
-      "در"
-     ],
-     [
-      "maison",
-      "خانه"
-     ],
-     [
-      "être",
-      "هستم"
-     ]
-    ],
-    "note": "Oui se dit « bale ». On répond sans répéter je, car le verbe suffit.",
-    "say": {
-     "bale": "بله"
-    }
-   },
-   {
-    "words": [
-     [
-      "chambre de",
-      "اتاق"
-     ],
-     [
-      "sommeil",
-      "خواب"
-     ],
-     [
-      "très",
-      "خیلی"
-     ],
-     [
-      "clair",
-      "روشن"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "La chambre se dit la pièce du sommeil. Sommeil se dit « khâb ».",
-    "say": {
-     "khâb": "خواب"
-    }
-   },
-   {
-    "words": [
-     [
-      "un",
-      "یک"
-     ],
-     [
-      "balcon",
-      "بالکن"
-     ],
-     [
-      "aussi",
-      "هم"
-     ],
-     [
-      "il y a",
-      "هست"
-     ]
-    ],
-    "note": "Pour dire il y a, on utilise « hast ». Le mot aussi se place juste avant.",
-    "say": {
-     "hast": "هست"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "ما"
-     ],
-     [
-      "à",
-      "در"
-     ],
-     [
-      "étage",
-      "طبقه‌ی"
-     ],
-     [
-      "troisième",
-      "سوم"
-     ],
-     [
-      "être",
-      "هستیم"
-     ]
-    ],
-    "note": "Le numéro se place après le mot étage. Troisième se dit « sevvom ».",
-    "say": {
-     "sevvom": "سوم"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "شما"
-     ],
-     [
-      "fatigué",
-      "خسته"
-     ],
-     [
-      "être",
-      "هستید"
-     ],
-     [
-      "monsieur",
-      "آقا"
-     ]
-    ],
-    "note": "Fatigué se dit « khaste ». Avec vous, le verbe être finit par le son id.",
-    "say": {
-     "khaste": "خسته"
-    }
-   },
-   {
-    "words": [
-     [
-      "ils",
-      "آن‌ها"
-     ],
-     [
-      "dans",
-      "در"
-     ],
-     [
-      "salon",
-      "پذیرایی"
-     ],
-     [
-      "être",
-      "هستند"
-     ]
-    ],
-    "note": "Le salon de réception se dit « pazirâyi ». C'est la pièce où l'on accueille les invités.",
-    "say": {
-     "pazirâyi": "پذیرایی"
-    }
-   }
-  ],
-  "0-0-3": [
-   {
-    "words": [
-     [
-      "pain",
-      "نان"
-     ],
-     [
-      "encore",
-      "هنوز"
-     ],
-     [
-      "chaud",
-      "گرم"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Pain se dit « nân ». En persan, le verbe vient toujours à la fin.",
-    "say": {
-     "nân": "نان"
-    }
-   },
-   {
-    "words": [
-     [
-      "boulangerie",
-      "نانوایی"
-     ],
-     [
-      "bout de",
-      "سر"
-     ],
-     [
-      "ruelle",
-      "کوچه"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Au coin de la rue se dit au bout de la ruelle. Ruelle se dit « kuche ».",
-    "say": {
-     "kuche": "کوچه"
-    }
-   },
-   {
-    "words": [
-     [
-      "boulanger",
-      "نانوا"
-     ],
-     [
-      "matin",
-      "صبح"
-     ],
-     [
-      "tôt",
-      "زود"
-     ],
-     [
-      "travail",
-      "کار"
-     ],
-     [
-      "faire",
-      "می‌کند"
-     ]
-    ],
-    "note": "Travailler, c'est faire du travail. Le verbe faire se met tout à la fin, il se dit « mikonad ».",
-    "say": {
-     "mikonad": "می‌کند"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "chaque",
-      "هر"
-     ],
-     [
-      "jour",
-      "روز"
-     ],
-     [
-      "matin",
-      "صبح"
-     ],
-     [
-      "pain",
-      "نان"
-     ],
-     [
-      "acheter",
-      "می‌خرم"
-     ]
-    ],
-    "note": "Chaque se dit « har ». Le pain vient avant le verbe acheter, qui ferme la phrase.",
-    "say": {
-     "har": "هر"
-    }
-   },
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "امروز"
-     ],
-     [
-      "file",
-      "صف"
-     ],
-     [
-      "long",
-      "طولانی"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Aujourd'hui se dit « emruz ». On le met souvent au début de la phrase.",
-    "say": {
-     "emruz": "امروز"
-    }
-   },
-   {
-    "words": [
-     [
-      "pain",
-      "نان"
-     ],
-     [
-      "sangak",
-      "سنگک"
-     ],
-     [
-      "délicieux",
-      "خوشمزه"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Délicieux se dit « khoshmaze ». Mot à mot, cela veut dire bon goût.",
-    "say": {
-     "khoshmaze": "خوشمزه"
-    }
-   },
-   {
-    "words": [
-     [
-      "boulanger",
-      "نانوا"
-     ],
-     [
-      "personne",
-      "آدم"
-     ],
-     [
-      "bon",
-      "خوبی"
-     ],
-     [
-      "être",
-      "است"
-     ]
-    ],
-    "note": "Quelqu'un de bien se dit une bonne personne. Personne se dit « âdam ».",
-    "say": {
-     "âdam": "آدم"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "pain",
-      "نان"
-     ],
-     [
-      "et",
-      "و"
-     ],
-     [
-      "fromage",
-      "پنیر"
-     ],
-     [
-      "manger",
-      "می‌خورم"
-     ]
-    ],
-    "note": "Fromage se dit « panir ». Le pain et le fromage, c'est le petit-déjeuner classique en Iran.",
-    "say": {
-     "panir": "پنیر"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "ما"
-     ],
-     [
-      "à",
-      "در"
-     ],
-     [
-      "maison",
-      "خانه"
-     ],
-     [
-      "petit-déjeuner",
-      "صبحانه"
-     ],
-     [
-      "manger",
-      "می‌خوریم"
-     ]
-    ],
-    "note": "Le petit-déjeuner se dit « sobhâne ». On dit manger le petit-déjeuner, et ce verbe ferme la phrase.",
-    "say": {
-     "sobhâne": "صبحانه"
-    }
-   },
-   {
-    "words": [
-     [
-      "boulangerie",
-      "نانوایی"
-     ],
-     [
-      "heure",
-      "ساعت"
-     ],
-     [
-      "six",
-      "شش"
-     ],
-     [
-      "ouvert",
-      "باز"
-     ],
-     [
-      "devenir",
-      "می‌شود"
-     ]
-    ],
-    "note": "Ouvrir se dit devenir ouvert. Ouvert se dit « bâz ».",
-    "say": {
-     "bâz": "باز"
-    }
-   }
-  ],
-  "0-0-4": [
-   {
-    "words": [
-     [
-      "thé",
-      "چای"
-     ],
-     [
-      "chaud",
-      "گرم"
-     ],
-     [
-      "ne pas être",
-      "نیست"
-     ]
-    ],
-    "note": "Il n'est pas se dit « nist ». C'est un seul petit mot, placé à la fin.",
-    "say": {
-     "nist": "نیست"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "fatigué",
-      "خسته"
-     ],
-     [
-      "ne pas être",
-      "نیستم"
-     ]
-    ],
-    "note": "Pour je ne suis pas, on dit « nistam ». La négation est collée au verbe.",
-    "say": {
-     "nistam": "نیستم"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "café",
-      "قهوه"
-     ],
-     [
-      "ne pas manger",
-      "نمی‌خورم"
-     ]
-    ],
-    "note": "En persan, on mange le café et le thé, on ne les boit pas. Je ne mange pas se dit « nemikhoram ».",
-    "say": {
-     "nemikhoram": "نمی‌خورم"
-    }
-   },
-   {
-    "words": [
-     [
-      "sucre",
-      "قند"
-     ],
-     [
-      "sur",
-      "روی"
-     ],
-     [
-      "table",
-      "میز"
-     ],
-     [
-      "ne pas être",
-      "نیست"
-     ]
-    ],
-    "note": "Le sucre en morceaux se dit « ghand ». On le croque en buvant le thé.",
-    "say": {
-     "ghand": "قند"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "این"
-     ],
-     [
-      "thé",
-      "چای"
-     ],
-     [
-      "très",
-      "خیلی"
-     ],
-     [
-      "foncé",
-      "پررنگ"
-     ],
-     [
-      "ne pas être",
-      "نیست"
-     ]
-    ],
-    "note": "Un thé fort se dit un thé plein de couleur. Fort se dit « porrang ».",
-    "say": {
-     "porrang": "پررنگ"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "نه"
-     ],
-     [
-      "pas du tout",
-      "اصلا"
-     ],
-     [
-      "foncé",
-      "پررنگ"
-     ],
-     [
-      "ne pas être",
-      "نیست"
-     ]
-    ],
-    "note": "Pas du tout se dit « aslan ». Ce mot renforce la négation.",
-    "say": {
-     "aslan": "اصلا"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "ما"
-     ],
-     [
-      "lait",
-      "شیر"
-     ],
-     [
-      "ne pas avoir",
-      "نداریم"
-     ]
-    ],
-    "note": "Nous n'avons pas se dit « nadârim ». La négation se colle au début du verbe.",
-    "say": {
-     "nadârim": "نداریم"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "من"
-     ],
-     [
-      "les matins",
-      "صبح‌ها"
-     ],
-     [
-      "quelque chose",
-      "چیزی"
-     ],
-     [
-      "ne pas manger",
-      "نمی‌خورم"
-     ]
-    ],
-    "note": "Pour dire rien, on dit quelque chose avec un verbe négatif. Quelque chose se dit « chizi ».",
-    "say": {
-     "chizi": "چیزی"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon frère",
-      "برادرم"
-     ],
-     [
-      "thé",
-      "چای"
-     ],
-     [
-      "ne pas boire",
-      "نمی‌خورد"
-     ]
-    ],
-    "note": "Mon frère se dit « barâdaram ». Le possessif mon est collé à la fin du nom.",
-    "say": {
-     "barâdaram": "برادرم"
-    }
-   },
-   {
-    "words": [
-     [
-      "problème",
-      "اشکالی"
-     ],
-     [
-      "ne pas avoir",
-      "ندارد"
-     ]
-    ],
-    "note": "Pas de problème se dit « eshkâli nadârad ». Mot à mot, cela n'a pas de problème.",
-    "say": {
-     "eshkâli nadârad": "اشکالی ندارد"
-    }
-   }
-  ],
   "0-0-5": [
    {
     "words": [
@@ -15399,44 +14185,7402 @@
   "0-0-2": null,
   "0-0-3": null,
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Je ne suis pas fatigué. — من خسته <b>نیستم</b>.",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, on salue avec « salâm », bonjour, et on part avec « khodâ hâfez », au revoir. Deuxièmement, les pronoms : « man », je, « to », tu, « u », il ou elle, « shomâ », vous. Troisièmement, être se dit « hastam », je suis, « hasti », tu es, et souvent « ast », il est, à la fin de la phrase. Quatrièmement, le verbe se place toujours à la fin : « Man nân o panir mikhoram », mot à mot je, pain et fromage, mange. Enfin, pour dire non, on dit « nist » à la place de « hast », et devant un verbe on ajoute un petit son au début : « nadârim », nous n'avons pas, « nemikhoram », je ne mange pas.",
-   "exampleRo": "Man khaste nistam.",
-   "lit": "moi · fatigué · ne suis pas"
+   "title": "Ce que tu sais déjà sur les phrases persanes",
+   "example": "Nous allons à la gare en bus. — ما با اتوبوس به ایستگاه <b>می‌رویم</b>.",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, la règle d'or : le verbe se met à la fin de la phrase. Je suis de France se dit « man az Farânse hastam », mot à mot je, de France, je suis. Deuxièmement, la fin du verbe dit qui parle : « miravam », je vais, « miravid », vous allez, « miravad », il va, « miravim », nous allons. Troisièmement, un seul mot pour il et pour elle : « u ». Pas de masculin ni de féminin : « farânsavi » veut dire français, ou française. Quatrièmement, pour poser une question, on met un petit mot au début : « âyâ shomâ irâni hastid ? », vous êtes iranien ? Enfin, pour dire ne pas, on ajoute un petit son au début du verbe : « nemiravam », je ne vais pas.",
+   "exampleRo": "Mâ bâ otobus be istgâh miravim.",
+   "lit": "nous · avec · le bus · à · la gare · nous allons"
   },
   "0-0-5": null,
   "0-0-6": null,
   "0-0-7": null,
   "0-0-8": null,
   "0-0-9": {
-   "title": "Ce que tu sais déjà : leçons 6 à 10",
-   "example": "Ceci est une grenade. — <b>این</b> انار است.",
-   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, pour poser une question, la voix monte à la fin, et on peut commencer par « âyâ » : « Âyâ shomâ farânsavi hastid ? », êtes-vous français ? Deuxièmement, entre le nom et l'adjectif, on glisse un petit son qui les relie : « shâl-e âbi », le châle bleu. Troisièmement, ce même petit son sert à dire de : « ketâb-e man », mon livre, mot à mot livre de moi. Quatrièmement, on peut aussi coller mon, ton, son à la fin du nom : « barâdaram », mon frère, « mâdaret », ta mère, « pesaresh », son fils. Enfin, « in » veut dire ceci et « ân » veut dire cela : « In anâr ast », c'est une grenade.",
-   "exampleRo": "In anâr ast.",
-   "lit": "ceci · grenade · est"
+   "title": "Mon, chaud, combien",
+   "example": "Un thé sans sucre, s'il vous plaît. — یک چای <b>بدونِ</b> شکر، لطفاً.",
+   "body": "Tu as fait dix leçons. Voici ce que tu as compris depuis la leçon six. Premièrement, pour dire mon, on ajoute un petit son à la fin du nom : « barâdaram », mon frère, « khâharam », ma sœur. Deuxièmement, pour décrire, on dit la chose, puis comment elle est, puis le verbe : « chây garm ast », le thé est chaud. Pour dire n'est pas, on change le verbe : « chây garm nist ». Troisièmement, pas de mot pour du : « chây mikhâham », je veux du thé. Et le même verbe sert à manger et à boire : « âb mikhoram », je bois de l'eau. Quatrièmement, après un nombre, le nom ne change pas : « do chây », deux thés. Pour un prix, on demande « chand ast ? », c'est combien ? Enfin, beaucoup de mots viennent du français : « mersi », « hotel », « metro », « otobus ».",
+   "exampleRo": "Yek chây bedun-e shekar, lotfan.",
+   "lit": "un · thé · sans · du sucre · s'il vous plaît"
   },
   "0-0-10": null,
   "0-0-11": null,
   "0-0-12": null,
   "0-0-13": null,
   "0-0-14": {
-   "title": "Ce que tu sais déjà : leçons 11 à 15",
-   "example": "Il est quelle heure ? — <b>ساعت چنده</b>؟",
-   "body": "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, compter : « yek, do, se », un, deux, trois, jusqu'à « dah », dix. Deuxièmement, avoir se dit « dâram », j'ai, et ne pas avoir « nadâram ». Troisièmement, les petits mots des questions : « kojâ », où, « chi », quoi, « ki », qui, « key », quand. Quatrièmement, pour demander combien, on dit « chand », et après un nombre on ajoute souvent le petit mot « tâ » : « do tâ baste », deux paquets. Enfin, pour l'heure, on demande « Sâ'at chande ? » et on répond par exemple « Sâ'at hasht ast », il est huit heures.",
-   "exampleRo": "Sâ'at chande?",
-   "lit": "heure · combien-est"
+   "title": "Le petit son qui relie, les verbes en deux mots",
+   "example": "Vous avez du kebab ? — آیا کباب <b>دارید</b>؟",
+   "body": "Tu as fait quinze leçons. Voici ce que tu as compris depuis la leçon onze. Premièrement, un petit son relie deux mots : « esm-e hotel », le nom de l'hôtel, « samt-e râst », le côté droit. Deuxièmement, à la fin du nom, un petit son dit à qui c'est : « esmam », mon nom, « esmetân », votre nom, « esmash », son nom. Troisièmement, beaucoup de verbes sont faits d'un nom et du verbe faire : « kâr mikonam », je travaille, mot à mot je fais le travail. Apprendre, c'est prendre le souvenir : « yâd migiram ». Quatrièmement, il y a se dit « hast », et il n'y a pas, « nist ». Où est se dit « kojâst ». Enfin, pour dire à quelqu'un d'aller, on dit « beravid », allez. Et vous avez se dit « dârid ».",
+   "exampleRo": "Âyâ kabâb dârid?",
+   "lit": "petit mot de question · du kebab · vous avez"
   },
   "0-0-15": null,
   "0-0-16": null,
   "0-0-17": null,
   "0-0-18": null,
   "0-0-19": {
-   "title": "Ce que tu sais déjà : leçons 16 à 20",
-   "example": "Je vous en prie. — <b>خواهش می‌کنم</b>.",
-   "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, le présent se forme avec un petit son au début du verbe : « miravam », je vais, « mikhoram », je mange. Deuxièmement, je veux se dit « mikhâham » : « Yek livân âb mikhâham », je veux un verre d'eau. Troisièmement, quand l'objet est précis, on ajoute « râ » juste après lui : « Emshab nâme râ miferestam », ce soir, j'envoie la lettre. Quatrièmement, les petits mots de lieu : « dar », dans, « be », vers, « az », de. Enfin, les formules magiques : « mersi » ou « mamnun », merci, « bebakhshid », pardon, et « khâhesh mikonam », je vous en prie. Tu as maintenant de quoi te débrouiller dans les situations de tous les jours.",
-   "exampleRo": "Khâhesh mikonam.",
-   "lit": "demande · fais"
+   "title": "Le passé, aimer, la chose précise",
+   "example": "Je parle un peu persan. — من کمی فارسی <b>صحبت</b> می‌کنم.",
+   "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, au passé, le petit son du début disparaît, et la fin reste : « raftam », je suis allé, « raftid », vous êtes allé, « raft », il est allé. Deuxièmement, pas besoin de futur : on dit demain, puis le présent. « fardâ miravam », demain, je vais. Troisièmement, aimer se dit avoir en ami : « chây dust dâram », j'aime le thé. Quatrièmement, quand on parle d'une chose précise, un petit mot la suit : « Esfahân râ dust dâram », j'aime Ispahan. Enfin, parler, c'est faire la conversation : « fârsi sohbat mikonam », je parle persan. Et si tu ne comprends pas : « âheste, lotfan », lentement, s'il vous plaît. Tu as maintenant de quoi te débrouiller en persan, au quotidien.",
+   "exampleRo": "Man kami fârsi sohbat mikonam.",
+   "lit": "je · un peu · le persan · la conversation · je fais"
   }
+ },
+ "scripts": {
+  "0-0-0": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon un. Bonjour !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases."
+   ],
+   [
+    "f",
+    "Quand tu entends du persan, répète à voix haute pendant le silence."
+   ],
+   [
+    "f",
+    "Quand je te demande de traduire, essaie de répondre en persan avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+   ],
+   [
+    "sec",
+    "Bonjour, je"
+   ],
+   [
+    "f",
+    "Premier mot : bonjour."
+   ],
+   [
+    "z",
+    "سلام",
+    "salâm"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "سلام",
+    "salâm"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le dit à tout le monde, à toute heure de la journée."
+   ],
+   [
+    "f",
+    "Deuxième mot : je."
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire de, un petit mot."
+   ],
+   [
+    "z",
+    "از",
+    "az"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "از",
+    "az"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La France."
+   ],
+   [
+    "z",
+    "فرانسه",
+    "Farânse"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "فرانسه",
+    "Farânse"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il manque le verbe. En persan, le verbe se met toujours à la fin de la phrase. C'est la règle d'or."
+   ],
+   [
+    "f",
+    "Je suis :"
+   ],
+   [
+    "z",
+    "هستم",
+    "hastam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "هستم",
+    "hastam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Retiens bien : je suis, tout à la fin."
+   ],
+   [
+    "f",
+    "Je suis de France."
+   ],
+   [
+    "z",
+    "من از فرانسه هستم.",
+    "Man az Farânse hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "من از فرانسه هستم.",
+    "Man az Farânse hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "از",
+    "az"
+   ],
+   [
+    "fw",
+    "France"
+   ],
+   [
+    "z",
+    "فرانسه",
+    "Farânse"
+   ],
+   [
+    "fw",
+    "je suis"
+   ],
+   [
+    "z",
+    "هستم",
+    "hastam"
+   ],
+   [
+    "f",
+    "Mot à mot : je, de France, je suis. Le verbe arrive en dernier."
+   ],
+   [
+    "f",
+    "À toi. Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "سلام.",
+    "Salâm."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من از فرانسه هستم.",
+    "Man az Farânse hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, je suis de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "سلام، من از فرانسه هستم.",
+    "Salâm, man az Farânse hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Vous"
+   ],
+   [
+    "f",
+    "Pour parler aux gens qu'on rencontre, le persan emploie vous, comme en français quand on est poli."
+   ],
+   [
+    "f",
+    "C'est la seule façon que tu apprendras dans ces leçons. Elle convient partout, au bazar, au taxi, à l'hôtel."
+   ],
+   [
+    "f",
+    "Vous :"
+   ],
+   [
+    "z",
+    "شما",
+    "shomâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "شما",
+    "shomâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous êtes :"
+   ],
+   [
+    "z",
+    "هستید",
+    "hastid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "هستید",
+    "hastid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin du verbe : elle dit qui parle."
+   ],
+   [
+    "f",
+    "Je suis, vous êtes :"
+   ],
+   [
+    "z",
+    "هستم",
+    "hastam"
+   ],
+   [
+    "z",
+    "هستید",
+    "hastid"
+   ],
+   [
+    "f",
+    "L'Iran."
+   ],
+   [
+    "z",
+    "ایران",
+    "Irân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ایران",
+    "Irân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous êtes d'Iran."
+   ],
+   [
+    "z",
+    "شما از ایران هستید.",
+    "Shomâ az Irân hastid."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "شما از ایران هستید.",
+    "Shomâ az Irân hastid."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Mot à mot : vous, d'Iran, vous êtes. Encore le verbe à la fin."
+   ],
+   [
+    "f",
+    "Je suis d'Iran."
+   ],
+   [
+    "z",
+    "من از ایران هستم.",
+    "Man az Irân hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "من از ایران هستم.",
+    "Man az Irân hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Vous êtes d'Iran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما از ایران هستید.",
+    "Shomâ az Irân hastid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je suis d'Iran."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من از ایران هستم.",
+    "Man az Irân hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous êtes de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما از فرانسه هستید.",
+    "Shomâ az Farânse hastid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Poser une question"
+   ],
+   [
+    "f",
+    "Pour poser une question, on garde la phrase, et on met un petit mot tout au début."
+   ],
+   [
+    "f",
+    "Voici ce petit mot de question."
+   ],
+   [
+    "z",
+    "آیا",
+    "âyâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "آیا",
+    "âyâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous êtes de France ?"
+   ],
+   [
+    "z",
+    "آیا شما از فرانسه هستید؟",
+    "Âyâ shomâ az Farânse hastid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا شما از فرانسه هستید؟",
+    "Âyâ shomâ az Farânse hastid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "آیا",
+    "âyâ"
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "شما",
+    "shomâ"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "از",
+    "az"
+   ],
+   [
+    "fw",
+    "France"
+   ],
+   [
+    "z",
+    "فرانسه",
+    "Farânse"
+   ],
+   [
+    "fw",
+    "vous êtes"
+   ],
+   [
+    "z",
+    "هستید",
+    "hastid"
+   ],
+   [
+    "f",
+    "C'est comme un est-ce que, au début de la phrase."
+   ],
+   [
+    "f",
+    "Vous êtes d'Iran ?"
+   ],
+   [
+    "z",
+    "آیا شما از ایران هستید؟",
+    "Âyâ shomâ az Irân hastid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا شما از ایران هستید؟",
+    "Âyâ shomâ az Irân hastid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Vous êtes de France ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما از فرانسه هستید؟",
+    "Âyâ shomâ az Farânse hastid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous êtes d'Iran ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا شما از ایران هستید؟",
+    "Âyâ shomâ az Irân hastid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Bonjour, vous êtes de France ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "سلام، آیا شما از فرانسه هستید؟",
+    "Salâm, âyâ shomâ az Farânse hastid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Oui"
+   ],
+   [
+    "f",
+    "Pour répondre oui :"
+   ],
+   [
+    "z",
+    "بله",
+    "bale"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "بله",
+    "bale"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "z",
+    "بله، من از فرانسه هستم.",
+    "Bale, man az Farânse hastam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بله، من از فرانسه هستم.",
+    "Bale, man az Farânse hastam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "oui"
+   ],
+   [
+    "z",
+    "بله",
+    "bale"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "از",
+    "az"
+   ],
+   [
+    "fw",
+    "France"
+   ],
+   [
+    "z",
+    "فرانسه",
+    "Farânse"
+   ],
+   [
+    "fw",
+    "je suis"
+   ],
+   [
+    "z",
+    "هستم",
+    "hastam"
+   ],
+   [
+    "f",
+    "Oui, je suis d'Iran."
+   ],
+   [
+    "z",
+    "بله، من از ایران هستم.",
+    "Bale, man az Irân hastam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بله، من از ایران هستم.",
+    "Bale, man az Irân hastam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Oui, je suis de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بله، من از فرانسه هستم.",
+    "Bale, man az Farânse hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, je suis d'Iran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بله، من از ایران هستم.",
+    "Bale, man az Irân hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, vous êtes de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "بله، شما از فرانسه هستید.",
+    "Bale, shomâ az Farânse hastid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Encore quelques phrases, pour bien retenir."
+   ],
+   [
+    "f",
+    "Vous êtes d'Iran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما از ایران هستید.",
+    "Shomâ az Irân hastid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous êtes de France ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما از فرانسه هستید؟",
+    "Âyâ shomâ az Farânse hastid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je suis de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من از فرانسه هستم.",
+    "Man az Farânse hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous êtes d'Iran ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا شما از ایران هستید؟",
+    "Âyâ shomâ az Irân hastid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre deux personnes. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "سلام.",
+    "Salâm."
+   ],
+   [
+    "z",
+    "سلام، آیا شما از فرانسه هستید؟",
+    "Salâm, âyâ shomâ az Farânse hastid?"
+   ],
+   [
+    "z",
+    "بله، من از فرانسه هستم. آیا شما از ایران هستید؟",
+    "Bale, man az Farânse hastam. Âyâ shomâ az Irân hastid?"
+   ],
+   [
+    "z",
+    "بله، من از ایران هستم.",
+    "Bale, man az Irân hastam."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "سلام.",
+    "Salâm."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "z",
+    "سلام، آیا شما از فرانسه هستید؟",
+    "Salâm, âyâ shomâ az Farânse hastid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, vous êtes de France ?"
+   ],
+   [
+    "z",
+    "بله، من از فرانسه هستم. آیا شما از ایران هستید؟",
+    "Bale, man az Farânse hastam. Âyâ shomâ az Irân hastid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France. Vous êtes d'Iran ?"
+   ],
+   [
+    "z",
+    "بله، من از ایران هستم.",
+    "Bale, man az Irân hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis d'Iran."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en persan."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "سلام.",
+    "Salâm."
+   ],
+   [
+    "f",
+    "Vous êtes de France ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "آیا شما از فرانسه هستید؟",
+    "Âyâ shomâ az Farânse hastid?"
+   ],
+   [
+    "f",
+    "Je suis d'Iran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من از ایران هستم.",
+    "Man az Irân hastam."
+   ],
+   [
+    "f",
+    "Vous êtes d'Iran ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما از ایران هستید؟",
+    "Âyâ shomâ az Irân hastid?"
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "بله، من از فرانسه هستم.",
+    "Bale, man az Farânse hastam."
+   ],
+   [
+    "f",
+    "Bonjour, vous êtes de France ?"
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "سلام، آیا شما از فرانسه هستید؟",
+    "Salâm, âyâ shomâ az Farânse hastid?"
+   ],
+   [
+    "f",
+    "Bonjour, je suis de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "سلام، من از فرانسه هستم.",
+    "Salâm, man az Farânse hastam."
+   ],
+   [
+    "f",
+    "Vous êtes d'Iran."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "شما از ایران هستید.",
+    "Shomâ az Irân hastid."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire une dizaine de phrases en persan. Tu as fini la première leçon."
+   ],
+   [
+    "f",
+    "Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-1": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon deux. D'où venez-vous ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à demander d'où viennent les gens, à parler de quelqu'un, et à dire non."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en persan avant moi."
+   ],
+   [
+    "f",
+    "Vous êtes de France ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما از فرانسه هستید؟",
+    "Âyâ shomâ az Farânse hastid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis d'Iran."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من از ایران هستم.",
+    "Man az Irân hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, je suis de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "سلام، من از فرانسه هستم.",
+    "Salâm, man az Farânse hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "سلام.",
+    "Salâm."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بله، من از فرانسه هستم.",
+    "Bale, man az Farânse hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis d'Iran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بله، من از ایران هستم.",
+    "Bale, man az Irân hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous êtes d'Iran ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا شما از ایران هستید؟",
+    "Âyâ shomâ az Irân hastid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Le persan a des sons que le français n'a pas, ou qu'il confond. Deux mots peuvent ne différer que par eux."
+   ],
+   [
+    "f",
+    "D'abord, deux sons de gorge."
+   ],
+   [
+    "f",
+    "Premièrement, le son raclé et le simple souffle."
+   ],
+   [
+    "f",
+    "Le son raclé se fait au fond de la gorge, comme la jota espagnole. Le simple souffle est très léger, comme quand on souffle sur une vitre. Le français n'a ni l'un ni l'autre."
+   ],
+   [
+    "f",
+    "Un grain de beauté, avec le son raclé."
+   ],
+   [
+    "z",
+    "خال",
+    "khâl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "L'état, avec le simple souffle."
+   ],
+   [
+    "z",
+    "حال",
+    "hâl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxièmement, le son de gorge et le son de gare."
+   ],
+   [
+    "f",
+    "Le son de gorge se fait tout au fond, là où le français fait son r, avec un petit blocage, comme un r très appuyé. Le son de gare, c'est le son du début du mot gare, comme en français."
+   ],
+   [
+    "f",
+    "L'oie, avec le son de gorge."
+   ],
+   [
+    "z",
+    "قاز",
+    "ghâz"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le gaz, avec le son de gare."
+   ],
+   [
+    "z",
+    "گاز",
+    "gâz"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Ensuite, les voyelles longues et courtes."
+   ],
+   [
+    "f",
+    "Troisièmement, le a long et le a court."
+   ],
+   [
+    "f",
+    "Le a long est sombre, dit tout au fond de la bouche, presque comme un o. Le a court est clair et bref, comme le a de chat. Les deux changent le mot."
+   ],
+   [
+    "f",
+    "Le travail, avec le a long."
+   ],
+   [
+    "z",
+    "کار",
+    "kâr"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Sourd, avec le a court."
+   ],
+   [
+    "z",
+    "کَر",
+    "kar"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Quatrièmement, le son ou et le son o."
+   ],
+   [
+    "f",
+    "Le son ou est long et fermé, comme dans loup. Le son o est court et ouvert, comme dans porte. En persan, ils changent le mot."
+   ],
+   [
+    "f",
+    "L'argent, avec le son ou."
+   ],
+   [
+    "z",
+    "پول",
+    "pul"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le pont, avec le son o."
+   ],
+   [
+    "z",
+    "پُل",
+    "pol"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Aujourd'hui, on s'entraîne sur le son raclé et le simple souffle."
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends le son raclé, ou le simple souffle."
+   ],
+   [
+    "z",
+    "راه",
+    "râh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le simple souffle."
+   ],
+   [
+    "z",
+    "شَهر",
+    "shahr"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le simple souffle."
+   ],
+   [
+    "z",
+    "کاخ",
+    "kâkh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "خوش",
+    "khosh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "هَوا",
+    "havâ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le simple souffle."
+   ],
+   [
+    "z",
+    "یَخ",
+    "yakh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "میخ",
+    "mikh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
+   ],
+   [
+    "sec",
+    "Il ou elle"
+   ],
+   [
+    "f",
+    "En persan, un seul mot veut dire il, et aussi elle. Pas de masculin, pas de féminin."
+   ],
+   [
+    "f",
+    "Écoute :"
+   ],
+   [
+    "z",
+    "او",
+    "u"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "او",
+    "u"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et le verbe, il est, ou elle est :"
+   ],
+   [
+    "z",
+    "است",
+    "ast"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "است",
+    "ast"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Lui aussi se met à la fin."
+   ],
+   [
+    "f",
+    "Téhéran, la capitale."
+   ],
+   [
+    "z",
+    "تهران",
+    "Tehrân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "تهران",
+    "Tehrân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle est de Téhéran."
+   ],
+   [
+    "z",
+    "او از تهران است.",
+    "U az Tehrân ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "او از تهران است.",
+    "U az Tehrân ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il ou elle"
+   ],
+   [
+    "z",
+    "او",
+    "u"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "از",
+    "az"
+   ],
+   [
+    "fw",
+    "Téhéran"
+   ],
+   [
+    "z",
+    "تهران",
+    "Tehrân"
+   ],
+   [
+    "fw",
+    "il est"
+   ],
+   [
+    "z",
+    "است",
+    "ast"
+   ],
+   [
+    "f",
+    "Mot à mot : elle, de Téhéran, est."
+   ],
+   [
+    "f",
+    "Ispahan, la ville des jardins et des ponts."
+   ],
+   [
+    "z",
+    "اصفهان",
+    "Esfahân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "اصفهان",
+    "Esfahân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est d'Ispahan."
+   ],
+   [
+    "z",
+    "او از اصفهان است.",
+    "U az Esfahân ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "او از اصفهان است.",
+    "U az Esfahân ast."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il ou elle : le même mot."
+   ],
+   [
+    "f",
+    "À toi. Elle est de Téhéran."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او از تهران است.",
+    "U az Tehrân ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est d'Ispahan."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او از اصفهان است.",
+    "U az Esfahân ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او از فرانسه است.",
+    "U az Farânse ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Français, iranien"
+   ],
+   [
+    "f",
+    "Français :"
+   ],
+   [
+    "z",
+    "فرانسوی",
+    "farânsavi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "فرانسوی",
+    "farânsavi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et pour une femme, française, c'est exactement le même mot."
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "z",
+    "من فرانسوی هستم.",
+    "Man farânsavi hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "من فرانسوی هستم.",
+    "Man farânsavi hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "français"
+   ],
+   [
+    "z",
+    "فرانسوی",
+    "farânsavi"
+   ],
+   [
+    "fw",
+    "je suis"
+   ],
+   [
+    "z",
+    "هستم",
+    "hastam"
+   ],
+   [
+    "f",
+    "Iranien, ou iranienne :"
+   ],
+   [
+    "z",
+    "ایرانی",
+    "irâni"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ایرانی",
+    "irâni"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "z",
+    "آیا او فرانسوی است؟",
+    "Âyâ u farânsavi ast?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا او فرانسوی است؟",
+    "Âyâ u farânsavi ast?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je suis français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من فرانسوی هستم.",
+    "Man farânsavi hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا او فرانسوی است؟",
+    "Âyâ u farânsavi ast?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle est iranienne."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او ایرانی است.",
+    "U irâni ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Non"
+   ],
+   [
+    "f",
+    "Pour dire non :"
+   ],
+   [
+    "z",
+    "نه",
+    "na"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "نه",
+    "na"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Non, je suis français."
+   ],
+   [
+    "z",
+    "نه، من فرانسوی هستم.",
+    "Na, man farânsavi hastam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "نه، من فرانسوی هستم.",
+    "Na, man farânsavi hastam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "non"
+   ],
+   [
+    "z",
+    "نه",
+    "na"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "français"
+   ],
+   [
+    "z",
+    "فرانسوی",
+    "farânsavi"
+   ],
+   [
+    "fw",
+    "je suis"
+   ],
+   [
+    "z",
+    "هستم",
+    "hastam"
+   ],
+   [
+    "f",
+    "À toi. Non, je suis français."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نه، من فرانسوی هستم.",
+    "Na, man farânsavi hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, il est iranien."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "نه، او ایرانی است.",
+    "Na, u irâni ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Et"
+   ],
+   [
+    "f",
+    "Pour dire et, un tout petit son."
+   ],
+   [
+    "z",
+    "و",
+    "o"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "و",
+    "o"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle est iranienne et je suis français."
+   ],
+   [
+    "z",
+    "او ایرانی است و من فرانسوی هستم.",
+    "U irâni ast o man farânsavi hastam."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او ایرانی است و من فرانسوی هستم.",
+    "U irâni ast o man farânsavi hastam."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il ou elle"
+   ],
+   [
+    "z",
+    "او",
+    "u"
+   ],
+   [
+    "fw",
+    "iranienne"
+   ],
+   [
+    "z",
+    "ایرانی",
+    "irâni"
+   ],
+   [
+    "fw",
+    "il est"
+   ],
+   [
+    "z",
+    "است",
+    "ast"
+   ],
+   [
+    "fw",
+    "et"
+   ],
+   [
+    "z",
+    "و",
+    "o"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "français"
+   ],
+   [
+    "z",
+    "فرانسوی",
+    "farânsavi"
+   ],
+   [
+    "fw",
+    "je suis"
+   ],
+   [
+    "z",
+    "هستم",
+    "hastam"
+   ],
+   [
+    "f",
+    "Deux petites phrases, et chacune garde son verbe à la fin."
+   ],
+   [
+    "f",
+    "À toi. Elle est iranienne et je suis français."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "او ایرانی است و من فرانسوی هستم.",
+    "U irâni ast o man farânsavi hastam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je suis de France et elle est de Téhéran."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "من از فرانسه هستم و او از تهران است.",
+    "Man az Farânse hastam o u az Tehrân ast."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "D'où venez-vous ?"
+   ],
+   [
+    "f",
+    "Maintenant, la question. Où se dit :"
+   ],
+   [
+    "z",
+    "کجا",
+    "kojâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "کجا",
+    "kojâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour demander d'où vient quelqu'un, on dit : vous, de où, vous êtes ?"
+   ],
+   [
+    "f",
+    "Vous êtes d'où ?"
+   ],
+   [
+    "z",
+    "شما از کجا هستید؟",
+    "Shomâ az kojâ hastid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "شما از کجا هستید؟",
+    "Shomâ az kojâ hastid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "شما",
+    "shomâ"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "از",
+    "az"
+   ],
+   [
+    "fw",
+    "où"
+   ],
+   [
+    "z",
+    "کجا",
+    "kojâ"
+   ],
+   [
+    "fw",
+    "vous êtes"
+   ],
+   [
+    "z",
+    "هستید",
+    "hastid"
+   ],
+   [
+    "f",
+    "Avec un mot de question comme où, plus besoin du petit mot du début."
+   ],
+   [
+    "f",
+    "Il est d'où ?"
+   ],
+   [
+    "z",
+    "او از کجا است؟",
+    "U az kojâ ast?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "او از کجا است؟",
+    "U az kojâ ast?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Vous êtes d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما از کجا هستید؟",
+    "Shomâ az kojâ hastid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il est d'où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او از کجا است؟",
+    "U az kojâ ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis de Téhéran."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من از تهران هستم.",
+    "Man az Tehrân hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Il est d'Ispahan."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او از اصفهان است.",
+    "U az Esfahân ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous êtes de Téhéran ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا شما از تهران هستید؟",
+    "Âyâ shomâ az Tehrân hastid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بله، من از فرانسه هستم.",
+    "Bale, man az Farânse hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle est iranienne et je suis français."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "او ایرانی است و من فرانسوی هستم.",
+    "U irâni ast o man farânsavi hastam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle est française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او فرانسوی است.",
+    "U farânsavi ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je suis français."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نه، من فرانسوی هستم.",
+    "Na, man farânsavi hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre deux personnes. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "سلام. شما از کجا هستید؟",
+    "Salâm. Shomâ az kojâ hastid?"
+   ],
+   [
+    "z",
+    "من فرانسوی هستم. آیا شما ایرانی هستید؟",
+    "Man farânsavi hastam. Âyâ shomâ irâni hastid?"
+   ],
+   [
+    "z",
+    "بله، من از تهران هستم.",
+    "Bale, man az Tehrân hastam."
+   ],
+   [
+    "z",
+    "او از کجا است؟",
+    "U az kojâ ast?"
+   ],
+   [
+    "z",
+    "او از اصفهان است.",
+    "U az Esfahân ast."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "سلام. شما از کجا هستید؟",
+    "Salâm. Shomâ az kojâ hastid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Vous êtes d'où ?"
+   ],
+   [
+    "z",
+    "من فرانسوی هستم. آیا شما ایرانی هستید؟",
+    "Man farânsavi hastam. Âyâ shomâ irâni hastid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis français. Vous êtes iranien ?"
+   ],
+   [
+    "z",
+    "بله، من از تهران هستم.",
+    "Bale, man az Tehrân hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de Téhéran."
+   ],
+   [
+    "z",
+    "او از کجا است؟",
+    "U az kojâ ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est d'où ?"
+   ],
+   [
+    "z",
+    "او از اصفهان است.",
+    "U az Esfahân ast."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est d'Ispahan."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en persan."
+   ],
+   [
+    "f",
+    "Vous êtes d'où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "شما از کجا هستید؟",
+    "Shomâ az kojâ hastid?"
+   ],
+   [
+    "f",
+    "Elle est de Téhéran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او از تهران است.",
+    "U az Tehrân ast."
+   ],
+   [
+    "f",
+    "Non, je suis français."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نه، من فرانسوی هستم.",
+    "Na, man farânsavi hastam."
+   ],
+   [
+    "f",
+    "Elle est iranienne et je suis français."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "او ایرانی است و من فرانسوی هستم.",
+    "U irâni ast o man farânsavi hastam."
+   ],
+   [
+    "f",
+    "Je suis de Téhéran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من از تهران هستم.",
+    "Man az Tehrân hastam."
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا او فرانسوی است؟",
+    "Âyâ u farânsavi ast?"
+   ],
+   [
+    "f",
+    "Oui, je suis d'Iran."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "بله، من از ایران هستم.",
+    "Bale, man az Irân hastam."
+   ],
+   [
+    "f",
+    "Vous êtes d'Iran."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "شما از ایران هستید.",
+    "Shomâ az Irân hastid."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon deux."
+   ],
+   [
+    "f",
+    "Demain, la leçon trois commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-2": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon trois. Où habitez-vous ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où on habite. Et tu vas entendre comment la fin du verbe dit qui parle."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en persan avant moi."
+   ],
+   [
+    "f",
+    "Vous êtes iranien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا شما ایرانی هستید؟",
+    "Âyâ shomâ irâni hastid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est iranienne et je suis français."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "او ایرانی است و من فرانسوی هستم.",
+    "U irâni ast o man farânsavi hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا او فرانسوی است؟",
+    "Âyâ u farânsavi ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis d'Iran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بله، من از ایران هستم.",
+    "Bale, man az Irân hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من فرانسوی هستم.",
+    "Man farânsavi hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je suis français."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نه، من فرانسوی هستم.",
+    "Na, man farânsavi hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis de Téhéran."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من از تهران هستم.",
+    "Man az Tehrân hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, le son de gorge et le son de gare."
+   ],
+   [
+    "f",
+    "Le son de gorge se fait tout au fond, là où le français fait son r, avec un petit blocage, comme un r très appuyé. Le son de gare, c'est le son du début du mot gare, comme en français."
+   ],
+   [
+    "f",
+    "L'oie, avec le son de gorge."
+   ],
+   [
+    "z",
+    "قاز",
+    "ghâz"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le gaz, avec le son de gare."
+   ],
+   [
+    "z",
+    "گاز",
+    "gâz"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends le son de gorge, ou le son de gare."
+   ],
+   [
+    "z",
+    "قاشُق",
+    "ghâshogh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gorge."
+   ],
+   [
+    "z",
+    "قَند",
+    "ghand"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gorge."
+   ],
+   [
+    "z",
+    "بَرگ",
+    "barg"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "z",
+    "بَرق",
+    "bargh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gorge."
+   ],
+   [
+    "z",
+    "گوش",
+    "gush"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "z",
+    "رَنگ",
+    "rang"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gare."
+   ],
+   [
+    "z",
+    "مُرغ",
+    "morgh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son de gorge."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Habiter, c'est faire la vie"
+   ],
+   [
+    "f",
+    "En persan, habiter se dit avec deux mots : la vie, et faire. Mot à mot : je fais la vie."
+   ],
+   [
+    "f",
+    "Premier mot nouveau : la vie."
+   ],
+   [
+    "z",
+    "زندگی",
+    "zendegi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "زندگی",
+    "zendegi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et je fais :"
+   ],
+   [
+    "z",
+    "می‌کنم",
+    "mikonam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "می‌کنم",
+    "mikonam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le petit son du début dit que ça se passe maintenant. La fin dit je."
+   ],
+   [
+    "f",
+    "Pour dire à, ou dans, un petit mot."
+   ],
+   [
+    "z",
+    "در",
+    "dar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "در",
+    "dar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Paris, à la persane."
+   ],
+   [
+    "z",
+    "پاریس",
+    "Pâris"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "پاریس",
+    "Pâris"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "z",
+    "من در پاریس زندگی می‌کنم.",
+    "Man dar Pâris zendegi mikonam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من در پاریس زندگی می‌کنم.",
+    "Man dar Pâris zendegi mikonam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "در",
+    "dar"
+   ],
+   [
+    "fw",
+    "Paris"
+   ],
+   [
+    "z",
+    "پاریس",
+    "Pâris"
+   ],
+   [
+    "fw",
+    "la vie"
+   ],
+   [
+    "z",
+    "زندگی",
+    "zendegi"
+   ],
+   [
+    "fw",
+    "je fais"
+   ],
+   [
+    "z",
+    "می‌کنم",
+    "mikonam"
+   ],
+   [
+    "f",
+    "Et toujours, le verbe à la fin."
+   ],
+   [
+    "f",
+    "À toi. J'habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من در پاریس زندگی می‌کنم.",
+    "Man dar Pâris zendegi mikonam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "J'habite à Téhéran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من در تهران زندگی می‌کنم.",
+    "Man dar Tehrân zendegi mikonam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "J'habite en France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من در فرانسه زندگی می‌کنم.",
+    "Man dar Farânse zendegi mikonam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Vous habitez, il habite"
+   ],
+   [
+    "f",
+    "Pour vous, et pour il ou elle, seule la fin du verbe change."
+   ],
+   [
+    "f",
+    "Vous faites :"
+   ],
+   [
+    "z",
+    "می‌کنید",
+    "mikonid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "می‌کنید",
+    "mikonid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il fait, ou elle fait :"
+   ],
+   [
+    "z",
+    "می‌کند",
+    "mikonad"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "می‌کند",
+    "mikonad"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute bien la fin. Je, vous, il :"
+   ],
+   [
+    "z",
+    "می‌کنم",
+    "mikonam"
+   ],
+   [
+    "z",
+    "می‌کنید",
+    "mikonid"
+   ],
+   [
+    "z",
+    "می‌کند",
+    "mikonad"
+   ],
+   [
+    "f",
+    "Chiraz, la ville des jardins et des poètes."
+   ],
+   [
+    "z",
+    "شیراز",
+    "Shirâz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "شیراز",
+    "Shirâz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il habite à Chiraz."
+   ],
+   [
+    "z",
+    "او در شیراز زندگی می‌کند.",
+    "U dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او در شیراز زندگی می‌کند.",
+    "U dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il ou elle"
+   ],
+   [
+    "z",
+    "او",
+    "u"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "در",
+    "dar"
+   ],
+   [
+    "fw",
+    "Chiraz"
+   ],
+   [
+    "z",
+    "شیراز",
+    "Shirâz"
+   ],
+   [
+    "fw",
+    "la vie"
+   ],
+   [
+    "z",
+    "زندگی",
+    "zendegi"
+   ],
+   [
+    "fw",
+    "il fait"
+   ],
+   [
+    "z",
+    "می‌کند",
+    "mikonad"
+   ],
+   [
+    "f",
+    "Vous habitez à Ispahan ?"
+   ],
+   [
+    "z",
+    "آیا شما در اصفهان زندگی می‌کنید؟",
+    "Âyâ shomâ dar Esfahân zendegi mikonid?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا شما در اصفهان زندگی می‌کنید؟",
+    "Âyâ shomâ dar Esfahân zendegi mikonid?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Vous habitez à Ispahan ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "آیا شما در اصفهان زندگی می‌کنید؟",
+    "Âyâ shomâ dar Esfahân zendegi mikonid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle habite à Téhéran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او در تهران زندگی می‌کند.",
+    "U dar Tehrân zendegi mikonad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous habitez à Chiraz ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "آیا شما در شیراز زندگی می‌کنید؟",
+    "Âyâ shomâ dar Shirâz zendegi mikonid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Oui, j'habite à Ispahan."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "بله، من در اصفهان زندگی می‌کنم.",
+    "Bale, man dar Esfahân zendegi mikonam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Où habitez-vous ?"
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "z",
+    "شما کجا زندگی می‌کنید؟",
+    "Shomâ kojâ zendegi mikonid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "شما کجا زندگی می‌کنید؟",
+    "Shomâ kojâ zendegi mikonid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Où se met juste avant le verbe."
+   ],
+   [
+    "f",
+    "Il habite où ?"
+   ],
+   [
+    "z",
+    "او کجا زندگی می‌کند؟",
+    "U kojâ zendegi mikonad?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او کجا زندگی می‌کند؟",
+    "U kojâ zendegi mikonad?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Vous habitez où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "شما کجا زندگی می‌کنید؟",
+    "Shomâ kojâ zendegi mikonid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il habite où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او کجا زندگی می‌کند؟",
+    "U kojâ zendegi mikonad?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, j'habite à Téhéran."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نه، من در تهران زندگی می‌کنم.",
+    "Na, man dar Tehrân zendegi mikonam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Aussi"
+   ],
+   [
+    "f",
+    "Pour dire aussi :"
+   ],
+   [
+    "z",
+    "هم",
+    "ham"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "هم",
+    "ham"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il se met juste après le mot."
+   ],
+   [
+    "f",
+    "Moi aussi, j'habite à Paris."
+   ],
+   [
+    "z",
+    "من هم در پاریس زندگی می‌کنم.",
+    "Man ham dar Pâris zendegi mikonam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من هم در پاریس زندگی می‌کنم.",
+    "Man ham dar Pâris zendegi mikonam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "aussi"
+   ],
+   [
+    "z",
+    "هم",
+    "ham"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "در",
+    "dar"
+   ],
+   [
+    "fw",
+    "Paris"
+   ],
+   [
+    "z",
+    "پاریس",
+    "Pâris"
+   ],
+   [
+    "fw",
+    "la vie"
+   ],
+   [
+    "z",
+    "زندگی",
+    "zendegi"
+   ],
+   [
+    "fw",
+    "je fais"
+   ],
+   [
+    "z",
+    "می‌کنم",
+    "mikonam"
+   ],
+   [
+    "f",
+    "Mot à mot : moi aussi, à Paris, la vie, je fais."
+   ],
+   [
+    "f",
+    "Elle aussi habite à Chiraz."
+   ],
+   [
+    "z",
+    "او هم در شیراز زندگی می‌کند.",
+    "U ham dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او هم در شیراز زندگی می‌کند.",
+    "U ham dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Moi aussi, j'habite à Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من هم در پاریس زندگی می‌کنم.",
+    "Man ham dar Pâris zendegi mikonam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle aussi habite à Chiraz."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "او هم در شیراز زندگی می‌کند.",
+    "U ham dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il habite aussi à Ispahan."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "او هم در اصفهان زندگی می‌کند.",
+    "U ham dar Esfahân zendegi mikonad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Non, j'habite à Téhéran."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نه، من در تهران زندگی می‌کنم.",
+    "Na, man dar Tehrân zendegi mikonam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous habitez à Téhéran ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "آیا شما در تهران زندگی می‌کنید؟",
+    "Âyâ shomâ dar Tehrân zendegi mikonid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il habite à Chiraz."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او در شیراز زندگی می‌کند.",
+    "U dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il est d'où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او از کجا است؟",
+    "U az kojâ ast?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi habite à Chiraz."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "او هم در شیراز زندگی می‌کند.",
+    "U ham dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من در پاریس زندگی می‌کنم.",
+    "Man dar Pâris zendegi mikonam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, il habite à Chiraz."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نه، او در شیراز زندگی می‌کند.",
+    "Na, u dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je suis français."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نه، من فرانسوی هستم.",
+    "Na, man farânsavi hastam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre deux personnes. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "سلام. شما از کجا هستید؟",
+    "Salâm. Shomâ az kojâ hastid?"
+   ],
+   [
+    "z",
+    "من از فرانسه هستم. من در پاریس زندگی می‌کنم.",
+    "Man az Farânse hastam. Man dar Pâris zendegi mikonam."
+   ],
+   [
+    "z",
+    "من از تهران هستم. من در اصفهان زندگی می‌کنم.",
+    "Man az Tehrân hastam. Man dar Esfahân zendegi mikonam."
+   ],
+   [
+    "z",
+    "او کجا زندگی می‌کند؟",
+    "U kojâ zendegi mikonad?"
+   ],
+   [
+    "z",
+    "او در شیراز زندگی می‌کند.",
+    "U dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "سلام. شما از کجا هستید؟",
+    "Salâm. Shomâ az kojâ hastid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Vous êtes d'où ?"
+   ],
+   [
+    "z",
+    "من از فرانسه هستم. من در پاریس زندگی می‌کنم.",
+    "Man az Farânse hastam. Man dar Pâris zendegi mikonam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis de France. J'habite à Paris."
+   ],
+   [
+    "z",
+    "من از تهران هستم. من در اصفهان زندگی می‌کنم.",
+    "Man az Tehrân hastam. Man dar Esfahân zendegi mikonam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis de Téhéran. J'habite à Ispahan."
+   ],
+   [
+    "z",
+    "او کجا زندگی می‌کند؟",
+    "U kojâ zendegi mikonad?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite où ?"
+   ],
+   [
+    "z",
+    "او در شیراز زندگی می‌کند.",
+    "U dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Chiraz."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en persan."
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من در پاریس زندگی می‌کنم.",
+    "Man dar Pâris zendegi mikonam."
+   ],
+   [
+    "f",
+    "Il habite à Chiraz."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "او در شیراز زندگی می‌کند.",
+    "U dar Shirâz zendegi mikonad."
+   ],
+   [
+    "f",
+    "Vous habitez à Ispahan ?"
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "آیا شما در اصفهان زندگی می‌کنید؟",
+    "Âyâ shomâ dar Esfahân zendegi mikonid?"
+   ],
+   [
+    "f",
+    "Non, j'habite à Téhéran."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "نه، من در تهران زندگی می‌کنم.",
+    "Na, man dar Tehrân zendegi mikonam."
+   ],
+   [
+    "f",
+    "Moi aussi, j'habite à Paris."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "من هم در پاریس زندگی می‌کنم.",
+    "Man ham dar Pâris zendegi mikonam."
+   ],
+   [
+    "f",
+    "Elle aussi habite à Chiraz."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "او هم در شیراز زندگی می‌کند.",
+    "U ham dar Shirâz zendegi mikonad."
+   ],
+   [
+    "f",
+    "Je suis de Téhéran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من از تهران هستم.",
+    "Man az Tehrân hastam."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "سلام.",
+    "Salâm."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon trois."
+   ],
+   [
+    "f",
+    "Demain, la leçon quatre commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-3": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quatre. Je vais au bazar."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu vas, et à dire ne pas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en persan avant moi."
+   ],
+   [
+    "f",
+    "Vous habitez à Ispahan ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "آیا شما در اصفهان زندگی می‌کنید؟",
+    "Âyâ shomâ dar Esfahân zendegi mikonid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او کجا زندگی می‌کند؟",
+    "U kojâ zendegi mikonad?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من در پاریس زندگی می‌کنم.",
+    "Man dar Pâris zendegi mikonam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis d'Iran."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من از ایران هستم.",
+    "Man az Irân hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis de Téhéran."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من از تهران هستم.",
+    "Man az Tehrân hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Chiraz."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او در شیراز زندگی می‌کند.",
+    "U dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, j'habite à Ispahan."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "بله، من در اصفهان زندگی می‌کنم.",
+    "Bale, man dar Esfahân zendegi mikonam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, le a long et le a court."
+   ],
+   [
+    "f",
+    "Le a long est sombre, dit tout au fond de la bouche, presque comme un o. Le a court est clair et bref, comme le a de chat. Les deux changent le mot."
+   ],
+   [
+    "f",
+    "Le travail, avec le a long."
+   ],
+   [
+    "z",
+    "کار",
+    "kâr"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Sourd, avec le a court."
+   ],
+   [
+    "z",
+    "کَر",
+    "kar"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends le a long, ou le a court."
+   ],
+   [
+    "z",
+    "شاد",
+    "shâd"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a long."
+   ],
+   [
+    "z",
+    "چای",
+    "chây"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a long."
+   ],
+   [
+    "z",
+    "دَرس",
+    "dars"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a court."
+   ],
+   [
+    "z",
+    "باغ",
+    "bâgh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a long."
+   ],
+   [
+    "z",
+    "تاج",
+    "tâj"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a long."
+   ],
+   [
+    "z",
+    "سَر",
+    "sar"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a court."
+   ],
+   [
+    "z",
+    "سَگ",
+    "sag"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le a court."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Je vais au bazar"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : je vais."
+   ],
+   [
+    "z",
+    "می‌روم",
+    "miravam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "می‌روم",
+    "miravam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Même petit son au début, même fin que pour je fais."
+   ],
+   [
+    "f",
+    "Pour dire à, quand on va quelque part, un autre petit mot :"
+   ],
+   [
+    "z",
+    "به",
+    "be"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "به",
+    "be"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le bazar."
+   ],
+   [
+    "z",
+    "بازار",
+    "bâzâr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "بازار",
+    "bâzâr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est le même mot qu'en français, dit à la persane."
+   ],
+   [
+    "f",
+    "Je vais au bazar."
+   ],
+   [
+    "z",
+    "من به بازار می‌روم.",
+    "Man be bâzâr miravam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من به بازار می‌روم.",
+    "Man be bâzâr miravam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "به",
+    "be"
+   ],
+   [
+    "fw",
+    "le bazar"
+   ],
+   [
+    "z",
+    "بازار",
+    "bâzâr"
+   ],
+   [
+    "fw",
+    "je vais"
+   ],
+   [
+    "z",
+    "می‌روم",
+    "miravam"
+   ],
+   [
+    "f",
+    "L'hôtel."
+   ],
+   [
+    "z",
+    "هتل",
+    "hotel"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "هتل",
+    "hotel"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un mot venu du français."
+   ],
+   [
+    "f",
+    "Le restaurant."
+   ],
+   [
+    "z",
+    "رستوران",
+    "resturân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "رستوران",
+    "resturân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Lui aussi vient du français."
+   ],
+   [
+    "f",
+    "À toi. Je vais à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من به هتل می‌روم.",
+    "Man be hotel miravam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من به رستوران می‌روم.",
+    "Man be resturân miravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais au bazar."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من به بازار می‌روم.",
+    "Man be bâzâr miravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Vous allez, il va"
+   ],
+   [
+    "f",
+    "Vous allez :"
+   ],
+   [
+    "z",
+    "می‌روید",
+    "miravid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "می‌روید",
+    "miravid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il va, ou elle va :"
+   ],
+   [
+    "z",
+    "می‌رود",
+    "miravad"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "می‌رود",
+    "miravad"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je, vous, il :"
+   ],
+   [
+    "z",
+    "می‌روم",
+    "miravam"
+   ],
+   [
+    "z",
+    "می‌روید",
+    "miravid"
+   ],
+   [
+    "z",
+    "می‌رود",
+    "miravad"
+   ],
+   [
+    "f",
+    "Il va à l'hôtel."
+   ],
+   [
+    "z",
+    "او به هتل می‌رود.",
+    "U be hotel miravad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "او به هتل می‌رود.",
+    "U be hotel miravad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il ou elle"
+   ],
+   [
+    "z",
+    "او",
+    "u"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "به",
+    "be"
+   ],
+   [
+    "fw",
+    "l'hôtel"
+   ],
+   [
+    "z",
+    "هتل",
+    "hotel"
+   ],
+   [
+    "fw",
+    "il va"
+   ],
+   [
+    "z",
+    "می‌رود",
+    "miravad"
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "z",
+    "او به رستوران می‌رود.",
+    "U be resturân miravad."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او به رستوران می‌رود.",
+    "U be resturân miravad."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Il va à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او به هتل می‌رود.",
+    "U be hotel miravad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او به رستوران می‌رود.",
+    "U be resturân miravad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous allez au bazar ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما به بازار می‌روید؟",
+    "Âyâ shomâ be bâzâr miravid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il va au bazar ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "آیا او به بازار می‌رود؟",
+    "Âyâ u be bâzâr miravad?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Où allez-vous ?"
+   ],
+   [
+    "f",
+    "Vous allez où ?"
+   ],
+   [
+    "z",
+    "شما کجا می‌روید؟",
+    "Shomâ kojâ miravid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "شما کجا می‌روید؟",
+    "Shomâ kojâ miravid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Où, juste avant le verbe."
+   ],
+   [
+    "f",
+    "À toi. Vous allez où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما کجا می‌روید؟",
+    "Shomâ kojâ miravid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il va où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او کجا می‌رود؟",
+    "U kojâ miravad?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Ne pas"
+   ],
+   [
+    "f",
+    "Pour dire ne pas, on ajoute un petit son tout au début du verbe. Écoute :"
+   ],
+   [
+    "z",
+    "می‌روم",
+    "miravam"
+   ],
+   [
+    "z",
+    "نمی‌روم",
+    "nemiravam"
+   ],
+   [
+    "f",
+    "Je ne vais pas :"
+   ],
+   [
+    "z",
+    "نمی‌روم",
+    "nemiravam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "نمی‌روم",
+    "nemiravam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je ne vais pas au bazar."
+   ],
+   [
+    "z",
+    "من به بازار نمی‌روم.",
+    "Man be bâzâr nemiravam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من به بازار نمی‌روم.",
+    "Man be bâzâr nemiravam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "به",
+    "be"
+   ],
+   [
+    "fw",
+    "le bazar"
+   ],
+   [
+    "z",
+    "بازار",
+    "bâzâr"
+   ],
+   [
+    "fw",
+    "je ne vais pas"
+   ],
+   [
+    "z",
+    "نمی‌روم",
+    "nemiravam"
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "z",
+    "او به رستوران نمی‌رود.",
+    "U be resturân nemiravad."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او به رستوران نمی‌رود.",
+    "U be resturân nemiravad."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il ne va pas : le même petit son au début."
+   ],
+   [
+    "f",
+    "À toi. Je ne vais pas au bazar."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من به بازار نمی‌روم.",
+    "Man be bâzâr nemiravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او به رستوران نمی‌رود.",
+    "U be resturân nemiravad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne vais pas à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من به هتل نمی‌روم.",
+    "Man be hotel nemiravam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je vais à Chiraz."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نه، من به شیراز می‌روم.",
+    "Na, man be Shirâz miravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Maintenant"
+   ],
+   [
+    "f",
+    "Pour dire maintenant :"
+   ],
+   [
+    "z",
+    "الان",
+    "alân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الان",
+    "alân"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Maintenant, je vais à l'hôtel."
+   ],
+   [
+    "z",
+    "الان من به هتل می‌روم.",
+    "Alân man be hotel miravam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الان من به هتل می‌روم.",
+    "Alân man be hotel miravam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je vais à Ispahan maintenant."
+   ],
+   [
+    "z",
+    "من الان به اصفهان می‌روم.",
+    "Man alân be Esfahân miravam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من الان به اصفهان می‌روم.",
+    "Man alân be Esfahân miravam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Maintenant peut aussi se mettre au milieu. Mais le verbe, lui, reste à la fin."
+   ],
+   [
+    "f",
+    "À toi. Maintenant, je vais à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الان من به هتل می‌روم.",
+    "Alân man be hotel miravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais à Ispahan maintenant."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من الان به اصفهان می‌روم.",
+    "Man alân be Esfahân miravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Maintenant, il va au bazar."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "الان او به بازار می‌رود.",
+    "Alân u be bâzâr miravad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous allez au bazar ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما به بازار می‌روید؟",
+    "Âyâ shomâ be bâzâr miravid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais à Ispahan maintenant."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من الان به اصفهان می‌روم.",
+    "Man alân be Esfahân miravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous allez au restaurant ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما به رستوران می‌روید؟",
+    "Âyâ shomâ be resturân miravid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle ne va pas à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "او به هتل نمی‌رود.",
+    "U be hotel nemiravad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "شما کجا زندگی می‌کنید؟",
+    "Shomâ kojâ zendegi mikonid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او به رستوران می‌رود.",
+    "U be resturân miravad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Maintenant, je vais à Téhéran."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الان من به تهران می‌روم.",
+    "Alân man be Tehrân miravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je vais à Chiraz."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نه، من به شیراز می‌روم.",
+    "Na, man be Shirâz miravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre deux personnes. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "سلام. شما کجا می‌روید؟",
+    "Salâm. Shomâ kojâ miravid?"
+   ],
+   [
+    "z",
+    "من به بازار می‌روم. آیا شما به بازار می‌روید؟",
+    "Man be bâzâr miravam. Âyâ shomâ be bâzâr miravid?"
+   ],
+   [
+    "z",
+    "نه. من به هتل می‌روم.",
+    "Na. Man be hotel miravam."
+   ],
+   [
+    "z",
+    "آیا او هم به هتل می‌رود؟",
+    "Âyâ u ham be hotel miravad?"
+   ],
+   [
+    "z",
+    "نه، او به رستوران می‌رود.",
+    "Na, u be resturân miravad."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "سلام. شما کجا می‌روید؟",
+    "Salâm. Shomâ kojâ miravid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Vous allez où ?"
+   ],
+   [
+    "z",
+    "من به بازار می‌روم. آیا شما به بازار می‌روید؟",
+    "Man be bâzâr miravam. Âyâ shomâ be bâzâr miravid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au bazar. Vous allez au bazar ?"
+   ],
+   [
+    "z",
+    "نه. من به هتل می‌روم.",
+    "Na. Man be hotel miravam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non. Je vais à l'hôtel."
+   ],
+   [
+    "z",
+    "آیا او هم به هتل می‌رود؟",
+    "Âyâ u ham be hotel miravad?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va à l'hôtel aussi ?"
+   ],
+   [
+    "z",
+    "نه، او به رستوران می‌رود.",
+    "Na, u be resturân miravad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il va au restaurant."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en persan."
+   ],
+   [
+    "f",
+    "Je vais au bazar."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من به بازار می‌روم.",
+    "Man be bâzâr miravam."
+   ],
+   [
+    "f",
+    "Il va à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او به هتل می‌رود.",
+    "U be hotel miravad."
+   ],
+   [
+    "f",
+    "Je ne vais pas au bazar."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من به بازار نمی‌روم.",
+    "Man be bâzâr nemiravam."
+   ],
+   [
+    "f",
+    "Maintenant, je vais à l'hôtel."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "الان من به هتل می‌روم.",
+    "Alân man be hotel miravam."
+   ],
+   [
+    "f",
+    "Non, je vais à Chiraz."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نه، من به شیراز می‌روم.",
+    "Na, man be Shirâz miravam."
+   ],
+   [
+    "f",
+    "Je vais à Ispahan maintenant."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "من الان به اصفهان می‌روم.",
+    "Man alân be Esfahân miravam."
+   ],
+   [
+    "f",
+    "Elle aussi habite à Chiraz."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "او هم در شیراز زندگی می‌کند.",
+    "U ham dar Shirâz zendegi mikonad."
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من فرانسوی هستم.",
+    "Man farânsavi hastam."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quatre."
+   ],
+   [
+    "f",
+    "Demain, la leçon cinq commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-4": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon cinq. En taxi ou en métro ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire nous, et comment tu te déplaces : en taxi, en métro, en bus ou en train."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en persan avant moi."
+   ],
+   [
+    "f",
+    "Vous allez au bazar ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما به بازار می‌روید؟",
+    "Âyâ shomâ be bâzâr miravid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je vais à Chiraz."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نه، من به شیراز می‌روم.",
+    "Na, man be Shirâz miravam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous allez où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "شما کجا می‌روید؟",
+    "Shomâ kojâ miravid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est iranienne et je suis français."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "او ایرانی است و من فرانسوی هستم.",
+    "U irâni ast o man farânsavi hastam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi habite à Chiraz."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "او هم در شیراز زندگی می‌کند.",
+    "U ham dar Shirâz zendegi mikonad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او به رستوران می‌رود.",
+    "U be resturân miravad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, je vais à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الان من به هتل می‌روم.",
+    "Alân man be hotel miravam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, le son ou et le son o."
+   ],
+   [
+    "f",
+    "Le son ou est long et fermé, comme dans loup. Le son o est court et ouvert, comme dans porte. En persan, ils changent le mot."
+   ],
+   [
+    "f",
+    "L'argent, avec le son ou."
+   ],
+   [
+    "z",
+    "پول",
+    "pul"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le pont, avec le son o."
+   ],
+   [
+    "z",
+    "پُل",
+    "pol"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends le son ou, ou le son o."
+   ],
+   [
+    "z",
+    "بوق",
+    "bugh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son ou."
+   ],
+   [
+    "z",
+    "مُرغ",
+    "morgh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son o."
+   ],
+   [
+    "z",
+    "کوه",
+    "kuh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son ou."
+   ],
+   [
+    "z",
+    "موش",
+    "mush"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son ou."
+   ],
+   [
+    "z",
+    "بُز",
+    "boz"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son o."
+   ],
+   [
+    "z",
+    "روز",
+    "ruz"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son ou."
+   ],
+   [
+    "z",
+    "گُل",
+    "gol"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son o."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Nous"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : nous."
+   ],
+   [
+    "z",
+    "ما",
+    "mâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ما",
+    "mâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous allons :"
+   ],
+   [
+    "z",
+    "می‌رویم",
+    "miravim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "می‌رویم",
+    "miravim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore une nouvelle fin de verbe."
+   ],
+   [
+    "f",
+    "Tu connais maintenant quatre fins de verbe. Je, vous, il, nous :"
+   ],
+   [
+    "z",
+    "می‌روم",
+    "miravam"
+   ],
+   [
+    "z",
+    "می‌روید",
+    "miravid"
+   ],
+   [
+    "z",
+    "می‌رود",
+    "miravad"
+   ],
+   [
+    "z",
+    "می‌رویم",
+    "miravim"
+   ],
+   [
+    "f",
+    "L'aéroport."
+   ],
+   [
+    "z",
+    "فرودگاه",
+    "forudgâh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "فرودگاه",
+    "forudgâh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous allons à l'aéroport."
+   ],
+   [
+    "z",
+    "ما به فرودگاه می‌رویم.",
+    "Mâ be forudgâh miravim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ما به فرودگاه می‌رویم.",
+    "Mâ be forudgâh miravim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "ما",
+    "mâ"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "به",
+    "be"
+   ],
+   [
+    "fw",
+    "l'aéroport"
+   ],
+   [
+    "z",
+    "فرودگاه",
+    "forudgâh"
+   ],
+   [
+    "fw",
+    "nous allons"
+   ],
+   [
+    "z",
+    "می‌رویم",
+    "miravim"
+   ],
+   [
+    "f",
+    "À toi. Nous allons à l'aéroport."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ما به فرودگاه می‌رویم.",
+    "Mâ be forudgâh miravim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons au bazar."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ما به بازار می‌رویم.",
+    "Mâ be bâzâr miravim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à Chiraz."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ما به شیراز می‌رویم.",
+    "Mâ be Shirâz miravim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "En taxi, en métro"
+   ],
+   [
+    "f",
+    "Pour dire en, quand on parle du transport, on dit avec :"
+   ],
+   [
+    "z",
+    "با",
+    "bâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "با",
+    "bâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le même petit mot veut dire avec."
+   ],
+   [
+    "f",
+    "Le taxi."
+   ],
+   [
+    "z",
+    "تاکسی",
+    "tâksi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "تاکسی",
+    "tâksi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un mot que tu connais, dit à la persane."
+   ],
+   [
+    "f",
+    "Je vais en taxi."
+   ],
+   [
+    "z",
+    "من با تاکسی می‌روم.",
+    "Man bâ tâksi miravam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "من با تاکسی می‌روم.",
+    "Man bâ tâksi miravam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "من",
+    "man"
+   ],
+   [
+    "fw",
+    "avec"
+   ],
+   [
+    "z",
+    "با",
+    "bâ"
+   ],
+   [
+    "fw",
+    "le taxi"
+   ],
+   [
+    "z",
+    "تاکسی",
+    "tâksi"
+   ],
+   [
+    "fw",
+    "je vais"
+   ],
+   [
+    "z",
+    "می‌روم",
+    "miravam"
+   ],
+   [
+    "f",
+    "Mot à mot : je, avec le taxi, je vais."
+   ],
+   [
+    "f",
+    "Le métro."
+   ],
+   [
+    "z",
+    "مترو",
+    "metro"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "مترو",
+    "metro"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Venu du français, lui aussi."
+   ],
+   [
+    "f",
+    "Vous allez en métro ?"
+   ],
+   [
+    "z",
+    "آیا شما با مترو می‌روید؟",
+    "Âyâ shomâ bâ metro miravid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "آیا شما با مترو می‌روید؟",
+    "Âyâ shomâ bâ metro miravid?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le bus."
+   ],
+   [
+    "z",
+    "اتوبوس",
+    "otobus"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "اتوبوس",
+    "otobus"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute bien : il vient du mot français autobus."
+   ],
+   [
+    "f",
+    "À toi. Je vais en taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من با تاکسی می‌روم.",
+    "Man bâ tâksi miravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous allez en métro ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما با مترو می‌روید؟",
+    "Âyâ shomâ bâ metro miravid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il va à l'hôtel en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "او با تاکسی به هتل می‌رود.",
+    "U bâ tâksi be hotel miravad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons au bazar en métro."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ما با مترو به بازار می‌رویم.",
+    "Mâ bâ metro be bâzâr miravim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Le train, la gare"
+   ],
+   [
+    "f",
+    "Le train."
+   ],
+   [
+    "z",
+    "قطار",
+    "ghatâr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "قطار",
+    "ghatâr"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le premier son : c'est le son de gorge."
+   ],
+   [
+    "f",
+    "La gare, ou la station."
+   ],
+   [
+    "z",
+    "ایستگاه",
+    "istgâh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ایستگاه",
+    "istgâh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il va à Ispahan en train."
+   ],
+   [
+    "z",
+    "او با قطار به اصفهان می‌رود.",
+    "U bâ ghatâr be Esfahân miravad."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "او با قطار به اصفهان می‌رود.",
+    "U bâ ghatâr be Esfahân miravad."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "z",
+    "ما با اتوبوس به ایستگاه می‌رویم.",
+    "Mâ bâ otobus be istgâh miravim."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ما با اتوبوس به ایستگاه می‌رویم.",
+    "Mâ bâ otobus be istgâh miravim."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Le transport vient avant le lieu. Et le verbe, toujours à la fin."
+   ],
+   [
+    "f",
+    "À toi. Il va à Ispahan en train."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "او با قطار به اصفهان می‌رود.",
+    "U bâ ghatâr be Esfahân miravad."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je ne vais pas en train."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من با قطار نمی‌روم.",
+    "Man bâ ghatâr nemiravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ما با اتوبوس به ایستگاه می‌رویم.",
+    "Mâ bâ otobus be istgâh miravim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Ou"
+   ],
+   [
+    "f",
+    "Pour dire ou :"
+   ],
+   [
+    "z",
+    "یا",
+    "yâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "یا",
+    "yâ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En taxi ou en bus ?"
+   ],
+   [
+    "z",
+    "با تاکسی یا با اتوبوس؟",
+    "Bâ tâksi yâ bâ otobus?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "با تاکسی یا با اتوبوس؟",
+    "Bâ tâksi yâ bâ otobus?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "avec"
+   ],
+   [
+    "z",
+    "با",
+    "bâ"
+   ],
+   [
+    "fw",
+    "le taxi"
+   ],
+   [
+    "z",
+    "تاکسی",
+    "tâksi"
+   ],
+   [
+    "fw",
+    "ou"
+   ],
+   [
+    "z",
+    "یا",
+    "yâ"
+   ],
+   [
+    "fw",
+    "avec"
+   ],
+   [
+    "z",
+    "با",
+    "bâ"
+   ],
+   [
+    "fw",
+    "le bus"
+   ],
+   [
+    "z",
+    "اتوبوس",
+    "otobus"
+   ],
+   [
+    "f",
+    "À la gare ou à l'aéroport ?"
+   ],
+   [
+    "z",
+    "به ایستگاه یا به فرودگاه؟",
+    "Be istgâh yâ be forudgâh?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "به ایستگاه یا به فرودگاه؟",
+    "Be istgâh yâ be forudgâh?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. En taxi ou en bus ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "با تاکسی یا با اتوبوس؟",
+    "Bâ tâksi yâ bâ otobus?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À la gare ou à l'aéroport ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "به ایستگاه یا به فرودگاه؟",
+    "Be istgâh yâ be forudgâh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "En train ou en métro ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "با قطار یا با مترو؟",
+    "Bâ ghatâr yâ bâ metro?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Nous n'allons pas"
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "z",
+    "ما به هتل نمی‌رویم.",
+    "Mâ be hotel nemiravim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ما به هتل نمی‌رویم.",
+    "Mâ be hotel nemiravim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Nous n'allons pas : le même petit son au début du verbe."
+   ],
+   [
+    "f",
+    "À toi. Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ما به هتل نمی‌رویم.",
+    "Mâ be hotel nemiravim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous n'allons pas au bazar."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ما به بازار نمی‌رویم.",
+    "Mâ be bâzâr nemiravim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Nous allons au bazar en métro."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ما با مترو به بازار می‌رویم.",
+    "Mâ bâ metro be bâzâr miravim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ما به هتل نمی‌رویم.",
+    "Mâ be hotel nemiravim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne vais pas au bazar."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "من به بازار نمی‌روم.",
+    "Man be bâzâr nemiravam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à Ispahan en train."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "ما با قطار به اصفهان می‌رویم.",
+    "Mâ bâ ghatâr be Esfahân miravim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Vous allez en métro ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما با مترو می‌روید؟",
+    "Âyâ shomâ bâ metro miravid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "شما کجا زندگی می‌کنید؟",
+    "Shomâ kojâ zendegi mikonid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous allez à la gare ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "آیا شما به ایستگاه می‌روید؟",
+    "Âyâ shomâ be istgâh miravid?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à l'aéroport."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ما به فرودگاه می‌رویم.",
+    "Mâ be forudgâh miravim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre deux personnes. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "سلام. شما کجا می‌روید؟",
+    "Salâm. Shomâ kojâ miravid?"
+   ],
+   [
+    "z",
+    "ما به فرودگاه می‌رویم.",
+    "Mâ be forudgâh miravim."
+   ],
+   [
+    "z",
+    "با تاکسی یا با اتوبوس؟",
+    "Bâ tâksi yâ bâ otobus?"
+   ],
+   [
+    "z",
+    "با اتوبوس.",
+    "Bâ otobus."
+   ],
+   [
+    "z",
+    "من با تاکسی می‌روم.",
+    "Man bâ tâksi miravam."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "سلام. شما کجا می‌روید؟",
+    "Salâm. Shomâ kojâ miravid?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Vous allez où ?"
+   ],
+   [
+    "z",
+    "ما به فرودگاه می‌رویم.",
+    "Mâ be forudgâh miravim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à l'aéroport."
+   ],
+   [
+    "z",
+    "با تاکسی یا با اتوبوس؟",
+    "Bâ tâksi yâ bâ otobus?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En taxi ou en bus ?"
+   ],
+   [
+    "z",
+    "با اتوبوس.",
+    "Bâ otobus."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En bus."
+   ],
+   [
+    "z",
+    "من با تاکسی می‌روم.",
+    "Man bâ tâksi miravam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais en taxi."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en persan."
+   ],
+   [
+    "f",
+    "Je vais en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من با تاکسی می‌روم.",
+    "Man bâ tâksi miravam."
+   ],
+   [
+    "f",
+    "Vous allez en métro ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "آیا شما با مترو می‌روید؟",
+    "Âyâ shomâ bâ metro miravid?"
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "ما با اتوبوس به ایستگاه می‌رویم.",
+    "Mâ bâ otobus be istgâh miravim."
+   ],
+   [
+    "f",
+    "Je ne vais pas en train."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من با قطار نمی‌روم.",
+    "Man bâ ghatâr nemiravam."
+   ],
+   [
+    "f",
+    "À la gare ou à l'aéroport ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "به ایستگاه یا به فرودگاه؟",
+    "Be istgâh yâ be forudgâh?"
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ما به هتل نمی‌رویم.",
+    "Mâ be hotel nemiravim."
+   ],
+   [
+    "f",
+    "Je vais au bazar."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "من به بازار می‌روم.",
+    "Man be bâzâr miravam."
+   ],
+   [
+    "f",
+    "Il habite à Chiraz."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "او در شیراز زندگی می‌کند.",
+    "U dar Shirâz zendegi mikonad."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon cinq."
+   ],
+   [
+    "f",
+    "Demain, la leçon six commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ]
+ },
+ "vocab": {
+  "0-0-0": [
+   {
+    "fr": "bonjour",
+    "tgt": "سلام",
+    "ro": "salâm"
+   },
+   {
+    "fr": "je",
+    "tgt": "من",
+    "ro": "man"
+   },
+   {
+    "fr": "France",
+    "tgt": "فرانسه",
+    "ro": "Farânse"
+   },
+   {
+    "fr": "je suis",
+    "tgt": "هستم",
+    "ro": "hastam"
+   },
+   {
+    "fr": "vous",
+    "tgt": "شما",
+    "ro": "shomâ"
+   },
+   {
+    "fr": "vous êtes",
+    "tgt": "هستید",
+    "ro": "hastid"
+   }
+  ],
+  "0-0-1": [
+   {
+    "fr": "où",
+    "tgt": "کجا",
+    "ro": "kojâ"
+   },
+   {
+    "fr": "il ou elle",
+    "tgt": "او",
+    "ro": "u"
+   },
+   {
+    "fr": "français",
+    "tgt": "فرانسوی",
+    "ro": "farânsavi"
+   },
+   {
+    "fr": "iranien",
+    "tgt": "ایرانی",
+    "ro": "irâni"
+   },
+   {
+    "fr": "Téhéran",
+    "tgt": "تهران",
+    "ro": "Tehrân"
+   },
+   {
+    "fr": "Ispahan",
+    "tgt": "اصفهان",
+    "ro": "Esfahân"
+   }
+  ],
+  "0-0-2": [
+   {
+    "fr": "je fais",
+    "tgt": "می‌کنم",
+    "ro": "mikonam"
+   },
+   {
+    "fr": "vous faites",
+    "tgt": "می‌کنید",
+    "ro": "mikonid"
+   },
+   {
+    "fr": "il fait",
+    "tgt": "می‌کند",
+    "ro": "mikonad"
+   },
+   {
+    "fr": "Paris",
+    "tgt": "پاریس",
+    "ro": "Pâris"
+   },
+   {
+    "fr": "Chiraz",
+    "tgt": "شیراز",
+    "ro": "Shirâz"
+   },
+   {
+    "fr": "où",
+    "tgt": "کجا",
+    "ro": "kojâ"
+   }
+  ],
+  "0-0-3": [
+   {
+    "fr": "je vais",
+    "tgt": "می‌روم",
+    "ro": "miravam"
+   },
+   {
+    "fr": "vous allez",
+    "tgt": "می‌روید",
+    "ro": "miravid"
+   },
+   {
+    "fr": "il va",
+    "tgt": "می‌رود",
+    "ro": "miravad"
+   },
+   {
+    "fr": "le bazar",
+    "tgt": "بازار",
+    "ro": "bâzâr"
+   },
+   {
+    "fr": "l'hôtel",
+    "tgt": "هتل",
+    "ro": "hotel"
+   },
+   {
+    "fr": "le restaurant",
+    "tgt": "رستوران",
+    "ro": "resturân"
+   }
+  ],
+  "0-0-4": [
+   {
+    "fr": "nous",
+    "tgt": "ما",
+    "ro": "mâ"
+   },
+   {
+    "fr": "nous allons",
+    "tgt": "می‌رویم",
+    "ro": "miravim"
+   },
+   {
+    "fr": "le taxi",
+    "tgt": "تاکسی",
+    "ro": "tâksi"
+   },
+   {
+    "fr": "le métro",
+    "tgt": "مترو",
+    "ro": "metro"
+   },
+   {
+    "fr": "le bus",
+    "tgt": "اتوبوس",
+    "ro": "otobus"
+   },
+   {
+    "fr": "l'aéroport",
+    "tgt": "فرودگاه",
+    "ro": "forudgâh"
+   }
+  ]
  }
 }

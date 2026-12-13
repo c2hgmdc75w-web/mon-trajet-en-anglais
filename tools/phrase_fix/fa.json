@@ -1,0 +1,317 @@
+{
+ "0-0-0": {
+  "title": "Bonjour !"
+ },
+ "0-0-0#0": {
+  "fr": "Bonjour.",
+  "tgt": "سلام.",
+  "ro": "Salâm.",
+  "lit": "bonjour"
+ },
+ "0-0-0#1": {
+  "fr": "Je suis de France.",
+  "tgt": "من از فرانسه هستم.",
+  "ro": "Man az Farânse hastam.",
+  "lit": "je · de · France · je suis"
+ },
+ "0-0-0#2": {
+  "fr": "Vous êtes de France ?",
+  "tgt": "آیا شما از فرانسه هستید؟",
+  "ro": "Âyâ shomâ az Farânse hastid?",
+  "lit": "petit mot de question · vous · de · France · vous êtes"
+ },
+ "0-0-0#3": {
+  "fr": "Oui, je suis de France.",
+  "tgt": "بله، من از فرانسه هستم.",
+  "ro": "Bale, man az Farânse hastam.",
+  "lit": "oui · je · de · France · je suis"
+ },
+ "0-0-0#4": {
+  "fr": "Vous êtes d'Iran ?",
+  "tgt": "آیا شما از ایران هستید؟",
+  "ro": "Âyâ shomâ az Irân hastid?",
+  "lit": "petit mot de question · vous · de · Iran · vous êtes"
+ },
+ "0-0-0#5": {
+  "fr": "Je suis d'Iran.",
+  "tgt": "من از ایران هستم.",
+  "ro": "Man az Irân hastam.",
+  "lit": "je · de · Iran · je suis"
+ },
+ "0-0-0#6": {
+  "fr": "Bonjour, vous êtes de France ?",
+  "tgt": "سلام، آیا شما از فرانسه هستید؟",
+  "ro": "Salâm, âyâ shomâ az Farânse hastid?",
+  "lit": "bonjour · petit mot de question · vous · de · France · vous êtes"
+ },
+ "0-0-0#7": {
+  "fr": "Oui, je suis d'Iran.",
+  "tgt": "بله، من از ایران هستم.",
+  "ro": "Bale, man az Irân hastam.",
+  "lit": "oui · je · de · Iran · je suis"
+ },
+ "0-0-0#8": {
+  "fr": "Bonjour, je suis de France.",
+  "tgt": "سلام، من از فرانسه هستم.",
+  "ro": "Salâm, man az Farânse hastam.",
+  "lit": "bonjour · je · de · France · je suis"
+ },
+ "0-0-0#9": {
+  "fr": "Vous êtes d'Iran.",
+  "tgt": "شما از ایران هستید.",
+  "ro": "Shomâ az Irân hastid.",
+  "lit": "vous · de · Iran · vous êtes"
+ },
+ "0-0-1": {
+  "title": "D'où venez-vous ?"
+ },
+ "0-0-1#0": {
+  "fr": "Vous êtes d'où ?",
+  "tgt": "شما از کجا هستید؟",
+  "ro": "Shomâ az kojâ hastid?",
+  "lit": "vous · de · où · vous êtes"
+ },
+ "0-0-1#1": {
+  "fr": "Je suis français.",
+  "tgt": "من فرانسوی هستم.",
+  "ro": "Man farânsavi hastam.",
+  "lit": "je · français · je suis"
+ },
+ "0-0-1#2": {
+  "fr": "Elle est de Téhéran.",
+  "tgt": "او از تهران است.",
+  "ro": "U az Tehrân ast.",
+  "lit": "il ou elle · de · Téhéran · il est"
+ },
+ "0-0-1#3": {
+  "fr": "Vous êtes iranien ?",
+  "tgt": "آیا شما ایرانی هستید؟",
+  "ro": "Âyâ shomâ irâni hastid?",
+  "lit": "petit mot de question · vous · iranien · vous êtes"
+ },
+ "0-0-1#4": {
+  "fr": "Non, je suis français.",
+  "tgt": "نه، من فرانسوی هستم.",
+  "ro": "Na, man farânsavi hastam.",
+  "lit": "non · je · français · je suis"
+ },
+ "0-0-1#5": {
+  "fr": "Il est d'Ispahan.",
+  "tgt": "او از اصفهان است.",
+  "ro": "U az Esfahân ast.",
+  "lit": "il ou elle · de · Ispahan · il est"
+ },
+ "0-0-1#6": {
+  "fr": "Elle est iranienne et je suis français.",
+  "tgt": "او ایرانی است و من فرانسوی هستم.",
+  "ro": "U irâni ast o man farânsavi hastam.",
+  "lit": "il ou elle · iranienne · il est · et · je · français · je suis"
+ },
+ "0-0-1#7": {
+  "fr": "Il est d'où ?",
+  "tgt": "او از کجا است؟",
+  "ro": "U az kojâ ast?",
+  "lit": "il ou elle · de · où · il est"
+ },
+ "0-0-1#8": {
+  "fr": "Je suis de Téhéran.",
+  "tgt": "من از تهران هستم.",
+  "ro": "Man az Tehrân hastam.",
+  "lit": "je · de · Téhéran · je suis"
+ },
+ "0-0-1#9": {
+  "fr": "Il est français ?",
+  "tgt": "آیا او فرانسوی است؟",
+  "ro": "Âyâ u farânsavi ast?",
+  "lit": "petit mot de question · il ou elle · français · il est"
+ },
+ "0-0-2": {
+  "title": "Où habitez-vous ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Paris.",
+  "tgt": "من در پاریس زندگی می‌کنم.",
+  "ro": "Man dar Pâris zendegi mikonam.",
+  "lit": "je · à · Paris · la vie · je fais"
+ },
+ "0-0-2#1": {
+  "fr": "Vous habitez où ?",
+  "tgt": "شما کجا زندگی می‌کنید؟",
+  "ro": "Shomâ kojâ zendegi mikonid?",
+  "lit": "vous · où · la vie · vous faites"
+ },
+ "0-0-2#2": {
+  "fr": "Il habite à Chiraz.",
+  "tgt": "او در شیراز زندگی می‌کند.",
+  "ro": "U dar Shirâz zendegi mikonad.",
+  "lit": "il ou elle · à · Chiraz · la vie · il fait"
+ },
+ "0-0-2#3": {
+  "fr": "Elle habite à Téhéran.",
+  "tgt": "او در تهران زندگی می‌کند.",
+  "ro": "U dar Tehrân zendegi mikonad.",
+  "lit": "il ou elle · à · Téhéran · la vie · il fait"
+ },
+ "0-0-2#4": {
+  "fr": "Vous habitez à Ispahan ?",
+  "tgt": "آیا شما در اصفهان زندگی می‌کنید؟",
+  "ro": "Âyâ shomâ dar Esfahân zendegi mikonid?",
+  "lit": "petit mot de question · vous · à · Ispahan · la vie · vous faites"
+ },
+ "0-0-2#5": {
+  "fr": "Oui, j'habite à Ispahan.",
+  "tgt": "بله، من در اصفهان زندگی می‌کنم.",
+  "ro": "Bale, man dar Esfahân zendegi mikonam.",
+  "lit": "oui · je · à · Ispahan · la vie · je fais"
+ },
+ "0-0-2#6": {
+  "fr": "Non, j'habite à Téhéran.",
+  "tgt": "نه، من در تهران زندگی می‌کنم.",
+  "ro": "Na, man dar Tehrân zendegi mikonam.",
+  "lit": "non · je · à · Téhéran · la vie · je fais"
+ },
+ "0-0-2#7": {
+  "fr": "Il habite où ?",
+  "tgt": "او کجا زندگی می‌کند؟",
+  "ro": "U kojâ zendegi mikonad?",
+  "lit": "il ou elle · où · la vie · il fait"
+ },
+ "0-0-2#8": {
+  "fr": "Moi aussi, j'habite à Paris.",
+  "tgt": "من هم در پاریس زندگی می‌کنم.",
+  "ro": "Man ham dar Pâris zendegi mikonam.",
+  "lit": "je · aussi · à · Paris · la vie · je fais"
+ },
+ "0-0-2#9": {
+  "fr": "Elle aussi habite à Chiraz.",
+  "tgt": "او هم در شیراز زندگی می‌کند.",
+  "ro": "U ham dar Shirâz zendegi mikonad.",
+  "lit": "il ou elle · aussi · à · Chiraz · la vie · il fait"
+ },
+ "0-0-3": {
+  "title": "Je vais au bazar"
+ },
+ "0-0-3#0": {
+  "fr": "Je vais au bazar.",
+  "tgt": "من به بازار می‌روم.",
+  "ro": "Man be bâzâr miravam.",
+  "lit": "je · à · le bazar · je vais"
+ },
+ "0-0-3#1": {
+  "fr": "Vous allez où ?",
+  "tgt": "شما کجا می‌روید؟",
+  "ro": "Shomâ kojâ miravid?",
+  "lit": "vous · où · vous allez"
+ },
+ "0-0-3#2": {
+  "fr": "Il va à l'hôtel.",
+  "tgt": "او به هتل می‌رود.",
+  "ro": "U be hotel miravad.",
+  "lit": "il ou elle · à · l'hôtel · il va"
+ },
+ "0-0-3#3": {
+  "fr": "Elle va au restaurant.",
+  "tgt": "او به رستوران می‌رود.",
+  "ro": "U be resturân miravad.",
+  "lit": "il ou elle · à · le restaurant · il va"
+ },
+ "0-0-3#4": {
+  "fr": "Je ne vais pas au bazar.",
+  "tgt": "من به بازار نمی‌روم.",
+  "ro": "Man be bâzâr nemiravam.",
+  "lit": "je · à · le bazar · je ne vais pas"
+ },
+ "0-0-3#5": {
+  "fr": "Vous allez au bazar ?",
+  "tgt": "آیا شما به بازار می‌روید؟",
+  "ro": "Âyâ shomâ be bâzâr miravid?",
+  "lit": "petit mot de question · vous · à · le bazar · vous allez"
+ },
+ "0-0-3#6": {
+  "fr": "Maintenant, je vais à l'hôtel.",
+  "tgt": "الان من به هتل می‌روم.",
+  "ro": "Alân man be hotel miravam.",
+  "lit": "maintenant · je · à · l'hôtel · je vais"
+ },
+ "0-0-3#7": {
+  "fr": "Il ne va pas au restaurant.",
+  "tgt": "او به رستوران نمی‌رود.",
+  "ro": "U be resturân nemiravad.",
+  "lit": "il ou elle · à · le restaurant · il ne va pas"
+ },
+ "0-0-3#8": {
+  "fr": "Non, je vais à Chiraz.",
+  "tgt": "نه، من به شیراز می‌روم.",
+  "ro": "Na, man be Shirâz miravam.",
+  "lit": "non · je · à · Chiraz · je vais"
+ },
+ "0-0-3#9": {
+  "fr": "Je vais à Ispahan maintenant.",
+  "tgt": "من الان به اصفهان می‌روم.",
+  "ro": "Man alân be Esfahân miravam.",
+  "lit": "je · maintenant · à · Ispahan · je vais"
+ },
+ "0-0-4": {
+  "title": "En taxi ou en métro ?"
+ },
+ "0-0-4#0": {
+  "fr": "Je vais en taxi.",
+  "tgt": "من با تاکسی می‌روم.",
+  "ro": "Man bâ tâksi miravam.",
+  "lit": "je · avec · le taxi · je vais"
+ },
+ "0-0-4#1": {
+  "fr": "Nous allons à l'aéroport.",
+  "tgt": "ما به فرودگاه می‌رویم.",
+  "ro": "Mâ be forudgâh miravim.",
+  "lit": "nous · à · l'aéroport · nous allons"
+ },
+ "0-0-4#2": {
+  "fr": "Vous allez en métro ?",
+  "tgt": "آیا شما با مترو می‌روید؟",
+  "ro": "Âyâ shomâ bâ metro miravid?",
+  "lit": "petit mot de question · vous · avec · le métro · vous allez"
+ },
+ "0-0-4#3": {
+  "fr": "En taxi ou en bus ?",
+  "tgt": "با تاکسی یا با اتوبوس؟",
+  "ro": "Bâ tâksi yâ bâ otobus?",
+  "lit": "avec · le taxi · ou · avec · le bus"
+ },
+ "0-0-4#4": {
+  "fr": "Nous allons à la gare en bus.",
+  "tgt": "ما با اتوبوس به ایستگاه می‌رویم.",
+  "ro": "Mâ bâ otobus be istgâh miravim.",
+  "lit": "nous · avec · le bus · à · la gare · nous allons"
+ },
+ "0-0-4#5": {
+  "fr": "Il va à Ispahan en train.",
+  "tgt": "او با قطار به اصفهان می‌رود.",
+  "ro": "U bâ ghatâr be Esfahân miravad.",
+  "lit": "il ou elle · avec · le train · à · Ispahan · il va"
+ },
+ "0-0-4#6": {
+  "fr": "Je ne vais pas en train.",
+  "tgt": "من با قطار نمی‌روم.",
+  "ro": "Man bâ ghatâr nemiravam.",
+  "lit": "je · avec · le train · je ne vais pas"
+ },
+ "0-0-4#7": {
+  "fr": "Nous allons au bazar en métro.",
+  "tgt": "ما با مترو به بازار می‌رویم.",
+  "ro": "Mâ bâ metro be bâzâr miravim.",
+  "lit": "nous · avec · le métro · à · le bazar · nous allons"
+ },
+ "0-0-4#8": {
+  "fr": "À la gare ou à l'aéroport ?",
+  "tgt": "به ایستگاه یا به فرودگاه؟",
+  "ro": "Be istgâh yâ be forudgâh?",
+  "lit": "à · la gare · ou · à · l'aéroport"
+ },
+ "0-0-4#9": {
+  "fr": "Nous n'allons pas à l'hôtel.",
+  "tgt": "ما به هتل نمی‌رویم.",
+  "ro": "Mâ be hotel nemiravim.",
+  "lit": "nous · à · l'hôtel · nous n'allons pas"
+ }
+}
