@@ -528,5 +528,270 @@
   "fr": "Le café au lait est très bon.",
   "tgt": "Sütlü kahve çok güzel.",
   "lit": "au lait · le café · très · bon"
+ },
+ "0-0-10": {
+  "title": "Où est le métro ?"
+ },
+ "0-0-10#0": {
+  "fr": "Où est le métro ?",
+  "tgt": "Metro nerede?",
+  "lit": "le métro · où"
+ },
+ "0-0-10#1": {
+  "fr": "Le métro est là-bas.",
+  "tgt": "Metro orada.",
+  "lit": "le métro · là-bas"
+ },
+ "0-0-10#2": {
+  "fr": "Pardon, où est l'arrêt ?",
+  "tgt": "Affedersiniz, durak nerede?",
+  "lit": "pardon · l'arrêt · où"
+ },
+ "0-0-10#3": {
+  "fr": "L'arrêt est ici.",
+  "tgt": "Durak burada.",
+  "lit": "l'arrêt · ici"
+ },
+ "0-0-10#4": {
+  "fr": "L'embarcadère est à droite.",
+  "tgt": "İskele sağda.",
+  "lit": "l'embarcadère · à droite"
+ },
+ "0-0-10#5": {
+  "fr": "Le métro est à gauche ?",
+  "tgt": "Metro solda mı?",
+  "lit": "le métro · à gauche · petit mot de question"
+ },
+ "0-0-10#6": {
+  "fr": "Le ferry est là-bas.",
+  "tgt": "Vapur orada.",
+  "lit": "le ferry · là-bas"
+ },
+ "0-0-10#7": {
+  "fr": "L'embarcadère, c'est loin ?",
+  "tgt": "İskele uzak mı?",
+  "lit": "l'embarcadère · loin · petit mot de question"
+ },
+ "0-0-10#8": {
+  "fr": "Non, ce n'est pas loin.",
+  "tgt": "Hayır, uzak değil.",
+  "lit": "non · loin · ne pas"
+ },
+ "0-0-10#9": {
+  "fr": "Oui, c'est tout près.",
+  "tgt": "Evet, çok yakın.",
+  "lit": "oui · très · près"
+ },
+ "0-0-11": {
+  "title": "En ferry, en métro"
+ },
+ "0-0-11#0": {
+  "fr": "Je vais à Moda.",
+  "tgt": "Moda'ya gidiyorum.",
+  "lit": "à Moda · je vais"
+ },
+ "0-0-11#1": {
+  "fr": "J'y vais en ferry.",
+  "tgt": "Vapurla gidiyorum.",
+  "lit": "en ferry · je vais"
+ },
+ "0-0-11#2": {
+  "fr": "Vous allez où ?",
+  "tgt": "Nereye gidiyorsunuz?",
+  "lit": "vers où · vous allez"
+ },
+ "0-0-11#3": {
+  "fr": "Je vais à l'embarcadère.",
+  "tgt": "İskeleye gidiyorum.",
+  "lit": "à l'embarcadère · je vais"
+ },
+ "0-0-11#4": {
+  "fr": "Vous y allez en métro ?",
+  "tgt": "Metroyla mı gidiyorsunuz?",
+  "lit": "en métro · petit mot de question · vous allez"
+ },
+ "0-0-11#5": {
+  "fr": "Non, en ferry.",
+  "tgt": "Hayır, vapurla.",
+  "lit": "non · en ferry"
+ },
+ "0-0-11#6": {
+  "fr": "Elle rentre à la maison.",
+  "tgt": "O eve gidiyor.",
+  "lit": "elle · à la maison · elle va"
+ },
+ "0-0-11#7": {
+  "fr": "Aujourd'hui, je vais à Moda en ferry.",
+  "tgt": "Bugün vapurla Moda'ya gidiyorum.",
+  "lit": "aujourd'hui · en ferry · à Moda · je vais"
+ },
+ "0-0-11#8": {
+  "fr": "Il y va en métro.",
+  "tgt": "O metroyla gidiyor.",
+  "lit": "il · en métro · il va"
+ },
+ "0-0-11#9": {
+  "fr": "Elle va où ?",
+  "tgt": "O nereye gidiyor?",
+  "lit": "elle · vers où · elle va"
+ },
+ "0-0-12": {
+  "title": "Au restaurant"
+ },
+ "0-0-12#0": {
+  "fr": "Je mange des boulettes.",
+  "tgt": "Köfte yiyorum.",
+  "lit": "des boulettes · je mange"
+ },
+ "0-0-12#1": {
+  "fr": "J'aime les boulettes.",
+  "tgt": "Köfte seviyorum.",
+  "lit": "des boulettes · j'aime"
+ },
+ "0-0-12#2": {
+  "fr": "Vous aimez le kebab ?",
+  "tgt": "Kebap seviyor musunuz?",
+  "lit": "un kebab · aimer · petit mot de question pour vous"
+ },
+ "0-0-12#3": {
+  "fr": "À midi, je mange une soupe.",
+  "tgt": "Öğlen çorba içiyorum.",
+  "lit": "à midi · la soupe · je bois"
+ },
+ "0-0-12#4": {
+  "fr": "Vous mangez quoi ?",
+  "tgt": "Ne yiyorsunuz?",
+  "lit": "quoi · vous mangez"
+ },
+ "0-0-12#5": {
+  "fr": "Je mange un kebab.",
+  "tgt": "Kebap yiyorum.",
+  "lit": "un kebab · je mange"
+ },
+ "0-0-12#6": {
+  "fr": "Il mange des boulettes.",
+  "tgt": "O köfte yiyor.",
+  "lit": "il · des boulettes · manger"
+ },
+ "0-0-12#7": {
+  "fr": "Ce restaurant est très bon.",
+  "tgt": "Bu lokanta çok güzel.",
+  "lit": "ce · le restaurant · très · bon"
+ },
+ "0-0-12#8": {
+  "fr": "Le kebab est délicieux.",
+  "tgt": "Kebap çok lezzetli.",
+  "lit": "le kebab · très · délicieux"
+ },
+ "0-0-12#9": {
+  "fr": "Vous aimez les boulettes ?",
+  "tgt": "Köfte seviyor musunuz?",
+  "lit": "des boulettes · aimer · petit mot de question pour vous"
+ },
+ "0-0-13": {
+  "title": "Au bord de la mer"
+ },
+ "0-0-13#0": {
+  "fr": "Je vais au parc.",
+  "tgt": "Parka gidiyorum.",
+  "lit": "au parc · je vais"
+ },
+ "0-0-13#1": {
+  "fr": "Maintenant, je vais au bord de la mer.",
+  "tgt": "Şimdi sahile gidiyorum.",
+  "lit": "maintenant · au bord de la mer · je vais"
+ },
+ "0-0-13#2": {
+  "fr": "Vous allez au bord de la mer ?",
+  "tgt": "Sahile mi gidiyorsunuz?",
+  "lit": "au bord de la mer · petit mot de question · vous allez"
+ },
+ "0-0-13#3": {
+  "fr": "Allons-y ensemble !",
+  "tgt": "Hadi birlikte gidelim!",
+  "lit": "allez · ensemble · allons-y"
+ },
+ "0-0-13#4": {
+  "fr": "Demain, je vais au parc.",
+  "tgt": "Yarın parka gidiyorum.",
+  "lit": "demain · au parc · je vais"
+ },
+ "0-0-13#5": {
+  "fr": "Elle va au parc.",
+  "tgt": "O parka gidiyor.",
+  "lit": "elle · au parc · elle va"
+ },
+ "0-0-13#6": {
+  "fr": "Je marche un peu.",
+  "tgt": "Biraz yürüyorum.",
+  "lit": "un peu · je marche"
+ },
+ "0-0-13#7": {
+  "fr": "Je rentre à la maison à pied.",
+  "tgt": "Eve yürüyorum.",
+  "lit": "à la maison · je marche"
+ },
+ "0-0-13#8": {
+  "fr": "Allons au parc !",
+  "tgt": "Hadi parka gidelim!",
+  "lit": "allez · au parc · allons-y"
+ },
+ "0-0-13#9": {
+  "fr": "Pas maintenant, demain.",
+  "tgt": "Şimdi değil, yarın.",
+  "lit": "maintenant · ne pas · demain"
+ },
+ "0-0-14": {
+  "title": "Le temps qu'il fait"
+ },
+ "0-0-14#0": {
+  "fr": "Quel temps fait-il ?",
+  "tgt": "Hava nasıl?",
+  "lit": "le temps qu'il fait · comment"
+ },
+ "0-0-14#1": {
+  "fr": "Aujourd'hui, il fait beau.",
+  "tgt": "Bugün hava güzel.",
+  "lit": "aujourd'hui · le temps qu'il fait · beau"
+ },
+ "0-0-14#2": {
+  "fr": "Il pleut.",
+  "tgt": "Yağmur yağıyor.",
+  "lit": "la pluie · tombe"
+ },
+ "0-0-14#3": {
+  "fr": "Il fait soleil.",
+  "tgt": "Hava güneşli.",
+  "lit": "le temps qu'il fait · ensoleillé"
+ },
+ "0-0-14#4": {
+  "fr": "Aujourd'hui, il fait très froid.",
+  "tgt": "Bugün hava çok soğuk.",
+  "lit": "aujourd'hui · le temps qu'il fait · très · froid"
+ },
+ "0-0-14#5": {
+  "fr": "Il pleut ?",
+  "tgt": "Yağmur yağıyor mu?",
+  "lit": "la pluie · tombe · petit mot de question"
+ },
+ "0-0-14#6": {
+  "fr": "Non, il ne pleut pas.",
+  "tgt": "Hayır, yağmur yağmıyor.",
+  "lit": "non · la pluie · ne tombe pas"
+ },
+ "0-0-14#7": {
+  "fr": "Il fait chaud, allons au bord de la mer !",
+  "tgt": "Hava sıcak, hadi sahile gidelim!",
+  "lit": "le temps qu'il fait · chaud · allez · au bord de la mer · allons-y"
+ },
+ "0-0-14#8": {
+  "fr": "Comment allez-vous ?",
+  "tgt": "Nasılsınız?",
+  "lit": "comment allez-vous"
+ },
+ "0-0-14#9": {
+  "fr": "Je vais bien, merci.",
+  "tgt": "İyiyim, teşekkürler.",
+  "lit": "je vais bien · merci"
  }
 }
