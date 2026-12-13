@@ -1,0 +1,267 @@
+{
+ "0-0-0": {
+  "title": "Bonjour !"
+ },
+ "0-0-0#0": {
+  "fr": "Bonjour.",
+  "tgt": "Merhaba.",
+  "lit": "bonjour"
+ },
+ "0-0-0#1": {
+  "fr": "Je suis ici.",
+  "tgt": "Buradayım.",
+  "lit": "je suis ici"
+ },
+ "0-0-0#2": {
+  "fr": "Il est ici.",
+  "tgt": "O burada.",
+  "lit": "il · ici"
+ },
+ "0-0-0#3": {
+  "fr": "Il est ici ?",
+  "tgt": "O burada mı?",
+  "lit": "il · ici · petit mot de question"
+ },
+ "0-0-0#4": {
+  "fr": "Oui, il est ici.",
+  "tgt": "Evet, o burada.",
+  "lit": "oui · il · ici"
+ },
+ "0-0-0#5": {
+  "fr": "Moi, je suis ici.",
+  "tgt": "Ben buradayım.",
+  "lit": "moi · je suis ici"
+ },
+ "0-0-0#6": {
+  "fr": "Moi aussi, je suis ici.",
+  "tgt": "Ben de buradayım.",
+  "lit": "moi · aussi · je suis ici"
+ },
+ "0-0-0#7": {
+  "fr": "Elle aussi est ici.",
+  "tgt": "O da burada.",
+  "lit": "elle · aussi · ici"
+ },
+ "0-0-0#8": {
+  "fr": "Elle aussi est ici ?",
+  "tgt": "O da burada mı?",
+  "lit": "elle · aussi · ici · petit mot de question"
+ },
+ "0-0-0#9": {
+  "fr": "Oui, moi aussi.",
+  "tgt": "Evet, ben de.",
+  "lit": "oui · moi · aussi"
+ },
+ "0-0-1": {
+  "title": "D'où venez-vous ?"
+ },
+ "0-0-1#0": {
+  "fr": "Je viens de France.",
+  "tgt": "Fransa'dan geliyorum.",
+  "lit": "de France · je viens"
+ },
+ "0-0-1#1": {
+  "fr": "Vous venez d'où ?",
+  "tgt": "Nereden geliyorsunuz?",
+  "lit": "d'où · vous venez"
+ },
+ "0-0-1#2": {
+  "fr": "Moi, je viens de France.",
+  "tgt": "Ben Fransa'dan geliyorum.",
+  "lit": "moi · de France · je viens"
+ },
+ "0-0-1#3": {
+  "fr": "Il vient de Turquie.",
+  "tgt": "O Türkiye'den geliyor.",
+  "lit": "il · de Turquie · il vient"
+ },
+ "0-0-1#4": {
+  "fr": "Elle vient d'Istanbul.",
+  "tgt": "O İstanbul'dan geliyor.",
+  "lit": "elle · d'Istanbul · elle vient"
+ },
+ "0-0-1#5": {
+  "fr": "Vous venez de France ?",
+  "tgt": "Fransa'dan mı geliyorsunuz?",
+  "lit": "de France · petit mot de question · vous venez"
+ },
+ "0-0-1#6": {
+  "fr": "Oui, je viens de France.",
+  "tgt": "Evet, Fransa'dan geliyorum.",
+  "lit": "oui · de France · je viens"
+ },
+ "0-0-1#7": {
+  "fr": "Et vous ?",
+  "tgt": "Ya siz?",
+  "lit": "et · vous"
+ },
+ "0-0-1#8": {
+  "fr": "Elle aussi vient de Turquie.",
+  "tgt": "O da Türkiye'den geliyor.",
+  "lit": "elle · aussi · de Turquie · elle vient"
+ },
+ "0-0-1#9": {
+  "fr": "Il vient d'où ?",
+  "tgt": "O nereden geliyor?",
+  "lit": "il · d'où · il vient"
+ },
+ "0-0-2": {
+  "title": "Où habitez-vous ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Istanbul.",
+  "tgt": "İstanbul'da oturuyorum.",
+  "lit": "à Istanbul · j'habite"
+ },
+ "0-0-2#1": {
+  "fr": "Vous habitez où ?",
+  "tgt": "Nerede oturuyorsunuz?",
+  "lit": "où · vous habitez"
+ },
+ "0-0-2#2": {
+  "fr": "Il habite à Moda.",
+  "tgt": "O Moda'da oturuyor.",
+  "lit": "il · à Moda · il habite"
+ },
+ "0-0-2#3": {
+  "fr": "Vous habitez à Istanbul ?",
+  "tgt": "İstanbul'da mı oturuyorsunuz?",
+  "lit": "à Istanbul · petit mot de question · vous habitez"
+ },
+ "0-0-2#4": {
+  "fr": "Oui, j'habite à Moda.",
+  "tgt": "Evet, Moda'da oturuyorum.",
+  "lit": "oui · à Moda · j'habite"
+ },
+ "0-0-2#5": {
+  "fr": "Elle habite où ?",
+  "tgt": "O nerede oturuyor?",
+  "lit": "elle · où · elle habite"
+ },
+ "0-0-2#6": {
+  "fr": "Elle aussi habite à Moda.",
+  "tgt": "O da Moda'da oturuyor.",
+  "lit": "elle · aussi · à Moda · elle habite"
+ },
+ "0-0-2#7": {
+  "fr": "J'habite ici.",
+  "tgt": "Burada oturuyorum.",
+  "lit": "ici · j'habite"
+ },
+ "0-0-2#8": {
+  "fr": "Moi, j'habite en France, et vous ?",
+  "tgt": "Ben Fransa'da oturuyorum, ya siz?",
+  "lit": "moi · en France · j'habite · et · vous"
+ },
+ "0-0-2#9": {
+  "fr": "Il habite en France ?",
+  "tgt": "O Fransa'da mı oturuyor?",
+  "lit": "il · en France · petit mot de question · il habite"
+ },
+ "0-0-3": {
+  "title": "Je ne comprends pas"
+ },
+ "0-0-3#0": {
+  "fr": "Pardon, je ne comprends pas.",
+  "tgt": "Affedersiniz, anlamıyorum.",
+  "lit": "pardon · je ne comprends pas"
+ },
+ "0-0-3#1": {
+  "fr": "Vous comprenez le turc ?",
+  "tgt": "Türkçe anlıyor musunuz?",
+  "lit": "le turc · comprendre · petit mot de question pour vous"
+ },
+ "0-0-3#2": {
+  "fr": "Oui, je comprends un peu.",
+  "tgt": "Evet, biraz anlıyorum.",
+  "lit": "oui · un peu · je comprends"
+ },
+ "0-0-3#3": {
+  "fr": "Je parle français.",
+  "tgt": "Fransızca konuşuyorum.",
+  "lit": "le français · je parle"
+ },
+ "0-0-3#4": {
+  "fr": "Vous parlez français ?",
+  "tgt": "Fransızca konuşuyor musunuz?",
+  "lit": "le français · parler · petit mot de question pour vous"
+ },
+ "0-0-3#5": {
+  "fr": "Non, je ne parle pas turc.",
+  "tgt": "Hayır, Türkçe konuşmuyorum.",
+  "lit": "non · le turc · je ne parle pas"
+ },
+ "0-0-3#6": {
+  "fr": "Je parle un peu turc.",
+  "tgt": "Biraz Türkçe konuşuyorum.",
+  "lit": "un peu · le turc · je parle"
+ },
+ "0-0-3#7": {
+  "fr": "Il ne comprend pas.",
+  "tgt": "O anlamıyor.",
+  "lit": "il · il ne comprend pas"
+ },
+ "0-0-3#8": {
+  "fr": "Elle parle turc.",
+  "tgt": "O Türkçe konuşuyor.",
+  "lit": "elle · le turc · parler"
+ },
+ "0-0-3#9": {
+  "fr": "Il parle français ?",
+  "tgt": "O Fransızca konuşuyor mu?",
+  "lit": "il · le français · parler · petit mot de question"
+ },
+ "0-0-4": {
+  "title": "La famille"
+ },
+ "0-0-4#0": {
+  "fr": "C'est ma mère.",
+  "tgt": "Bu annem.",
+  "lit": "ça · ma mère"
+ },
+ "0-0-4#1": {
+  "fr": "C'est mon père.",
+  "tgt": "Bu babam.",
+  "lit": "ça · mon père"
+ },
+ "0-0-4#2": {
+  "fr": "C'est qui ?",
+  "tgt": "Bu kim?",
+  "lit": "ça · qui"
+ },
+ "0-0-4#3": {
+  "fr": "C'est mon frère.",
+  "tgt": "Bu kardeşim.",
+  "lit": "ça · mon frère"
+ },
+ "0-0-4#4": {
+  "fr": "C'est ma femme.",
+  "tgt": "Bu eşim.",
+  "lit": "ça · ma femme"
+ },
+ "0-0-4#5": {
+  "fr": "Mon père habite à Istanbul.",
+  "tgt": "Babam İstanbul'da oturuyor.",
+  "lit": "mon père · à Istanbul · il habite"
+ },
+ "0-0-4#6": {
+  "fr": "Ma mère vient de France.",
+  "tgt": "Annem Fransa'dan geliyor.",
+  "lit": "ma mère · de France · elle vient"
+ },
+ "0-0-4#7": {
+  "fr": "Ma sœur ne parle pas turc.",
+  "tgt": "Kardeşim Türkçe konuşmuyor.",
+  "lit": "ma sœur · le turc · elle ne parle pas"
+ },
+ "0-0-4#8": {
+  "fr": "Mon ami habite à Moda.",
+  "tgt": "Arkadaşım Moda'da oturuyor.",
+  "lit": "mon ami · à Moda · il habite"
+ },
+ "0-0-4#9": {
+  "fr": "Mon mari aussi est ici.",
+  "tgt": "Eşim de burada.",
+  "lit": "mon mari · aussi · ici"
+ }
+}

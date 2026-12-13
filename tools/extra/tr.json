@@ -1,801 +1,5 @@
 {
  "notes": {
-  "0-0-0": [
-   {
-    "words": [
-     [
-      "maison",
-      "Ev"
-     ],
-     [
-      "grand",
-      "büyük"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "appartement",
-      "Daire"
-     ],
-     [
-      "petit",
-      "küçük"
-     ],
-     [
-      "mais",
-      "ama"
-     ],
-     [
-      "joli",
-      "güzel"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "Kadıköy",
-      "Kadıköy"
-     ],
-     [
-      "beau",
-      "güzel"
-     ],
-     [
-      "un",
-      "bir"
-     ],
-     [
-      "quartier",
-      "semt"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "cuisine",
-      "Mutfak"
-     ],
-     [
-      "tout-propre",
-      "tertemiz"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "balcon",
-      "Balkon"
-     ],
-     [
-      "très",
-      "çok"
-     ],
-     [
-      "beau",
-      "güzel"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "fenêtre",
-      "Pencere"
-     ],
-     [
-      "ouvert",
-      "açık"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "salon",
-      "Salon"
-     ],
-     [
-      "lumineux",
-      "aydınlık"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "Bu"
-     ],
-     [
-      "vieux",
-      "eski"
-     ],
-     [
-      "un",
-      "bir"
-     ],
-     [
-      "maison",
-      "ev"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "rue",
-      "Sokak"
-     ],
-     [
-      "calme",
-      "sakin"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "quartier",
-      "Mahalle"
-     ],
-     [
-      "vivant",
-      "canlı"
-     ]
-    ],
-    "note": ""
-   }
-  ],
-  "0-0-1": [
-   {
-    "words": [
-     [
-      "un",
-      "Bir"
-     ],
-     [
-      "simit",
-      "simit"
-     ],
-     [
-      "s'il-vous-plaît",
-      "lütfen"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "simit",
-      "Simit"
-     ],
-     [
-      "encore",
-      "hâlâ"
-     ],
-     [
-      "chaud",
-      "sıcak"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "moi-à",
-      "Bana"
-     ],
-     [
-      "sucre-sans",
-      "şekersiz"
-     ],
-     [
-      "un",
-      "bir"
-     ],
-     [
-      "thé",
-      "çay"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "fromage",
-      "Peynir"
-     ],
-     [
-      "très",
-      "çok"
-     ],
-     [
-      "savoureux",
-      "lezzetli"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "fromage-avec",
-      "Peynirli"
-     ],
-     [
-      "simit",
-      "simit"
-     ],
-     [
-      "s'il-vous-plaît",
-      "lütfen"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "lait-avec",
-      "Sütlü"
-     ],
-     [
-      "café",
-      "kahve"
-     ],
-     [
-      "très",
-      "çok"
-     ],
-     [
-      "chaud",
-      "sıcak"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "lait-sans",
-      "Sütsüz"
-     ],
-     [
-      "un",
-      "bir"
-     ],
-     [
-      "café",
-      "kahve"
-     ],
-     [
-      "s'il-vous-plaît",
-      "lütfen"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "sésame-avec",
-      "Susamlı"
-     ],
-     [
-      "simit",
-      "simit"
-     ],
-     [
-      "très",
-      "çok"
-     ],
-     [
-      "savoureux",
-      "lezzetli"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "matin",
-      "Sabah"
-     ],
-     [
-      "un",
-      "bir"
-     ],
-     [
-      "simit",
-      "simit"
-     ],
-     [
-      "et",
-      "ve"
-     ],
-     [
-      "un",
-      "bir"
-     ],
-     [
-      "thé",
-      "çay"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "turc",
-      "Türk"
-     ],
-     [
-      "petit-déjeuner-son",
-      "kahvaltısı"
-     ],
-     [
-      "très",
-      "çok"
-     ],
-     [
-      "riche",
-      "zengin"
-     ]
-    ],
-    "note": ""
-   }
-  ],
-  "0-0-2": [
-   {
-    "words": [
-     [
-      "bonjour",
-      "Merhaba"
-     ],
-     [
-      "Ayşe",
-      "Ayşe"
-     ],
-     [
-      "madame",
-      "Hanım"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "comment-vous-êtes",
-      "Nasılsınız"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "bien-je-suis",
-      "İyiyim"
-     ],
-     [
-      "merci",
-      "teşekkürler"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "Siz"
-     ],
-     [
-      "comment-vous-êtes",
-      "nasılsınız"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "tout-le-monde-à",
-      "Herkese"
-     ],
-     [
-      "bonjour-du-matin",
-      "günaydın"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "bon",
-      "İyi"
-     ],
-     [
-      "soirs",
-      "akşamlar"
-     ],
-     [
-      "voisins",
-      "komşular"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "très",
-      "Çok"
-     ],
-     [
-      "bien-je-suis",
-      "iyiyim"
-     ],
-     [
-      "très",
-      "çok"
-     ],
-     [
-      "merci",
-      "teşekkürler"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "famille-votre",
-      "Aileniz"
-     ],
-     [
-      "comment",
-      "nasıl"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "agréablement",
-      "Hoşça"
-     ],
-     [
-      "restez",
-      "kalın"
-     ],
-     [
-      "bons",
-      "iyi"
-     ],
-     [
-      "jours",
-      "günler"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "vous-à",
-      "Size"
-     ],
-     [
-      "bonnes",
-      "iyi"
-     ],
-     [
-      "nuits",
-      "geceler"
-     ]
-    ],
-    "note": ""
-   }
-  ],
-  "0-0-3": [
-   {
-    "words": [
-     [
-      "moi",
-      "Ben"
-     ],
-     [
-      "étudiant-je-suis",
-      "öğrenciyim"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "toi",
-      "Sen"
-     ],
-     [
-      "très",
-      "çok"
-     ],
-     [
-      "gentil-tu-es",
-      "naziksin"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "lui",
-      "O"
-     ],
-     [
-      "ingénieur",
-      "mühendis"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "O"
-     ],
-     [
-      "aujourd'hui",
-      "bugün"
-     ],
-     [
-      "maison-à",
-      "evde"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "Biz"
-     ],
-     [
-      "collègue-nous-sommes",
-      "meslektaşız"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "Siz"
-     ],
-     [
-      "très",
-      "çok"
-     ],
-     [
-      "gentil-vous-êtes",
-      "naziksiniz"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "eux",
-      "Onlar"
-     ],
-     [
-      "bureau-à",
-      "ofiste"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "Bugün"
-     ],
-     [
-      "fatigué-je-suis",
-      "yorgunum"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "lui",
-      "O"
-     ],
-     [
-      "ce",
-      "bu"
-     ],
-     [
-      "matin",
-      "sabah"
-     ],
-     [
-      "très",
-      "çok"
-     ],
-     [
-      "occupé",
-      "meşgul"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "heureux-nous-sommes",
-      "Mutluyuz"
-     ]
-    ],
-    "note": ""
-   }
-  ],
-  "0-0-4": [
-   {
-    "words": [
-     [
-      "moi",
-      "Ben"
-     ],
-     [
-      "Française-je-suis",
-      "Fransızım"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "Lyon-de-je-suis",
-      "Lyonluyum"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "enseignant-je-suis",
-      "Öğretmenim"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "Siz"
-     ],
-     [
-      "Turc-vous-êtes",
-      "Türksünüz"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "quartier-dans",
-      "Mahallede"
-     ],
-     [
-      "nouveau-je-suis",
-      "yeniyim"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "deux-de-nous",
-      "İkimiz"
-     ],
-     [
-      "aussi",
-      "de"
-     ],
-     [
-      "Français-nous-sommes",
-      "Fransızız"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "très",
-      "Çok"
-     ],
-     [
-      "heureux-je-suis",
-      "mutluyum"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "mari-mon",
-      "Kocam"
-     ],
-     [
-      "Turc",
-      "Türk"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "marié-je-suis",
-      "Evliyim"
-     ]
-    ],
-    "note": ""
-   },
-   {
-    "words": [
-     [
-      "porte",
-      "Kapı"
-     ],
-     [
-      "voisin-son-nous-sommes",
-      "komşusuyuz"
-     ]
-    ],
-    "note": ""
-   }
-  ],
   "0-0-5": [
    {
     "words": [
@@ -11243,40 +10447,6668 @@
   "0-0-2": null,
   "0-0-3": null,
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Moi, je suis française. — Ben <b>Fransızım</b>.",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, pas de genre ni d'article : « ev » veut dire la maison ou une maison, et « ev büyük », mot à mot maison, grand, veut dire la maison est grande. Deuxièmement, les voyelles d'un mot s'accordent entre elles, comme une mélodie : on dit « peynirli », au fromage, mais « susamlı », au sésame. Troisièmement, pour saluer, on dit « merhaba », bonjour, et pour demander comment ça va, « nasılsınız ». Quatrièmement, les pronoms « ben », je, « sen », tu, et « o », il ou elle, sont souvent sous-entendus. Enfin, être se dit avec une fin collée au mot : « Fransızım », je suis français.",
-   "lit": "moi · Française-je-suis"
+   "title": "Ce que tu sais déjà sur les phrases turques",
+   "example": "C'est ma mère. — Bu <b>annem</b>.",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, le verbe se met à la fin. Mot à mot, on dit : de France, je viens. Cela se dit « Fransa'dan geliyorum ». Deuxièmement, on colle des petites fins au bout des mots. De France se dit « Fransa'dan ». À Istanbul se dit « İstanbul'da ». Ma mère se dit « annem ». Troisièmement, ces petites fins changent de voyelle pour suivre le mot. De Turquie se dit « Türkiye'den ». Quatrièmement, la fin du verbe dit qui parle. Je viens se dit « geliyorum ». Vous venez se dit « geliyorsunuz ». Pour dire ne pas, on glisse un petit son au milieu du verbe. Je ne comprends pas se dit « anlamıyorum ». Enfin, pour poser une question, on ajoute un petit mot juste après le mot qui compte. Vous venez de France ? se dit « Fransa'dan mı geliyorsunuz ».",
+   "lit": "ça · ma mère"
   },
   "0-0-5": null,
   "0-0-6": null,
   "0-0-7": null,
   "0-0-8": null,
   "0-0-9": {
-   "title": "Ce que tu sais déjà : leçons 6 à 10",
-   "example": "Ce poisson-là est cher. — <b>Şu</b> balık pahalı.",
-   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, ne pas être se dit « değil », placé après le mot : « çay sıcak değil », le thé n'est pas chaud. Deuxièmement, le verbe se place toujours à la fin : « Ahmet çay içiyor », mot à mot Ahmet, thé, boit. Troisièmement, pour poser une question, on ajoute le petit mot « mi » après le mot sur lequel porte la question : « pahalı mı », c'est cher ? Quatrièmement, « var » veut dire il y a et « yok » il n'y a pas : « Çay var », il y a du thé, « süt yok », il n'y a pas de lait. Enfin, « bu » veut dire ceci, tout près, et « şu » cela, un peu plus loin : « bu elma », cette pomme.",
-   "lit": "ce-là · poisson · cher"
+   "title": "Ce que tu sais déjà pour commander et acheter",
+   "example": "Un café au lait, s'il vous plaît. — Bir <b>sütlü</b> kahve, lütfen.",
+   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, pour commander, on dit la chose, puis s'il vous plaît. Un thé, s'il vous plaît, se dit « bir çay, lütfen ». Deuxièmement, pas de verbe être : le mot qui décrit vient après la chose. Le thé est chaud se dit « çay sıcak ». Troisièmement, après un mot qui décrit, ne pas se dit avec un petit mot placé derrière. La soupe n'est pas chaude se dit « çorba sıcak değil ». Quatrièmement, après un nombre, pas de pluriel. Deux simits se dit « iki simit ». Enfin, deux petites fins très utiles : avec, et sans. Au lait se dit « sütlü ». Sans sucre se dit « şekersiz ».",
+   "lit": "un · au lait · du café · s'il vous plaît"
   },
   "0-0-10": null,
   "0-0-11": null,
   "0-0-12": null,
   "0-0-13": null,
   "0-0-14": {
-   "title": "Ce que tu sais déjà : leçons 11 à 15",
-   "example": "Je ne viens pas ce soir. — Bu akşam <b>gelmiyorum</b>.",
-   "body": "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, compter : « bir, iki, üç », un, deux, trois. Après un nombre, le nom reste au singulier : « iki simit », deux simits. Deuxièmement, le pluriel s'ajoute à la fin du mot : « kediler », les chats, « kitaplar », les livres. Troisièmement, où se dit « nerede », et une petite fin collée au lieu veut dire à ou dans : « evde », à la maison. Quatrièmement, ce que je fais en ce moment se dit avec la fin « iyor » : « geliyorum », je viens, « içiyorum », je bois. Enfin, pour dire non, on glisse un petit son dans le verbe : « gelmiyorum », je ne viens pas.",
-   "lit": "ce · soir · venir-[ne… pas]-je"
+   "title": "Ce que tu sais déjà pour te déplacer",
+   "example": "Il pleut. — Yağmur <b>yağıyor</b>.",
+   "body": "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, pour demander où est quelque chose, on dit la chose, puis où. Où est le métro ? se dit « metro nerede ». Deuxièmement, une nouvelle petite fin veut dire vers. Je vais à Moda se dit « Moda'ya gidiyorum ». Troisièmement, une autre petite fin veut dire avec, ou en. En ferry se dit « vapurla ». Quatrièmement, aller se dit avec un seul verbe, à pied comme en ferry. Je vais se dit « gidiyorum ». Enfin, pour le temps qu'il fait, on dit : le temps, puis chaud. Il fait chaud se dit « hava sıcak ». Et il pleut se dit, mot à mot, la pluie tombe : « yağmur yağıyor ».",
+   "lit": "la pluie · tombe"
   },
   "0-0-15": null,
   "0-0-16": null,
   "0-0-17": null,
   "0-0-18": null,
   "0-0-19": {
-   "title": "Ce que tu sais déjà : leçons 16 à 20",
-   "example": "Je vous en prie, c'est normal. — <b>Rica ederim</b>, ne demek.",
-   "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, les petits mots des questions : « ne », quoi, « kim », qui, « nasıl », comment, « kaç », combien. Deuxièmement, pour l'heure, on demande « Saat kaç ? » et on répond par exemple « saat sekiz », il est huit heures. Troisièmement, pour dire j'ai, on dit mon chat, il y a : « kedim var », j'ai un chat, et « param yok », je n'ai pas d'argent. Quatrièmement, je veux se dit « istiyorum » : « çay istiyorum », je veux du thé. Enfin, les formules magiques : « teşekkürler », merci, « lütfen », s'il vous plaît, « rica ederim », je vous en prie. Tu as maintenant de quoi te débrouiller dans les situations de tous les jours.",
-   "lit": "demande · fais-je · quoi · dire"
+   "title": "Ce que tu sais déjà : le bilan du premier module",
+   "example": "J'apprends le turc. — Türkçe <b>öğreniyorum</b>.",
+   "body": "Tu as fini le premier module. Voici l'essentiel des cinq dernières leçons. Premièrement, pour dire j'ai, on dit : mon temps, il y a. J'ai le temps se dit « zamanım var ». Je n'ai pas le temps se dit « zamanım yok ». Deuxièmement, après je veux, le verbe garde sa forme de base, et ne change pas. Je veux voir le Bosphore se dit « Boğaz'ı görmek istiyorum ». Troisièmement, quand on parle d'une chose précise, une petite fin s'ajoute. Le musée se dit « müze ». Je veux voir le musée se dit « müzeyi görmek istiyorum ». Quatrièmement, au passé, une petite fin s'ajoute au verbe, la même pour un homme et pour une femme. Je suis allé se dit « gittim ». Enfin, garde la grande règle en tête : le verbe à la fin, et des petites fins collées au bout des mots.",
+   "lit": "le turc · j'apprends"
   }
+ },
+ "scripts": {
+  "0-0-0": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon un. Bonjour !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases."
+   ],
+   [
+    "f",
+    "Quand tu entends du turc, répète à voix haute pendant le silence."
+   ],
+   [
+    "f",
+    "Quand je te demande de traduire, essaie de répondre en turc avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+   ],
+   [
+    "sec",
+    "Ici, je suis ici"
+   ],
+   [
+    "f",
+    "Premier mot : ici."
+   ],
+   [
+    "z",
+    "burada"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "burada"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire je suis ici, on garde le mot ici, et on ajoute une petite fin. Écoute : ici, puis je suis ici."
+   ],
+   [
+    "z",
+    "burada"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "buradayım"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "buradayım"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pas de mot pour je suis : la petite fin suffit. C'est toute l'idée du turc : on colle des petites fins au bout des mots."
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "z",
+    "Buradayım."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Buradayım."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Buradayım."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Bonjour"
+   ],
+   [
+    "f",
+    "Pour dire bonjour."
+   ],
+   [
+    "z",
+    "merhaba"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "merhaba"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le dit à tout le monde, toute la journée."
+   ],
+   [
+    "f",
+    "À toi. Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Merhaba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, je suis ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Merhaba, buradayım."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Il, elle, moi"
+   ],
+   [
+    "f",
+    "Il se dit :"
+   ],
+   [
+    "z",
+    "o"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "o"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et elle se dit de la même façon. Un seul petit mot pour il et pour elle."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "z",
+    "O burada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "O burada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "o"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "burada"
+   ],
+   [
+    "f",
+    "Mot à mot : il, ici. Pas besoin du verbe être."
+   ],
+   [
+    "f",
+    "Moi se dit :"
+   ],
+   [
+    "z",
+    "ben"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ben"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le dit pour insister, comme moi en français."
+   ],
+   [
+    "f",
+    "Moi, je suis ici."
+   ],
+   [
+    "z",
+    "Ben buradayım."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ben buradayım."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "moi"
+   ],
+   [
+    "z",
+    "ben"
+   ],
+   [
+    "fw",
+    "je suis ici"
+   ],
+   [
+    "z",
+    "buradayım"
+   ],
+   [
+    "f",
+    "À toi. Il est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ben buradayım."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Poser une question"
+   ],
+   [
+    "f",
+    "Pour poser une question, on garde la phrase, et on ajoute un petit mot à la fin."
+   ],
+   [
+    "f",
+    "Voici ce petit mot de question."
+   ],
+   [
+    "z",
+    "mı"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "mı"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il se met juste après le mot sur lequel porte la question. Écoute sa voyelle : un i sourd, sans sourire."
+   ],
+   [
+    "f",
+    "Il est ici ?"
+   ],
+   [
+    "z",
+    "O burada mı?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "O burada mı?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "o"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "burada"
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "mı"
+   ],
+   [
+    "f",
+    "Oui se dit :"
+   ],
+   [
+    "z",
+    "evet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "evet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Oui, il est ici."
+   ],
+   [
+    "z",
+    "Evet, o burada."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Evet, o burada."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Il est ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O burada mı?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Evet, o burada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Burada mı?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Aussi"
+   ],
+   [
+    "f",
+    "Pour dire aussi."
+   ],
+   [
+    "z",
+    "de"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "de"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il se place juste après la personne."
+   ],
+   [
+    "f",
+    "Moi aussi, je suis ici."
+   ],
+   [
+    "z",
+    "Ben de buradayım."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ben de buradayım."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "moi"
+   ],
+   [
+    "z",
+    "ben"
+   ],
+   [
+    "fw",
+    "aussi"
+   ],
+   [
+    "z",
+    "de"
+   ],
+   [
+    "fw",
+    "je suis ici"
+   ],
+   [
+    "z",
+    "buradayım"
+   ],
+   [
+    "f",
+    "Écoute bien. Après moi, aussi se dit comme ceci."
+   ],
+   [
+    "z",
+    "Ben de."
+   ],
+   [
+    "f",
+    "Après il, ou elle, il change un peu."
+   ],
+   [
+    "z",
+    "O da."
+   ],
+   [
+    "f",
+    "Le mot aussi suit les voyelles du mot qui le précède. Tu entendras souvent cette règle des voyelles, en turc."
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "z",
+    "O da burada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "O da burada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle aussi est ici ?"
+   ],
+   [
+    "z",
+    "O da burada mı?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O da burada mı?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Oui, moi aussi."
+   ],
+   [
+    "z",
+    "Evet, ben de."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Evet, ben de."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Moi aussi, je suis ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Ben de buradayım."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O da burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O da burada mı?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, moi aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Evet, ben de."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Tout ensemble"
+   ],
+   [
+    "f",
+    "On reprend les phrases de la leçon, dans le désordre. Réponds avant moi."
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Buradayım."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O burada mı?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ben buradayım."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O da burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, moi aussi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Evet, ben de."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Merhaba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Evet, o burada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Merhaba."
+   ],
+   [
+    "z",
+    "Merhaba. O burada mı?"
+   ],
+   [
+    "z",
+    "Evet, o burada. Ben de buradayım."
+   ],
+   [
+    "z",
+    "O da burada mı?"
+   ],
+   [
+    "z",
+    "Evet, ben de."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Merhaba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "z",
+    "Merhaba. O burada mı?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Il est ici ?"
+   ],
+   [
+    "z",
+    "Evet, o burada. Ben de buradayım."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est ici. Moi aussi, je suis ici."
+   ],
+   [
+    "z",
+    "O da burada mı?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici ?"
+   ],
+   [
+    "z",
+    "Evet, ben de."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, moi aussi."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en turc."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Merhaba."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O burada."
+   ],
+   [
+    "f",
+    "Moi, je suis ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Ben buradayım."
+   ],
+   [
+    "f",
+    "Oui, il est ici."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Evet, o burada."
+   ],
+   [
+    "f",
+    "Il est ici ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O burada mı?"
+   ],
+   [
+    "f",
+    "Moi aussi, je suis ici."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Ben de buradayım."
+   ],
+   [
+    "f",
+    "Elle aussi est ici ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O da burada mı?"
+   ],
+   [
+    "f",
+    "Oui, moi aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Evet, ben de."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire une dizaine de phrases en turc. Tu as fini la première leçon."
+   ],
+   [
+    "f",
+    "Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-1": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon deux. D'où venez-vous ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas dire d'où tu viens. Et tu vas découvrir la grande règle du turc : le verbe se met à la fin."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en turc avant moi."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ben buradayım."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O da burada mı?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Merhaba."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O burada mı?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O da burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Evet, o burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Le turc a trois paires de voyelles qui changent le sens d'un mot. Pour une oreille française, deux d'entre elles sont faciles, une est nouvelle."
+   ],
+   [
+    "f",
+    "Premièrement, le i. Le turc a un i clair, comme en français, avec un sourire. Et un i sourd : sans sourire, la bouche détendue, un peu comme un e très court."
+   ],
+   [
+    "f",
+    "La campagne : un i sourd."
+   ],
+   [
+    "z",
+    "kır"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La saleté : un i clair."
+   ],
+   [
+    "z",
+    "kir"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxièmement, le u. Le turc a les deux sons que tu connais : u, comme dans rue, et ou, comme dans roue. Deux mots peuvent ne différer que par là."
+   ],
+   [
+    "f",
+    "Trois : un u."
+   ],
+   [
+    "z",
+    "üç"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La pointe : un ou."
+   ],
+   [
+    "z",
+    "uç"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisièmement, le eu. Le turc a un o, comme dans pot, et un eu, comme dans feu."
+   ],
+   [
+    "f",
+    "Le lac : un eu."
+   ],
+   [
+    "z",
+    "göl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le but, au football : un o."
+   ],
+   [
+    "z",
+    "gol"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Aujourd'hui, on s'entraîne sur le i sourd et le i clair."
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends un i sourd, ou un i clair."
+   ],
+   [
+    "z",
+    "yakın"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un i sourd."
+   ],
+   [
+    "z",
+    "dil"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un i clair."
+   ],
+   [
+    "z",
+    "sarı"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un i sourd."
+   ],
+   [
+    "z",
+    "ılık"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un i sourd."
+   ],
+   [
+    "z",
+    "bin"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un i clair."
+   ],
+   [
+    "z",
+    "iki"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un i clair."
+   ],
+   [
+    "z",
+    "iyi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un i clair."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
+   ],
+   [
+    "sec",
+    "Venir de France"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : je viens."
+   ],
+   [
+    "z",
+    "geliyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "geliyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Là encore, la fin du mot dit qui parle."
+   ],
+   [
+    "f",
+    "La France se dit comme ceci. Et pour dire de France, on ajoute une petite fin. Écoute."
+   ],
+   [
+    "z",
+    "Fransa"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "Fransa'dan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "Fransa'dan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cette petite fin veut dire de, ou depuis."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "z",
+    "Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "de France"
+   ],
+   [
+    "z",
+    "Fransa'dan"
+   ],
+   [
+    "fw",
+    "je viens"
+   ],
+   [
+    "z",
+    "geliyorum"
+   ],
+   [
+    "f",
+    "Mot à mot : de France, je viens. Le verbe est à la fin. En turc, c'est presque toujours comme ça."
+   ],
+   [
+    "f",
+    "Moi, je viens de France."
+   ],
+   [
+    "z",
+    "Ben Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ben Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je viens de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Moi, je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Ben Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "De Turquie, il vient"
+   ],
+   [
+    "f",
+    "La Turquie, puis : de Turquie."
+   ],
+   [
+    "z",
+    "Türkiye"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "Türkiye'den"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "Türkiye'den"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu entends ? La petite fin a changé de voyelle. Elle suit les voyelles du mot. On en reparlera."
+   ],
+   [
+    "f",
+    "Il vient, elle vient : la fin du verbe disparaît."
+   ],
+   [
+    "z",
+    "geliyor"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "geliyor"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il vient de Turquie."
+   ],
+   [
+    "z",
+    "O Türkiye'den geliyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O Türkiye'den geliyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Istanbul, puis : d'Istanbul."
+   ],
+   [
+    "z",
+    "İstanbul"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "İstanbul'dan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "İstanbul'dan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle vient d'Istanbul."
+   ],
+   [
+    "z",
+    "O İstanbul'dan geliyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O İstanbul'dan geliyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle aussi vient de Turquie."
+   ],
+   [
+    "z",
+    "O da Türkiye'den geliyor."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O da Türkiye'den geliyor."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Il vient de Turquie."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Türkiye'den geliyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient d'Istanbul."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O İstanbul'dan geliyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle aussi vient de Turquie."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O da Türkiye'den geliyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "D'où ? Vous"
+   ],
+   [
+    "f",
+    "Pour demander d'où."
+   ],
+   [
+    "z",
+    "nereden"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "nereden"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin : la même que pour de France."
+   ],
+   [
+    "f",
+    "Et vous se dit :"
+   ],
+   [
+    "z",
+    "siz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "siz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En turc, on dit vous aux gens qu'on ne connaît pas : au serveur, au marchand, au passant. On le fera dans tout le module."
+   ],
+   [
+    "f",
+    "Vous venez :"
+   ],
+   [
+    "z",
+    "geliyorsunuz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "geliyorsunuz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la longue fin : elle veut dire vous."
+   ],
+   [
+    "f",
+    "Je, vous, il : écoute bien les trois fins."
+   ],
+   [
+    "z",
+    "geliyorum"
+   ],
+   [
+    "z",
+    "geliyorsunuz"
+   ],
+   [
+    "z",
+    "geliyor"
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "z",
+    "Nereden geliyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Nereden geliyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "d'où"
+   ],
+   [
+    "z",
+    "nereden"
+   ],
+   [
+    "fw",
+    "vous venez"
+   ],
+   [
+    "z",
+    "geliyorsunuz"
+   ],
+   [
+    "f",
+    "D'où d'abord, puis le verbe, toujours à la fin."
+   ],
+   [
+    "f",
+    "Il vient d'où ?"
+   ],
+   [
+    "z",
+    "O nereden geliyor?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O nereden geliyor?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Vous venez d'où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Nereden geliyorsunuz?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il vient d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O nereden geliyor?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Une question, et vous ?"
+   ],
+   [
+    "f",
+    "Vous venez de France ?"
+   ],
+   [
+    "z",
+    "Fransa'dan mı geliyorsunuz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Fransa'dan mı geliyorsunuz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Le petit mot de question vient juste après de France : la question porte sur ce mot-là."
+   ],
+   [
+    "f",
+    "Oui, je viens de France."
+   ],
+   [
+    "z",
+    "Evet, Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Evet, Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Pour renvoyer la question, un tout petit mot : et."
+   ],
+   [
+    "z",
+    "ya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et vous ?"
+   ],
+   [
+    "z",
+    "Ya siz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Ya siz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "et"
+   ],
+   [
+    "z",
+    "ya"
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "siz"
+   ],
+   [
+    "f",
+    "À toi. Vous venez de France ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Fransa'dan mı geliyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Oui, je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Evet, Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Et vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Ya siz?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous venez d'Istanbul ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "İstanbul'dan mı geliyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Bonjour ! Vous venez d'où ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Merhaba! Nereden geliyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je viens de France. Et vous ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Fransa'dan geliyorum. Ya siz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il vient de Turquie."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Türkiye'den geliyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O da burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Ben de Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il vient d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O nereden geliyor?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient d'Istanbul."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O İstanbul'dan geliyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous venez de France ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Fransa'dan mı geliyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Merhaba! Nereden geliyorsunuz?"
+   ],
+   [
+    "z",
+    "Fransa'dan geliyorum. Ya siz?"
+   ],
+   [
+    "z",
+    "Ben İstanbul'dan geliyorum."
+   ],
+   [
+    "z",
+    "O da İstanbul'dan mı geliyor?"
+   ],
+   [
+    "z",
+    "Evet, o da."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Merhaba! Nereden geliyorsunuz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour ! Vous venez d'où ?"
+   ],
+   [
+    "z",
+    "Fransa'dan geliyorum. Ya siz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de France. Et vous ?"
+   ],
+   [
+    "z",
+    "Ben İstanbul'dan geliyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je viens d'Istanbul."
+   ],
+   [
+    "z",
+    "O da İstanbul'dan mı geliyor?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi vient d'Istanbul ?"
+   ],
+   [
+    "z",
+    "Evet, o da."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, elle aussi."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en turc."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Fransa'dan geliyorum."
+   ],
+   [
+    "f",
+    "Moi, je viens de France."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Ben Fransa'dan geliyorum."
+   ],
+   [
+    "f",
+    "Elle vient d'Istanbul."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "O İstanbul'dan geliyor."
+   ],
+   [
+    "f",
+    "Oui, je viens de France."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Evet, Fransa'dan geliyorum."
+   ],
+   [
+    "f",
+    "Elle aussi vient de Turquie."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "O da Türkiye'den geliyor."
+   ],
+   [
+    "f",
+    "Il vient d'où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O nereden geliyor?"
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O da burada."
+   ],
+   [
+    "f",
+    "Oui, moi aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Evet, ben de."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon deux."
+   ],
+   [
+    "f",
+    "Demain, la leçon trois commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-2": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon trois. Où habitez-vous ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas dire où tu habites. Et tu vas apprendre une deuxième petite fin : à, ou dans."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en turc avant moi."
+   ],
+   [
+    "f",
+    "Il vient de Turquie."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Türkiye'den geliyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Evet, Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O nereden geliyor?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O da burada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Nereden geliyorsunuz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient d'Istanbul."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O İstanbul'dan geliyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi vient de Turquie."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O da Türkiye'den geliyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, le son u et le son ou."
+   ],
+   [
+    "f",
+    "Le turc a les deux sons que tu connais : u, comme dans rue, et ou, comme dans roue. Deux mots peuvent ne différer que par là."
+   ],
+   [
+    "f",
+    "Trois : un u."
+   ],
+   [
+    "z",
+    "üç"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La pointe : un ou."
+   ],
+   [
+    "z",
+    "uç"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends un u, ou un ou."
+   ],
+   [
+    "z",
+    "kül"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un u, comme dans rue."
+   ],
+   [
+    "z",
+    "okul"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un ou, comme dans roue."
+   ],
+   [
+    "z",
+    "kul"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un ou, comme dans roue."
+   ],
+   [
+    "z",
+    "dün"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un u, comme dans rue."
+   ],
+   [
+    "z",
+    "büyük"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un u, comme dans rue."
+   ],
+   [
+    "z",
+    "durak"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un ou, comme dans roue."
+   ],
+   [
+    "z",
+    "süt"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un u, comme dans rue."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "J'habite à Istanbul"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : j'habite."
+   ],
+   [
+    "z",
+    "oturuyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "oturuyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Istanbul, puis : à Istanbul."
+   ],
+   [
+    "z",
+    "İstanbul"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "İstanbul'da"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "İstanbul'da"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cette petite fin veut dire à, ou dans. Elle ressemble à celle de la leçon d'hier, sans le son final."
+   ],
+   [
+    "f",
+    "J'habite à Istanbul."
+   ],
+   [
+    "z",
+    "İstanbul'da oturuyorum."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "İstanbul'da oturuyorum."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "à Istanbul"
+   ],
+   [
+    "z",
+    "İstanbul'da"
+   ],
+   [
+    "fw",
+    "j'habite"
+   ],
+   [
+    "z",
+    "oturuyorum"
+   ],
+   [
+    "f",
+    "Mot à mot : à Istanbul, j'habite. Le verbe, à la fin."
+   ],
+   [
+    "f",
+    "Écoute la différence : d'Istanbul, puis à Istanbul."
+   ],
+   [
+    "z",
+    "İstanbul'dan"
+   ],
+   [
+    "z",
+    "İstanbul'da"
+   ],
+   [
+    "f",
+    "À toi. J'habite à Istanbul."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "İstanbul'da oturuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je viens d'Istanbul."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "İstanbul'dan geliyorum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Vous habitez, il habite"
+   ],
+   [
+    "f",
+    "Comme pour venir, la fin du verbe change."
+   ],
+   [
+    "f",
+    "Vous habitez :"
+   ],
+   [
+    "z",
+    "oturuyorsunuz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "oturuyorsunuz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il habite, elle habite :"
+   ],
+   [
+    "z",
+    "oturuyor"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "oturuyor"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je, vous, il : écoute bien les trois fins."
+   ],
+   [
+    "z",
+    "oturuyorum"
+   ],
+   [
+    "z",
+    "oturuyorsunuz"
+   ],
+   [
+    "z",
+    "oturuyor"
+   ],
+   [
+    "f",
+    "Moda est un quartier d'Istanbul, au bord de la mer. Écoute : Moda, puis à Moda."
+   ],
+   [
+    "z",
+    "Moda"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "Moda'da"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "Moda'da"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il habite à Moda."
+   ],
+   [
+    "z",
+    "O Moda'da oturuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O Moda'da oturuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle aussi habite à Moda."
+   ],
+   [
+    "z",
+    "O da Moda'da oturuyor."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O da Moda'da oturuyor."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Il habite à Moda."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Moda'da oturuyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle aussi habite à Moda."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O da Moda'da oturuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Vous habitez à Moda."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Moda'da oturuyorsunuz."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Où ?"
+   ],
+   [
+    "f",
+    "Pour demander où."
+   ],
+   [
+    "z",
+    "nerede"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "nerede"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin : c'est celle que tu viens d'apprendre."
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "z",
+    "Nerede oturuyorsunuz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Nerede oturuyorsunuz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "où"
+   ],
+   [
+    "z",
+    "nerede"
+   ],
+   [
+    "fw",
+    "vous habitez"
+   ],
+   [
+    "z",
+    "oturuyorsunuz"
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "z",
+    "O nerede oturuyor?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O nerede oturuyor?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Vous habitez à Istanbul ?"
+   ],
+   [
+    "z",
+    "İstanbul'da mı oturuyorsunuz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "İstanbul'da mı oturuyorsunuz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Le petit mot de question, juste après à Istanbul."
+   ],
+   [
+    "f",
+    "À toi. Vous habitez où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Nerede oturuyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O nerede oturuyor?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous habitez à Istanbul ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "İstanbul'da mı oturuyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "En France, ici"
+   ],
+   [
+    "f",
+    "Et en France :"
+   ],
+   [
+    "z",
+    "Fransa"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "Fransa'da"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "Fransa'da"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Moi, j'habite en France, et vous ?"
+   ],
+   [
+    "z",
+    "Ben Fransa'da oturuyorum, ya siz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Ben Fransa'da oturuyorum, ya siz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Il habite en France ?"
+   ],
+   [
+    "z",
+    "O Fransa'da mı oturuyor?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O Fransa'da mı oturuyor?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "J'habite ici."
+   ],
+   [
+    "z",
+    "Burada oturuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Burada oturuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ici, tu le connais déjà."
+   ],
+   [
+    "f",
+    "Oui, j'habite à Moda."
+   ],
+   [
+    "z",
+    "Evet, Moda'da oturuyorum."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Evet, Moda'da oturuyorum."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Moi, j'habite en France, et vous ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Ben Fransa'da oturuyorum, ya siz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il habite en France ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Fransa'da mı oturuyor?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "J'habite ici."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Burada oturuyorum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, j'habite à Moda."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Evet, Moda'da oturuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous habitez à Moda ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Moda'da mı oturuyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Moi aussi, j'habite à Istanbul."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Ben de İstanbul'da oturuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Moi, je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Ben Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "J'habite ici."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Burada oturuyorum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il habite ici."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O burada oturuyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il habite à Moda."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Moda'da oturuyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous venez d'Istanbul ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "İstanbul'dan mı geliyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Oui, j'habite à Moda."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Evet, Moda'da oturuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Merhaba! Nerede oturuyorsunuz?"
+   ],
+   [
+    "z",
+    "Moda'da oturuyorum. Ya siz?"
+   ],
+   [
+    "z",
+    "Ben Fransa'da oturuyorum."
+   ],
+   [
+    "z",
+    "Ya o? O nerede oturuyor?"
+   ],
+   [
+    "z",
+    "O da Moda'da oturuyor."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Merhaba! Nerede oturuyorsunuz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour ! Vous habitez où ?"
+   ],
+   [
+    "z",
+    "Moda'da oturuyorum. Ya siz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Moda. Et vous ?"
+   ],
+   [
+    "z",
+    "Ben Fransa'da oturuyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, j'habite en France."
+   ],
+   [
+    "z",
+    "Ya o? O nerede oturuyor?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et elle ? Elle habite où ?"
+   ],
+   [
+    "z",
+    "O da Moda'da oturuyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi habite à Moda."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en turc."
+   ],
+   [
+    "f",
+    "J'habite à Istanbul."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "İstanbul'da oturuyorum."
+   ],
+   [
+    "f",
+    "Il habite à Moda."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "O Moda'da oturuyor."
+   ],
+   [
+    "f",
+    "Oui, j'habite à Moda."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "Evet, Moda'da oturuyorum."
+   ],
+   [
+    "f",
+    "Elle aussi habite à Moda."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "O da Moda'da oturuyor."
+   ],
+   [
+    "f",
+    "Moi, j'habite en France, et vous ?"
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "Ben Fransa'da oturuyorum, ya siz?"
+   ],
+   [
+    "f",
+    "Il habite en France ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "O Fransa'da mı oturuyor?"
+   ],
+   [
+    "f",
+    "Elle aussi vient de Turquie."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "O da Türkiye'den geliyor."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Merhaba."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon trois."
+   ],
+   [
+    "f",
+    "Demain, la leçon quatre commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-3": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quatre. Je ne comprends pas."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire non, à dire que tu ne comprends pas, et à parler des langues."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en turc avant moi."
+   ],
+   [
+    "f",
+    "Oui, j'habite à Moda."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Evet, Moda'da oturuyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite ici."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Burada oturuyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Istanbul."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "İstanbul'da oturuyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Ben buradayım."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi vient de Turquie."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O da Türkiye'den geliyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Moda."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Moda'da oturuyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O nerede oturuyor?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, le son eu et le son o."
+   ],
+   [
+    "f",
+    "Le turc a un o, comme dans pot, et un eu, comme dans feu. Deux mots peuvent ne différer que par là."
+   ],
+   [
+    "f",
+    "Le lac : un eu."
+   ],
+   [
+    "z",
+    "göl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le but, au football : un o."
+   ],
+   [
+    "z",
+    "gol"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends un eu, ou un o."
+   ],
+   [
+    "z",
+    "son"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un o, comme dans pot."
+   ],
+   [
+    "z",
+    "ön"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un eu, comme dans feu."
+   ],
+   [
+    "z",
+    "çöp"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un eu, comme dans feu."
+   ],
+   [
+    "z",
+    "soğuk"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un o, comme dans pot."
+   ],
+   [
+    "z",
+    "köfte"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un eu, comme dans feu."
+   ],
+   [
+    "z",
+    "sözlük"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un eu, comme dans feu."
+   ],
+   [
+    "z",
+    "oda"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un o, comme dans pot."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Pardon"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : pardon."
+   ],
+   [
+    "z",
+    "affedersiniz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "affedersiniz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il sert aussi à dire excusez-moi, pour aborder quelqu'un."
+   ],
+   [
+    "f",
+    "Il est long. Écoute-le en morceaux, puis en entier."
+   ],
+   [
+    "z",
+    "af"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "feder"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "siniz"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "affedersiniz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "affedersiniz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À toi. Pardon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Affedersiniz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pardon, vous venez d'où ?"
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "Affedersiniz, nereden geliyorsunuz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "sec",
+    "Comprendre, ne pas"
+   ],
+   [
+    "f",
+    "Je comprends :"
+   ],
+   [
+    "z",
+    "anlıyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "anlıyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire ne pas, pas de petit mot devant le verbe. On glisse une petite syllabe au milieu du verbe."
+   ],
+   [
+    "f",
+    "Écoute : je comprends, puis je ne comprends pas."
+   ],
+   [
+    "z",
+    "anlıyorum"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "anlamıyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "anlamıyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au milieu, un petit son ma. C'est lui qui veut dire ne pas."
+   ],
+   [
+    "f",
+    "Pardon, je ne comprends pas."
+   ],
+   [
+    "z",
+    "Affedersiniz, anlamıyorum."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Affedersiniz, anlamıyorum."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "pardon"
+   ],
+   [
+    "z",
+    "affedersiniz"
+   ],
+   [
+    "fw",
+    "je ne comprends pas"
+   ],
+   [
+    "z",
+    "anlamıyorum"
+   ],
+   [
+    "f",
+    "Et non se dit :"
+   ],
+   [
+    "z",
+    "hayır"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "hayır"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il ne comprend pas."
+   ],
+   [
+    "z",
+    "O anlamıyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "O anlamıyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il ne comprend pas : la fin disparaît, comme pour il vient."
+   ],
+   [
+    "f",
+    "À toi. Pardon, je ne comprends pas."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Affedersiniz, anlamıyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il ne comprend pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O anlamıyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je ne comprends pas."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Hayır, anlamıyorum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Parler turc"
+   ],
+   [
+    "f",
+    "Je parle :"
+   ],
+   [
+    "z",
+    "konuşuyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "konuşuyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le français, la langue :"
+   ],
+   [
+    "z",
+    "Fransızca"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "Fransızca"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je parle français."
+   ],
+   [
+    "z",
+    "Fransızca konuşuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Fransızca konuşuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "le français"
+   ],
+   [
+    "z",
+    "Fransızca"
+   ],
+   [
+    "fw",
+    "je parle"
+   ],
+   [
+    "z",
+    "konuşuyorum"
+   ],
+   [
+    "f",
+    "Mot à mot : le français, je parle. Le verbe, toujours à la fin."
+   ],
+   [
+    "f",
+    "Et le turc, la langue que tu apprends."
+   ],
+   [
+    "z",
+    "Türkçe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "Türkçe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : je parle, puis je ne parle pas. Le même petit son, au milieu."
+   ],
+   [
+    "z",
+    "konuşuyorum"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "konuşmuyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "konuşmuyorum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Non, je ne parle pas turc."
+   ],
+   [
+    "z",
+    "Hayır, Türkçe konuşmuyorum."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Hayır, Türkçe konuşmuyorum."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "non"
+   ],
+   [
+    "z",
+    "hayır"
+   ],
+   [
+    "fw",
+    "le turc"
+   ],
+   [
+    "z",
+    "Türkçe"
+   ],
+   [
+    "fw",
+    "je ne parle pas"
+   ],
+   [
+    "z",
+    "konuşmuyorum"
+   ],
+   [
+    "f",
+    "Non, puis le verbe, avec ne pas à l'intérieur."
+   ],
+   [
+    "f",
+    "Elle parle turc."
+   ],
+   [
+    "z",
+    "O Türkçe konuşuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O Türkçe konuşuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle parle : la fin disparaît."
+   ],
+   [
+    "f",
+    "À toi. Je parle français."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Fransızca konuşuyorum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je ne parle pas turc."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Hayır, Türkçe konuşmuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle parle turc."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O Türkçe konuşuyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Vous comprenez ?"
+   ],
+   [
+    "f",
+    "Pour poser une question avec vous, on met un petit mot juste après le verbe."
+   ],
+   [
+    "f",
+    "Le voici."
+   ],
+   [
+    "z",
+    "musunuz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "musunuz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il porte la question, et sa fin veut dire vous."
+   ],
+   [
+    "f",
+    "Vous parlez français ?"
+   ],
+   [
+    "z",
+    "Fransızca konuşuyor musunuz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Fransızca konuşuyor musunuz?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "le français"
+   ],
+   [
+    "z",
+    "Fransızca"
+   ],
+   [
+    "fw",
+    "parler"
+   ],
+   [
+    "z",
+    "konuşuyor"
+   ],
+   [
+    "fw",
+    "petit mot de question pour vous"
+   ],
+   [
+    "z",
+    "musunuz"
+   ],
+   [
+    "f",
+    "Il parle français ?"
+   ],
+   [
+    "z",
+    "O Fransızca konuşuyor mu?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O Fransızca konuşuyor mu?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Avec il, ou elle, le petit mot de question est plus court."
+   ],
+   [
+    "f",
+    "À toi. Vous parlez français ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Fransızca konuşuyor musunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Vous comprenez le turc ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Türkçe anlıyor musunuz?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il parle français ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Fransızca konuşuyor mu?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Un peu"
+   ],
+   [
+    "f",
+    "Un peu :"
+   ],
+   [
+    "z",
+    "biraz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "biraz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Oui, je comprends un peu."
+   ],
+   [
+    "z",
+    "Evet, biraz anlıyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Evet, biraz anlıyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Oui, je comprends un peu."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Evet, biraz anlıyorum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je parle un peu turc."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Biraz Türkçe konuşuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle comprend un peu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O biraz anlıyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Pardon, je ne comprends pas."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Affedersiniz, anlamıyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Vous parlez turc ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Türkçe konuşuyor musunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Oui, un peu. Je parle français."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "Evet, biraz. Fransızca konuşuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il ne comprend pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "O anlamıyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il comprend le turc."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O Türkçe anlıyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle parle turc."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O Türkçe konuşuyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Nerede oturuyorsunuz?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il parle français ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Fransızca konuşuyor mu?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Affedersiniz, Fransızca konuşuyor musunuz?"
+   ],
+   [
+    "z",
+    "Hayır, Türkçe konuşmuyorum."
+   ],
+   [
+    "z",
+    "Türkçe anlıyor musunuz?"
+   ],
+   [
+    "z",
+    "Evet, biraz anlıyorum."
+   ],
+   [
+    "z",
+    "Biraz Türkçe konuşuyorum."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Affedersiniz, Fransızca konuşuyor musunuz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pardon, vous parlez français ?"
+   ],
+   [
+    "z",
+    "Hayır, Türkçe konuşmuyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je ne parle pas turc."
+   ],
+   [
+    "z",
+    "Türkçe anlıyor musunuz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous comprenez le turc ?"
+   ],
+   [
+    "z",
+    "Evet, biraz anlıyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je comprends un peu."
+   ],
+   [
+    "z",
+    "Biraz Türkçe konuşuyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je parle un peu turc."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en turc."
+   ],
+   [
+    "f",
+    "Pardon, je ne comprends pas."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "Affedersiniz, anlamıyorum."
+   ],
+   [
+    "f",
+    "Oui, je comprends un peu."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Evet, biraz anlıyorum."
+   ],
+   [
+    "f",
+    "Vous parlez français ?"
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "Fransızca konuşuyor musunuz?"
+   ],
+   [
+    "f",
+    "Je parle un peu turc."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Biraz Türkçe konuşuyorum."
+   ],
+   [
+    "f",
+    "Elle parle turc."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Türkçe konuşuyor."
+   ],
+   [
+    "f",
+    "Il parle français ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "O Fransızca konuşuyor mu?"
+   ],
+   [
+    "f",
+    "Il habite en France ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "O Fransa'da mı oturuyor?"
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Nereden geliyorsunuz?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quatre."
+   ],
+   [
+    "f",
+    "Demain, la leçon cinq commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-4": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon cinq. La famille."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas présenter ta famille. Et tu vas apprendre une petite fin qui veut dire mon, ou ma."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en turc avant moi."
+   ],
+   [
+    "f",
+    "Non, je ne parle pas turc."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Hayır, Türkçe konuşmuyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle parle turc."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "O Türkçe konuşuyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous comprenez le turc ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Türkçe anlıyor musunuz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Evet, Fransa'dan geliyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite en France ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "O Fransa'da mı oturuyor?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je parle français."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Fransızca konuşuyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je parle un peu turc."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Biraz Türkçe konuşuyorum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, une nouveauté : les voyelles claires et les voyelles sombres."
+   ],
+   [
+    "f",
+    "En turc, les voyelles d'un mot vont ensemble."
+   ],
+   [
+    "f",
+    "Soit des voyelles claires, à l'avant de la bouche, comme dans été, lit, feu, rue."
+   ],
+   [
+    "f",
+    "Soit des voyelles sombres, au fond de la bouche, comme dans pas, pot, roue, et le i sourd."
+   ],
+   [
+    "f",
+    "C'est pour ça que les petites fins changent de voyelle."
+   ],
+   [
+    "f",
+    "De Turquie : des voyelles claires."
+   ],
+   [
+    "z",
+    "Türkiye'den"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "De France : des voyelles sombres."
+   ],
+   [
+    "z",
+    "Fransa'dan"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends des voyelles claires, ou des voyelles sombres."
+   ],
+   [
+    "z",
+    "sokak"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Des voyelles sombres."
+   ],
+   [
+    "z",
+    "sütlü"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Des voyelles claires."
+   ],
+   [
+    "z",
+    "durak"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Des voyelles sombres."
+   ],
+   [
+    "z",
+    "lokanta"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Des voyelles sombres."
+   ],
+   [
+    "z",
+    "güzel"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Des voyelles claires."
+   ],
+   [
+    "z",
+    "evet"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Des voyelles claires."
+   ],
+   [
+    "z",
+    "peynir"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Des voyelles claires."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "C'est"
+   ],
+   [
+    "f",
+    "Premier mot nouveau, tout petit : ça."
+   ],
+   [
+    "z",
+    "bu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "bu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Suivi d'un mot, il veut dire : c'est, ou voici. Pas besoin du verbe être."
+   ],
+   [
+    "sec",
+    "Ma mère, mon père"
+   ],
+   [
+    "f",
+    "La mère se dit comme ceci. Et pour dire ma mère, on ajoute un petit son à la fin."
+   ],
+   [
+    "z",
+    "anne"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "annem"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "annem"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ce petit son veut dire mon, ou ma."
+   ],
+   [
+    "f",
+    "C'est ma mère."
+   ],
+   [
+    "z",
+    "Bu annem."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Bu annem."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ça"
+   ],
+   [
+    "z",
+    "bu"
+   ],
+   [
+    "fw",
+    "ma mère"
+   ],
+   [
+    "z",
+    "annem"
+   ],
+   [
+    "f",
+    "Le père, puis : mon père."
+   ],
+   [
+    "z",
+    "baba"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "babam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "babam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est mon père."
+   ],
+   [
+    "z",
+    "Bu babam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Bu babam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon père habite à Istanbul."
+   ],
+   [
+    "z",
+    "Babam İstanbul'da oturuyor."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Babam İstanbul'da oturuyor."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Ma mère vient de France."
+   ],
+   [
+    "z",
+    "Annem Fransa'dan geliyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Annem Fransa'dan geliyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. C'est ma mère."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Bu annem."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est mon père."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Bu babam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon père habite à Istanbul."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Babam İstanbul'da oturuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ma mère vient de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Annem Fransa'dan geliyor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Mon frère, ma sœur"
+   ],
+   [
+    "f",
+    "Frère ou sœur : un seul mot pour les deux. Puis : mon frère, ou ma sœur."
+   ],
+   [
+    "z",
+    "kardeş"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "kardeşim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "kardeşim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Après une consonne, la fin prend une petite voyelle de plus."
+   ],
+   [
+    "f",
+    "C'est mon frère."
+   ],
+   [
+    "z",
+    "Bu kardeşim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Bu kardeşim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ma sœur ne parle pas turc."
+   ],
+   [
+    "z",
+    "Kardeşim Türkçe konuşmuyor."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Kardeşim Türkçe konuşmuyor."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Elle ne parle pas : le petit son du milieu, et pas de fin."
+   ],
+   [
+    "f",
+    "À toi. C'est mon frère."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Bu kardeşim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma sœur ne parle pas turc."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Kardeşim Türkçe konuşmuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Ma femme, mon ami"
+   ],
+   [
+    "f",
+    "Ma femme, ou mon mari : là aussi, un seul mot."
+   ],
+   [
+    "z",
+    "eşim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "eşim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est ma femme."
+   ],
+   [
+    "z",
+    "Bu eşim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Bu eşim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon mari aussi est ici."
+   ],
+   [
+    "z",
+    "Eşim de burada."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Eşim de burada."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "L'ami, puis : mon ami."
+   ],
+   [
+    "z",
+    "arkadaş"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "z",
+    "arkadaşım"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "arkadaşım"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la petite voyelle de la fin : elle suit les voyelles du mot."
+   ],
+   [
+    "f",
+    "Mon ami habite à Moda."
+   ],
+   [
+    "z",
+    "Arkadaşım Moda'da oturuyor."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Arkadaşım Moda'da oturuyor."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. C'est ma femme."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Bu eşim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon mari aussi est ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Eşim de burada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami habite à Moda."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Arkadaşım Moda'da oturuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Qui ?"
+   ],
+   [
+    "f",
+    "Qui se dit :"
+   ],
+   [
+    "z",
+    "kim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "kim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est qui ?"
+   ],
+   [
+    "z",
+    "Bu kim?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Bu kim?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ça"
+   ],
+   [
+    "z",
+    "bu"
+   ],
+   [
+    "fw",
+    "qui"
+   ],
+   [
+    "z",
+    "kim"
+   ],
+   [
+    "f",
+    "À toi. C'est qui ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Bu kim?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon frère est ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Kardeşim burada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami vient de France."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Arkadaşım Fransa'dan geliyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "C'est mon ami."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Bu arkadaşım."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma sœur ne parle pas turc."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Kardeşim Türkçe konuşmuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ma mère habite en France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Annem Fransa'da oturuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "C'est qui ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Bu kim?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon père aussi parle français."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Babam da Fransızca konuşuyor."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je parle un peu turc."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Biraz Türkçe konuşuyorum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "C'est ma femme."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "Bu eşim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon mari aussi est ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Eşim de burada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "Merhaba! Bu kim?"
+   ],
+   [
+    "z",
+    "Bu annem. O Fransa'dan geliyor."
+   ],
+   [
+    "z",
+    "O Türkçe konuşuyor mu?"
+   ],
+   [
+    "z",
+    "Hayır, biraz."
+   ],
+   [
+    "z",
+    "Babam İstanbul'da oturuyor."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Merhaba! Bu kim?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour ! C'est qui ?"
+   ],
+   [
+    "z",
+    "Bu annem. O Fransa'dan geliyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est ma mère. Elle vient de France."
+   ],
+   [
+    "z",
+    "O Türkçe konuşuyor mu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle parle turc ?"
+   ],
+   [
+    "z",
+    "Hayır, biraz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, un peu."
+   ],
+   [
+    "z",
+    "Babam İstanbul'da oturuyor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon père habite à Istanbul."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en turc."
+   ],
+   [
+    "f",
+    "C'est ma mère."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Bu annem."
+   ],
+   [
+    "f",
+    "C'est qui ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Bu kim?"
+   ],
+   [
+    "f",
+    "C'est ma femme."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Bu eşim."
+   ],
+   [
+    "f",
+    "Ma mère vient de France."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "Annem Fransa'dan geliyor."
+   ],
+   [
+    "f",
+    "Mon ami habite à Moda."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "Arkadaşım Moda'da oturuyor."
+   ],
+   [
+    "f",
+    "Mon mari aussi est ici."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Eşim de burada."
+   ],
+   [
+    "f",
+    "Pardon, je ne comprends pas."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "Affedersiniz, anlamıyorum."
+   ],
+   [
+    "f",
+    "Il habite à Moda."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "O Moda'da oturuyor."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon cinq."
+   ],
+   [
+    "f",
+    "Demain, la leçon six commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ]
+ },
+ "vocab": {
+  "0-0-0": [
+   {
+    "fr": "bonjour",
+    "tgt": "merhaba"
+   },
+   {
+    "fr": "ici",
+    "tgt": "burada"
+   },
+   {
+    "fr": "je suis ici",
+    "tgt": "buradayım"
+   }
+  ],
+  "0-0-1": [
+   {
+    "fr": "de France",
+    "tgt": "Fransa'dan"
+   },
+   {
+    "fr": "de Turquie",
+    "tgt": "Türkiye'den"
+   },
+   {
+    "fr": "d'Istanbul",
+    "tgt": "İstanbul'dan"
+   },
+   {
+    "fr": "je viens",
+    "tgt": "geliyorum"
+   },
+   {
+    "fr": "vous venez",
+    "tgt": "geliyorsunuz"
+   },
+   {
+    "fr": "il vient",
+    "tgt": "geliyor"
+   }
+  ],
+  "0-0-2": [
+   {
+    "fr": "j'habite",
+    "tgt": "oturuyorum"
+   },
+   {
+    "fr": "vous habitez",
+    "tgt": "oturuyorsunuz"
+   },
+   {
+    "fr": "il habite",
+    "tgt": "oturuyor"
+   },
+   {
+    "fr": "à Istanbul",
+    "tgt": "İstanbul'da"
+   },
+   {
+    "fr": "à Moda",
+    "tgt": "Moda'da"
+   },
+   {
+    "fr": "en France",
+    "tgt": "Fransa'da"
+   }
+  ],
+  "0-0-3": [
+   {
+    "fr": "pardon",
+    "tgt": "affedersiniz"
+   },
+   {
+    "fr": "je comprends",
+    "tgt": "anlıyorum"
+   },
+   {
+    "fr": "je ne comprends pas",
+    "tgt": "anlamıyorum"
+   },
+   {
+    "fr": "le turc",
+    "tgt": "Türkçe"
+   },
+   {
+    "fr": "le français",
+    "tgt": "Fransızca"
+   },
+   {
+    "fr": "je parle",
+    "tgt": "konuşuyorum"
+   }
+  ],
+  "0-0-4": [
+   {
+    "fr": "ma mère",
+    "tgt": "annem"
+   },
+   {
+    "fr": "mon père",
+    "tgt": "babam"
+   },
+   {
+    "fr": "mon frère",
+    "tgt": "kardeşim"
+   },
+   {
+    "fr": "ma femme",
+    "tgt": "eşim"
+   },
+   {
+    "fr": "mon ami",
+    "tgt": "arkadaşım"
+   },
+   {
+    "fr": "pardon",
+    "tgt": "affedersiniz"
+   }
+  ]
  }
 }
