@@ -1,979 +1,5 @@
 {
  "notes": {
-  "0-0-0": [
-   {
-    "words": [
-     [
-      "bienvenue",
-      "أَهْلًا"
-     ],
-     [
-      "et aisance",
-      "وَسَهْلًا"
-     ],
-     [
-      "à",
-      "فِي"
-     ],
-     [
-      "Amman",
-      "عَمَّانَ"
-     ]
-    ],
-    "note": "Pour accueillir quelqu'un, on utilise une formule figée de deux mots. Bienvenue se dit « ahlan wa-sahlan ».",
-    "say": {
-     "ahlan wa-sahlan": "أَهْلًا وَسَهْلًا"
-    }
-   },
-   {
-    "words": [
-     [
-      "matin",
-      "صَبَاحُ"
-     ],
-     [
-      "du bien",
-      "الْخَيْرِ"
-     ],
-     [
-      "mon nom",
-      "اِسْمِي"
-     ],
-     [
-      "Karim",
-      "كَرِيمٌ"
-     ]
-    ],
-    "note": "Pour se présenter, on dit simplement mon nom, puis son prénom. Mon nom se dit « ismī ».",
-    "say": {
-     "ismī": "اِسْمِي"
-    }
-   },
-   {
-    "words": [
-     [
-      "j'apprends",
-      "أَتَعَلَّمُ"
-     ],
-     [
-      "l'arabe",
-      "الْعَرَبِيَّةَ"
-     ]
-    ],
-    "note": "Le verbe contient déjà le sujet, on ne dit pas je à part. J'apprends se dit « ataʿallamu ».",
-    "say": {
-     "ataʿallamu": "أَتَعَلَّمُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "l'arabe",
-      "الْعَرَبِيَّةُ"
-     ],
-     [
-      "langue",
-      "لُغَةٌ"
-     ],
-     [
-      "belle",
-      "جَمِيلَةٌ"
-     ]
-    ],
-    "note": "L'adjectif se place après le nom. Une belle langue se dit « lughatun jamīlatun ».",
-    "say": {
-     "lughatun jamīlatun": "لُغَةٌ جَمِيلَةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "Amman",
-      "عَمَّانُ"
-     ],
-     [
-      "ville",
-      "مَدِينَةٌ"
-     ],
-     [
-      "grande",
-      "كَبِيرَةٌ"
-     ]
-    ],
-    "note": "Le petit son n à la fin du mot marque un nom indéfini, comme un ou une. Ville se dit « madīnatun ».",
-    "say": {
-     "madīnatun": "مَدِينَةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "la citadelle",
-      "الْقَلْعَةُ"
-     ],
-     [
-      "là-bas",
-      "هُنَاكَ"
-     ]
-    ],
-    "note": "On place là-bas juste après le nom, sans verbe. Là-bas se dit « hunāka ».",
-    "say": {
-     "hunāka": "هُنَاكَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "soir",
-      "مَسَاءُ"
-     ],
-     [
-      "du bien",
-      "الْخَيْرِ"
-     ],
-     [
-      "petit mot d'appel",
-      "يَا"
-     ],
-     [
-      "Leïla",
-      "لَيْلَى"
-     ]
-    ],
-    "note": "Pour dire bonsoir, on souhaite un soir de bien. Bonsoir se dit « masāʾu al-khayri ».",
-    "say": {
-     "masāʾu al-khayri": "مَسَاءُ الْخَيْرِ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le temps",
-      "الْجَوُّ"
-     ],
-     [
-      "beau",
-      "جَمِيلٌ"
-     ],
-     [
-      "à",
-      "فِي"
-     ],
-     [
-      "Amman",
-      "عَمَّانَ"
-     ]
-    ],
-    "note": "Pour parler du temps qu'il fait, on dit littéralement l'air est beau. Le temps se dit « al-jawwu ».",
-    "say": {
-     "al-jawwu": "الْجَوُّ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le livre",
-      "الْكِتَابُ"
-     ],
-     [
-      "ici",
-      "هُنَا"
-     ]
-    ],
-    "note": "L'article s'accroche au début du nom, comme le en français. Le livre se dit « al-kitābu ».",
-    "say": {
-     "al-kitābu": "الْكِتَابُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "jusqu'à",
-      "إِلَى"
-     ],
-     [
-      "la rencontre",
-      "اللِّقَاءِ"
-     ],
-     [
-      "petit mot d'appel",
-      "يَا"
-     ],
-     [
-      "Karim",
-      "كَرِيمُ"
-     ]
-    ],
-    "note": "Pour appeler quelqu'un, on place un petit mot juste avant son prénom. Ce petit mot se dit « yā ».",
-    "say": {
-     "yā": "يَا"
-    }
-   }
-  ],
-  "0-0-1": [
-   {
-    "words": [
-     [
-      "je",
-      "أَنَا"
-     ],
-     [
-      "étudiant",
-      "طَالِبٌ"
-     ],
-     [
-      "à",
-      "فِي"
-     ],
-     [
-      "Amman",
-      "عَمَّانَ"
-     ]
-    ],
-    "note": "Au présent, l'arabe n'utilise pas de verbe être. On dit simplement moi étudiant. Je se dit « anā ».",
-    "say": {
-     "anā": "أَنَا"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "أَنَا"
-     ],
-     [
-      "fatigué",
-      "مُتْعَبٌ"
-     ]
-    ],
-    "note": "Fatigué se dit « mutʿabun ». Une femme ajoute un petit son a à la fin du mot.",
-    "say": {
-     "mutʿabun": "مُتْعَبٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "l'hôtel",
-      "الْفُنْدُقُ"
-     ],
-     [
-      "proche",
-      "قَرِيبٌ"
-     ],
-     [
-      "de",
-      "مِنْ"
-     ],
-     [
-      "milieu",
-      "وَسَطِ"
-     ],
-     [
-      "de la ville",
-      "الْمَدِينَةِ"
-     ]
-    ],
-    "note": "Le centre-ville se dit littéralement le milieu de la ville. Proche de se dit « qarībun min ».",
-    "say": {
-     "qarībun min": "قَرِيبٌ مِنْ"
-    }
-   },
-   {
-    "words": [
-     [
-      "la chambre",
-      "الْغُرْفَةُ"
-     ],
-     [
-      "propre",
-      "نَظِيفَةٌ"
-     ]
-    ],
-    "note": "Chambre est un mot féminin, alors l'adjectif prend aussi la finale féminine. Propre se dit ici « naẓīfatun ».",
-    "say": {
-     "naẓīfatun": "نَظِيفَةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "employé",
-      "مُوَظَّفُ"
-     ],
-     [
-      "de l'hôtel",
-      "الْفُنْدُقِ"
-     ],
-     [
-      "gentil",
-      "لَطِيفٌ"
-     ]
-    ],
-    "note": "On colle les deux noms sans mot pour de, et seul le second prend l'article. Employé se dit « muwaẓẓafu ».",
-    "say": {
-     "muwaẓẓafu": "مُوَظَّفُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le petit-déjeuner",
-      "الْفُطُورُ"
-     ],
-     [
-      "délicieux",
-      "لَذِيذٌ"
-     ]
-    ],
-    "note": "Délicieux est un mot très utile au restaurant. Il se dit « ladhīdhun ».",
-    "say": {
-     "ladhīdhun": "لَذِيذٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "أَنَا"
-     ],
-     [
-      "dans",
-      "فِي"
-     ],
-     [
-      "l'hôtel",
-      "الْفُنْدُقِ"
-     ]
-    ],
-    "note": "Ici non plus, pas de verbe être. On dit moi dans l'hôtel. Dans se dit « fī ».",
-    "say": {
-     "fī": "فِي"
-    }
-   },
-   {
-    "words": [
-     [
-      "prix",
-      "سِعْرُ"
-     ],
-     [
-      "de la chambre",
-      "الْغُرْفَةِ"
-     ],
-     [
-      "raisonnable",
-      "مُنَاسِبٌ"
-     ]
-    ],
-    "note": "Le prix se dit « siʿru ». On le place juste devant la chose dont on parle.",
-    "say": {
-     "siʿru": "سِعْرُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "أَنَا"
-     ],
-     [
-      "Sami",
-      "سَامِي"
-     ],
-     [
-      "de",
-      "مِنْ"
-     ],
-     [
-      "Paris",
-      "بَارِيسَ"
-     ]
-    ],
-    "note": "Pour dire d'où l'on vient, on utilise le petit mot de. De se dit « min ».",
-    "say": {
-     "min": "مِنْ"
-    }
-   },
-   {
-    "words": [
-     [
-      "l'ascenseur",
-      "الْمِصْعَدُ"
-     ],
-     [
-      "là-bas",
-      "هُنَاكَ"
-     ]
-    ],
-    "note": "L'ascenseur se dit « al-miṣʿadu ». Le mot vient du verbe monter.",
-    "say": {
-     "al-miṣʿadu": "الْمِصْعَدُ"
-    }
-   }
-  ],
-  "0-0-2": [
-   {
-    "words": [
-     [
-      "milieu",
-      "وَسَطُ"
-     ],
-     [
-      "de la ville",
-      "الْمَدِينَةِ"
-     ],
-     [
-      "bondé",
-      "مُزْدَحِمٌ"
-     ]
-    ],
-    "note": "Bondé se dit « muzdaḥimun ». On l'entend souvent en ville aux heures de pointe.",
-    "say": {
-     "muzdaḥimun": "مُزْدَحِمٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le thé",
-      "الشَّايُ"
-     ],
-     [
-      "chaud",
-      "سَاخِنٌ"
-     ]
-    ],
-    "note": "Devant certaines consonnes, le l de l'article disparaît et la consonne se double. Le thé se dit « ash-shāyu ».",
-    "say": {
-     "ash-shāyu": "الشَّايُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le café",
-      "الْقَهْوَةُ"
-     ],
-     [
-      "chaude",
-      "سَاخِنَةٌ"
-     ],
-     [
-      "aussi",
-      "أَيْضًا"
-     ]
-    ],
-    "note": "Café est féminin en arabe. Chaud devient donc « sākhinatun ».",
-    "say": {
-     "sākhinatun": "سَاخِنَةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "la rue",
-      "الشَّارِعُ"
-     ],
-     [
-      "longue",
-      "طَوِيلٌ"
-     ]
-    ],
-    "note": "Rue est masculin en arabe, donc l'adjectif reste au masculin. Long se dit « ṭawīlun ».",
-    "say": {
-     "ṭawīlun": "طَوِيلٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le marché",
-      "السُّوقُ"
-     ],
-     [
-      "ouvert",
-      "مَفْتُوحٌ"
-     ]
-    ],
-    "note": "Devant le son s, l'article se fond aussi dans le mot. Le marché se dit « as-sūqu ».",
-    "say": {
-     "as-sūqu": "السُّوقُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le restaurant",
-      "الْمَطْعَمُ"
-     ],
-     [
-      "petit",
-      "صَغِيرٌ"
-     ]
-    ],
-    "note": "Devant le son m, on entend bien le l de l'article. Le restaurant se dit « al-maṭʿamu ».",
-    "say": {
-     "al-maṭʿamu": "الْمَطْعَمُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le pain",
-      "الْخُبْزُ"
-     ],
-     [
-      "frais",
-      "طَازَجٌ"
-     ]
-    ],
-    "note": "Le pain accompagne chaque repas en Jordanie. Le pain se dit « al-khubzu ».",
-    "say": {
-     "al-khubzu": "الْخُبْزُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le houmous",
-      "الْحُمُّصُ"
-     ],
-     [
-      "délicieux",
-      "لَذِيذٌ"
-     ]
-    ],
-    "note": "Le mot houmous veut d'abord dire pois chiches en arabe. Le houmous se dit « al-ḥummuṣu ».",
-    "say": {
-     "al-ḥummuṣu": "الْحُمُّصُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "les falafels",
-      "الْفَلَافِلُ"
-     ],
-     [
-      "bon marché",
-      "رَخِيصَةٌ"
-     ]
-    ],
-    "note": "Les falafels sont vus comme un pluriel de choses, et l'adjectif prend la finale féminine. Bon marché se dit « rakhīṣatun ».",
-    "say": {
-     "rakhīṣatun": "رَخِيصَةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "la nuit",
-      "اللَّيْلُ"
-     ],
-     [
-      "calme",
-      "هَادِئٌ"
-     ]
-    ],
-    "note": "Devant le son l, l'article se fond et on entend un l double. La nuit se dit « al-laylu ».",
-    "say": {
-     "al-laylu": "اللَّيْلُ"
-    }
-   }
-  ],
-  "0-0-3": [
-   {
-    "words": [
-     [
-      "il",
-      "هُوَ"
-     ],
-     [
-      "chauffeur",
-      "سَائِقُ"
-     ],
-     [
-      "de taxi",
-      "تَاكْسِي"
-     ]
-    ],
-    "note": "Pour il, on dit « huwa ». Ensuite vient directement le métier, sans verbe être.",
-    "say": {
-     "huwa": "هُوَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "هِيَ"
-     ],
-     [
-      "professeure",
-      "مُعَلِّمَةٌ"
-     ]
-    ],
-    "note": "Pour elle, on dit « hiya ». Le métier prend la finale féminine en a.",
-    "say": {
-     "hiya": "هِيَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "أَنْتَ"
-     ],
-     [
-      "gentil",
-      "لَطِيفٌ"
-     ]
-    ],
-    "note": "L'arabe a deux tu, un pour un homme et un pour une femme. Pour un homme, on dit « anta ».",
-    "say": {
-     "anta": "أَنْتَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "أَنْتِ"
-     ],
-     [
-      "gentille",
-      "لَطِيفَةٌ"
-     ],
-     [
-      "petit mot d'appel",
-      "يَا"
-     ],
-     [
-      "Leïla",
-      "لَيْلَى"
-     ]
-    ],
-    "note": "Quand on parle à une femme, le tu finit par un son i. On dit « anti ».",
-    "say": {
-     "anti": "أَنْتِ"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "أَنَا"
-     ],
-     [
-      "pressé",
-      "مُسْتَعْجِلٌ"
-     ]
-    ],
-    "note": "Pressé se dit « mustaʿjilun ». Une femme dirait le même mot avec un son a à la fin.",
-    "say": {
-     "mustaʿjilun": "مُسْتَعْجِلٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "هِيَ"
-     ],
-     [
-      "de",
-      "مِنْ"
-     ],
-     [
-      "Amman",
-      "عَمَّانَ"
-     ]
-    ],
-    "note": "Amman commence par un son de gorge propre à l'arabe. On dit « ʿammāna ».",
-    "say": {
-     "ʿammāna": "عَمَّانَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "هِيَ"
-     ],
-     [
-      "dans",
-      "فِي"
-     ],
-     [
-      "rue",
-      "شَارِعِ"
-     ],
-     [
-      "Rainbow",
-      "الرَّيْنْبُو"
-     ]
-    ],
-    "note": "On dit rue puis le nom, sans mot pour de. Rue se dit « shāriʿi ».",
-    "say": {
-     "shāriʿi": "شَارِعِ"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "أَنْتِ"
-     ],
-     [
-      "en retard",
-      "مُتَأَخِّرَةٌ"
-     ],
-     [
-      "petit mot d'appel",
-      "يَا"
-     ],
-     [
-      "Rania",
-      "رَانِيَا"
-     ]
-    ],
-    "note": "Comme on parle à une femme, en retard prend la finale féminine. On dit « mutaʾakhkhiratun ».",
-    "say": {
-     "mutaʾakhkhiratun": "مُتَأَخِّرَةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "أَنَا"
-     ],
-     [
-      "prêt",
-      "جَاهِزٌ"
-     ]
-    ],
-    "note": "Prêt se dit « jāhizun ». C'est un mot très courant pour dire qu'on peut partir.",
-    "say": {
-     "jāhizun": "جَاهِزٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le taxi",
-      "التَّاكْسِي"
-     ],
-     [
-      "jaune",
-      "أَصْفَرُ"
-     ]
-    ],
-    "note": "Les couleurs ont une forme bien à elles. Jaune se dit « aṣfaru ».",
-    "say": {
-     "aṣfaru": "أَصْفَرُ"
-    }
-   }
-  ],
-  "0-0-4": [
-   {
-    "words": [
-     [
-      "il",
-      "هُوَ"
-     ],
-     [
-      "jordanien",
-      "أُرْدُنِيٌّ"
-     ],
-     [
-      "et elle",
-      "وَهِيَ"
-     ],
-     [
-      "jordanienne",
-      "أُرْدُنِيَّةٌ"
-     ]
-    ],
-    "note": "Pour passer au féminin, on ajoute un son a à la fin. Jordanienne se dit « urduniyyatun ».",
-    "say": {
-     "urduniyyatun": "أُرْدُنِيَّةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "Karim",
-      "كَرِيمٌ"
-     ],
-     [
-      "étudiant",
-      "طَالِبٌ"
-     ],
-     [
-      "et Leïla",
-      "وَلَيْلَى"
-     ],
-     [
-      "étudiante",
-      "طَالِبَةٌ"
-     ]
-    ],
-    "note": "Le mot et se colle au mot qui suit. Il se dit « wa ».",
-    "say": {
-     "wa": "وَ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le café",
-      "الْمَقْهَى"
-     ],
-     [
-      "petit",
-      "صَغِيرٌ"
-     ]
-    ],
-    "note": "Ici, café désigne le lieu, pas la boisson. Le café où l'on s'assoit se dit « al-maqhā ».",
-    "say": {
-     "al-maqhā": "الْمَقْهَى"
-    }
-   },
-   {
-    "words": [
-     [
-      "la ville",
-      "الْمَدِينَةُ"
-     ],
-     [
-      "belle",
-      "جَمِيلَةٌ"
-     ]
-    ],
-    "note": "Ville est féminin, alors belle prend la finale a. Belle se dit « jamīlatun ».",
-    "say": {
-     "jamīlatun": "جَمِيلَةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le professeur",
-      "الْمُعَلِّمُ"
-     ],
-     [
-      "français",
-      "فَرَنْسِيٌّ"
-     ]
-    ],
-    "note": "Français se forme comme jordanien, avec un son i à la fin. On dit « faransiyyun ».",
-    "say": {
-     "faransiyyun": "فَرَنْسِيٌّ"
-    }
-   },
-   {
-    "words": [
-     [
-      "la professeure",
-      "الْمُعَلِّمَةُ"
-     ],
-     [
-      "française",
-      "فَرَنْسِيَّةٌ"
-     ]
-    ],
-    "note": "Le nom et l'adjectif prennent tous les deux la finale féminine. La professeure se dit « al-muʿallimatu ».",
-    "say": {
-     "al-muʿallimatu": "الْمُعَلِّمَةُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "le serveur",
-      "النَّادِلُ"
-     ],
-     [
-      "rapide",
-      "سَرِيعٌ"
-     ]
-    ],
-    "note": "Devant le son n, le l de l'article se fond. Le serveur se dit « an-nādilu ».",
-    "say": {
-     "an-nādilu": "النَّادِلُ"
-    }
-   },
-   {
-    "words": [
-     [
-      "la serveuse",
-      "النَّادِلَةُ"
-     ],
-     [
-      "rapide",
-      "سَرِيعَةٌ"
-     ],
-     [
-      "aussi",
-      "أَيْضًا"
-     ]
-    ],
-    "note": "Aussi se dit « ayḍan ». On le place à la fin de la phrase.",
-    "say": {
-     "ayḍan": "أَيْضًا"
-    }
-   },
-   {
-    "words": [
-     [
-      "l'appartement",
-      "الشَّقَّةُ"
-     ],
-     [
-      "neuf",
-      "جَدِيدَةٌ"
-     ]
-    ],
-    "note": "Appartement est féminin en arabe. Neuf devient donc « jadīdatun ».",
-    "say": {
-     "jadīdatun": "جَدِيدَةٌ"
-    }
-   },
-   {
-    "words": [
-     [
-      "rue",
-      "شَارِعُ"
-     ],
-     [
-      "Rainbow",
-      "الرَّيْنْبُو"
-     ],
-     [
-      "beau",
-      "جَمِيلٌ"
-     ],
-     [
-      "très",
-      "جِدًّا"
-     ],
-     [
-      "dans",
-      "فِي"
-     ],
-     [
-      "le soir",
-      "الْمَسَاءِ"
-     ]
-    ],
-    "note": "Très se place après l'adjectif, pas avant. Très se dit « jiddan ».",
-    "say": {
-     "jiddan": "جِدًّا"
-    }
-   }
-  ],
   "0-0-5": [
    {
     "words": [
@@ -13283,11 +12309,11 @@
   "0-0-2": null,
   "0-0-3": null,
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Il est jordanien, elle est jordanienne. — هُوَ أُرْدُنِيٌّ وَهِيَ <b>أُرْدُنِيَّةٌ</b>.",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, au présent, il n'y a pas de verbe être : « ana talibun », mot à mot moi, étudiant, veut dire je suis étudiant. Deuxièmement, le, la, les se disent avec un petit mot collé au nom : « al-kitab », le livre. Devant certains sons, il se fond dans le son suivant : on dit « ash-shams », le soleil. Troisièmement, les pronoms : « ana, anta, anti, huwa, hiya », je, tu pour un homme, tu pour une femme, il, elle. Quatrièmement, le féminin se reconnaît souvent à sa fin : « Talib », étudiant, devient « taliba », étudiante. Enfin, l'adjectif s'accorde aussi : « huwa urduniyyun wa hiya urduniyyatun », il est jordanien, et elle est jordanienne.",
-   "exampleRo": "Huwa urduniyyun wa-hiya urduniyyatun.",
-   "lit": "lui · jordanien · [et] · elle · jordanienne"
+   "title": "Ce que tu sais déjà sur les phrases arabes",
+   "example": "Nous n'allons pas à l'hôtel. — نَحْنُ <b>لَا</b> نَذْهَبْ إِلَى الْفُنْدُقْ.",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, au présent, pas de verbe être. Je suis de France se dit « anā min Faransā », mot à mot moi, de France. Deuxièmement, il y a deux façons de dire tu : « anta » à un homme, « anti » à une femme. Troisièmement, le début du verbe dit qui parle : « adhhab », je vais, « tadhhab », tu vas, « yadhhab », il va, « nadhhab », nous allons. À une femme, le verbe s'allonge à la fin : « tadhhabīn ». Quatrièmement, pour poser une question, on met un petit mot au début : « hal anta min Faransā ? », tu es de France ? Et pour dire ne pas, on met « lā » devant le verbe : « lā adhhab », je ne vais pas. Enfin, le petit mot le se colle au nom, et parfois se fond dans le son suivant : « al-funduq », l'hôtel, mais « as-sūq », le souk.",
+   "exampleRo": "Naḥnu lā nadhhab ilā l-funduq.",
+   "lit": "nous · ne pas · nous allons · vers · l'hôtel"
   },
   "0-0-5": null,
   "0-0-6": null,
@@ -13322,5 +12348,7227 @@
    "exampleRo": "Shāyun bi-n-naʿnāʿi min faḍlika.",
    "lit": "thé · avec · [la] menthe · de · faveur-de-toi"
   }
+ },
+ "scripts": {
+  "0-0-0": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon un. Bonjour !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases."
+   ],
+   [
+    "f",
+    "Quand tu entends de l'arabe, répète à voix haute pendant le silence."
+   ],
+   [
+    "f",
+    "Quand je te demande de traduire, essaie de répondre en arabe avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+   ],
+   [
+    "sec",
+    "Bonjour, je"
+   ],
+   [
+    "f",
+    "Premier mot : bonjour."
+   ],
+   [
+    "z",
+    "مَرْحَبًا",
+    "marḥaban"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "مَرْحَبًا",
+    "marḥaban"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le dit à tout le monde, à toute heure de la journée."
+   ],
+   [
+    "f",
+    "Deuxième mot : je."
+   ],
+   [
+    "z",
+    "أَنَا",
+    "anā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَنَا",
+    "anā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire de, un petit mot."
+   ],
+   [
+    "z",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La France."
+   ],
+   [
+    "z",
+    "فَرَنْسَا",
+    "Faransā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "فَرَنْسَا",
+    "Faransā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : le r est roulé, comme en espagnol."
+   ],
+   [
+    "f",
+    "En arabe, pas besoin de verbe être. On dit simplement : moi, de France."
+   ],
+   [
+    "f",
+    "Je suis de France."
+   ],
+   [
+    "z",
+    "أَنَا مِنْ فَرَنْسَا.",
+    "Anā min Faransā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَنَا مِنْ فَرَنْسَا.",
+    "Anā min Faransā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "أَنَا",
+    "anā"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "fw",
+    "France"
+   ],
+   [
+    "z",
+    "فَرَنْسَا",
+    "Faransā"
+   ],
+   [
+    "f",
+    "Et voilà : je suis de France."
+   ],
+   [
+    "f",
+    "À toi. Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مَرْحَبًا.",
+    "Marḥaban."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَنَا.",
+    "Anā."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنَا مِنْ فَرَنْسَا.",
+    "Anā min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Il, elle"
+   ],
+   [
+    "f",
+    "Pour dire il."
+   ],
+   [
+    "z",
+    "هُوَ",
+    "huwa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "هُوَ",
+    "huwa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et pour dire elle."
+   ],
+   [
+    "z",
+    "هِيَ",
+    "hiya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "هِيَ",
+    "hiya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est de France."
+   ],
+   [
+    "z",
+    "هُوَ مِنْ فَرَنْسَا.",
+    "Huwa min Faransā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هُوَ مِنْ فَرَنْسَا.",
+    "Huwa min Faransā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "هُوَ",
+    "huwa"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "fw",
+    "France"
+   ],
+   [
+    "z",
+    "فَرَنْسَا",
+    "Faransā"
+   ],
+   [
+    "f",
+    "Elle est de France."
+   ],
+   [
+    "z",
+    "هِيَ مِنْ فَرَنْسَا.",
+    "Hiya min Faransā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هِيَ مِنْ فَرَنْسَا.",
+    "Hiya min Faransā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu remarques ? Je, il, elle : toujours pas de verbe être."
+   ],
+   [
+    "f",
+    "À toi. Elle est de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هِيَ مِنْ فَرَنْسَا.",
+    "Hiya min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هُوَ مِنْ فَرَنْسَا.",
+    "Huwa min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنَا مِنْ فَرَنْسَا.",
+    "Anā min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Deux façons de dire tu"
+   ],
+   [
+    "f",
+    "En arabe, il y a deux façons de dire tu. Une pour parler à un homme, une pour parler à une femme."
+   ],
+   [
+    "f",
+    "À un homme, on dit :"
+   ],
+   [
+    "z",
+    "أَنْتَ",
+    "anta"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَنْتَ",
+    "anta"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin : un petit a."
+   ],
+   [
+    "f",
+    "À une femme, on dit :"
+   ],
+   [
+    "z",
+    "أَنْتِ",
+    "anti"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَنْتِ",
+    "anti"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cette fois, la fin est un petit i."
+   ],
+   [
+    "f",
+    "Dans ces leçons, quand je dis tu, c'est à un homme. Quand on parle à une femme, je le dis avant la phrase : à une femme."
+   ],
+   [
+    "f",
+    "Et je te fais parler comme un homme. Quand une femme dit autrement, je le préciserai aussi."
+   ],
+   [
+    "f",
+    "À toi. Tu es de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنْتَ مِنْ فَرَنْسَا.",
+    "Anta min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنْتِ مِنْ فَرَنْسَا.",
+    "Anti min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هِيَ مِنْ فَرَنْسَا.",
+    "Hiya min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Poser une question"
+   ],
+   [
+    "f",
+    "Pour poser une question, on garde la phrase, et on met un petit mot tout au début."
+   ],
+   [
+    "f",
+    "Voici ce petit mot de question."
+   ],
+   [
+    "z",
+    "هَلْ",
+    "hal"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "هَلْ",
+    "hal"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu es de France ?"
+   ],
+   [
+    "z",
+    "هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+    "Hal anta min Faransā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+    "Hal anta min Faransā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "هَلْ",
+    "hal"
+   ],
+   [
+    "f",
+    "tu, à un homme"
+   ],
+   [
+    "z",
+    "أَنْتَ",
+    "anta"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "fw",
+    "France"
+   ],
+   [
+    "z",
+    "فَرَنْسَا",
+    "Faransā"
+   ],
+   [
+    "f",
+    "C'est comme un est-ce que, au début de la phrase."
+   ],
+   [
+    "f",
+    "À une femme : tu es de France ?"
+   ],
+   [
+    "z",
+    "هَلْ أَنْتِ مِنْ فَرَنْسَا؟",
+    "Hal anti min Faransā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَلْ أَنْتِ مِنْ فَرَنْسَا؟",
+    "Hal anti min Faransā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et à une femme, seul le tu change."
+   ],
+   [
+    "f",
+    "À toi. Tu es de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+    "Hal anta min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ أَنْتِ مِنْ فَرَنْسَا؟",
+    "Hal anti min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ هُوَ مِنْ فَرَنْسَا؟",
+    "Hal huwa min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ هِيَ مِنْ فَرَنْسَا؟",
+    "Hal hiya min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Oui"
+   ],
+   [
+    "f",
+    "Pour répondre oui :"
+   ],
+   [
+    "z",
+    "نَعَمْ",
+    "naʿam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "نَعَمْ",
+    "naʿam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le son du milieu : il se serre au fond de la gorge."
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "z",
+    "نَعَمْ، أَنَا مِنْ فَرَنْسَا.",
+    "Naʿam, anā min Faransā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "نَعَمْ، أَنَا مِنْ فَرَنْسَا.",
+    "Naʿam, anā min Faransā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "oui"
+   ],
+   [
+    "z",
+    "نَعَمْ",
+    "naʿam"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "أَنَا",
+    "anā"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "fw",
+    "France"
+   ],
+   [
+    "z",
+    "فَرَنْسَا",
+    "Faransā"
+   ],
+   [
+    "f",
+    "Oui, elle est de France."
+   ],
+   [
+    "z",
+    "نَعَمْ، هِيَ مِنْ فَرَنْسَا.",
+    "Naʿam, hiya min Faransā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "نَعَمْ، هِيَ مِنْ فَرَنْسَا.",
+    "Naʿam, hiya min Faransā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Oui, je suis de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَعَمْ، أَنَا مِنْ فَرَنْسَا.",
+    "Naʿam, anā min Faransā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, elle est de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَعَمْ، هِيَ مِنْ فَرَنْسَا.",
+    "Naʿam, hiya min Faransā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Bonjour, tu es de France ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "مَرْحَبًا، هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+    "Marḥaban, hal anta min Faransā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, il est de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَعَمْ، هُوَ مِنْ فَرَنْسَا.",
+    "Naʿam, huwa min Faransā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "مَرْحَبًا، هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+    "Marḥaban, hal anta min Faransā?"
+   ],
+   [
+    "z",
+    "نَعَمْ، أَنَا مِنْ فَرَنْسَا. هَلْ أَنْتِ مِنْ فَرَنْسَا؟",
+    "Naʿam, anā min Faransā. Hal anti min Faransā?"
+   ],
+   [
+    "z",
+    "نَعَمْ، أَنَا مِنْ فَرَنْسَا. هَلْ هُوَ مِنْ فَرَنْسَا؟",
+    "Naʿam, anā min Faransā. Hal huwa min Faransā?"
+   ],
+   [
+    "z",
+    "نَعَمْ، هُوَ مِنْ فَرَنْسَا.",
+    "Naʿam, huwa min Faransā."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "مَرْحَبًا، هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+    "Marḥaban, hal anta min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, tu es de France ?"
+   ],
+   [
+    "z",
+    "نَعَمْ، أَنَا مِنْ فَرَنْسَا. هَلْ أَنْتِ مِنْ فَرَنْسَا؟",
+    "Naʿam, anā min Faransā. Hal anti min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France. Tu es de France ?"
+   ],
+   [
+    "z",
+    "نَعَمْ، أَنَا مِنْ فَرَنْسَا. هَلْ هُوَ مِنْ فَرَنْسَا؟",
+    "Naʿam, anā min Faransā. Hal huwa min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France. Il est de France ?"
+   ],
+   [
+    "z",
+    "نَعَمْ، هُوَ مِنْ فَرَنْسَا.",
+    "Naʿam, huwa min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est de France."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en arabe."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "مَرْحَبًا.",
+    "Marḥaban."
+   ],
+   [
+    "f",
+    "Il est de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هُوَ مِنْ فَرَنْسَا.",
+    "Huwa min Faransā."
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نَعَمْ، أَنَا مِنْ فَرَنْسَا.",
+    "Naʿam, anā min Faransā."
+   ],
+   [
+    "f",
+    "À une femme : tu es de France ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ أَنْتِ مِنْ فَرَنْسَا؟",
+    "Hal anti min Faransā?"
+   ],
+   [
+    "f",
+    "Tu es de France ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+    "Hal anta min Faransā?"
+   ],
+   [
+    "f",
+    "Elle est de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هِيَ مِنْ فَرَنْسَا.",
+    "Hiya min Faransā."
+   ],
+   [
+    "f",
+    "Oui, elle est de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نَعَمْ، هِيَ مِنْ فَرَنْسَا.",
+    "Naʿam, hiya min Faransā."
+   ],
+   [
+    "f",
+    "Bonjour, tu es de France ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "مَرْحَبًا، هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+    "Marḥaban, hal anta min Faransā?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire une dizaine de phrases en arabe. Tu as fini la première leçon."
+   ],
+   [
+    "f",
+    "Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-1": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon deux. D'où viens-tu ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire d'où tu viens, et à dire non."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en arabe avant moi."
+   ],
+   [
+    "f",
+    "Il est de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هُوَ مِنْ فَرَنْسَا.",
+    "Huwa min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَعَمْ، أَنَا مِنْ فَرَنْسَا.",
+    "Naʿam, anā min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, elle est de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَعَمْ، هِيَ مِنْ فَرَنْسَا.",
+    "Naʿam, hiya min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مَرْحَبًا.",
+    "Marḥaban."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+    "Hal anta min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ هُوَ مِنْ فَرَنْسَا؟",
+    "Hal huwa min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ أَنْتِ مِنْ فَرَنْسَا؟",
+    "Hal anti min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. L'arabe a des sons que le français n'a pas. Deux mots peuvent ne différer que par eux."
+   ],
+   [
+    "f",
+    "Premièrement, le h serré et le h léger."
+   ],
+   [
+    "f",
+    "Le h serré se souffle en serrant le fond de la gorge, comme pour embuer une vitre. Le h léger est un simple souffle."
+   ],
+   [
+    "f",
+    "L'état, avec le h serré."
+   ],
+   [
+    "z",
+    "حَالْ",
+    "ḥāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La cardamome, avec le h léger."
+   ],
+   [
+    "z",
+    "هَالْ",
+    "hāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxièmement, le son serré de la gorge."
+   ],
+   [
+    "f",
+    "On serre le fond de la gorge, et la voix passe quand même, un peu étranglée. Sans lui, on entend juste un petit arrêt, ou rien."
+   ],
+   [
+    "f",
+    "Le travail, avec le son serré."
+   ],
+   [
+    "z",
+    "عَمَلْ",
+    "ʿamal"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "L'espoir, sans le son serré."
+   ],
+   [
+    "z",
+    "أَمَلْ",
+    "amal"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisièmement, les sons épais."
+   ],
+   [
+    "f",
+    "Pour un son épais, la langue se creuse et le son devient sourd et profond. Il assombrit la voyelle qui suit. Le son clair, lui, est comme en français."
+   ],
+   [
+    "f",
+    "Les figues, avec un son clair."
+   ],
+   [
+    "z",
+    "تِينْ",
+    "tīn"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La boue, avec un son épais."
+   ],
+   [
+    "z",
+    "طِينْ",
+    "ṭīn"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Quatrièmement, le k du fond de la gorge."
+   ],
+   [
+    "f",
+    "Le k du fond se fait tout au fond de la bouche, presque dans la gorge. Il sonne plus sourd que le k ordinaire."
+   ],
+   [
+    "f",
+    "Le cœur, avec le k du fond."
+   ],
+   [
+    "z",
+    "قَلْبْ",
+    "qalb"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le chien, avec le k ordinaire."
+   ],
+   [
+    "z",
+    "كَلْبْ",
+    "kalb"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Aujourd'hui, on s'entraîne sur le h serré et le h léger."
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends le h serré, ou le h léger."
+   ],
+   [
+    "z",
+    "حَلِيبْ",
+    "ḥalīb"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "مُهِمّ",
+    "muhimm"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "لَحْمْ",
+    "laḥm"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "زَهْرَة",
+    "zahra"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "رِيحْ",
+    "rīḥ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "مِلْحْ",
+    "milḥ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h serré."
+   ],
+   [
+    "z",
+    "فَهْدْ",
+    "fahd"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
+   ],
+   [
+    "sec",
+    "Français, française"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : français."
+   ],
+   [
+    "z",
+    "فَرَنْسِيّ",
+    "faransī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "فَرَنْسِيّ",
+    "faransī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيّ.",
+    "Anā faransī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيّ.",
+    "Anā faransī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "أَنَا",
+    "anā"
+   ],
+   [
+    "fw",
+    "français"
+   ],
+   [
+    "z",
+    "فَرَنْسِيّ",
+    "faransī"
+   ],
+   [
+    "f",
+    "Toujours pas de verbe être : moi, français."
+   ],
+   [
+    "f",
+    "Au féminin, on ajoute un petit son a à la fin. Française :"
+   ],
+   [
+    "z",
+    "فَرَنْسِيَّة",
+    "faransiyya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "فَرَنْسِيَّة",
+    "faransiyya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيَّة.",
+    "Anā faransiyya."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيَّة.",
+    "Anā faransiyya."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu entends ? Seule la fin change."
+   ],
+   [
+    "f",
+    "À toi. Je suis français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيّ.",
+    "Anā faransī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيَّة.",
+    "Anā faransiyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هِيَ فَرَنْسِيَّة.",
+    "Hiya faransiyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هُوَ فَرَنْسِيّ.",
+    "Huwa faransī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Non"
+   ],
+   [
+    "f",
+    "Pour dire non :"
+   ],
+   [
+    "z",
+    "لَا",
+    "lā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "لَا",
+    "lā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Non, je suis français."
+   ],
+   [
+    "z",
+    "لَا، أَنَا فَرَنْسِيّ.",
+    "Lā, anā faransī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "لَا، أَنَا فَرَنْسِيّ.",
+    "Lā, anā faransī."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "non"
+   ],
+   [
+    "z",
+    "لَا",
+    "lā"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "أَنَا",
+    "anā"
+   ],
+   [
+    "fw",
+    "français"
+   ],
+   [
+    "z",
+    "فَرَنْسِيّ",
+    "faransī"
+   ],
+   [
+    "f",
+    "À toi. Non, je suis français."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا، أَنَا فَرَنْسِيّ.",
+    "Lā, anā faransī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, elle est française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "لَا، هِيَ فَرَنْسِيَّة.",
+    "Lā, hiya faransiyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Amman et la Jordanie"
+   ],
+   [
+    "f",
+    "Amman, la capitale de la Jordanie."
+   ],
+   [
+    "z",
+    "عَمَّانْ",
+    "ʿAmmān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "عَمَّانْ",
+    "ʿAmmān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le premier son se serre au fond de la gorge. C'est le son serré entendu tout à l'heure."
+   ],
+   [
+    "f",
+    "Il est d'Amman."
+   ],
+   [
+    "z",
+    "هُوَ مِنْ عَمَّانْ.",
+    "Huwa min ʿAmmān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هُوَ مِنْ عَمَّانْ.",
+    "Huwa min ʿAmmān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "هُوَ",
+    "huwa"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "fw",
+    "Amman"
+   ],
+   [
+    "z",
+    "عَمَّانْ",
+    "ʿAmmān"
+   ],
+   [
+    "f",
+    "Jordanien :"
+   ],
+   [
+    "z",
+    "أُرْدُنِيّ",
+    "urdunī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أُرْدُنِيّ",
+    "urdunī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et jordanienne :"
+   ],
+   [
+    "z",
+    "أُرْدُنِيَّة",
+    "urduniyya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أُرْدُنِيَّة",
+    "urduniyya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Même petit a à la fin, pour le féminin."
+   ],
+   [
+    "f",
+    "Elle est jordanienne."
+   ],
+   [
+    "z",
+    "هِيَ أُرْدُنِيَّة.",
+    "Hiya urduniyya."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هِيَ أُرْدُنِيَّة.",
+    "Hiya urduniyya."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Elle est jordanienne."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هِيَ أُرْدُنِيَّة.",
+    "Hiya urduniyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es jordanien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ أَنْتَ أُرْدُنِيّ؟",
+    "Hal anta urdunī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es jordanienne ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ أَنْتِ أُرْدُنِيَّة؟",
+    "Hal anti urduniyya?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La Jordanie."
+   ],
+   [
+    "z",
+    "الْأُرْدُنّ",
+    "al-Urdunn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْأُرْدُنّ",
+    "al-Urdunn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le petit son du début : il veut dire le ou la. Beaucoup de noms de pays le prennent."
+   ],
+   [
+    "f",
+    "Devant le ou la, le petit mot de prend un a à la fin, pour bien lier les mots :"
+   ],
+   [
+    "z",
+    "مِنَ",
+    "mina"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "مِنَ",
+    "mina"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle est de Jordanie."
+   ],
+   [
+    "z",
+    "هِيَ مِنَ الْأُرْدُنّ.",
+    "Hiya mina l-Urdunn."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هِيَ مِنَ الْأُرْدُنّ.",
+    "Hiya mina l-Urdunn."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "elle"
+   ],
+   [
+    "z",
+    "هِيَ",
+    "hiya"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "مِنَ",
+    "mina"
+   ],
+   [
+    "fw",
+    "la Jordanie"
+   ],
+   [
+    "z",
+    "الْأُرْدُنّ",
+    "al-Urdunn"
+   ],
+   [
+    "f",
+    "À toi. Elle est de Jordanie."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هِيَ مِنَ الْأُرْدُنّ.",
+    "Hiya mina l-Urdunn."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis de Jordanie."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنَا مِنَ الْأُرْدُنّ.",
+    "Anā mina l-Urdunn."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Et, d'où viens-tu ?"
+   ],
+   [
+    "f",
+    "Pour dire et, un tout petit mot. Il se colle au mot qui suit."
+   ],
+   [
+    "z",
+    "وَ",
+    "wa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "وَ",
+    "wa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est jordanien et elle est française."
+   ],
+   [
+    "z",
+    "هُوَ أُرْدُنِيّ وَهِيَ فَرَنْسِيَّة.",
+    "Huwa urdunī wa-hiya faransiyya."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هُوَ أُرْدُنِيّ وَهِيَ فَرَنْسِيَّة.",
+    "Huwa urdunī wa-hiya faransiyya."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "هُوَ",
+    "huwa"
+   ],
+   [
+    "fw",
+    "jordanien"
+   ],
+   [
+    "z",
+    "أُرْدُنِيّ",
+    "urdunī"
+   ],
+   [
+    "fw",
+    "et"
+   ],
+   [
+    "z",
+    "وَ",
+    "wa"
+   ],
+   [
+    "fw",
+    "elle"
+   ],
+   [
+    "z",
+    "هِيَ",
+    "hiya"
+   ],
+   [
+    "fw",
+    "française"
+   ],
+   [
+    "z",
+    "فَرَنْسِيَّة",
+    "faransiyya"
+   ],
+   [
+    "f",
+    "Maintenant, la question. Où se dit :"
+   ],
+   [
+    "z",
+    "أَيْنَ",
+    "ayna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَيْنَ",
+    "ayna"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour demander d'où quelqu'un vient, on dit : de où, toi ?"
+   ],
+   [
+    "f",
+    "Tu viens d'où ?"
+   ],
+   [
+    "z",
+    "مِنْ أَيْنَ أَنْتَ؟",
+    "Min ayna anta?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مِنْ أَيْنَ أَنْتَ؟",
+    "Min ayna anta?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "fw",
+    "où"
+   ],
+   [
+    "z",
+    "أَيْنَ",
+    "ayna"
+   ],
+   [
+    "f",
+    "tu, à un homme"
+   ],
+   [
+    "z",
+    "أَنْتَ",
+    "anta"
+   ],
+   [
+    "f",
+    "À une femme : tu viens d'où ?"
+   ],
+   [
+    "z",
+    "مِنْ أَيْنَ أَنْتِ؟",
+    "Min ayna anti?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مِنْ أَيْنَ أَنْتِ؟",
+    "Min ayna anti?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et à une femme, seul le tu change."
+   ],
+   [
+    "f",
+    "À toi. Tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مِنْ أَيْنَ أَنْتَ؟",
+    "Min ayna anta?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مِنْ أَيْنَ أَنْتِ؟",
+    "Min ayna anti?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مِنْ أَيْنَ هِيَ؟",
+    "Min ayna hiya?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu es jordanien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ أَنْتَ أُرْدُنِيّ؟",
+    "Hal anta urdunī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est jordanien et elle est française."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هُوَ أُرْدُنِيّ وَهِيَ فَرَنْسِيَّة.",
+    "Huwa urdunī wa-hiya faransiyya."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je suis jordanien."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنَا أُرْدُنِيّ.",
+    "Anā urdunī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مِنْ أَيْنَ أَنْتِ؟",
+    "Min ayna anti?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je suis de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا، أَنَا مِنْ فَرَنْسَا.",
+    "Lā, anā min Faransā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيَّة.",
+    "Anā faransiyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. مِنْ أَيْنَ أَنْتَ؟",
+    "Marḥaban. Min ayna anta?"
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيّ. وَأَنْتِ؟",
+    "Anā faransī. Wa-anti?"
+   ],
+   [
+    "z",
+    "أَنَا أُرْدُنِيَّة. أَنَا مِنْ عَمَّانْ.",
+    "Anā urduniyya. Anā min ʿAmmān."
+   ],
+   [
+    "z",
+    "هَلْ هِيَ فَرَنْسِيَّة؟",
+    "Hal hiya faransiyya?"
+   ],
+   [
+    "z",
+    "لَا، هِيَ أُرْدُنِيَّة.",
+    "Lā, hiya urduniyya."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. مِنْ أَيْنَ أَنْتَ؟",
+    "Marḥaban. Min ayna anta?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu viens d'où ?"
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيّ. وَأَنْتِ؟",
+    "Anā faransī. Wa-anti?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis français. Et toi ?"
+   ],
+   [
+    "z",
+    "أَنَا أُرْدُنِيَّة. أَنَا مِنْ عَمَّانْ.",
+    "Anā urduniyya. Anā min ʿAmmān."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis jordanienne. Je suis d'Amman."
+   ],
+   [
+    "z",
+    "هَلْ هِيَ فَرَنْسِيَّة؟",
+    "Hal hiya faransiyya?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est française ?"
+   ],
+   [
+    "z",
+    "لَا، هِيَ أُرْدُنِيَّة.",
+    "Lā, hiya urduniyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, elle est jordanienne."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en arabe."
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيّ.",
+    "Anā faransī."
+   ],
+   [
+    "f",
+    "Tu viens d'où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "مِنْ أَيْنَ أَنْتَ؟",
+    "Min ayna anta?"
+   ],
+   [
+    "f",
+    "Il est d'Amman."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هُوَ مِنْ عَمَّانْ.",
+    "Huwa min ʿAmmān."
+   ],
+   [
+    "f",
+    "Tu es jordanien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ أَنْتَ أُرْدُنِيّ؟",
+    "Hal anta urdunī?"
+   ],
+   [
+    "f",
+    "Il est jordanien et elle est française."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "هُوَ أُرْدُنِيّ وَهِيَ فَرَنْسِيَّة.",
+    "Huwa urdunī wa-hiya faransiyya."
+   ],
+   [
+    "f",
+    "Elle est de Jordanie."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هِيَ مِنَ الْأُرْدُنّ.",
+    "Hiya mina l-Urdunn."
+   ],
+   [
+    "f",
+    "Il est de France ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ هُوَ مِنْ فَرَنْسَا؟",
+    "Hal huwa min Faransā?"
+   ],
+   [
+    "f",
+    "Bonjour, tu es de France ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "مَرْحَبًا، هَلْ أَنْتَ مِنْ فَرَنْسَا؟",
+    "Marḥaban, hal anta min Faransā?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon deux."
+   ],
+   [
+    "f",
+    "Demain, la leçon trois commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-2": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon trois. Où habites-tu ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu habites. Et tu vas découvrir comment le verbe arabe dit qui parle."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en arabe avant moi."
+   ],
+   [
+    "f",
+    "À une femme : tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "مِنْ أَيْنَ أَنْتِ؟",
+    "Min ayna anti?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es jordanien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ أَنْتَ أُرْدُنِيّ؟",
+    "Hal anta urdunī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est de Jordanie."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هِيَ مِنَ الْأُرْدُنّ.",
+    "Hiya mina l-Urdunn."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ هُوَ مِنْ فَرَنْسَا؟",
+    "Hal huwa min Faransā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيَّة.",
+    "Anā faransiyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est d'Amman."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هُوَ مِنْ عَمَّانْ.",
+    "Huwa min ʿAmmān."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est jordanien et elle est française."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هُوَ أُرْدُنِيّ وَهِيَ فَرَنْسِيَّة.",
+    "Huwa urdunī wa-hiya faransiyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, le son serré de la gorge."
+   ],
+   [
+    "f",
+    "On serre le fond de la gorge, et la voix passe quand même, un peu étranglée. Sans lui, on entend juste un petit arrêt, ou rien."
+   ],
+   [
+    "f",
+    "Le travail, avec le son serré."
+   ],
+   [
+    "z",
+    "عَمَلْ",
+    "ʿamal"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "L'espoir, sans le son serré."
+   ],
+   [
+    "z",
+    "أَمَلْ",
+    "amal"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends le son serré, ou non."
+   ],
+   [
+    "z",
+    "مَلْعَبْ",
+    "malʿab"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son serré."
+   ],
+   [
+    "z",
+    "جَامِعَة",
+    "jāmiʿa"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son serré."
+   ],
+   [
+    "z",
+    "أَرْضْ",
+    "arḍ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son serré."
+   ],
+   [
+    "z",
+    "عَيْنْ",
+    "ʿayn"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son serré."
+   ],
+   [
+    "z",
+    "بَعِيدْ",
+    "baʿīd"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son serré."
+   ],
+   [
+    "z",
+    "رَأْسْ",
+    "raʾs"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son serré."
+   ],
+   [
+    "z",
+    "مَاءْ",
+    "māʾ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pas de son serré."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "J'habite à Paris"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : j'habite."
+   ],
+   [
+    "z",
+    "أَسْكُنْ",
+    "askun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَسْكُنْ",
+    "askun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le petit son a, au début du verbe, veut dire je. Pas besoin de dire je à part."
+   ],
+   [
+    "f",
+    "Pour dire à, ou dans, un petit mot."
+   ],
+   [
+    "z",
+    "فِي",
+    "fī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "فِي",
+    "fī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Paris, à l'arabe."
+   ],
+   [
+    "z",
+    "بَارِيسْ",
+    "Bārīs"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "بَارِيسْ",
+    "Bārīs"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "L'arabe n'a pas de son p : on dit b."
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي بَارِيسْ.",
+    "Askun fī Bārīs."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي بَارِيسْ.",
+    "Askun fī Bārīs."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "j'habite"
+   ],
+   [
+    "z",
+    "أَسْكُنْ",
+    "askun"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "فِي",
+    "fī"
+   ],
+   [
+    "fw",
+    "Paris"
+   ],
+   [
+    "z",
+    "بَارِيسْ",
+    "Bārīs"
+   ],
+   [
+    "f",
+    "À toi. J'habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي بَارِيسْ.",
+    "Askun fī Bārīs."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite en France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي فَرَنْسَا.",
+    "Askun fī Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Amman."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي عَمَّانْ.",
+    "Askun fī ʿAmmān."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Tu habites, il habite"
+   ],
+   [
+    "f",
+    "Pour dire tu habites, à un homme, le début du verbe change."
+   ],
+   [
+    "z",
+    "تَسْكُنْ",
+    "taskun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "تَسْكُنْ",
+    "taskun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire il habite, le début change encore."
+   ],
+   [
+    "z",
+    "يَسْكُنْ",
+    "yaskun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "يَسْكُنْ",
+    "yaskun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute bien le début du verbe. Je, tu, il :"
+   ],
+   [
+    "z",
+    "أَسْكُنْ",
+    "askun"
+   ],
+   [
+    "z",
+    "تَسْكُنْ",
+    "taskun"
+   ],
+   [
+    "z",
+    "يَسْكُنْ",
+    "yaskun"
+   ],
+   [
+    "f",
+    "Le Caire."
+   ],
+   [
+    "z",
+    "الْقَاهِرَة",
+    "al-Qāhira"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْقَاهِرَة",
+    "al-Qāhira"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore le petit son du début, qui veut dire le."
+   ],
+   [
+    "f",
+    "Il habite au Caire."
+   ],
+   [
+    "z",
+    "يَسْكُنْ فِي الْقَاهِرَة.",
+    "Yaskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "يَسْكُنْ فِي الْقَاهِرَة.",
+    "Yaskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il habite"
+   ],
+   [
+    "z",
+    "يَسْكُنْ",
+    "yaskun"
+   ],
+   [
+    "fw",
+    "à"
+   ],
+   [
+    "z",
+    "فِي",
+    "fī"
+   ],
+   [
+    "fw",
+    "Le Caire"
+   ],
+   [
+    "z",
+    "الْقَاهِرَة",
+    "al-Qāhira"
+   ],
+   [
+    "f",
+    "Tu habites à Amman ?"
+   ],
+   [
+    "z",
+    "هَلْ تَسْكُنْ فِي عَمَّانْ؟",
+    "Hal taskun fī ʿAmmān?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَلْ تَسْكُنْ فِي عَمَّانْ؟",
+    "Hal taskun fī ʿAmmān?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour la question, toujours le petit mot du début."
+   ],
+   [
+    "f",
+    "À toi. Tu habites à Amman ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تَسْكُنْ فِي عَمَّانْ؟",
+    "Hal taskun fī ʿAmmān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Paris ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ يَسْكُنْ فِي بَارِيسْ؟",
+    "Hal yaskun fī Bārīs?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, j'habite à Amman."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَعَمْ، أَسْكُنْ فِي عَمَّانْ.",
+    "Naʿam, askun fī ʿAmmān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Où habites-tu ?"
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنْ؟",
+    "Ayna taskun?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنْ؟",
+    "Ayna taskun?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Où se met au début."
+   ],
+   [
+    "f",
+    "À une femme, le verbe s'allonge à la fin. Écoute :"
+   ],
+   [
+    "z",
+    "تَسْكُنِينْ",
+    "taskunīn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "تَسْكُنِينْ",
+    "taskunīn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنِينْ؟",
+    "Ayna taskunīn?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنِينْ؟",
+    "Ayna taskunīn?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "où"
+   ],
+   [
+    "z",
+    "أَيْنَ",
+    "ayna"
+   ],
+   [
+    "f",
+    "tu habites, à une femme"
+   ],
+   [
+    "z",
+    "تَسْكُنِينْ",
+    "taskunīn"
+   ],
+   [
+    "f",
+    "À toi. Tu habites où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنْ؟",
+    "Ayna taskun?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنِينْ؟",
+    "Ayna taskunīn?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu habites à Paris ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تَسْكُنِينْ فِي بَارِيسْ؟",
+    "Hal taskunīn fī Bārīs?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Elle habite, aussi"
+   ],
+   [
+    "f",
+    "Pour dire elle habite, on dit comme pour tu, à un homme. C'est la même forme."
+   ],
+   [
+    "f",
+    "Elle habite à Amman."
+   ],
+   [
+    "z",
+    "تَسْكُنْ فِي عَمَّانْ.",
+    "Taskun fī ʿAmmān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "تَسْكُنْ فِي عَمَّانْ.",
+    "Taskun fī ʿAmmān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Marrakech."
+   ],
+   [
+    "z",
+    "مَرَّاكُشْ",
+    "Marrākush"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "مَرَّاكُشْ",
+    "Marrākush"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une grande ville du Maroc."
+   ],
+   [
+    "f",
+    "Il habite à Marrakech ?"
+   ],
+   [
+    "z",
+    "هَلْ يَسْكُنْ فِي مَرَّاكُشْ؟",
+    "Hal yaskun fī Marrākush?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ يَسْكُنْ فِي مَرَّاكُشْ؟",
+    "Hal yaskun fī Marrākush?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Pour dire aussi :"
+   ],
+   [
+    "z",
+    "أَيْضًا",
+    "ayḍan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَيْضًا",
+    "ayḍan"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle aussi habite au Caire."
+   ],
+   [
+    "z",
+    "هِيَ أَيْضًا تَسْكُنْ فِي الْقَاهِرَة.",
+    "Hiya ayḍan taskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هِيَ أَيْضًا تَسْكُنْ فِي الْقَاهِرَة.",
+    "Hiya ayḍan taskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Mot à mot : elle, aussi, elle habite au Caire."
+   ],
+   [
+    "f",
+    "À toi. Elle habite à Amman."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "تَسْكُنْ فِي عَمَّانْ.",
+    "Taskun fī ʿAmmān."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا، يَسْكُنْ فِي بَارِيسْ.",
+    "Lā, yaskun fī Bārīs."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle aussi habite au Caire."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هِيَ أَيْضًا تَسْكُنْ فِي الْقَاهِرَة.",
+    "Hiya ayḍan taskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il habite aussi à Marrakech."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هُوَ أَيْضًا يَسْكُنْ فِي مَرَّاكُشْ.",
+    "Huwa ayḍan yaskun fī Marrākush."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Oui, j'habite à Amman."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَعَمْ، أَسْكُنْ فِي عَمَّانْ.",
+    "Naʿam, askun fī ʿAmmān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, il habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا، يَسْكُنْ فِي بَارِيسْ.",
+    "Lā, yaskun fī Bārīs."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu habites au Caire ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تَسْكُنْ فِي الْقَاهِرَة؟",
+    "Hal taskun fī l-Qāhira?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, j'habite à Marrakech."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا، أَسْكُنْ فِي مَرَّاكُشْ.",
+    "Lā, askun fī Marrākush."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنْ؟",
+    "Ayna taskun?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu habites à Marrakech ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تَسْكُنِينْ فِي مَرَّاكُشْ؟",
+    "Hal taskunīn fī Marrākush?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il habite au Caire."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "يَسْكُنْ فِي الْقَاهِرَة.",
+    "Yaskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي بَارِيسْ.",
+    "Askun fī Bārīs."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. أَيْنَ تَسْكُنْ؟",
+    "Marḥaban. Ayna taskun?"
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي بَارِيسْ. وَأَنْتِ؟",
+    "Askun fī Bārīs. Wa-anti?"
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي الْقَاهِرَة.",
+    "Askun fī l-Qāhira."
+   ],
+   [
+    "z",
+    "هَلْ يَسْكُنْ فِي مَرَّاكُشْ؟",
+    "Hal yaskun fī Marrākush?"
+   ],
+   [
+    "z",
+    "لَا، يَسْكُنْ فِي بَارِيسْ.",
+    "Lā, yaskun fī Bārīs."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. أَيْنَ تَسْكُنْ؟",
+    "Marḥaban. Ayna taskun?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu habites où ?"
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي بَارِيسْ. وَأَنْتِ؟",
+    "Askun fī Bārīs. Wa-anti?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Paris. Et toi ?"
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي الْقَاهِرَة.",
+    "Askun fī l-Qāhira."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite au Caire."
+   ],
+   [
+    "z",
+    "هَلْ يَسْكُنْ فِي مَرَّاكُشْ؟",
+    "Hal yaskun fī Marrākush?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Marrakech ?"
+   ],
+   [
+    "z",
+    "لَا، يَسْكُنْ فِي بَارِيسْ.",
+    "Lā, yaskun fī Bārīs."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il habite à Paris."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en arabe."
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي بَارِيسْ.",
+    "Askun fī Bārīs."
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنِينْ؟",
+    "Ayna taskunīn?"
+   ],
+   [
+    "f",
+    "Elle habite à Amman."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "تَسْكُنْ فِي عَمَّانْ.",
+    "Taskun fī ʿAmmān."
+   ],
+   [
+    "f",
+    "Oui, j'habite à Amman."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نَعَمْ، أَسْكُنْ فِي عَمَّانْ.",
+    "Naʿam, askun fī ʿAmmān."
+   ],
+   [
+    "f",
+    "Non, il habite à Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "لَا، يَسْكُنْ فِي بَارِيسْ.",
+    "Lā, yaskun fī Bārīs."
+   ],
+   [
+    "f",
+    "Elle aussi habite au Caire."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "هِيَ أَيْضًا تَسْكُنْ فِي الْقَاهِرَة.",
+    "Hiya ayḍan taskun fī l-Qāhira."
+   ],
+   [
+    "f",
+    "Il est jordanien et elle est française."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "هُوَ أُرْدُنِيّ وَهِيَ فَرَنْسِيَّة.",
+    "Huwa urdunī wa-hiya faransiyya."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "مَرْحَبًا.",
+    "Marḥaban."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon trois."
+   ],
+   [
+    "f",
+    "Demain, la leçon quatre commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-3": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quatre. Je vais au souk."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu vas, et à dire ne pas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en arabe avant moi."
+   ],
+   [
+    "f",
+    "Elle habite à Amman."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "تَسْكُنْ فِي عَمَّانْ.",
+    "Taskun fī ʿAmmān."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Marrakech ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ يَسْكُنْ فِي مَرَّاكُشْ؟",
+    "Hal yaskun fī Marrākush?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَسْكُنْ فِي بَارِيسْ.",
+    "Askun fī Bārīs."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَعَمْ، أَنَا مِنْ فَرَنْسَا.",
+    "Naʿam, anā min Faransā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est jordanien et elle est française."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هُوَ أُرْدُنِيّ وَهِيَ فَرَنْسِيَّة.",
+    "Huwa urdunī wa-hiya faransiyya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنِينْ؟",
+    "Ayna taskunīn?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites à Amman ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تَسْكُنْ فِي عَمَّانْ؟",
+    "Hal taskun fī ʿAmmān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, les sons épais."
+   ],
+   [
+    "f",
+    "Pour un son épais, la langue se creuse et le son devient sourd et profond. Il assombrit la voyelle qui suit. Le son clair, lui, est comme en français."
+   ],
+   [
+    "f",
+    "Les figues, avec un son clair."
+   ],
+   [
+    "z",
+    "تِينْ",
+    "tīn"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La boue, avec un son épais."
+   ],
+   [
+    "z",
+    "طِينْ",
+    "ṭīn"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends un son épais, ou seulement des sons clairs."
+   ],
+   [
+    "z",
+    "طَرِيقْ",
+    "ṭarīq"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son épais."
+   ],
+   [
+    "z",
+    "جَدِيدْ",
+    "jadīd"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Que des sons clairs."
+   ],
+   [
+    "z",
+    "صَارَ",
+    "ṣāra"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son épais."
+   ],
+   [
+    "z",
+    "ظُهْرْ",
+    "ẓuhr"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son épais."
+   ],
+   [
+    "z",
+    "سُورْ",
+    "sūr"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Que des sons clairs."
+   ],
+   [
+    "z",
+    "دَرْسْ",
+    "dars"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Que des sons clairs."
+   ],
+   [
+    "z",
+    "ضَيْفْ",
+    "ḍayf"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un son épais."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Je vais au souk"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : je vais."
+   ],
+   [
+    "z",
+    "أَذْهَبْ",
+    "adhhab"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَذْهَبْ",
+    "adhhab"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comme pour habiter, le petit son a, au début, veut dire je."
+   ],
+   [
+    "f",
+    "Pour dire vers, quand on va quelque part :"
+   ],
+   [
+    "z",
+    "إِلَى",
+    "ilā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "إِلَى",
+    "ilā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le souk."
+   ],
+   [
+    "z",
+    "السُّوقْ",
+    "as-sūq"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "السُّوقْ",
+    "as-sūq"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : le petit mot le se fond dans le son s. On n'entend plus son l."
+   ],
+   [
+    "f",
+    "Je vais au souk."
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ.",
+    "Adhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ.",
+    "Adhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je vais"
+   ],
+   [
+    "z",
+    "أَذْهَبْ",
+    "adhhab"
+   ],
+   [
+    "fw",
+    "vers"
+   ],
+   [
+    "z",
+    "إِلَى",
+    "ilā"
+   ],
+   [
+    "fw",
+    "le souk"
+   ],
+   [
+    "z",
+    "السُّوقْ",
+    "as-sūq"
+   ],
+   [
+    "f",
+    "L'hôtel."
+   ],
+   [
+    "z",
+    "الْفُنْدُقْ",
+    "al-funduq"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْفُنْدُقْ",
+    "al-funduq"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ici, le l du petit mot le s'entend bien."
+   ],
+   [
+    "f",
+    "Le restaurant."
+   ],
+   [
+    "z",
+    "الْمَطْعَمْ",
+    "al-maṭʿam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْمَطْعَمْ",
+    "al-maṭʿam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À toi. Je vais à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Adhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au restaurant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Adhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au souk."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ.",
+    "Adhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Tu vas, il va"
+   ],
+   [
+    "f",
+    "Pour dire tu vas, à un homme, le début change."
+   ],
+   [
+    "z",
+    "تَذْهَبْ",
+    "tadhhab"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "تَذْهَبْ",
+    "tadhhab"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et pour dire il va :"
+   ],
+   [
+    "z",
+    "يَذْهَبْ",
+    "yadhhab"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "يَذْهَبْ",
+    "yadhhab"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il va à l'hôtel."
+   ],
+   [
+    "z",
+    "يَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Yadhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "يَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Yadhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il va"
+   ],
+   [
+    "z",
+    "يَذْهَبْ",
+    "yadhhab"
+   ],
+   [
+    "fw",
+    "vers"
+   ],
+   [
+    "z",
+    "إِلَى",
+    "ilā"
+   ],
+   [
+    "fw",
+    "l'hôtel"
+   ],
+   [
+    "z",
+    "الْفُنْدُقْ",
+    "al-funduq"
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "z",
+    "تَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Tadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "تَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Tadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle va : comme tu vas, à un homme."
+   ],
+   [
+    "f",
+    "À toi. Il va à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "يَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Yadhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "تَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Tadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas au souk ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ إِلَى السُّوقْ؟",
+    "Hal tadhhab ilā s-sūq?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va au souk ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ يَذْهَبْ إِلَى السُّوقْ؟",
+    "Hal yadhhab ilā s-sūq?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Où vas-tu ?"
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "z",
+    "إِلَى أَيْنَ تَذْهَبْ؟",
+    "Ilā ayna tadhhab?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "إِلَى أَيْنَ تَذْهَبْ؟",
+    "Ilā ayna tadhhab?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mot à mot : vers où, tu vas ?"
+   ],
+   [
+    "f",
+    "À une femme, le verbe s'allonge à la fin."
+   ],
+   [
+    "z",
+    "تَذْهَبِينْ",
+    "tadhhabīn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "تَذْهَبِينْ",
+    "tadhhabīn"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À une femme : tu vas où ?"
+   ],
+   [
+    "z",
+    "إِلَى أَيْنَ تَذْهَبِينْ؟",
+    "Ilā ayna tadhhabīn?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "إِلَى أَيْنَ تَذْهَبِينْ؟",
+    "Ilā ayna tadhhabīn?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Tu vas où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "إِلَى أَيْنَ تَذْهَبْ؟",
+    "Ilā ayna tadhhab?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu vas où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "إِلَى أَيْنَ تَذْهَبِينْ؟",
+    "Ilā ayna tadhhabīn?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il va où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "إِلَى أَيْنَ يَذْهَبْ؟",
+    "Ilā ayna yadhhab?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Ne pas"
+   ],
+   [
+    "f",
+    "Pour dire ne pas, on reprend le mot non, juste avant le verbe."
+   ],
+   [
+    "z",
+    "لَا",
+    "lā"
+   ],
+   [
+    "f",
+    "Je ne vais pas au souk."
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ إِلَى السُّوقْ.",
+    "Lā adhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ إِلَى السُّوقْ.",
+    "Lā adhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "لَا",
+    "lā"
+   ],
+   [
+    "fw",
+    "je vais"
+   ],
+   [
+    "z",
+    "أَذْهَبْ",
+    "adhhab"
+   ],
+   [
+    "fw",
+    "vers"
+   ],
+   [
+    "z",
+    "إِلَى",
+    "ilā"
+   ],
+   [
+    "fw",
+    "le souk"
+   ],
+   [
+    "z",
+    "السُّوقْ",
+    "as-sūq"
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "z",
+    "لَا يَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Lā yadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "لَا يَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Lā yadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je ne vais pas au souk."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ إِلَى السُّوقْ.",
+    "Lā adhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا يَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Lā yadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne vais pas à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Lā adhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je vais à Amman."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا، أَذْهَبْ إِلَى عَمَّانْ.",
+    "Lā, adhhab ilā ʿAmmān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Maintenant"
+   ],
+   [
+    "f",
+    "Pour dire maintenant :"
+   ],
+   [
+    "z",
+    "الْآنْ",
+    "al-ān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْآنْ",
+    "al-ān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Maintenant, je vais à l'hôtel."
+   ],
+   [
+    "z",
+    "الْآنْ، أَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Al-ān, adhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "الْآنْ، أَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Al-ān, adhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Maintenant, je vais à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الْآنْ، أَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Al-ān, adhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Maintenant, il va au souk."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الْآنْ، يَذْهَبْ إِلَى السُّوقْ.",
+    "Al-ān, yadhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu vas au souk ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ إِلَى السُّوقْ؟",
+    "Hal tadhhab ilā s-sūq?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je vais à Amman."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا، أَذْهَبْ إِلَى عَمَّانْ.",
+    "Lā, adhhab ilā ʿAmmān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À une femme : tu vas au restaurant ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبِينْ إِلَى الْمَطْعَمْ؟",
+    "Hal tadhhabīn ilā l-maṭʿam?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle ne va pas à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا تَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Lā tadhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنْ؟",
+    "Ayna taskun?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "يَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Yadhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, je vais à Amman."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "الْآنْ، أَذْهَبْ إِلَى عَمَّانْ.",
+    "Al-ān, adhhab ilā ʿAmmān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À une femme : tu vas où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "إِلَى أَيْنَ تَذْهَبِينْ؟",
+    "Ilā ayna tadhhabīn?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. إِلَى أَيْنَ تَذْهَبْ؟",
+    "Marḥaban. Ilā ayna tadhhab?"
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ. وَأَنْتِ؟",
+    "Adhhab ilā s-sūq. Wa-anti?"
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ إِلَى السُّوقْ. أَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Lā adhhab ilā s-sūq. Adhhab ilā l-funduq."
+   ],
+   [
+    "z",
+    "هَلْ هُوَ أَيْضًا يَذْهَبْ إِلَى الْفُنْدُقْ؟",
+    "Hal huwa ayḍan yadhhab ilā l-funduq?"
+   ],
+   [
+    "z",
+    "لَا، يَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Lā, yadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "مَرْحَبًا. إِلَى أَيْنَ تَذْهَبْ؟",
+    "Marḥaban. Ilā ayna tadhhab?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu vas où ?"
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ. وَأَنْتِ؟",
+    "Adhhab ilā s-sūq. Wa-anti?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au souk. Et toi ?"
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ إِلَى السُّوقْ. أَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Lā adhhab ilā s-sūq. Adhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne vais pas au souk. Je vais à l'hôtel."
+   ],
+   [
+    "z",
+    "هَلْ هُوَ أَيْضًا يَذْهَبْ إِلَى الْفُنْدُقْ؟",
+    "Hal huwa ayḍan yadhhab ilā l-funduq?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va à l'hôtel aussi ?"
+   ],
+   [
+    "z",
+    "لَا، يَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Lā, yadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il va au restaurant."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en arabe."
+   ],
+   [
+    "f",
+    "Je vais au souk."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ.",
+    "Adhhab ilā s-sūq."
+   ],
+   [
+    "f",
+    "À une femme : tu vas où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "إِلَى أَيْنَ تَذْهَبِينْ؟",
+    "Ilā ayna tadhhabīn?"
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "تَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Tadhhab ilā l-maṭʿam."
+   ],
+   [
+    "f",
+    "Tu vas au souk ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ إِلَى السُّوقْ؟",
+    "Hal tadhhab ilā s-sūq?"
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "لَا يَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Lā yadhhab ilā l-maṭʿam."
+   ],
+   [
+    "f",
+    "Non, je vais à Amman."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "لَا، أَذْهَبْ إِلَى عَمَّانْ.",
+    "Lā, adhhab ilā ʿAmmān."
+   ],
+   [
+    "f",
+    "Elle aussi habite au Caire."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "هِيَ أَيْضًا تَسْكُنْ فِي الْقَاهِرَة.",
+    "Hiya ayḍan taskun fī l-Qāhira."
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَنَا فَرَنْسِيَّة.",
+    "Anā faransiyya."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quatre."
+   ],
+   [
+    "f",
+    "Demain, la leçon cinq commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-4": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon cinq. Taxi, bus ou train ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire nous, et comment tu te déplaces : en taxi, en bus ou en train."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en arabe avant moi."
+   ],
+   [
+    "f",
+    "Je ne vais pas au souk."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ إِلَى السُّوقْ.",
+    "Lā adhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا يَذْهَبْ إِلَى الْمَطْعَمْ.",
+    "Lā yadhhab ilā l-maṭʿam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "إِلَى أَيْنَ تَذْهَبْ؟",
+    "Ilā ayna tadhhab?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es jordanien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ أَنْتَ أُرْدُنِيّ؟",
+    "Hal anta urdunī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi habite au Caire."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هِيَ أَيْضًا تَسْكُنْ فِي الْقَاهِرَة.",
+    "Hiya ayḍan taskun fī l-Qāhira."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "يَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Yadhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas au souk ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ إِلَى السُّوقْ؟",
+    "Hal tadhhab ilā s-sūq?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, le k du fond de la gorge."
+   ],
+   [
+    "f",
+    "Le k du fond se fait tout au fond de la bouche, presque dans la gorge. Il sonne plus sourd que le k ordinaire."
+   ],
+   [
+    "f",
+    "Le cœur, avec le k du fond."
+   ],
+   [
+    "z",
+    "قَلْبْ",
+    "qalb"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le chien, avec le k ordinaire."
+   ],
+   [
+    "z",
+    "كَلْبْ",
+    "kalb"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends le k du fond, ou le k ordinaire."
+   ],
+   [
+    "z",
+    "قَالَ",
+    "qāla"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k du fond."
+   ],
+   [
+    "z",
+    "مَكْتَبْ",
+    "maktab"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k ordinaire."
+   ],
+   [
+    "z",
+    "قَلَمْ",
+    "qalam"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k du fond."
+   ],
+   [
+    "z",
+    "قَرِيبْ",
+    "qarīb"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k du fond."
+   ],
+   [
+    "z",
+    "كَالَ",
+    "kāla"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k ordinaire."
+   ],
+   [
+    "z",
+    "قَمَرْ",
+    "qamar"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k du fond."
+   ],
+   [
+    "z",
+    "كِتَابْ",
+    "kitāb"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k ordinaire."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Nous"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : nous."
+   ],
+   [
+    "z",
+    "نَحْنُ",
+    "naḥnu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "نَحْنُ",
+    "naḥnu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous allons : le début du verbe change encore."
+   ],
+   [
+    "z",
+    "نَذْهَبْ",
+    "nadhhab"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "نَذْهَبْ",
+    "nadhhab"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu connais maintenant les quatre débuts du verbe. Je, tu ou elle, il, nous :"
+   ],
+   [
+    "z",
+    "أَذْهَبْ",
+    "adhhab"
+   ],
+   [
+    "z",
+    "تَذْهَبْ",
+    "tadhhab"
+   ],
+   [
+    "z",
+    "يَذْهَبْ",
+    "yadhhab"
+   ],
+   [
+    "z",
+    "نَذْهَبْ",
+    "nadhhab"
+   ],
+   [
+    "f",
+    "L'aéroport."
+   ],
+   [
+    "z",
+    "الْمَطَارْ",
+    "al-maṭār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْمَطَارْ",
+    "al-maṭār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous allons à l'aéroport."
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى الْمَطَارْ.",
+    "Naḥnu nadhhab ilā l-maṭār."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى الْمَطَارْ.",
+    "Naḥnu nadhhab ilā l-maṭār."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "نَحْنُ",
+    "naḥnu"
+   ],
+   [
+    "fw",
+    "nous allons"
+   ],
+   [
+    "z",
+    "نَذْهَبْ",
+    "nadhhab"
+   ],
+   [
+    "fw",
+    "vers"
+   ],
+   [
+    "z",
+    "إِلَى",
+    "ilā"
+   ],
+   [
+    "fw",
+    "l'aéroport"
+   ],
+   [
+    "z",
+    "الْمَطَارْ",
+    "al-maṭār"
+   ],
+   [
+    "f",
+    "On peut dire nous, ou l'enlever : le verbe suffit."
+   ],
+   [
+    "f",
+    "À toi. Nous allons à l'aéroport."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى الْمَطَارْ.",
+    "Naḥnu nadhhab ilā l-maṭār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَحْنُ لَا نَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Naḥnu lā nadhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons au souk."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "نَذْهَبْ إِلَى السُّوقْ.",
+    "Nadhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "En taxi, en bus"
+   ],
+   [
+    "f",
+    "Pour dire en, un tout petit mot, collé au mot suivant."
+   ],
+   [
+    "z",
+    "بِ",
+    "bi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "بِ",
+    "bi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le taxi."
+   ],
+   [
+    "z",
+    "التَّاكْسِي",
+    "at-tāksī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "التَّاكْسِي",
+    "at-tāksī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un mot venu de l'anglais, dit à l'arabe."
+   ],
+   [
+    "f",
+    "Je vais en taxi."
+   ],
+   [
+    "z",
+    "أَذْهَبْ بِالتَّاكْسِي.",
+    "Adhhab bit-tāksī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "أَذْهَبْ بِالتَّاكْسِي.",
+    "Adhhab bit-tāksī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je vais"
+   ],
+   [
+    "z",
+    "أَذْهَبْ",
+    "adhhab"
+   ],
+   [
+    "fw",
+    "en"
+   ],
+   [
+    "z",
+    "بِ",
+    "bi"
+   ],
+   [
+    "fw",
+    "le taxi"
+   ],
+   [
+    "z",
+    "التَّاكْسِي",
+    "at-tāksī"
+   ],
+   [
+    "f",
+    "Écoute : le petit mot en et le petit mot le se collent au taxi."
+   ],
+   [
+    "f",
+    "Le bus."
+   ],
+   [
+    "z",
+    "الْبَاصْ",
+    "al-bāṣ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْبَاصْ",
+    "al-bāṣ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Lui aussi vient de l'anglais."
+   ],
+   [
+    "f",
+    "Tu vas en bus ?"
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ بِالْبَاصْ؟",
+    "Hal tadhhab bil-bāṣ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ بِالْبَاصْ؟",
+    "Hal tadhhab bil-bāṣ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je vais en taxi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "أَذْهَبْ بِالتَّاكْسِي.",
+    "Adhhab bit-tāksī."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas en bus ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ بِالْبَاصْ؟",
+    "Hal tadhhab bil-bāṣ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va à l'hôtel en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "يَذْهَبْ إِلَى الْفُنْدُقْ بِالتَّاكْسِي.",
+    "Yadhhab ilā l-funduq bit-tāksī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons au souk en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نَذْهَبْ إِلَى السُّوقْ بِالتَّاكْسِي.",
+    "Nadhhab ilā s-sūq bit-tāksī."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Le train, la gare"
+   ],
+   [
+    "f",
+    "Le train."
+   ],
+   [
+    "z",
+    "الْقِطَارْ",
+    "al-qiṭār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْقِطَارْ",
+    "al-qiṭār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le son qui suit le petit mot le : un k, tout au fond de la gorge."
+   ],
+   [
+    "f",
+    "La gare."
+   ],
+   [
+    "z",
+    "الْمَحَطَّة",
+    "al-maḥaṭṭa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "الْمَحَطَّة",
+    "al-maḥaṭṭa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il va à l'aéroport en train."
+   ],
+   [
+    "z",
+    "يَذْهَبْ إِلَى الْمَطَارْ بِالْقِطَارْ.",
+    "Yadhhab ilā l-maṭār bil-qiṭār."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "يَذْهَبْ إِلَى الْمَطَارْ بِالْقِطَارْ.",
+    "Yadhhab ilā l-maṭār bil-qiṭār."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "z",
+    "نَذْهَبْ إِلَى الْمَحَطَّة بِالْبَاصْ.",
+    "Nadhhab ilā l-maḥaṭṭa bil-bāṣ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "نَذْهَبْ إِلَى الْمَحَطَّة بِالْبَاصْ.",
+    "Nadhhab ilā l-maḥaṭṭa bil-bāṣ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Il va à l'aéroport en train."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "يَذْهَبْ إِلَى الْمَطَارْ بِالْقِطَارْ.",
+    "Yadhhab ilā l-maṭār bil-qiṭār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne vais pas en train."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ بِالْقِطَارْ.",
+    "Lā adhhab bil-qiṭār."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَذْهَبْ إِلَى الْمَحَطَّة بِالْبَاصْ.",
+    "Nadhhab ilā l-maḥaṭṭa bil-bāṣ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Ou"
+   ],
+   [
+    "f",
+    "Pour dire ou :"
+   ],
+   [
+    "z",
+    "أَوْ",
+    "aw"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "أَوْ",
+    "aw"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En taxi ou en bus ?"
+   ],
+   [
+    "z",
+    "بِالتَّاكْسِي أَوْ بِالْبَاصْ؟",
+    "Bit-tāksī aw bil-bāṣ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "بِالتَّاكْسِي أَوْ بِالْبَاصْ؟",
+    "Bit-tāksī aw bil-bāṣ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "en"
+   ],
+   [
+    "z",
+    "بِ",
+    "bi"
+   ],
+   [
+    "fw",
+    "le taxi"
+   ],
+   [
+    "z",
+    "التَّاكْسِي",
+    "at-tāksī"
+   ],
+   [
+    "fw",
+    "ou"
+   ],
+   [
+    "z",
+    "أَوْ",
+    "aw"
+   ],
+   [
+    "fw",
+    "en"
+   ],
+   [
+    "z",
+    "بِ",
+    "bi"
+   ],
+   [
+    "fw",
+    "le bus"
+   ],
+   [
+    "z",
+    "الْبَاصْ",
+    "al-bāṣ"
+   ],
+   [
+    "f",
+    "À la gare ou à l'aéroport ?"
+   ],
+   [
+    "z",
+    "إِلَى الْمَحَطَّة أَوْ إِلَى الْمَطَارْ؟",
+    "Ilā l-maḥaṭṭa aw ilā l-maṭār?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "إِلَى الْمَحَطَّة أَوْ إِلَى الْمَطَارْ؟",
+    "Ilā l-maḥaṭṭa aw ilā l-maṭār?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. En taxi ou en bus ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بِالتَّاكْسِي أَوْ بِالْبَاصْ؟",
+    "Bit-tāksī aw bil-bāṣ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À la gare ou à l'aéroport ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "إِلَى الْمَحَطَّة أَوْ إِلَى الْمَطَارْ؟",
+    "Ilā l-maḥaṭṭa aw ilā l-maṭār?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "En train ou en taxi ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بِالْقِطَارْ أَوْ بِالتَّاكْسِي؟",
+    "Bil-qiṭār aw bit-tāksī?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَحْنُ لَا نَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Naḥnu lā nadhhab ilā l-funduq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu vas à l'aéroport en taxi ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ إِلَى الْمَطَارْ بِالتَّاكْسِي؟",
+    "Hal tadhhab ilā l-maṭār bit-tāksī?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je ne vais pas au souk."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ إِلَى السُّوقْ.",
+    "Lā adhhab ilā s-sūq."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à l'aéroport."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى الْمَطَارْ.",
+    "Naḥnu nadhhab ilā l-maṭār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À une femme : tu vas à la gare ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبِينْ إِلَى الْمَحَطَّة؟",
+    "Hal tadhhabīn ilā l-maḥaṭṭa?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne vais pas en train."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ بِالْقِطَارْ.",
+    "Lā adhhab bil-qiṭār."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à Marrakech en train."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نَذْهَبْ إِلَى مَرَّاكُشْ بِالْقِطَارْ.",
+    "Nadhhab ilā Marrākush bil-qiṭār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "En taxi ou en bus ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "بِالتَّاكْسِي أَوْ بِالْبَاصْ؟",
+    "Bit-tāksī aw bil-bāṣ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ إِلَى الْمَطَارْ؟",
+    "Hal tadhhab ilā l-maṭār?"
+   ],
+   [
+    "z",
+    "نَعَمْ، أَذْهَبْ إِلَى الْمَطَارْ. وَأَنْتِ؟",
+    "Naʿam, adhhab ilā l-maṭār. Wa-anti?"
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى الْمَحَطَّة.",
+    "Naḥnu nadhhab ilā l-maḥaṭṭa."
+   ],
+   [
+    "z",
+    "بِالتَّاكْسِي أَوْ بِالْبَاصْ؟",
+    "Bit-tāksī aw bil-bāṣ?"
+   ],
+   [
+    "z",
+    "بِالْبَاصْ.",
+    "Bil-bāṣ."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ إِلَى الْمَطَارْ؟",
+    "Hal tadhhab ilā l-maṭār?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas à l'aéroport ?"
+   ],
+   [
+    "z",
+    "نَعَمْ، أَذْهَبْ إِلَى الْمَطَارْ. وَأَنْتِ؟",
+    "Naʿam, adhhab ilā l-maṭār. Wa-anti?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je vais à l'aéroport. Et toi ?"
+   ],
+   [
+    "z",
+    "نَحْنُ نَذْهَبْ إِلَى الْمَحَطَّة.",
+    "Naḥnu nadhhab ilā l-maḥaṭṭa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à la gare."
+   ],
+   [
+    "z",
+    "بِالتَّاكْسِي أَوْ بِالْبَاصْ؟",
+    "Bit-tāksī aw bil-bāṣ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En taxi ou en bus ?"
+   ],
+   [
+    "z",
+    "بِالْبَاصْ.",
+    "Bil-bāṣ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En bus."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en arabe."
+   ],
+   [
+    "f",
+    "Je vais en taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَذْهَبْ بِالتَّاكْسِي.",
+    "Adhhab bit-tāksī."
+   ],
+   [
+    "f",
+    "Tu vas en bus ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "هَلْ تَذْهَبْ بِالْبَاصْ؟",
+    "Hal tadhhab bil-bāṣ?"
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نَذْهَبْ إِلَى الْمَحَطَّة بِالْبَاصْ.",
+    "Nadhhab ilā l-maḥaṭṭa bil-bāṣ."
+   ],
+   [
+    "f",
+    "Je ne vais pas en train."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "لَا أَذْهَبْ بِالْقِطَارْ.",
+    "Lā adhhab bil-qiṭār."
+   ],
+   [
+    "f",
+    "À la gare ou à l'aéroport ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "إِلَى الْمَحَطَّة أَوْ إِلَى الْمَطَارْ؟",
+    "Ilā l-maḥaṭṭa aw ilā l-maṭār?"
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "نَحْنُ لَا نَذْهَبْ إِلَى الْفُنْدُقْ.",
+    "Naḥnu lā nadhhab ilā l-funduq."
+   ],
+   [
+    "f",
+    "Je vais au souk."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَذْهَبْ إِلَى السُّوقْ.",
+    "Adhhab ilā s-sūq."
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "أَيْنَ تَسْكُنِينْ؟",
+    "Ayna taskunīn?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon cinq."
+   ],
+   [
+    "f",
+    "Demain, la leçon six commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ]
+ },
+ "vocab": {
+  "0-0-0": [
+   {
+    "fr": "bonjour",
+    "tgt": "مَرْحَبًا",
+    "ro": "marḥaban"
+   },
+   {
+    "fr": "je",
+    "tgt": "أَنَا",
+    "ro": "anā"
+   },
+   {
+    "fr": "France",
+    "tgt": "فَرَنْسَا",
+    "ro": "Faransā"
+   },
+   {
+    "fr": "tu",
+    "tgt": "أَنْتَ",
+    "ro": "anta"
+   },
+   {
+    "fr": "tu",
+    "tgt": "أَنْتِ",
+    "ro": "anti"
+   },
+   {
+    "fr": "il",
+    "tgt": "هُوَ",
+    "ro": "huwa"
+   }
+  ],
+  "0-0-1": [
+   {
+    "fr": "où",
+    "tgt": "أَيْنَ",
+    "ro": "ayna"
+   },
+   {
+    "fr": "français",
+    "tgt": "فَرَنْسِيّ",
+    "ro": "faransī"
+   },
+   {
+    "fr": "française",
+    "tgt": "فَرَنْسِيَّة",
+    "ro": "faransiyya"
+   },
+   {
+    "fr": "Amman",
+    "tgt": "عَمَّانْ",
+    "ro": "ʿAmmān"
+   },
+   {
+    "fr": "la Jordanie",
+    "tgt": "الْأُرْدُنّ",
+    "ro": "al-Urdunn"
+   },
+   {
+    "fr": "jordanien",
+    "tgt": "أُرْدُنِيّ",
+    "ro": "urdunī"
+   }
+  ],
+  "0-0-2": [
+   {
+    "fr": "j'habite",
+    "tgt": "أَسْكُنْ",
+    "ro": "askun"
+   },
+   {
+    "fr": "tu habites",
+    "tgt": "تَسْكُنْ",
+    "ro": "taskun"
+   },
+   {
+    "fr": "tu habites",
+    "tgt": "تَسْكُنِينْ",
+    "ro": "taskunīn"
+   },
+   {
+    "fr": "il habite",
+    "tgt": "يَسْكُنْ",
+    "ro": "yaskun"
+   },
+   {
+    "fr": "Paris",
+    "tgt": "بَارِيسْ",
+    "ro": "Bārīs"
+   },
+   {
+    "fr": "Le Caire",
+    "tgt": "الْقَاهِرَة",
+    "ro": "al-Qāhira"
+   }
+  ],
+  "0-0-3": [
+   {
+    "fr": "je vais",
+    "tgt": "أَذْهَبْ",
+    "ro": "adhhab"
+   },
+   {
+    "fr": "tu vas",
+    "tgt": "تَذْهَبْ",
+    "ro": "tadhhab"
+   },
+   {
+    "fr": "tu vas",
+    "tgt": "تَذْهَبِينْ",
+    "ro": "tadhhabīn"
+   },
+   {
+    "fr": "il va",
+    "tgt": "يَذْهَبْ",
+    "ro": "yadhhab"
+   },
+   {
+    "fr": "le souk",
+    "tgt": "السُّوقْ",
+    "ro": "as-sūq"
+   },
+   {
+    "fr": "l'hôtel",
+    "tgt": "الْفُنْدُقْ",
+    "ro": "al-funduq"
+   }
+  ],
+  "0-0-4": [
+   {
+    "fr": "nous",
+    "tgt": "نَحْنُ",
+    "ro": "naḥnu"
+   },
+   {
+    "fr": "nous allons",
+    "tgt": "نَذْهَبْ",
+    "ro": "nadhhab"
+   },
+   {
+    "fr": "le taxi",
+    "tgt": "التَّاكْسِي",
+    "ro": "at-tāksī"
+   },
+   {
+    "fr": "le bus",
+    "tgt": "الْبَاصْ",
+    "ro": "al-bāṣ"
+   },
+   {
+    "fr": "l'aéroport",
+    "tgt": "الْمَطَارْ",
+    "ro": "al-maṭār"
+   },
+   {
+    "fr": "la gare",
+    "tgt": "الْمَحَطَّة",
+    "ro": "al-maḥaṭṭa"
+   }
+  ]
  }
 }
