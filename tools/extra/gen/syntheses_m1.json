@@ -768,21 +768,28 @@
    }
   },
   "0-0-14": {
-   "title": "Ce que tu sais déjà : leçons 11 à 15",
-   "example": "J'ai un téléphone neuf. — <b>عِنْدِي</b> هَاتِفٌ جَدِيدٌ.",
-   "body": "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, les petits mots des questions : « ma, man, ayna, mata, kayfa », quoi, qui, où, quand, comment. Deuxièmement, au présent, le début du verbe change selon la personne : « aktubu », j'écris, « taktubu », tu écris, « yaktubu », il écrit. Troisièmement, beaucoup de mots d'une même famille partagent trois sons : « kitab », le livre, « katib », l'écrivain, « maktab », le bureau. Quatrièmement, les petits mots de lieu : « fi, ala, min, ila », dans, sur, de, vers. Enfin, pour dire j'ai, on dit chez moi : « Indi hatifun jadidun », j'ai un téléphone neuf.",
-   "exampleRo": "ʿIndī hātifun jadīdun.",
-   "lit": "chez-moi · téléphone · neuf",
+   "title": "Les familles de mots, le chemin, le verbe",
+   "example": "Je ne mange pas de viande. — لَا <b>آكُلْ</b> لَحْمْ.",
+   "body": "Tu as fait quinze leçons. Voici ce que tu as compris depuis la leçon onze. Premièrement, en arabe, trois sons portent une idée, et on fabrique des mots autour d'eux. K, t, b, c'est écrire : « kitāb », un livre, « kātib », un écrivain, « aktub », j'écris. D, r, s, c'est étudier : « adrus », j'étudie, « mudarris », un professeur. Deuxièmement, le petit son ma au début veut souvent dire le lieu : « maktaba », une librairie, « madrasa », une école. Troisièmement, il y a se dit « hunāka », et il n'y a pas, « laysa hunāka ». Quatrièmement, pour le chemin : « ʿalā l-yamīn », à droite, « ʿalā l-yasār », à gauche, « ilā l-amām », tout droit. Enfin, le verbe au présent : « ākul », je mange, « taʾkul », tu manges, « naʾkul », nous mangeons, et à une femme, « taʾkulīn ».",
+   "exampleRo": "Lā ākul laḥm.",
+   "lit": "ne pas · je mange · de la viande",
    "say": {
-    "ma, man, ayna, mata, kayfa": "مَا، مَنْ، أَيْنَ، مَتَى، كَيْفَ",
-    "aktubu": "أَكْتُبُ",
-    "taktubu": "تَكْتُبُ",
-    "yaktubu": "يَكْتُبُ",
-    "kitab": "كِتَاب",
-    "katib": "كَاتِب",
-    "maktab": "مَكْتَب",
-    "fi, ala, min, ila": "فِي، عَلَى، مِنْ، إِلَى",
-    "Indi hatifun jadidun": "عِنْدِي هَاتِفٌ جَدِيدٌ"
+    "kitāb": "كِتَابْ",
+    "kātib": "كَاتِبْ",
+    "aktub": "أَكْتُبْ",
+    "adrus": "أَدْرُسْ",
+    "mudarris": "مُدَرِّسْ",
+    "maktaba": "مَكْتَبَة",
+    "madrasa": "مَدْرَسَة",
+    "hunāka": "هُنَاكَ",
+    "laysa hunāka": "لَيْسَ هُنَاكَ",
+    "ʿalā l-yamīn": "عَلَى الْيَمِينْ",
+    "ʿalā l-yasār": "عَلَى الْيَسَارْ",
+    "ilā l-amām": "إِلَى الْأَمَامْ",
+    "ākul": "آكُلْ",
+    "taʾkul": "تَأْكُلْ",
+    "naʾkul": "نَأْكُلْ",
+    "taʾkulīn": "تَأْكُلِينْ"
    }
   },
   "0-0-19": {
