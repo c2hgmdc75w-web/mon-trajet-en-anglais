@@ -1,1207 +1,5 @@
 {
  "notes": {
-  "0-0-0": [
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "Lucie",
-      "লুসি"
-     ]
-    ],
-    "note": "En bengali, il n'y a pas de verbe être au présent. On dit simplement je, puis le prénom. Je se dit « āmi ».",
-    "say": {
-     "āmi": "আমি"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "Pierre",
-      "পিয়ের"
-     ],
-     [
-      "et",
-      "আর"
-     ],
-     [
-      "vous",
-      "আপনি"
-     ]
-    ],
-    "note": "Pour relancer la question, on dit juste et vous, comme en français. Et se dit « ār ».",
-    "say": {
-     "ār": "আর"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "à Dhanmondi",
-      "ধানমন্ডিতে"
-     ],
-     [
-      "habiter",
-      "থাকি"
-     ]
-    ],
-    "note": "Le verbe se place tout à la fin de la phrase. Pour dire à Dhanmondi, on ajoute une petite terminaison au lieu. On dit « Dhānmonḍite ».",
-    "say": {
-     "Dhānmonḍite": "ধানমন্ডিতে"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous aussi",
-      "আপনিও"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "ici",
-      "এখানে"
-     ],
-     [
-      "habiter",
-      "থাকেন"
-     ]
-    ],
-    "note": "Pour dire vous aussi, on ajoute un petit o à la fin de vous. Cela donne « āpnio ».",
-    "say": {
-     "āpnio": "আপনিও"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "bon",
-      "ভালো"
-     ]
-    ],
-    "note": "Pas de verbe être ici non plus. Très se dit « khub ». Il se place devant l'adjectif, comme en français.",
-    "say": {
-     "khub": "খুব"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "français",
-      "ফরাসি"
-     ],
-     [
-      "savoir",
-      "জানেন"
-     ]
-    ],
-    "note": "Pour poser une question, on glisse un petit mot juste après le sujet. Ce petit mot, c'est « ki ». L'intonation monte à la fin.",
-    "say": {
-     "ki": "কি"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "un peu",
-      "একটু"
-     ],
-     [
-      "bengali",
-      "বাংলা"
-     ],
-     [
-      "parler",
-      "বলি"
-     ]
-    ],
-    "note": "La langue bengalie se dit « bānglā ». Le nom du Bangladesh veut dire le pays du bengali.",
-    "say": {
-     "bānglā": "বাংলা"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "তুমি"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "étudiante",
-      "ছাত্রী"
-     ]
-    ],
-    "note": "Avec un ami ou quelqu'un de plus jeune, on dit tu. Tu se dit « tumi ».",
-    "say": {
-     "tumi": "তুমি"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "তুমি"
-     ],
-     [
-      "mon",
-      "আমার"
-     ],
-     [
-      "ami",
-      "বন্ধু"
-     ]
-    ],
-    "note": "Mon se dit « āmār ». Le même mot ami sert pour un garçon ou une fille, car le bengali n'a pas de genre.",
-    "say": {
-     "āmār": "আমার"
-    }
-   },
-   {
-    "words": [
-     [
-      "à un ami",
-      "বন্ধুকে"
-     ],
-     [
-      "nous",
-      "আমরা"
-     ],
-     [
-      "tu",
-      "তুমি"
-     ],
-     [
-      "dire",
-      "বলি"
-     ]
-    ],
-    "note": "Nous se dit « āmrā ». Le verbe dire se place à la fin, comme toujours.",
-    "say": {
-     "āmrā": "আমরা"
-    }
-   }
-  ],
-  "0-0-1": [
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "français",
-      "ফরাসি"
-     ]
-    ],
-    "note": "Pas de verbe être pour dire sa nationalité. Français se dit « phorāshi ».",
-    "say": {
-     "phorāshi": "ফরাসি"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "আমার"
-     ],
-     [
-      "nom",
-      "নাম"
-     ],
-     [
-      "Pierre",
-      "পিয়ের"
-     ]
-    ],
-    "note": "Pour se présenter, on dit mon nom, puis le prénom. Le nom se dit « nām ».",
-    "say": {
-     "nām": "নাম"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "médecin",
-      "ডাক্তার"
-     ]
-    ],
-    "note": "Médecin se dit « ḍāktār ». C'est un mot venu de l'anglais.",
-    "say": {
-     "ḍāktār": "ডাক্তার"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "আমার"
-     ],
-     [
-      "femme",
-      "স্ত্রী"
-     ],
-     [
-      "enseignante",
-      "শিক্ষিকা"
-     ]
-    ],
-    "note": "Une enseignante se dit « shikkhikā ». Pour un homme, la fin du mot change.",
-    "say": {
-     "shikkhikā": "শিক্ষিকা"
-    }
-   },
-   {
-    "words": [
-     [
-      "notre",
-      "আমাদের"
-     ],
-     [
-      "appartement",
-      "বাসা"
-     ],
-     [
-      "petit",
-      "ছোট"
-     ]
-    ],
-    "note": "Notre se dit « āmāder ». L'adjectif petit vient simplement après, sans verbe être.",
-    "say": {
-     "āmāder": "আমাদের"
-    }
-   },
-   {
-    "words": [
-     [
-      "le quartier",
-      "এলাকাটা"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "calme",
-      "শান্ত"
-     ]
-    ],
-    "note": "Le quartier se dit « elākāṭā ». La petite terminaison ta, à la fin, joue le rôle de notre article le.",
-    "say": {
-     "elākāṭā": "এলাকাটা"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "Rina",
-      "রিনা"
-     ],
-     [
-      "grande sœur",
-      "আপা"
-     ]
-    ],
-    "note": "Pour une femme un peu plus âgée, on ajoute après son prénom « āpā ». Cela veut dire grande sœur, et c'est très poli.",
-    "say": {
-     "āpā": "আপা"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "জি"
-     ],
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "votre",
-      "আপনার"
-     ],
-     [
-      "voisine",
-      "প্রতিবেশী"
-     ]
-    ],
-    "note": "Pour dire oui poliment, on dit « ji ». C'est un oui respectueux, très courant au Bangladesh.",
-    "say": {
-     "ji": "জি"
-    }
-   },
-   {
-    "words": [
-     [
-      "Dhaka",
-      "ঢাকা"
-     ],
-     [
-      "très",
-      "অনেক"
-     ],
-     [
-      "grande",
-      "বড়"
-     ],
-     [
-      "ville",
-      "শহর"
-     ]
-    ],
-    "note": "La ville se dit « shohor ». Ici, très se dit avec un autre mot, qui veut aussi dire beaucoup.",
-    "say": {
-     "shohor": "শহর"
-    }
-   },
-   {
-    "words": [
-     [
-      "d'ici",
-      "এখানকার"
-     ],
-     [
-      "thé",
-      "চা"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "savoureux",
-      "মজার"
-     ]
-    ],
-    "note": "D'ici se dit « ekhānkār ». On le place devant le nom, comme un adjectif.",
-    "say": {
-     "ekhānkār": "এখানকার"
-    }
-   }
-  ],
-  "0-0-2": [
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "le matin",
-      "সকালে"
-     ],
-     [
-      "lait",
-      "দুধ"
-     ],
-     [
-      "thé",
-      "চা"
-     ],
-     [
-      "boire",
-      "খাই"
-     ]
-    ],
-    "note": "En bengali, on mange son thé. Le même verbe sert pour manger et pour boire, « khāi ».",
-    "say": {
-     "khāi": "খাই"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "আমার"
-     ],
-     [
-      "mère",
-      "মা"
-     ],
-     [
-      "thé",
-      "চা"
-     ],
-     [
-      "préparer",
-      "বানান"
-     ]
-    ],
-    "note": "Pour sa mère, on emploie la forme polie du verbe. Préparer devient ainsi « bānān ».",
-    "say": {
-     "bānān": "বানান"
-    }
-   },
-   {
-    "words": [
-     [
-      "vendeur de thé",
-      "চাওয়ালা"
-     ],
-     [
-      "sucre",
-      "চিনি"
-     ],
-     [
-      "mettre",
-      "দেয়"
-     ]
-    ],
-    "note": "Le vendeur de thé se dit « chāwālā ». Ce petit ajout à la fin désigne celui qui s'occupe de quelque chose.",
-    "say": {
-     "chāwālā": "চাওয়ালা"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "du thé",
-      "চায়ের"
-     ],
-     [
-      "avec",
-      "সাথে"
-     ],
-     [
-      "pain",
-      "রুটি"
-     ],
-     [
-      "manger",
-      "খাই"
-     ]
-    ],
-    "note": "Avec se dit « shāthe ». Il se place après le nom, pas avant.",
-    "say": {
-     "shāthe": "সাথে"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "le matin",
-      "সকালে"
-     ],
-     [
-      "journal",
-      "পত্রিকা"
-     ],
-     [
-      "lire",
-      "পড়েন"
-     ]
-    ],
-    "note": "Le matin se dit « shokāle ». Le moment de la journée vient tôt, juste après le sujet.",
-    "say": {
-     "shokāle": "সকালে"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "আমার"
-     ],
-     [
-      "frère",
-      "ভাই"
-     ],
-     [
-      "en rickshaw",
-      "রিকশায়"
-     ],
-     [
-      "au travail",
-      "কাজে"
-     ],
-     [
-      "aller",
-      "যায়"
-     ]
-    ],
-    "note": "Aller se dit ici « jāy ». Il ferme la phrase, après le moyen de transport et le lieu.",
-    "say": {
-     "jāy": "যায়"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "boutique",
-      "দোকান"
-     ],
-     [
-      "depuis",
-      "থেকে"
-     ],
-     [
-      "lait",
-      "দুধ"
-     ],
-     [
-      "acheter",
-      "কিনি"
-     ]
-    ],
-    "note": "Pour dire depuis la boutique, on met le petit mot après le nom. Depuis se dit « theke ».",
-    "say": {
-     "theke": "থেকে"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "আমার"
-     ],
-     [
-      "fille",
-      "মেয়ে"
-     ],
-     [
-      "lait",
-      "দুধ"
-     ],
-     [
-      "boire",
-      "খায়"
-     ]
-    ],
-    "note": "Fille se dit « meye ». Le même mot veut aussi dire jeune femme.",
-    "say": {
-     "meye": "মেয়ে"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "thé",
-      "চা"
-     ],
-     [
-      "boire",
-      "খাই"
-     ],
-     [
-      "et",
-      "আর"
-     ],
-     [
-      "chanson",
-      "গান"
-     ],
-     [
-      "écouter",
-      "শুনি"
-     ]
-    ],
-    "note": "Écouter se dit « shuni ». Chaque petite phrase garde son verbe à la fin.",
-    "say": {
-     "shuni": "শুনি"
-    }
-   },
-   {
-    "words": [
-     [
-      "en bengali",
-      "বাংলায়"
-     ],
-     [
-      "verbe",
-      "ক্রিয়া"
-     ],
-     [
-      "à la fin",
-      "শেষে"
-     ],
-     [
-      "se placer",
-      "বসে"
-     ]
-    ],
-    "note": "Le verbe se dit « kriyā ». Sujet, objet, puis verbe, c'est l'ordre normal en bengali.",
-    "say": {
-     "kriyā": "ক্রিয়া"
-    }
-   }
-  ],
-  "0-0-3": [
-   {
-    "words": [
-     [
-      "poisson",
-      "মাছ"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "frais",
-      "তাজা"
-     ]
-    ],
-    "note": "Le petit mot de question, c'est « ki ». Il se place juste après le sujet, ici le poisson.",
-    "say": {
-     "ki": "কি"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "légumes",
-      "সবজি"
-     ],
-     [
-      "vente",
-      "বিক্রি"
-     ],
-     [
-      "faire",
-      "করেন"
-     ]
-    ],
-    "note": "Beaucoup de verbes se forment avec faire. Vendre, c'est faire la vente, « bikri koren ».",
-    "say": {
-     "bikri koren": "বিক্রি করেন"
-    }
-   },
-   {
-    "words": [
-     [
-      "tomates",
-      "টমেটো"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "bonnes",
-      "ভালো"
-     ]
-    ],
-    "note": "Bon se dit « bhālo ». C'est un mot qu'on entend partout, pour dire bon, bien ou gentil.",
-    "say": {
-     "bhālo": "ভালো"
-    }
-   },
-   {
-    "words": [
-     [
-      "marché",
-      "বাজার"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "le matin",
-      "সকালে"
-     ],
-     [
-      "ouvrir",
-      "খোলে"
-     ]
-    ],
-    "note": "Le marché se dit « bājār ». C'est le même mot que bazar en français.",
-    "say": {
-     "bājār": "বাজার"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "chaque jour",
-      "প্রতিদিন"
-     ],
-     [
-      "ici",
-      "এখানে"
-     ],
-     [
-      "venir",
-      "আসেন"
-     ]
-    ],
-    "note": "Tous les jours se dit « protidin ». Il se place avant le lieu et le verbe.",
-    "say": {
-     "protidin": "প্রতিদিন"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "জি"
-     ],
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "chaque jour",
-      "প্রতিদিন"
-     ],
-     [
-      "venir",
-      "আসি"
-     ]
-    ],
-    "note": "Venir change selon la personne. Avec je, on dit « āshi ».",
-    "say": {
-     "āshi": "আসি"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "এটা"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "Kawran",
-      "কারওয়ান"
-     ],
-     [
-      "Bazar",
-      "বাজার"
-     ]
-    ],
-    "note": "Pour montrer une chose toute proche, on dit « eṭā ». Ici, on demande si c'est bien ce marché.",
-    "say": {
-     "eṭā": "এটা"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "তুমি"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "bengali",
-      "বাংলা"
-     ],
-     [
-      "comprendre",
-      "বোঝো"
-     ]
-    ],
-    "note": "Avec tu, le verbe finit par un o. Tu comprends se dit « bojho ».",
-    "say": {
-     "bojho": "বোঝো"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "comprendre",
-      "বোঝেন"
-     ]
-    ],
-    "note": "Avec le vous poli, le verbe finit par un n. Vous comprenez se dit « bojhen ».",
-    "say": {
-     "bojhen": "বোঝেন"
-    }
-   },
-   {
-    "words": [
-     [
-      "mangue",
-      "আম"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "sucrée",
-      "মিষ্টি"
-     ]
-    ],
-    "note": "Sucré se dit « mishṭi ». Le même mot désigne aussi les fameux desserts bengalis.",
-    "say": {
-     "mishṭi": "মিষ্টি"
-    }
-   }
-  ],
-  "0-0-4": [
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "viande",
-      "মাংস"
-     ],
-     [
-      "manger",
-      "খাই"
-     ],
-     [
-      "pas",
-      "না"
-     ]
-    ],
-    "note": "La négation vient après le verbe, tout à la fin. Elle se dit « nā ».",
-    "say": {
-     "nā": "না"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "café",
-      "কফি"
-     ],
-     [
-      "boire",
-      "খাই"
-     ],
-     [
-      "pas",
-      "না"
-     ]
-    ],
-    "note": "Le café se dit « kophi ». Et on le mange aussi, avec le même verbe que le thé.",
-    "say": {
-     "kophi": "কফি"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "আমার"
-     ],
-     [
-      "fille",
-      "মেয়ে"
-     ],
-     [
-      "piquant",
-      "ঝাল"
-     ],
-     [
-      "manger",
-      "খায়"
-     ],
-     [
-      "pas",
-      "না"
-     ]
-    ],
-    "note": "Épicé se dit « jhāl ». On l'entend souvent, car la cuisine bengalie pique beaucoup.",
-    "say": {
-     "jhāl": "ঝাল"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "le soir",
-      "রাতে"
-     ],
-     [
-      "cuisine",
-      "রান্না"
-     ],
-     [
-      "faire",
-      "করি"
-     ],
-     [
-      "pas",
-      "না"
-     ]
-    ],
-    "note": "Cuisiner, c'est faire la cuisine, « rānnā kori ». La négation suit le verbe faire.",
-    "say": {
-     "rānnā kori": "রান্না করি"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "sucre",
-      "চিনি"
-     ],
-     [
-      "prendre",
-      "খান"
-     ],
-     [
-      "pas",
-      "না"
-     ]
-    ],
-    "note": "Le sucre se dit « chini ». Ici, la question se fait seulement par l'intonation, qui monte.",
-    "say": {
-     "chini": "চিনি"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "না"
-     ],
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "sucre",
-      "চিনি"
-     ],
-     [
-      "prendre",
-      "খাই"
-     ],
-     [
-      "pas",
-      "না"
-     ]
-    ],
-    "note": "Le même mot sert pour non au début, et pour ne pas à la fin. C'est « nā ».",
-    "say": {
-     "nā": "না"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "আমার"
-     ],
-     [
-      "voisin",
-      "প্রতিবেশী"
-     ],
-     [
-      "le soir",
-      "রাতে"
-     ],
-     [
-      "riz",
-      "ভাত"
-     ],
-     [
-      "manger",
-      "খান"
-     ],
-     [
-      "pas",
-      "না"
-     ]
-    ],
-    "note": "Le riz cuit se dit « bhāt ». Le riz cru, au marché, porte un autre nom.",
-    "say": {
-     "bhāt": "ভাত"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "bengali",
-      "বাংলা"
-     ],
-     [
-      "bien",
-      "ভালো"
-     ],
-     [
-      "comprendre",
-      "বুঝি"
-     ],
-     [
-      "pas",
-      "না"
-     ]
-    ],
-    "note": "Le mot bon sert aussi pour dire bien. Il se dit « bhālo ». Il se place devant le verbe.",
-    "say": {
-     "bhālo": "ভালো"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "ce",
-      "এই"
-     ],
-     [
-      "plat",
-      "খাবার"
-     ],
-     [
-      "connaître",
-      "চিনি"
-     ],
-     [
-      "pas",
-      "না"
-     ]
-    ],
-    "note": "Attention, connaître se dit ici « chini ». Il se prononce comme le mot sucre, mais le sens n'a rien à voir.",
-    "say": {
-     "chini": "চিনি"
-    }
-   },
-   {
-    "words": [
-     [
-      "ici",
-      "এখানে"
-     ],
-     [
-      "nous",
-      "আমরা"
-     ],
-     [
-      "fourchette",
-      "কাঁটাচামচ"
-     ],
-     [
-      "avec",
-      "দিয়ে"
-     ],
-     [
-      "manger",
-      "খাই"
-     ],
-     [
-      "pas",
-      "না"
-     ]
-    ],
-    "note": "Avec un outil, on dit « diye ». Il se place après l'objet, ici la fourchette.",
-    "say": {
-     "diye": "দিয়ে"
-    }
-   }
-  ],
   "0-0-5": [
    {
     "words": [
@@ -14758,5 +13556,7944 @@
    "exampleRo": "Ṭhik āchhe, kono shomoshshā nei.",
    "lit": "juste · il y a · aucun · problème · il n'y a pas"
   }
+ },
+ "scripts": {
+  "0-0-0": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon un. On arrive à Dhaka !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases en bengali."
+   ],
+   [
+    "f",
+    "Quand tu entends du bengali, répète à voix haute pendant le silence."
+   ],
+   [
+    "f",
+    "Quand je te demande de traduire, essaie de répondre en bengali avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+   ],
+   [
+    "sec",
+    "Je suis ici"
+   ],
+   [
+    "f",
+    "Premier mot : je."
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deuxième mot : ici."
+   ],
+   [
+    "z",
+    "এখানে",
+    "ekhāne"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "এখানে",
+    "ekhāne"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Troisième mot : suis, quand on dit je."
+   ],
+   [
+    "z",
+    "আছি",
+    "āchhi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আছি",
+    "āchhi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On s'en sert pour dire où l'on est, et comment on va."
+   ],
+   [
+    "f",
+    "Voici la règle d'or du bengali : le verbe se dit tout à la fin de la phrase. Pour dire je suis ici, on dit : je, ici, suis."
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "z",
+    "আমি এখানে আছি।",
+    "Āmi ekhāne āchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি এখানে আছি।",
+    "Āmi ekhāne āchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "এখানে",
+    "ekhāne"
+   ],
+   [
+    "fw",
+    "suis"
+   ],
+   [
+    "z",
+    "আছি",
+    "āchhi"
+   ],
+   [
+    "f",
+    "À toi. Je."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "আমি।",
+    "Āmi."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এখানে।",
+    "Ekhāne."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি এখানে আছি।",
+    "Āmi ekhāne āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Vous êtes ici"
+   ],
+   [
+    "f",
+    "Pour dire vous :"
+   ],
+   [
+    "z",
+    "আপনি",
+    "āpni"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আপনি",
+    "āpni"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En bengali, on dit vous à tous ceux qu'on rencontre : au vendeur, au chauffeur, au passant. Dans ce module, on dit toujours vous."
+   ],
+   [
+    "f",
+    "Avec vous, le verbe change de fin :"
+   ],
+   [
+    "z",
+    "আছেন",
+    "āchhen"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আছেন",
+    "āchhen"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la fin : elle sonne comme ène."
+   ],
+   [
+    "z",
+    "আছি",
+    "āchhi"
+   ],
+   [
+    "z",
+    "আছেন",
+    "āchhen"
+   ],
+   [
+    "f",
+    "Vous êtes ici."
+   ],
+   [
+    "z",
+    "আপনি এখানে আছেন।",
+    "Āpni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি এখানে আছেন।",
+    "Āpni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous, ici, êtes. Le verbe est encore à la fin."
+   ],
+   [
+    "f",
+    "À toi. Vous êtes ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি এখানে আছেন।",
+    "Āpni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি এখানে আছি।",
+    "Āmi ekhāne āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Il, elle"
+   ],
+   [
+    "f",
+    "Pour dire il, ou elle, poliment, un seul mot :"
+   ],
+   [
+    "z",
+    "উনি",
+    "uni"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "উনি",
+    "uni"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est le même mot pour un homme et pour une femme. Et son verbe a la même fin qu'avec vous."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "z",
+    "উনি এখানে আছেন।",
+    "Uni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি এখানে আছেন।",
+    "Uni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "উনি",
+    "uni"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "এখানে",
+    "ekhāne"
+   ],
+   [
+    "fw",
+    "est"
+   ],
+   [
+    "z",
+    "আছেন",
+    "āchhen"
+   ],
+   [
+    "f",
+    "À toi. Il est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি এখানে আছেন।",
+    "Uni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি এখানে আছেন।",
+    "Uni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous êtes ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি এখানে আছেন।",
+    "Āpni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি এখানে আছি।",
+    "Āmi ekhāne āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Poser une question"
+   ],
+   [
+    "f",
+    "Pour poser une question, on garde la même phrase, et on ajoute un petit mot, juste après la personne."
+   ],
+   [
+    "f",
+    "Ce petit mot de question se dit :"
+   ],
+   [
+    "z",
+    "কি",
+    "ki"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "কি",
+    "ki"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous êtes ici."
+   ],
+   [
+    "z",
+    "আপনি এখানে আছেন।",
+    "Āpni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি এখানে আছেন।",
+    "Āpni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous êtes ici ?"
+   ],
+   [
+    "z",
+    "আপনি কি এখানে আছেন?",
+    "Āpni ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি এখানে আছেন?",
+    "Āpni ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "আপনি",
+    "āpni"
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "কি",
+    "ki"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "এখানে",
+    "ekhāne"
+   ],
+   [
+    "fw",
+    "êtes"
+   ],
+   [
+    "z",
+    "আছেন",
+    "āchhen"
+   ],
+   [
+    "f",
+    "Vous, petit mot de question, ici, êtes. La voix monte un peu à la fin."
+   ],
+   [
+    "f",
+    "Elle est ici ?"
+   ],
+   [
+    "z",
+    "উনি কি এখানে আছেন?",
+    "Uni ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি কি এখানে আছেন?",
+    "Uni ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Vous êtes ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি এখানে আছেন?",
+    "Āpni ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কি এখানে আছেন?",
+    "Uni ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি কি এখানে আছি?",
+    "Āmi ki ekhāne āchhi?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি এখানে আছেন।",
+    "Uni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Comment allez-vous ?"
+   ],
+   [
+    "f",
+    "Pour dire comment :"
+   ],
+   [
+    "z",
+    "কেমন",
+    "kemon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "কেমন",
+    "kemon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour demander comment allez-vous, on dit simplement : comment, êtes. C'est aussi la façon polie de dire bonjour."
+   ],
+   [
+    "f",
+    "Comment allez-vous ?"
+   ],
+   [
+    "z",
+    "কেমন আছেন?",
+    "Kemon āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "কেমন আছেন?",
+    "Kemon āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "comment"
+   ],
+   [
+    "z",
+    "কেমন",
+    "kemon"
+   ],
+   [
+    "fw",
+    "êtes"
+   ],
+   [
+    "z",
+    "আছেন",
+    "āchhen"
+   ],
+   [
+    "f",
+    "Et vous, comment allez-vous ?"
+   ],
+   [
+    "z",
+    "আপনি কেমন আছেন?",
+    "Āpni kemon āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কেমন আছেন?",
+    "Āpni kemon āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous, comment, êtes : la même question, avec vous au début."
+   ],
+   [
+    "f",
+    "Comment va-t-elle ?"
+   ],
+   [
+    "z",
+    "উনি কেমন আছেন?",
+    "Uni kemon āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি কেমন আছেন?",
+    "Uni kemon āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Comment allez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "কেমন আছেন?",
+    "Kemon āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et vous, comment allez-vous ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কেমন আছেন?",
+    "Āpni kemon āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment va-t-elle ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কেমন আছেন?",
+    "Uni kemon āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Je vais bien, merci"
+   ],
+   [
+    "f",
+    "Pour répondre, bien :"
+   ],
+   [
+    "z",
+    "ভালো",
+    "bhālo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ভালো",
+    "bhālo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le premier son : il a un petit souffle."
+   ],
+   [
+    "f",
+    "Je vais bien."
+   ],
+   [
+    "z",
+    "আমি ভালো আছি।",
+    "Āmi bhālo āchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি ভালো আছি।",
+    "Āmi bhālo āchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "bien"
+   ],
+   [
+    "z",
+    "ভালো",
+    "bhālo"
+   ],
+   [
+    "fw",
+    "suis"
+   ],
+   [
+    "z",
+    "আছি",
+    "āchhi"
+   ],
+   [
+    "f",
+    "Mot à mot : je, bien, suis."
+   ],
+   [
+    "f",
+    "Et merci :"
+   ],
+   [
+    "z",
+    "ধন্যবাদ",
+    "dhonnobād"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ধন্যবাদ",
+    "dhonnobād"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je vais bien, merci."
+   ],
+   [
+    "z",
+    "ভালো আছি, ধন্যবাদ।",
+    "Bhālo āchhi, dhonnobād."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ভালো আছি, ধন্যবাদ।",
+    "Bhālo āchhi, dhonnobād."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "bien"
+   ],
+   [
+    "z",
+    "ভালো",
+    "bhālo"
+   ],
+   [
+    "fw",
+    "suis"
+   ],
+   [
+    "z",
+    "আছি",
+    "āchhi"
+   ],
+   [
+    "fw",
+    "merci"
+   ],
+   [
+    "z",
+    "ধন্যবাদ",
+    "dhonnobād"
+   ],
+   [
+    "f",
+    "Mot à mot : bien, suis, merci. Pas besoin de dire je : la fin du verbe suffit."
+   ],
+   [
+    "f",
+    "Il va bien."
+   ],
+   [
+    "z",
+    "উনি ভালো আছেন।",
+    "Uni bhālo āchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি ভালো আছেন।",
+    "Uni bhālo āchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je vais bien."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি ভালো আছি।",
+    "Āmi bhālo āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais bien, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ভালো আছি, ধন্যবাদ।",
+    "Bhālo āchhi, dhonnobād."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va bien."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি ভালো আছেন।",
+    "Uni bhālo āchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment allez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "কেমন আছেন?",
+    "Kemon āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous allez bien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি ভালো আছেন?",
+    "Āpni ki bhālo āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "কেমন আছেন?",
+    "Kemon āchhen?"
+   ],
+   [
+    "z",
+    "ভালো আছি, ধন্যবাদ। আপনি?",
+    "Bhālo āchhi, dhonnobād. Āpni?"
+   ],
+   [
+    "z",
+    "আমি ভালো আছি।",
+    "Āmi bhālo āchhi."
+   ],
+   [
+    "z",
+    "উনি কি এখানে আছেন?",
+    "Uni ki ekhāne āchhen?"
+   ],
+   [
+    "z",
+    "উনি এখানে আছেন। উনি ভালো আছেন।",
+    "Uni ekhāne āchhen. Uni bhālo āchhen."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "কেমন আছেন?",
+    "Kemon āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment allez-vous ?"
+   ],
+   [
+    "z",
+    "ভালো আছি, ধন্যবাদ। আপনি?",
+    "Bhālo āchhi, dhonnobād. Āpni?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais bien, merci. Et vous ?"
+   ],
+   [
+    "z",
+    "আমি ভালো আছি।",
+    "Āmi bhālo āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais bien."
+   ],
+   [
+    "z",
+    "উনি কি এখানে আছেন?",
+    "Uni ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est ici ?"
+   ],
+   [
+    "z",
+    "উনি এখানে আছেন। উনি ভালো আছেন।",
+    "Uni ekhāne āchhen. Uni bhālo āchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, elle est ici. Elle va bien."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en bengali."
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি এখানে আছি।",
+    "Āmi ekhāne āchhi."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি এখানে আছেন।",
+    "Uni ekhāne āchhen."
+   ],
+   [
+    "f",
+    "Comment allez-vous ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "কেমন আছেন?",
+    "Kemon āchhen?"
+   ],
+   [
+    "f",
+    "Je vais bien, merci."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ভালো আছি, ধন্যবাদ।",
+    "Bhālo āchhi, dhonnobād."
+   ],
+   [
+    "f",
+    "Vous êtes ici ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কি এখানে আছেন?",
+    "Āpni ki ekhāne āchhen?"
+   ],
+   [
+    "f",
+    "Elle est ici ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি কি এখানে আছেন?",
+    "Uni ki ekhāne āchhen?"
+   ],
+   [
+    "f",
+    "Il va bien."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি ভালো আছেন।",
+    "Uni bhālo āchhen."
+   ],
+   [
+    "f",
+    "Je vais bien."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি ভালো আছি।",
+    "Āmi bhālo āchhi."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire une dizaine de phrases en bengali. Tu as fini la première leçon."
+   ],
+   [
+    "f",
+    "Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-1": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon deux. Vous venez d'où ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire d'où tu viens, et à le demander."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en bengali avant moi."
+   ],
+   [
+    "f",
+    "Il est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি এখানে আছেন।",
+    "Uni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et vous, comment allez-vous ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কেমন আছেন?",
+    "Āpni kemon āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment va-t-elle ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কেমন আছেন?",
+    "Uni kemon āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি এখানে আছি।",
+    "Āmi ekhāne āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment allez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "কেমন আছেন?",
+    "Kemon āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais bien."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি ভালো আছি।",
+    "Āmi bhālo āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais bien, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ভালো আছি, ধন্যবাদ।",
+    "Bhālo āchhi, dhonnobād."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Le bengali n'a pas de tons, mais trois choses comptent beaucoup à l'oreille."
+   ],
+   [
+    "f",
+    "Premièrement, le souffle."
+   ],
+   [
+    "f",
+    "Certaines consonnes se disent avec un petit souffle juste après, comme si on soufflait sur une bougie. D'autres, sans aucun souffle."
+   ],
+   [
+    "f",
+    "Demain : sans souffle."
+   ],
+   [
+    "z",
+    "কাল",
+    "kāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le canal : avec un souffle."
+   ],
+   [
+    "z",
+    "খাল",
+    "khāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxièmement, la langue retournée."
+   ],
+   [
+    "f",
+    "Certaines consonnes se disent le bout de la langue retourné vers le haut du palais : le son est plus sourd. Les autres se disent la langue contre les dents."
+   ],
+   [
+    "f",
+    "Trois : la langue contre les dents."
+   ],
+   [
+    "z",
+    "তিন",
+    "tin"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La tôle : la langue retournée."
+   ],
+   [
+    "z",
+    "টিন",
+    "ṭin"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisièmement, la voix qui passe par le nez."
+   ],
+   [
+    "f",
+    "Certaines voyelles se disent en laissant passer l'air par le nez, comme le son an en français. Cela change le sens du mot."
+   ],
+   [
+    "f",
+    "Couper : sans le nez."
+   ],
+   [
+    "z",
+    "কাটা",
+    "kāṭā"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "L'épine : par le nez."
+   ],
+   [
+    "z",
+    "কাঁটা",
+    "kāṃṭā"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Aujourd'hui, on s'entraîne sur le souffle."
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si le premier son a un souffle, ou pas de souffle."
+   ],
+   [
+    "z",
+    "চাল",
+    "chāl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "কাজ",
+    "kāj"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "খাবার",
+    "khābār"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "গান",
+    "gān"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "গরম",
+    "gorom"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "থালা",
+    "thālā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "ছাল",
+    "chhāl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
+   ],
+   [
+    "sec",
+    "Oui, non"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : oui."
+   ],
+   [
+    "z",
+    "হ্যাঁ",
+    "hyāṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "হ্যাঁ",
+    "hyāṃ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la voix passe par le nez, à la fin."
+   ],
+   [
+    "f",
+    "Non :"
+   ],
+   [
+    "z",
+    "না",
+    "nā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "না",
+    "nā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Retiens bien ce petit mot : il servira bientôt pour dire ne pas."
+   ],
+   [
+    "f",
+    "À toi. Oui, je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "হ্যাঁ, আমি এখানে আছি।",
+    "Hyāṃ, āmi ekhāne āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il est ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "না, উনি এখানে আছেন।",
+    "Nā, uni ekhāne āchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, elle vient de Dhaka."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "না, উনি ঢাকা থেকে এসেছেন।",
+    "Nā, uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Je suis français"
+   ],
+   [
+    "f",
+    "En bengali, pour dire ce qu'on est, il n'y a pas de verbe être. On dit juste : je, français."
+   ],
+   [
+    "f",
+    "Français :"
+   ],
+   [
+    "z",
+    "ফরাসি",
+    "phorāshi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ফরাসি",
+    "phorāshi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est le même mot pour un homme et pour une femme."
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "z",
+    "আমি ফরাসি।",
+    "Āmi phorāshi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি ফরাসি।",
+    "Āmi phorāshi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "français"
+   ],
+   [
+    "z",
+    "ফরাসি",
+    "phorāshi"
+   ],
+   [
+    "f",
+    "Mot à mot : je, français. Rien d'autre."
+   ],
+   [
+    "f",
+    "Vous êtes français ?"
+   ],
+   [
+    "z",
+    "আপনি কি ফরাসি?",
+    "Āpni ki phorāshi?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি ফরাসি?",
+    "Āpni ki phorāshi?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "z",
+    "উনি কি ফরাসি?",
+    "Uni ki phorāshi?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি কি ফরাসি?",
+    "Uni ki phorāshi?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je suis français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি ফরাসি।",
+    "Āmi phorāshi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous êtes français ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি ফরাসি?",
+    "Āpni ki phorāshi?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কি ফরাসি?",
+    "Uni ki phorāshi?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "হ্যাঁ, উনি ফরাসি।",
+    "Hyāṃ, uni phorāshi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "De France"
+   ],
+   [
+    "f",
+    "La France se dit, à la bengalie :"
+   ],
+   [
+    "z",
+    "ফ্রান্স",
+    "Phrāns"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ফ্রান্স",
+    "Phrāns"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire de, un petit mot qui se place après le nom :"
+   ],
+   [
+    "z",
+    "থেকে",
+    "theke"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "থেকে",
+    "theke"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est la deuxième règle du bengali : les petits mots comme de se placent après le nom, pas avant."
+   ],
+   [
+    "f",
+    "Pour dire je viens, le bengali dit : je suis venu. Un seul mot :"
+   ],
+   [
+    "z",
+    "এসেছি",
+    "eshechhi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "এসেছি",
+    "eshechhi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Toujours à la fin."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "z",
+    "আমি ফ্রান্স থেকে এসেছি।",
+    "Āmi Phrāns theke eshechhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি ফ্রান্স থেকে এসেছি।",
+    "Āmi Phrāns theke eshechhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "France"
+   ],
+   [
+    "z",
+    "ফ্রান্স",
+    "Phrāns"
+   ],
+   [
+    "fw",
+    "de"
+   ],
+   [
+    "z",
+    "থেকে",
+    "theke"
+   ],
+   [
+    "fw",
+    "suis venu"
+   ],
+   [
+    "z",
+    "এসেছি",
+    "eshechhi"
+   ],
+   [
+    "f",
+    "Mot à mot : je, France, de, suis venu. On dit France de, et le verbe à la fin."
+   ],
+   [
+    "f",
+    "Paris :"
+   ],
+   [
+    "z",
+    "প্যারিস",
+    "Pyāris"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "প্যারিস",
+    "Pyāris"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et Dhaka, la capitale du Bangladesh :"
+   ],
+   [
+    "z",
+    "ঢাকা",
+    "Ḍhākā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ঢাকা",
+    "Ḍhākā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le premier son : la langue est retournée vers le haut, avec un souffle."
+   ],
+   [
+    "f",
+    "Oui, je viens de Paris."
+   ],
+   [
+    "z",
+    "হ্যাঁ, আমি প্যারিস থেকে এসেছি।",
+    "Hyāṃ, āmi Pyāris theke eshechhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "হ্যাঁ, আমি প্যারিস থেকে এসেছি।",
+    "Hyāṃ, āmi Pyāris theke eshechhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je viens de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি ফ্রান্স থেকে এসেছি।",
+    "Āmi Phrāns theke eshechhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "হ্যাঁ, আমি প্যারিস থেকে এসেছি।",
+    "Hyāṃ, āmi Pyāris theke eshechhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je viens de Dhaka."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি ঢাকা থেকে এসেছি।",
+    "Āmi Ḍhākā theke eshechhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি প্যারিস থেকে এসেছি।",
+    "Āmi Pyāris theke eshechhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Vous venez d'où ?"
+   ],
+   [
+    "f",
+    "Avec vous, ou avec il et elle, la fin change :"
+   ],
+   [
+    "z",
+    "এসেছেন",
+    "eshechhen"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "এসেছেন",
+    "eshechhen"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore la fin en ène, comme avec vous êtes."
+   ],
+   [
+    "z",
+    "এসেছি",
+    "eshechhi"
+   ],
+   [
+    "z",
+    "এসেছেন",
+    "eshechhen"
+   ],
+   [
+    "f",
+    "Il vient de Paris."
+   ],
+   [
+    "z",
+    "উনি প্যারিস থেকে এসেছেন।",
+    "Uni Pyāris theke eshechhen."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি প্যারিস থেকে এসেছেন।",
+    "Uni Pyāris theke eshechhen."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle vient de Dhaka."
+   ],
+   [
+    "z",
+    "উনি ঢাকা থেকে এসেছেন।",
+    "Uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি ঢাকা থেকে এসেছেন।",
+    "Uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Pour demander d'où, un petit bloc : où, de."
+   ],
+   [
+    "z",
+    "কোথা থেকে",
+    "kothā theke"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "কোথা থেকে",
+    "kothā theke"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "z",
+    "আপনি কোথা থেকে এসেছেন?",
+    "Āpni kothā theke eshechhen?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কোথা থেকে এসেছেন?",
+    "Āpni kothā theke eshechhen?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "আপনি",
+    "āpni"
+   ],
+   [
+    "fw",
+    "d'où"
+   ],
+   [
+    "z",
+    "কোথা থেকে",
+    "kothā theke"
+   ],
+   [
+    "fw",
+    "êtes venu"
+   ],
+   [
+    "z",
+    "এসেছেন",
+    "eshechhen"
+   ],
+   [
+    "f",
+    "Vous, d'où, êtes venu. Le verbe reste à la fin, même dans une question."
+   ],
+   [
+    "f",
+    "Vous venez de Dhaka ?"
+   ],
+   [
+    "z",
+    "আপনি কি ঢাকা থেকে এসেছেন?",
+    "Āpni ki Ḍhākā theke eshechhen?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি ঢাকা থেকে এসেছেন?",
+    "Āpni ki Ḍhākā theke eshechhen?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Vous venez d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কোথা থেকে এসেছেন?",
+    "Āpni kothā theke eshechhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il vient de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি প্যারিস থেকে এসেছেন।",
+    "Uni Pyāris theke eshechhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient de Dhaka."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি ঢাকা থেকে এসেছেন।",
+    "Uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous venez de Dhaka ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কি ঢাকা থেকে এসেছেন?",
+    "Āpni ki Ḍhākā theke eshechhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il vient d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি কোথা থেকে এসেছেন?",
+    "Uni kothā theke eshechhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Comment allez-vous ? Vous êtes français ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "কেমন আছেন? আপনি কি ফরাসি?",
+    "Kemon āchhen? Āpni ki phorāshi?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, je viens de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "হ্যাঁ, আমি ফ্রান্স থেকে এসেছি।",
+    "Hyāṃ, āmi Phrāns theke eshechhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il vient de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি প্যারিস থেকে এসেছেন।",
+    "Uni Pyāris theke eshechhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle est ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কি এখানে আছেন?",
+    "Uni ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, elle vient de Dhaka."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "না, উনি ঢাকা থেকে এসেছেন।",
+    "Nā, uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais bien, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ভালো আছি, ধন্যবাদ।",
+    "Bhālo āchhi, dhonnobād."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কোথা থেকে এসেছেন?",
+    "Āpni kothā theke eshechhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কি ফরাসি?",
+    "Uni ki phorāshi?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "আপনি কোথা থেকে এসেছেন?",
+    "Āpni kothā theke eshechhen?"
+   ],
+   [
+    "z",
+    "আমি ফ্রান্স থেকে এসেছি।",
+    "Āmi Phrāns theke eshechhi."
+   ],
+   [
+    "z",
+    "আপনি কি প্যারিস থেকে এসেছেন?",
+    "Āpni ki Pyāris theke eshechhen?"
+   ],
+   [
+    "z",
+    "হ্যাঁ। উনি ঢাকা থেকে এসেছেন।",
+    "Hyāṃ. Uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "z",
+    "উনি কি ফরাসি?",
+    "Uni ki phorāshi?"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "আপনি কোথা থেকে এসেছেন?",
+    "Āpni kothā theke eshechhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "z",
+    "আমি ফ্রান্স থেকে এসেছি।",
+    "Āmi Phrāns theke eshechhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "z",
+    "আপনি কি প্যারিস থেকে এসেছেন?",
+    "Āpni ki Pyāris theke eshechhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez de Paris ?"
+   ],
+   [
+    "z",
+    "হ্যাঁ। উনি ঢাকা থেকে এসেছেন।",
+    "Hyāṃ. Uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. Elle, elle vient de Dhaka."
+   ],
+   [
+    "z",
+    "উনি কি ফরাসি?",
+    "Uni ki phorāshi?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est française ?"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en bengali."
+   ],
+   [
+    "f",
+    "Je viens de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি ফ্রান্স থেকে এসেছি।",
+    "Āmi Phrāns theke eshechhi."
+   ],
+   [
+    "f",
+    "Il vient de Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "উনি প্যারিস থেকে এসেছেন।",
+    "Uni Pyāris theke eshechhen."
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি ফরাসি।",
+    "Āmi phorāshi."
+   ],
+   [
+    "f",
+    "Oui, je viens de Paris."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "হ্যাঁ, আমি প্যারিস থেকে এসেছি।",
+    "Hyāṃ, āmi Pyāris theke eshechhi."
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি কি ফরাসি?",
+    "Uni ki phorāshi?"
+   ],
+   [
+    "f",
+    "Vous venez de Dhaka ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আপনি কি ঢাকা থেকে এসেছেন?",
+    "Āpni ki Ḍhākā theke eshechhen?"
+   ],
+   [
+    "f",
+    "Je vais bien."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি ভালো আছি।",
+    "Āmi bhālo āchhi."
+   ],
+   [
+    "f",
+    "Il va bien."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি ভালো আছেন।",
+    "Uni bhālo āchhen."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon deux."
+   ],
+   [
+    "f",
+    "Demain, la leçon trois commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-2": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon trois. Où habitez-vous ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu habites, et à le demander."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en bengali avant moi."
+   ],
+   [
+    "f",
+    "Elle vient de Dhaka."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি ঢাকা থেকে এসেছেন।",
+    "Uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "হ্যাঁ, আমি প্যারিস থেকে এসেছি।",
+    "Hyāṃ, āmi Pyāris theke eshechhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez de Dhaka ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কি ঢাকা থেকে এসেছেন?",
+    "Āpni ki Ḍhākā theke eshechhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais bien."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি ভালো আছি।",
+    "Āmi bhālo āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কোথা থেকে এসেছেন?",
+    "Āpni kothā theke eshechhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি ফরাসি।",
+    "Āmi phorāshi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কি ফরাসি?",
+    "Uni ki phorāshi?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, la langue retournée."
+   ],
+   [
+    "f",
+    "Certaines consonnes se disent le bout de la langue retourné vers le haut du palais : le son est plus sourd. Les autres se disent la langue contre les dents."
+   ],
+   [
+    "f",
+    "Trois : la langue contre les dents."
+   ],
+   [
+    "z",
+    "তিন",
+    "tin"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La tôle : la langue retournée."
+   ],
+   [
+    "z",
+    "টিন",
+    "ṭin"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si le premier son se dit la langue retournée, ou la langue contre les dents."
+   ],
+   [
+    "z",
+    "টিকিট",
+    "ṭikiṭ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "ডাল",
+    "ḍāl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "দশ",
+    "dosh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "তাল",
+    "tāl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "ঠিক",
+    "ṭhik"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "তান",
+    "tān"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "দান",
+    "dān"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "À Dhaka"
+   ],
+   [
+    "f",
+    "Pour dire à Dhaka, le bengali n'ajoute pas de petit mot : il colle un petit son à la fin du nom. Écoute."
+   ],
+   [
+    "z",
+    "ঢাকা",
+    "Ḍhākā"
+   ],
+   [
+    "f",
+    "À Dhaka :"
+   ],
+   [
+    "z",
+    "ঢাকায়",
+    "Ḍhākāy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ঢাকায়",
+    "Ḍhākāy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "J'habite :"
+   ],
+   [
+    "z",
+    "থাকি",
+    "thāki"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "থাকি",
+    "thāki"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Avec je, le verbe finit par un i."
+   ],
+   [
+    "f",
+    "J'habite à Dhaka."
+   ],
+   [
+    "z",
+    "আমি ঢাকায় থাকি।",
+    "Āmi Ḍhākāy thāki."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি ঢাকায় থাকি।",
+    "Āmi Ḍhākāy thāki."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "à Dhaka"
+   ],
+   [
+    "z",
+    "ঢাকায়",
+    "Ḍhākāy"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "থাকি",
+    "thāki"
+   ],
+   [
+    "f",
+    "Mot à mot : je, à Dhaka, habite. Le verbe, toujours à la fin."
+   ],
+   [
+    "f",
+    "À toi. J'habite à Dhaka."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি ঢাকায় থাকি।",
+    "Āmi Ḍhākāy thāki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis à Dhaka."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি ঢাকায় আছি।",
+    "Āmi Ḍhākāy āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "À Paris, en France"
+   ],
+   [
+    "f",
+    "Pour Paris ou la France, le petit son de la fin se dit comme la fin du mot café. Écoute."
+   ],
+   [
+    "z",
+    "প্যারিস",
+    "Pyāris"
+   ],
+   [
+    "z",
+    "প্যারিসে",
+    "Pyārise"
+   ],
+   [
+    "z",
+    "ফ্রান্স",
+    "Phrāns"
+   ],
+   [
+    "z",
+    "ফ্রান্সে",
+    "Phrānse"
+   ],
+   [
+    "f",
+    "Avec vous, il ou elle, habiter finit en ène :"
+   ],
+   [
+    "z",
+    "থাকেন",
+    "thāken"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "থাকেন",
+    "thāken"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "z",
+    "উনি প্যারিসে থাকেন।",
+    "Uni Pyārise thāken."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি প্যারিসে থাকেন।",
+    "Uni Pyārise thāken."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "উনি",
+    "uni"
+   ],
+   [
+    "fw",
+    "à Paris"
+   ],
+   [
+    "z",
+    "প্যারিসে",
+    "Pyārise"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "থাকেন",
+    "thāken"
+   ],
+   [
+    "f",
+    "Nous :"
+   ],
+   [
+    "z",
+    "আমরা",
+    "āmrā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আমরা",
+    "āmrā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "z",
+    "আমরা ফ্রান্সে থাকি।",
+    "Āmrā Phrānse thāki."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমরা ফ্রান্সে থাকি।",
+    "Āmrā Phrānse thāki."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "আমরা",
+    "āmrā"
+   ],
+   [
+    "fw",
+    "en France"
+   ],
+   [
+    "z",
+    "ফ্রান্সে",
+    "Phrānse"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "থাকি",
+    "thāki"
+   ],
+   [
+    "f",
+    "Nous, en France, habitons. Avec nous, le verbe finit par un i, comme avec je."
+   ],
+   [
+    "f",
+    "À toi. Il habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি প্যারিসে থাকেন।",
+    "Uni Pyārise thāken."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমরা ফ্রান্সে থাকি।",
+    "Āmrā Phrānse thāki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous habitez à Paris ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি প্যারিসে থাকেন?",
+    "Āpni ki Pyārise thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Au Bangladesh, à Chittagong"
+   ],
+   [
+    "f",
+    "Le Bangladesh :"
+   ],
+   [
+    "z",
+    "বাংলাদেশ",
+    "Bānglādesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "বাংলাদেশ",
+    "Bānglādesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au Bangladesh, avec le petit son de café :"
+   ],
+   [
+    "z",
+    "বাংলাদেশে",
+    "Bānglādeshe"
+   ],
+   [
+    "f",
+    "Nous sommes au Bangladesh."
+   ],
+   [
+    "z",
+    "আমরা বাংলাদেশে আছি।",
+    "Āmrā Bānglādeshe āchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমরা বাংলাদেশে আছি।",
+    "Āmrā Bānglādeshe āchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous, au Bangladesh, sommes."
+   ],
+   [
+    "f",
+    "Chittagong, la grande ville du bord de mer :"
+   ],
+   [
+    "z",
+    "চট্টগ্রাম",
+    "Choṭṭogrām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "চট্টগ্রাম",
+    "Choṭṭogrām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la langue est retournée au milieu du mot."
+   ],
+   [
+    "f",
+    "À Chittagong :"
+   ],
+   [
+    "z",
+    "চট্টগ্রামে",
+    "Choṭṭogrāme"
+   ],
+   [
+    "f",
+    "Elle habite à Chittagong."
+   ],
+   [
+    "z",
+    "উনি চট্টগ্রামে থাকেন।",
+    "Uni Choṭṭogrāme thāken."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি চট্টগ্রামে থাকেন।",
+    "Uni Choṭṭogrāme thāken."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Nous sommes au Bangladesh."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমরা বাংলাদেশে আছি।",
+    "Āmrā Bānglādeshe āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite à Chittagong."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি চট্টগ্রামে থাকেন।",
+    "Uni Choṭṭogrāme thāken."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens du Bangladesh."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি বাংলাদেশ থেকে এসেছি।",
+    "Āmi Bānglādesh theke eshechhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle vient de Chittagong."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি চট্টগ্রাম থেকে এসেছেন।",
+    "Uni Choṭṭogrām theke eshechhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il vient de Chittagong ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি কি চট্টগ্রাম থেকে এসেছেন?",
+    "Uni ki Choṭṭogrām theke eshechhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "চট্টগ্রাম",
+    "Choṭṭogrām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "বাংলাদেশ",
+    "Bānglādesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "বাংলাদেশ",
+    "Bānglādesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Où ?"
+   ],
+   [
+    "f",
+    "Où :"
+   ],
+   [
+    "z",
+    "কোথায়",
+    "kothāy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "কোথায়",
+    "kothāy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : il ressemble au début de d'où."
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "z",
+    "আপনি কোথায় থাকেন?",
+    "Āpni kothāy thāken?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কোথায় থাকেন?",
+    "Āpni kothāy thāken?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "আপনি",
+    "āpni"
+   ],
+   [
+    "fw",
+    "où"
+   ],
+   [
+    "z",
+    "কোথায়",
+    "kothāy"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "থাকেন",
+    "thāken"
+   ],
+   [
+    "f",
+    "Vous, où, habitez. Où se place juste avant le verbe."
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "z",
+    "উনি কোথায় থাকেন?",
+    "Uni kothāy thāken?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি কোথায় থাকেন?",
+    "Uni kothāy thāken?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous habitez à Dhaka ?"
+   ],
+   [
+    "z",
+    "আপনি কি ঢাকায় থাকেন?",
+    "Āpni ki Ḍhākāy thāken?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি ঢাকায় থাকেন?",
+    "Āpni ki Ḍhākāy thāken?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Vous habitez où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কোথায় থাকেন?",
+    "Āpni kothāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কোথায় থাকেন?",
+    "Uni kothāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous habitez à Dhaka ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি ঢাকায় থাকেন?",
+    "Āpni ki Ḍhākāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কোথায় থাকেন?",
+    "Uni kothāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Maintenant, et"
+   ],
+   [
+    "f",
+    "Maintenant :"
+   ],
+   [
+    "z",
+    "এখন",
+    "ekhon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "এখন",
+    "ekhon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Maintenant, j'habite au Bangladesh."
+   ],
+   [
+    "z",
+    "এখন আমি বাংলাদেশে থাকি।",
+    "Ekhon āmi Bānglādeshe thāki."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এখন আমি বাংলাদেশে থাকি।",
+    "Ekhon āmi Bānglādeshe thāki."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "maintenant"
+   ],
+   [
+    "z",
+    "এখন",
+    "ekhon"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "au Bangladesh"
+   ],
+   [
+    "z",
+    "বাংলাদেশে",
+    "Bānglādeshe"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "থাকি",
+    "thāki"
+   ],
+   [
+    "f",
+    "Et :"
+   ],
+   [
+    "z",
+    "আর",
+    "ār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আর",
+    "ār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et vous, vous habitez où ?"
+   ],
+   [
+    "z",
+    "আর আপনি কোথায় থাকেন?",
+    "Ār āpni kothāy thāken?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আর আপনি কোথায় থাকেন?",
+    "Ār āpni kothāy thāken?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "et"
+   ],
+   [
+    "z",
+    "আর",
+    "ār"
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "আপনি",
+    "āpni"
+   ],
+   [
+    "fw",
+    "où"
+   ],
+   [
+    "z",
+    "কোথায়",
+    "kothāy"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "থাকেন",
+    "thāken"
+   ],
+   [
+    "f",
+    "À toi. Maintenant, j'habite au Bangladesh."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "এখন আমি বাংলাদেশে থাকি।",
+    "Ekhon āmi Bānglādeshe thāki."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et vous, vous habitez où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আর আপনি কোথায় থাকেন?",
+    "Ār āpni kothāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et maintenant, vous habitez où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আর এখন আপনি কোথায় থাকেন?",
+    "Ār ekhon āpni kothāy thāken?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Maintenant, nous sommes au Bangladesh."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "এখন আমরা বাংলাদেশে আছি।",
+    "Ekhon āmrā Bānglādeshe āchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous habitez à Paris ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি প্যারিসে থাকেন?",
+    "Āpni ki Pyārise thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, j'habite à Dhaka."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "না, আমি ঢাকায় থাকি।",
+    "Nā, āmi Ḍhākāy thāki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite à Chittagong."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি চট্টগ্রামে থাকেন।",
+    "Uni Choṭṭogrāme thāken."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient de France ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি কি ফ্রান্স থেকে এসেছেন?",
+    "Uni ki Phrāns theke eshechhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous sommes au Bangladesh."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমরা বাংলাদেশে আছি।",
+    "Āmrā Bānglādeshe āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et vous, vous venez d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আর আপনি কোথা থেকে এসেছেন?",
+    "Ār āpni kothā theke eshechhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Maintenant, j'habite au Bangladesh."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "এখন আমি বাংলাদেশে থাকি।",
+    "Ekhon āmi Bānglādeshe thāki."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কোথায় থাকেন?",
+    "Āpni kothāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "আপনি কোথায় থাকেন?",
+    "Āpni kothāy thāken?"
+   ],
+   [
+    "z",
+    "আমি ঢাকায় থাকি। আর আপনি?",
+    "Āmi Ḍhākāy thāki. Ār āpni?"
+   ],
+   [
+    "z",
+    "এখন আমি চট্টগ্রামে থাকি।",
+    "Ekhon āmi Choṭṭogrāme thāki."
+   ],
+   [
+    "z",
+    "উনি কি চট্টগ্রামে থাকেন?",
+    "Uni ki Choṭṭogrāme thāken?"
+   ],
+   [
+    "z",
+    "না, উনি ফ্রান্সে থাকেন।",
+    "Nā, uni Phrānse thāken."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "আপনি কোথায় থাকেন?",
+    "Āpni kothāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous habitez où ?"
+   ],
+   [
+    "z",
+    "আমি ঢাকায় থাকি। আর আপনি?",
+    "Āmi Ḍhākāy thāki. Ār āpni?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Dhaka. Et vous ?"
+   ],
+   [
+    "z",
+    "এখন আমি চট্টগ্রামে থাকি।",
+    "Ekhon āmi Choṭṭogrāme thāki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, j'habite à Chittagong."
+   ],
+   [
+    "z",
+    "উনি কি চট্টগ্রামে থাকেন?",
+    "Uni ki Choṭṭogrāme thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite à Chittagong ?"
+   ],
+   [
+    "z",
+    "না, উনি ফ্রান্সে থাকেন।",
+    "Nā, uni Phrānse thāken."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, elle habite en France."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en bengali."
+   ],
+   [
+    "f",
+    "J'habite à Dhaka."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি ঢাকায় থাকি।",
+    "Āmi Ḍhākāy thāki."
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি প্যারিসে থাকেন।",
+    "Uni Pyārise thāken."
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমরা ফ্রান্সে থাকি।",
+    "Āmrā Phrānse thāki."
+   ],
+   [
+    "f",
+    "Nous sommes au Bangladesh."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমরা বাংলাদেশে আছি।",
+    "Āmrā Bānglādeshe āchhi."
+   ],
+   [
+    "f",
+    "Et vous, vous habitez où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আর আপনি কোথায় থাকেন?",
+    "Ār āpni kothāy thāken?"
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি কোথায় থাকেন?",
+    "Uni kothāy thāken?"
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি কি ফরাসি?",
+    "Uni ki phorāshi?"
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি এখানে আছি।",
+    "Āmi ekhāne āchhi."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon trois."
+   ],
+   [
+    "f",
+    "Demain, la leçon quatre commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-3": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quatre. Rickshaw, CNG ou bus ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu vas, comment, et à dire ne pas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en bengali avant moi."
+   ],
+   [
+    "f",
+    "Nous habitons en France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমরা ফ্রান্সে থাকি।",
+    "Āmrā Phrānse thāki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous habitez à Dhaka ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি ঢাকায় থাকেন?",
+    "Āpni ki Ḍhākāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Dhaka."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি ঢাকায় থাকি।",
+    "Āmi Ḍhākāy thāki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et vous, comment allez-vous ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কেমন আছেন?",
+    "Āpni kemon āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কি ফরাসি?",
+    "Uni ki phorāshi?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি প্যারিসে থাকেন।",
+    "Uni Pyārise thāken."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, j'habite au Bangladesh."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "এখন আমি বাংলাদেশে থাকি।",
+    "Ekhon āmi Bānglādeshe thāki."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, la voix qui passe par le nez."
+   ],
+   [
+    "f",
+    "Certaines voyelles se disent en laissant passer l'air par le nez, comme le son an en français. Cela change le sens du mot."
+   ],
+   [
+    "f",
+    "Couper : sans le nez."
+   ],
+   [
+    "z",
+    "কাটা",
+    "kāṭā"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "L'épine : par le nez."
+   ],
+   [
+    "z",
+    "কাঁটা",
+    "kāṃṭā"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends une voyelle qui passe par le nez, ou pas."
+   ],
+   [
+    "z",
+    "হ্যাঁ",
+    "hyāṃ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "আঁকা",
+    "āṃkā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "দাম",
+    "dām"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "z",
+    "কাদা",
+    "kādā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "z",
+    "বাঁধা",
+    "bāṃdhā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "পানি",
+    "pāni"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "z",
+    "সাত",
+    "sāt"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Je vais au marché"
+   ],
+   [
+    "f",
+    "Pour dire je vais, en ce moment, un seul mot, toujours à la fin."
+   ],
+   [
+    "f",
+    "Je vais :"
+   ],
+   [
+    "z",
+    "যাচ্ছি",
+    "jāchchhi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "যাচ্ছি",
+    "jāchchhi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au marché. Encore le petit son de café, collé à la fin :"
+   ],
+   [
+    "z",
+    "বাজারে",
+    "bājāre"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "বাজারে",
+    "bājāre"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "z",
+    "আমি বাজারে যাচ্ছি।",
+    "Āmi bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি বাজারে যাচ্ছি।",
+    "Āmi bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "au marché"
+   ],
+   [
+    "z",
+    "বাজারে",
+    "bājāre"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "যাচ্ছি",
+    "jāchchhi"
+   ],
+   [
+    "f",
+    "Mot à mot : je, au marché, vais."
+   ],
+   [
+    "f",
+    "À la gare, un mot venu de l'anglais, avec le petit son de café :"
+   ],
+   [
+    "z",
+    "স্টেশনে",
+    "sṭeshone"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "স্টেশনে",
+    "sṭeshone"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À la maison, avec le petit son de Dhaka :"
+   ],
+   [
+    "z",
+    "বাসায়",
+    "bāshāy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "বাসায়",
+    "bāshāy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À toi. Je vais au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি বাজারে যাচ্ছি।",
+    "Āmi bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à la gare."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি স্টেশনে যাচ্ছি।",
+    "Āmi sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je rentre à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি বাসায় যাচ্ছি।",
+    "Āmi bāshāy jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Vous allez, il va"
+   ],
+   [
+    "f",
+    "Avec vous, il ou elle, toujours la fin en ène :"
+   ],
+   [
+    "z",
+    "যাচ্ছেন",
+    "jāchchhen"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "যাচ্ছেন",
+    "jāchchhen"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "যাচ্ছি",
+    "jāchchhi"
+   ],
+   [
+    "z",
+    "যাচ্ছেন",
+    "jāchchhen"
+   ],
+   [
+    "f",
+    "Vous allez à la gare ?"
+   ],
+   [
+    "z",
+    "আপনি কি স্টেশনে যাচ্ছেন?",
+    "Āpni ki sṭeshone jāchchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি স্টেশনে যাচ্ছেন?",
+    "Āpni ki sṭeshone jāchchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "আপনি",
+    "āpni"
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "কি",
+    "ki"
+   ],
+   [
+    "fw",
+    "à la gare"
+   ],
+   [
+    "z",
+    "স্টেশনে",
+    "sṭeshone"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "যাচ্ছেন",
+    "jāchchhen"
+   ],
+   [
+    "f",
+    "Elle va au marché."
+   ],
+   [
+    "z",
+    "উনি বাজারে যাচ্ছেন।",
+    "Uni bājāre jāchchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি বাজারে যাচ্ছেন।",
+    "Uni bājāre jāchchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous rentrez à la maison ?"
+   ],
+   [
+    "z",
+    "আপনি কি বাসায় যাচ্ছেন?",
+    "Āpni ki bāshāy jāchchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি বাসায় যাচ্ছেন?",
+    "Āpni ki bāshāy jāchchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Vous allez à la gare ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি স্টেশনে যাচ্ছেন?",
+    "Āpni ki sṭeshone jāchchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle va au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি বাজারে যাচ্ছেন।",
+    "Uni bājāre jāchchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous rentrez à la maison ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি বাসায় যাচ্ছেন?",
+    "Āpni ki bāshāy jāchchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমরা বাজারে যাচ্ছি।",
+    "Āmrā bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "En rickshaw, en bus, en CNG"
+   ],
+   [
+    "f",
+    "Pour dire en rickshaw, c'est encore le même petit son, collé à la fin."
+   ],
+   [
+    "f",
+    "En rickshaw, le vélo-taxi de Dhaka :"
+   ],
+   [
+    "z",
+    "রিকশায়",
+    "rikshāy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "রিকশায়",
+    "rikshāy"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En bus :"
+   ],
+   [
+    "z",
+    "বাসে",
+    "bāse"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "বাসে",
+    "bāse"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En CNG, le petit taxi vert à trois roues :"
+   ],
+   [
+    "z",
+    "সিএনজিতে",
+    "si-en-jite"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "সিএনজিতে",
+    "si-en-jite"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je vais au marché en rickshaw."
+   ],
+   [
+    "z",
+    "আমি রিকশায় বাজারে যাচ্ছি।",
+    "Āmi rikshāy bājāre jāchchhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি রিকশায় বাজারে যাচ্ছি।",
+    "Āmi rikshāy bājāre jāchchhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "en rickshaw"
+   ],
+   [
+    "z",
+    "রিকশায়",
+    "rikshāy"
+   ],
+   [
+    "fw",
+    "au marché"
+   ],
+   [
+    "z",
+    "বাজারে",
+    "bājāre"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "যাচ্ছি",
+    "jāchchhi"
+   ],
+   [
+    "f",
+    "Mot à mot : je, en rickshaw, au marché, vais."
+   ],
+   [
+    "f",
+    "Il rentre à la maison en rickshaw."
+   ],
+   [
+    "z",
+    "উনি রিকশায় বাসায় যাচ্ছেন।",
+    "Uni rikshāy bāshāy jāchchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি রিকশায় বাসায় যাচ্ছেন।",
+    "Uni rikshāy bāshāy jāchchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "z",
+    "আমরা বাসে স্টেশনে যাচ্ছি।",
+    "Āmrā bāse sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমরা বাসে স্টেশনে যাচ্ছি।",
+    "Āmrā bāse sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je vais au marché en rickshaw."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি রিকশায় বাজারে যাচ্ছি।",
+    "Āmi rikshāy bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il rentre à la maison en rickshaw."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি রিকশায় বাসায় যাচ্ছেন।",
+    "Uni rikshāy bāshāy jāchchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমরা বাসে স্টেশনে যাচ্ছি।",
+    "Āmrā bāse sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais à la gare en CNG."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি সিএনজিতে স্টেশনে যাচ্ছি।",
+    "Āmi si-en-jite sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Ne pas"
+   ],
+   [
+    "f",
+    "Pour dire ne pas, on prend le mot non, et on le met tout à la fin, après le verbe. C'est l'inverse du français."
+   ],
+   [
+    "f",
+    "Je vais en CNG."
+   ],
+   [
+    "z",
+    "আমি সিএনজিতে যাচ্ছি।",
+    "Āmi si-en-jite jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি সিএনজিতে যাচ্ছি।",
+    "Āmi si-en-jite jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne vais pas en CNG."
+   ],
+   [
+    "z",
+    "আমি সিএনজিতে যাচ্ছি না।",
+    "Āmi si-en-jite jāchchhi nā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি সিএনজিতে যাচ্ছি না।",
+    "Āmi si-en-jite jāchchhi nā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "en CNG"
+   ],
+   [
+    "z",
+    "সিএনজিতে",
+    "si-en-jite"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "যাচ্ছি",
+    "jāchchhi"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "না",
+    "nā"
+   ],
+   [
+    "f",
+    "Mot à mot : je, en CNG, vais, non."
+   ],
+   [
+    "f",
+    "Il ne va pas au marché."
+   ],
+   [
+    "z",
+    "উনি বাজারে যাচ্ছেন না।",
+    "Uni bājāre jāchchhen nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "উনি বাজারে যাচ্ছেন না।",
+    "Uni bājāre jāchchhen nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je vais à la gare."
+   ],
+   [
+    "z",
+    "না, আমি স্টেশনে যাচ্ছি।",
+    "Nā, āmi sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "না, আমি স্টেশনে যাচ্ছি।",
+    "Nā, āmi sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je ne vais pas en CNG."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি সিএনজিতে যাচ্ছি না।",
+    "Āmi si-en-jite jāchchhi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il ne va pas au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি বাজারে যাচ্ছেন না।",
+    "Uni bājāre jāchchhen nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je vais à la gare."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "না, আমি স্টেশনে যাচ্ছি।",
+    "Nā, āmi sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous ne rentrons pas à la maison."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমরা বাসায় যাচ্ছি না।",
+    "Āmrā bāshāy jāchchhi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je n'habite pas à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি প্যারিসে থাকি না।",
+    "Āmi Pyārise thāki nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous allez au marché en rickshaw ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কি রিকশায় বাজারে যাচ্ছেন?",
+    "Āpni ki rikshāy bājāre jāchchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je vais en bus."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "না, আমি বাসে যাচ্ছি।",
+    "Nā, āmi bāse jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমরা বাসে স্টেশনে যাচ্ছি।",
+    "Āmrā bāse sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il n'habite pas à Dhaka."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি ঢাকায় থাকেন না।",
+    "Uni Ḍhākāy thāken nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il rentre à la maison en rickshaw."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি রিকশায় বাসায় যাচ্ছেন।",
+    "Uni rikshāy bāshāy jāchchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient de Chittagong ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি কি চট্টগ্রাম থেকে এসেছেন?",
+    "Uni ki Choṭṭogrām theke eshechhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne vais pas en CNG."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি সিএনজিতে যাচ্ছি না।",
+    "Āmi si-en-jite jāchchhi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous allez à la gare ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি স্টেশনে যাচ্ছেন?",
+    "Āpni ki sṭeshone jāchchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "কেমন আছেন? আপনি কি বাসায় যাচ্ছেন?",
+    "Kemon āchhen? Āpni ki bāshāy jāchchhen?"
+   ],
+   [
+    "z",
+    "না, আমি স্টেশনে যাচ্ছি।",
+    "Nā, āmi sṭeshone jāchchhi."
+   ],
+   [
+    "z",
+    "বাসে?",
+    "Bāse?"
+   ],
+   [
+    "z",
+    "না, আমি বাসে যাচ্ছি না। আমি রিকশায় যাচ্ছি।",
+    "Nā, āmi bāse jāchchhi nā. Āmi rikshāy jāchchhi."
+   ],
+   [
+    "z",
+    "আমরা সিএনজিতে স্টেশনে যাচ্ছি!",
+    "Āmrā si-en-jite sṭeshone jāchchhi!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "কেমন আছেন? আপনি কি বাসায় যাচ্ছেন?",
+    "Kemon āchhen? Āpni ki bāshāy jāchchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment allez-vous ? Vous rentrez à la maison ?"
+   ],
+   [
+    "z",
+    "না, আমি স্টেশনে যাচ্ছি।",
+    "Nā, āmi sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je vais à la gare."
+   ],
+   [
+    "z",
+    "বাসে?",
+    "Bāse?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "En bus ?"
+   ],
+   [
+    "z",
+    "না, আমি বাসে যাচ্ছি না। আমি রিকশায় যাচ্ছি।",
+    "Nā, āmi bāse jāchchhi nā. Āmi rikshāy jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je ne vais pas en bus. Je vais en rickshaw."
+   ],
+   [
+    "z",
+    "আমরা সিএনজিতে স্টেশনে যাচ্ছি!",
+    "Āmrā si-en-jite sṭeshone jāchchhi!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous, nous allons à la gare en CNG !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en bengali."
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি বাজারে যাচ্ছি।",
+    "Āmi bājāre jāchchhi."
+   ],
+   [
+    "f",
+    "Il rentre à la maison en rickshaw."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি রিকশায় বাসায় যাচ্ছেন।",
+    "Uni rikshāy bāshāy jāchchhen."
+   ],
+   [
+    "f",
+    "Je ne vais pas en CNG."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আমি সিএনজিতে যাচ্ছি না।",
+    "Āmi si-en-jite jāchchhi nā."
+   ],
+   [
+    "f",
+    "Vous rentrez à la maison ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কি বাসায় যাচ্ছেন?",
+    "Āpni ki bāshāy jāchchhen?"
+   ],
+   [
+    "f",
+    "Je vais au marché en rickshaw."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আমি রিকশায় বাজারে যাচ্ছি।",
+    "Āmi rikshāy bājāre jāchchhi."
+   ],
+   [
+    "f",
+    "Il ne va pas au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি বাজারে যাচ্ছেন না।",
+    "Uni bājāre jāchchhen nā."
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি কোথায় থাকেন?",
+    "Uni kothāy thāken?"
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আপনি কোথা থেকে এসেছেন?",
+    "Āpni kothā theke eshechhen?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quatre."
+   ],
+   [
+    "f",
+    "Demain, la leçon cinq commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-4": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon cinq. Mon ami, ma femme."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas présenter tes proches, dire ton prénom, et dire avec qui tu y vas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en bengali avant moi."
+   ],
+   [
+    "f",
+    "Elle va au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি বাজারে যাচ্ছেন।",
+    "Uni bājāre jāchchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au marché en rickshaw."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি রিকশায় বাজারে যাচ্ছি।",
+    "Āmi rikshāy bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous allez à la gare ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি স্টেশনে যাচ্ছেন?",
+    "Āpni ki sṭeshone jāchchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "হ্যাঁ, আমি প্যারিস থেকে এসেছি।",
+    "Hyāṃ, āmi Pyāris theke eshechhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি কোথায় থাকেন?",
+    "Uni kothāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমরা বাসে স্টেশনে যাচ্ছি।",
+    "Āmrā bāse sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous rentrez à la maison ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি বাসায় যাচ্ছেন?",
+    "Āpni ki bāshāy jāchchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le souffle."
+   ],
+   [
+    "f",
+    "Le don : sans souffle."
+   ],
+   [
+    "z",
+    "দান",
+    "dān"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le riz qui pousse dans les champs : avec un souffle."
+   ],
+   [
+    "z",
+    "ধান",
+    "dhān"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si le premier son a un souffle, ou pas."
+   ],
+   [
+    "z",
+    "জল",
+    "jol"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "চাল",
+    "chāl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "ঘুম",
+    "ghum"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "ছাতা",
+    "chhātā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "কাজ",
+    "kāj"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "ঘর",
+    "ghor"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "খুব",
+    "khub"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Voici mon ami"
+   ],
+   [
+    "f",
+    "Pour présenter quelqu'un, voici :"
+   ],
+   [
+    "z",
+    "ইনি",
+    "ini"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ইনি",
+    "ini"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est poli, comme le mot pour il ou elle."
+   ],
+   [
+    "f",
+    "Un ami, ou une amie :"
+   ],
+   [
+    "z",
+    "বন্ধু",
+    "bondhu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "বন্ধু",
+    "bondhu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon :"
+   ],
+   [
+    "z",
+    "আমার",
+    "āmār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আমার",
+    "āmār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et c'est aussi ma : le bengali n'a ni masculin ni féminin."
+   ],
+   [
+    "f",
+    "Voici mon ami."
+   ],
+   [
+    "z",
+    "ইনি আমার বন্ধু।",
+    "Ini āmār bondhu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ইনি আমার বন্ধু।",
+    "Ini āmār bondhu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "voici"
+   ],
+   [
+    "z",
+    "ইনি",
+    "ini"
+   ],
+   [
+    "fw",
+    "mon"
+   ],
+   [
+    "z",
+    "আমার",
+    "āmār"
+   ],
+   [
+    "fw",
+    "ami"
+   ],
+   [
+    "z",
+    "বন্ধু",
+    "bondhu"
+   ],
+   [
+    "f",
+    "Mot à mot : voici, mon, ami. Pas de verbe être."
+   ],
+   [
+    "f",
+    "Ma femme, mon épouse :"
+   ],
+   [
+    "z",
+    "স্ত্রী",
+    "stri"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "স্ত্রী",
+    "stri"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Voici ma femme."
+   ],
+   [
+    "z",
+    "ইনি আমার স্ত্রী।",
+    "Ini āmār stri."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ইনি আমার স্ত্রী।",
+    "Ini āmār stri."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Voici mon ami."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ইনি আমার বন্ধু।",
+    "Ini āmār bondhu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici ma femme."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ইনি আমার স্ত্রী।",
+    "Ini āmār stri."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "f",
+    "Le nom :"
+   ],
+   [
+    "z",
+    "নাম",
+    "nām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "নাম",
+    "nām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Votre :"
+   ],
+   [
+    "z",
+    "আপনার",
+    "āpnār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আপনার",
+    "āpnār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Quoi :"
+   ],
+   [
+    "z",
+    "কী",
+    "kī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "কী",
+    "kī"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il se dit comme le petit mot de question."
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "z",
+    "আপনার নাম কী?",
+    "Āpnār nām kī?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনার নাম কী?",
+    "Āpnār nām kī?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "votre"
+   ],
+   [
+    "z",
+    "আপনার",
+    "āpnār"
+   ],
+   [
+    "fw",
+    "nom"
+   ],
+   [
+    "z",
+    "নাম",
+    "nām"
+   ],
+   [
+    "fw",
+    "quoi"
+   ],
+   [
+    "z",
+    "কী",
+    "kī"
+   ],
+   [
+    "f",
+    "Mot à mot : votre, nom, quoi. Pas de verbe."
+   ],
+   [
+    "f",
+    "Paul, à la bengalie :"
+   ],
+   [
+    "z",
+    "পল",
+    "Pol"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "পল",
+    "Pol"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je m'appelle Paul."
+   ],
+   [
+    "z",
+    "আমার নাম পল।",
+    "Āmār nām Pol."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমার নাম পল।",
+    "Āmār nām Pol."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "mon"
+   ],
+   [
+    "z",
+    "আমার",
+    "āmār"
+   ],
+   [
+    "fw",
+    "nom"
+   ],
+   [
+    "z",
+    "নাম",
+    "nām"
+   ],
+   [
+    "fw",
+    "Paul"
+   ],
+   [
+    "z",
+    "পল",
+    "Pol"
+   ],
+   [
+    "f",
+    "Et un prénom de femme, Rina :"
+   ],
+   [
+    "z",
+    "রিনা",
+    "Rinā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "রিনা",
+    "Rinā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je m'appelle Rina."
+   ],
+   [
+    "z",
+    "আমার নাম রিনা।",
+    "Āmār nām Rinā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমার নাম রিনা।",
+    "Āmār nām Rinā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনার নাম কী?",
+    "Āpnār nām kī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Paul."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমার নাম পল।",
+    "Āmār nām Pol."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Rina."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমার নাম রিনা।",
+    "Āmār nām Rinā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Voici Rina"
+   ],
+   [
+    "f",
+    "Voici Rina, elle vient de Dhaka."
+   ],
+   [
+    "z",
+    "ইনি রিনা, উনি ঢাকা থেকে এসেছেন।",
+    "Ini Rinā, uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ইনি রিনা, উনি ঢাকা থেকে এসেছেন।",
+    "Ini Rinā, uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Mon ami habite à Dhaka."
+   ],
+   [
+    "z",
+    "আমার বন্ধু ঢাকায় থাকেন।",
+    "Āmār bondhu Ḍhākāy thāken."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমার বন্ধু ঢাকায় থাকেন।",
+    "Āmār bondhu Ḍhākāy thāken."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Votre ami est ici ?"
+   ],
+   [
+    "z",
+    "আপনার বন্ধু কি এখানে আছেন?",
+    "Āpnār bondhu ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনার বন্ধু কি এখানে আছেন?",
+    "Āpnār bondhu ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Voici Rina, elle vient de Dhaka."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ইনি রিনা, উনি ঢাকা থেকে এসেছেন।",
+    "Ini Rinā, uni Ḍhākā theke eshechhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami habite à Dhaka."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমার বন্ধু ঢাকায় থাকেন।",
+    "Āmār bondhu Ḍhākāy thāken."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Votre ami est ici ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনার বন্ধু কি এখানে আছেন?",
+    "Āpnār bondhu ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Voici Paul, il vient de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ইনি পল, উনি ফ্রান্স থেকে এসেছেন।",
+    "Ini Pol, uni Phrāns theke eshechhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Avec Rina"
+   ],
+   [
+    "f",
+    "Pour dire avec Rina, on dit : de Rina, avec. Le prénom prend un petit son r à la fin, et avec vient après."
+   ],
+   [
+    "z",
+    "রিনা",
+    "Rinā"
+   ],
+   [
+    "z",
+    "রিনার",
+    "Rinār"
+   ],
+   [
+    "f",
+    "Avec :"
+   ],
+   [
+    "z",
+    "সাথে",
+    "shāthe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "সাথে",
+    "shāthe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je vais au marché avec Rina."
+   ],
+   [
+    "z",
+    "আমি রিনার সাথে বাজারে যাচ্ছি।",
+    "Āmi Rinār shāthe bājāre jāchchhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি রিনার সাথে বাজারে যাচ্ছি।",
+    "Āmi Rinār shāthe bājāre jāchchhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "de Rina"
+   ],
+   [
+    "z",
+    "রিনার",
+    "Rinār"
+   ],
+   [
+    "fw",
+    "avec"
+   ],
+   [
+    "z",
+    "সাথে",
+    "shāthe"
+   ],
+   [
+    "fw",
+    "au marché"
+   ],
+   [
+    "z",
+    "বাজারে",
+    "bājāre"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "যাচ্ছি",
+    "jāchchhi"
+   ],
+   [
+    "f",
+    "Mot à mot : je, de Rina, avec, au marché, vais."
+   ],
+   [
+    "f",
+    "Paul va à la gare avec Rina."
+   ],
+   [
+    "z",
+    "পল রিনার সাথে স্টেশনে যাচ্ছেন।",
+    "Pol Rinār shāthe sṭeshone jāchchhen."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "পল রিনার সাথে স্টেশনে যাচ্ছেন।",
+    "Pol Rinār shāthe sṭeshone jāchchhen."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le même petit son r sert aussi pour dire le nom de mon amie : mon, de l'amie, nom."
+   ],
+   [
+    "f",
+    "Mon amie s'appelle Rina."
+   ],
+   [
+    "z",
+    "আমার বন্ধুর নাম রিনা।",
+    "Āmār bondhur nām Rinā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমার বন্ধুর নাম রিনা।",
+    "Āmār bondhur nām Rinā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je vais au marché avec Rina."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি রিনার সাথে বাজারে যাচ্ছি।",
+    "Āmi Rinār shāthe bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Paul va à la gare avec Rina."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "পল রিনার সাথে স্টেশনে যাচ্ছেন।",
+    "Pol Rinār shāthe sṭeshone jāchchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon amie s'appelle Rina."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমার বন্ধুর নাম রিনা।",
+    "Āmār bondhur nām Rinā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à la gare avec Rina."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি রিনার সাথে স্টেশনে যাচ্ছি।",
+    "Āmi Rinār shāthe sṭeshone jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনার নাম কী?",
+    "Āpnār nām kī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Paul. Je viens de France."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আমার নাম পল। আমি ফ্রান্স থেকে এসেছি।",
+    "Āmār nām Pol. Āmi Phrāns theke eshechhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon ami habite à Dhaka."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমার বন্ধু ঢাকায় থাকেন।",
+    "Āmār bondhu Ḍhākāy thāken."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Votre ami habite où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনার বন্ধু কোথায় থাকেন?",
+    "Āpnār bondhu kothāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au marché avec Rina."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি রিনার সাথে বাজারে যাচ্ছি।",
+    "Āmi Rinār shāthe bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Rina est ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "রিনা কি এখানে আছেন?",
+    "Rinā ki ekhāne āchhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Paul va à la gare avec Rina."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "পল রিনার সাথে স্টেশনে যাচ্ছেন।",
+    "Pol Rinār shāthe sṭeshone jāchchhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Voici mon ami."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ইনি আমার বন্ধু।",
+    "Ini āmār bondhu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "কেমন আছেন? আপনার নাম কী?",
+    "Kemon āchhen? Āpnār nām kī?"
+   ],
+   [
+    "z",
+    "আমার নাম পল। আর আপনি?",
+    "Āmār nām Pol. Ār āpni?"
+   ],
+   [
+    "z",
+    "আমার নাম রিনা। ইনি আমার বন্ধু।",
+    "Āmār nām Rinā. Ini āmār bondhu."
+   ],
+   [
+    "z",
+    "উনি কি ঢাকা থেকে এসেছেন?",
+    "Uni ki Ḍhākā theke eshechhen?"
+   ],
+   [
+    "z",
+    "হ্যাঁ। আমরা বাজারে যাচ্ছি।",
+    "Hyāṃ. Āmrā bājāre jāchchhi."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "কেমন আছেন? আপনার নাম কী?",
+    "Kemon āchhen? Āpnār nām kī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment allez-vous ? Comment vous appelez-vous ?"
+   ],
+   [
+    "z",
+    "আমার নাম পল। আর আপনি?",
+    "Āmār nām Pol. Ār āpni?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Paul. Et vous ?"
+   ],
+   [
+    "z",
+    "আমার নাম রিনা। ইনি আমার বন্ধু।",
+    "Āmār nām Rinā. Ini āmār bondhu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je m'appelle Rina. Voici mon ami."
+   ],
+   [
+    "z",
+    "উনি কি ঢাকা থেকে এসেছেন?",
+    "Uni ki Ḍhākā theke eshechhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient de Dhaka ?"
+   ],
+   [
+    "z",
+    "হ্যাঁ। আমরা বাজারে যাচ্ছি।",
+    "Hyāṃ. Āmrā bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. Nous allons au marché."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en bengali."
+   ],
+   [
+    "f",
+    "Voici mon ami."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ইনি আমার বন্ধু।",
+    "Ini āmār bondhu."
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনার নাম কী?",
+    "Āpnār nām kī?"
+   ],
+   [
+    "f",
+    "Je vais au marché avec Rina."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আমি রিনার সাথে বাজারে যাচ্ছি।",
+    "Āmi Rinār shāthe bājāre jāchchhi."
+   ],
+   [
+    "f",
+    "Mon ami habite à Dhaka."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমার বন্ধু ঢাকায় থাকেন।",
+    "Āmār bondhu Ḍhākāy thāken."
+   ],
+   [
+    "f",
+    "Votre ami est ici ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আপনার বন্ধু কি এখানে আছেন?",
+    "Āpnār bondhu ki ekhāne āchhen?"
+   ],
+   [
+    "f",
+    "Paul va à la gare avec Rina."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "পল রিনার সাথে স্টেশনে যাচ্ছেন।",
+    "Pol Rinār shāthe sṭeshone jāchchhen."
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি বাজারে যাচ্ছি।",
+    "Āmi bājāre jāchchhi."
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি প্যারিসে থাকেন।",
+    "Uni Pyārise thāken."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon cinq."
+   ],
+   [
+    "f",
+    "Demain, la leçon six commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ]
+ },
+ "vocab": {
+  "0-0-0": [
+   {
+    "fr": "ici",
+    "tgt": "এখানে",
+    "ro": "ekhāne"
+   },
+   {
+    "fr": "bien",
+    "tgt": "ভালো",
+    "ro": "bhālo"
+   },
+   {
+    "fr": "merci",
+    "tgt": "ধন্যবাদ",
+    "ro": "dhonnobād"
+   }
+  ],
+  "0-0-1": [
+   {
+    "fr": "la France",
+    "tgt": "ফ্রান্স",
+    "ro": "Phrāns"
+   },
+   {
+    "fr": "Paris",
+    "tgt": "প্যারিস",
+    "ro": "Pyāris"
+   },
+   {
+    "fr": "Dhaka",
+    "tgt": "ঢাকা",
+    "ro": "Ḍhākā"
+   },
+   {
+    "fr": "je viens",
+    "tgt": "এসেছি",
+    "ro": "eshechhi"
+   },
+   {
+    "fr": "vous venez",
+    "tgt": "এসেছেন",
+    "ro": "eshechhen"
+   },
+   {
+    "fr": "français",
+    "tgt": "ফরাসি",
+    "ro": "phorāshi"
+   }
+  ],
+  "0-0-2": [
+   {
+    "fr": "à Dhaka",
+    "tgt": "ঢাকায়",
+    "ro": "Ḍhākāy"
+   },
+   {
+    "fr": "habiter",
+    "tgt": "থাকি",
+    "ro": "thāki"
+   },
+   {
+    "fr": "habiter",
+    "tgt": "থাকেন",
+    "ro": "thāken"
+   },
+   {
+    "fr": "maintenant",
+    "tgt": "এখন",
+    "ro": "ekhon"
+   },
+   {
+    "fr": "le Bangladesh",
+    "tgt": "বাংলাদেশ",
+    "ro": "Bānglādesh"
+   },
+   {
+    "fr": "Chittagong",
+    "tgt": "চট্টগ্রাম",
+    "ro": "Choṭṭogrām"
+   }
+  ],
+  "0-0-3": [
+   {
+    "fr": "aller",
+    "tgt": "যাচ্ছি",
+    "ro": "jāchchhi"
+   },
+   {
+    "fr": "aller",
+    "tgt": "যাচ্ছেন",
+    "ro": "jāchchhen"
+   },
+   {
+    "fr": "au marché",
+    "tgt": "বাজারে",
+    "ro": "bājāre"
+   },
+   {
+    "fr": "à la maison",
+    "tgt": "বাসায়",
+    "ro": "bāshāy"
+   },
+   {
+    "fr": "à la gare",
+    "tgt": "স্টেশনে",
+    "ro": "sṭeshone"
+   },
+   {
+    "fr": "en rickshaw",
+    "tgt": "রিকশায়",
+    "ro": "rikshāy"
+   }
+  ],
+  "0-0-4": [
+   {
+    "fr": "ami",
+    "tgt": "বন্ধু",
+    "ro": "bondhu"
+   },
+   {
+    "fr": "épouse",
+    "tgt": "স্ত্রী",
+    "ro": "stri"
+   },
+   {
+    "fr": "nom",
+    "tgt": "নাম",
+    "ro": "nām"
+   },
+   {
+    "fr": "Rina",
+    "tgt": "রিনা",
+    "ro": "Rinā"
+   },
+   {
+    "fr": "Paul",
+    "tgt": "পল",
+    "ro": "Pol"
+   },
+   {
+    "fr": "aller",
+    "tgt": "যাচ্ছি",
+    "ro": "jāchchhi"
+   }
+  ]
  }
 }

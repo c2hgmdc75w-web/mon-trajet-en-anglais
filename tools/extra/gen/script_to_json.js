@@ -29,7 +29,7 @@ for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
   let m;
   if ((m = line.match(/^##\s+(?:\d+\.\s*)?(.+?)\s+—\s+≈?.*$/))) steps.push(['sec', m[1].replace(/\s*\(dans l'appli.*?\)/, '').trim()]);
   else if ((m = line.match(/^- \*\*FR\*\* — (.+)$/))) { const t = norm(m[1].trim()); steps.push([(/[.!?:…,]/.test(t) || t.split(/\s+/).length > 6) ? 'f' : 'fw', t]); }
-  else if ((m = line.match(/^- \*\*(?:中文|粵語|한국어|日本語|العربية|Русский|فارسی|हिन्दी)\*\* — (.+?)\s+\*\((.+)\)\*\s*$/))) steps.push(['z', m[1].trim(), m[2].trim()]);   // chinois, cantonais, coréen (romanisation), japonais (romaji), arabe, russe, persan et hindi (transcription)
+  else if ((m = line.match(/^- \*\*(?:中文|粵語|한국어|日本語|العربية|Русский|فارسی|हिन्दी|বাংলা)\*\* — (.+?)\s+\*\((.+)\)\*\s*$/))) steps.push(['z', m[1].trim(), m[2].trim()]);   // chinois, cantonais, coréen (romanisation), japonais (romaji), arabe, russe, persan, hindi et bengali (transcription)
   else if ((m = line.match(/^- \*\*(?:VI|PL|TR)\*\* — (.+?)\s*$/))) steps.push(['z', m[1].trim()]);   // vietnamien, polonais, turc : pas de transcription
   else if ((m = line.match(/^- \*\(silence ([\d,\.]+) s\)\*/))) steps.push(['w', Math.round(parseFloat(m[1].replace(',', '.')) * 1000)]);
   else if (/^- /.test(line)) throw new Error('ligne non comprise : ' + line);

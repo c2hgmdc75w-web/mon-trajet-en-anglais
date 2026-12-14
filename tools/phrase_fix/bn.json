@@ -1,0 +1,317 @@
+{
+ "0-0-0": {
+  "title": "On arrive à Dhaka !"
+ },
+ "0-0-0#0": {
+  "fr": "Je suis ici.",
+  "tgt": "আমি এখানে আছি।",
+  "ro": "Āmi ekhāne āchhi.",
+  "lit": "je · ici · suis"
+ },
+ "0-0-0#1": {
+  "fr": "Vous êtes ici ?",
+  "tgt": "আপনি কি এখানে আছেন?",
+  "ro": "Āpni ki ekhāne āchhen?",
+  "lit": "vous · petit mot de question · ici · êtes"
+ },
+ "0-0-0#2": {
+  "fr": "Il est ici.",
+  "tgt": "উনি এখানে আছেন।",
+  "ro": "Uni ekhāne āchhen.",
+  "lit": "il · ici · est"
+ },
+ "0-0-0#3": {
+  "fr": "Comment allez-vous ?",
+  "tgt": "কেমন আছেন?",
+  "ro": "Kemon āchhen?",
+  "lit": "comment · êtes"
+ },
+ "0-0-0#4": {
+  "fr": "Je vais bien, merci.",
+  "tgt": "ভালো আছি, ধন্যবাদ।",
+  "ro": "Bhālo āchhi, dhonnobād.",
+  "lit": "bien · suis · merci"
+ },
+ "0-0-0#5": {
+  "fr": "Et vous, comment allez-vous ?",
+  "tgt": "আপনি কেমন আছেন?",
+  "ro": "Āpni kemon āchhen?",
+  "lit": "vous · comment · êtes"
+ },
+ "0-0-0#6": {
+  "fr": "Elle est ici ?",
+  "tgt": "উনি কি এখানে আছেন?",
+  "ro": "Uni ki ekhāne āchhen?",
+  "lit": "elle · petit mot de question · ici · est"
+ },
+ "0-0-0#7": {
+  "fr": "Je vais bien.",
+  "tgt": "আমি ভালো আছি।",
+  "ro": "Āmi bhālo āchhi.",
+  "lit": "je · bien · suis"
+ },
+ "0-0-0#8": {
+  "fr": "Comment va-t-elle ?",
+  "tgt": "উনি কেমন আছেন?",
+  "ro": "Uni kemon āchhen?",
+  "lit": "elle · comment · est"
+ },
+ "0-0-0#9": {
+  "fr": "Il va bien.",
+  "tgt": "উনি ভালো আছেন।",
+  "ro": "Uni bhālo āchhen.",
+  "lit": "il · bien · est"
+ },
+ "0-0-1": {
+  "title": "Vous venez d'où ?"
+ },
+ "0-0-1#0": {
+  "fr": "Je viens de France.",
+  "tgt": "আমি ফ্রান্স থেকে এসেছি।",
+  "ro": "Āmi Phrāns theke eshechhi.",
+  "lit": "je · France · de · suis venu"
+ },
+ "0-0-1#1": {
+  "fr": "Vous venez d'où ?",
+  "tgt": "আপনি কোথা থেকে এসেছেন?",
+  "ro": "Āpni kothā theke eshechhen?",
+  "lit": "vous · d'où · êtes venu"
+ },
+ "0-0-1#2": {
+  "fr": "Il vient de Paris.",
+  "tgt": "উনি প্যারিস থেকে এসেছেন।",
+  "ro": "Uni Pyāris theke eshechhen.",
+  "lit": "il · Paris · de · est venu"
+ },
+ "0-0-1#3": {
+  "fr": "Elle vient de Dhaka.",
+  "tgt": "উনি ঢাকা থেকে এসেছেন।",
+  "ro": "Uni Ḍhākā theke eshechhen.",
+  "lit": "elle · Dhaka · de · est venue"
+ },
+ "0-0-1#4": {
+  "fr": "Je suis français.",
+  "tgt": "আমি ফরাসি।",
+  "ro": "Āmi phorāshi.",
+  "lit": "je · français"
+ },
+ "0-0-1#5": {
+  "fr": "Vous êtes français ?",
+  "tgt": "আপনি কি ফরাসি?",
+  "ro": "Āpni ki phorāshi?",
+  "lit": "vous · petit mot de question · français"
+ },
+ "0-0-1#6": {
+  "fr": "Oui, je viens de Paris.",
+  "tgt": "হ্যাঁ, আমি প্যারিস থেকে এসেছি।",
+  "ro": "Hyāṃ, āmi Pyāris theke eshechhi.",
+  "lit": "oui · je · Paris · de · suis venu"
+ },
+ "0-0-1#7": {
+  "fr": "Non, elle vient de Dhaka.",
+  "tgt": "না, উনি ঢাকা থেকে এসেছেন।",
+  "ro": "Nā, uni Ḍhākā theke eshechhen.",
+  "lit": "non · elle · Dhaka · de · est venue"
+ },
+ "0-0-1#8": {
+  "fr": "Il est français ?",
+  "tgt": "উনি কি ফরাসি?",
+  "ro": "Uni ki phorāshi?",
+  "lit": "il · petit mot de question · français"
+ },
+ "0-0-1#9": {
+  "fr": "Vous venez de Dhaka ?",
+  "tgt": "আপনি কি ঢাকা থেকে এসেছেন?",
+  "ro": "Āpni ki Ḍhākā theke eshechhen?",
+  "lit": "vous · petit mot de question · Dhaka · de · êtes venu"
+ },
+ "0-0-2": {
+  "title": "Où habitez-vous ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Dhaka.",
+  "tgt": "আমি ঢাকায় থাকি।",
+  "ro": "Āmi Ḍhākāy thāki.",
+  "lit": "je · à Dhaka · habiter"
+ },
+ "0-0-2#1": {
+  "fr": "Vous habitez où ?",
+  "tgt": "আপনি কোথায় থাকেন?",
+  "ro": "Āpni kothāy thāken?",
+  "lit": "vous · où · habiter"
+ },
+ "0-0-2#2": {
+  "fr": "Il habite à Paris.",
+  "tgt": "উনি প্যারিসে থাকেন।",
+  "ro": "Uni Pyārise thāken.",
+  "lit": "il · à Paris · habiter"
+ },
+ "0-0-2#3": {
+  "fr": "Elle habite à Chittagong.",
+  "tgt": "উনি চট্টগ্রামে থাকেন।",
+  "ro": "Uni Choṭṭogrāme thāken.",
+  "lit": "elle · à Chittagong · habiter"
+ },
+ "0-0-2#4": {
+  "fr": "Nous habitons en France.",
+  "tgt": "আমরা ফ্রান্সে থাকি।",
+  "ro": "Āmrā Phrānse thāki.",
+  "lit": "nous · en France · habiter"
+ },
+ "0-0-2#5": {
+  "fr": "Maintenant, j'habite au Bangladesh.",
+  "tgt": "এখন আমি বাংলাদেশে থাকি।",
+  "ro": "Ekhon āmi Bānglādeshe thāki.",
+  "lit": "maintenant · je · au Bangladesh · habiter"
+ },
+ "0-0-2#6": {
+  "fr": "Nous sommes au Bangladesh.",
+  "tgt": "আমরা বাংলাদেশে আছি।",
+  "ro": "Āmrā Bānglādeshe āchhi.",
+  "lit": "nous · au Bangladesh · sommes"
+ },
+ "0-0-2#7": {
+  "fr": "Vous habitez à Dhaka ?",
+  "tgt": "আপনি কি ঢাকায় থাকেন?",
+  "ro": "Āpni ki Ḍhākāy thāken?",
+  "lit": "vous · petit mot de question · à Dhaka · habiter"
+ },
+ "0-0-2#8": {
+  "fr": "Et vous, vous habitez où ?",
+  "tgt": "আর আপনি কোথায় থাকেন?",
+  "ro": "Ār āpni kothāy thāken?",
+  "lit": "et · vous · où · habiter"
+ },
+ "0-0-2#9": {
+  "fr": "Elle habite où ?",
+  "tgt": "উনি কোথায় থাকেন?",
+  "ro": "Uni kothāy thāken?",
+  "lit": "elle · où · habiter"
+ },
+ "0-0-3": {
+  "title": "Rickshaw, CNG ou bus ?"
+ },
+ "0-0-3#0": {
+  "fr": "Je vais au marché.",
+  "tgt": "আমি বাজারে যাচ্ছি।",
+  "ro": "Āmi bājāre jāchchhi.",
+  "lit": "je · au marché · aller"
+ },
+ "0-0-3#1": {
+  "fr": "Vous allez à la gare ?",
+  "tgt": "আপনি কি স্টেশনে যাচ্ছেন?",
+  "ro": "Āpni ki sṭeshone jāchchhen?",
+  "lit": "vous · petit mot de question · à la gare · aller"
+ },
+ "0-0-3#2": {
+  "fr": "Il rentre à la maison en rickshaw.",
+  "tgt": "উনি রিকশায় বাসায় যাচ্ছেন।",
+  "ro": "Uni rikshāy bāshāy jāchchhen.",
+  "lit": "il · en rickshaw · à la maison · aller"
+ },
+ "0-0-3#3": {
+  "fr": "Nous allons à la gare en bus.",
+  "tgt": "আমরা বাসে স্টেশনে যাচ্ছি।",
+  "ro": "Āmrā bāse sṭeshone jāchchhi.",
+  "lit": "nous · en bus · à la gare · aller"
+ },
+ "0-0-3#4": {
+  "fr": "Je ne vais pas en CNG.",
+  "tgt": "আমি সিএনজিতে যাচ্ছি না।",
+  "ro": "Āmi si-en-jite jāchchhi nā.",
+  "lit": "je · en CNG · aller · ne pas"
+ },
+ "0-0-3#5": {
+  "fr": "Elle va au marché.",
+  "tgt": "উনি বাজারে যাচ্ছেন।",
+  "ro": "Uni bājāre jāchchhen.",
+  "lit": "elle · au marché · aller"
+ },
+ "0-0-3#6": {
+  "fr": "Vous rentrez à la maison ?",
+  "tgt": "আপনি কি বাসায় যাচ্ছেন?",
+  "ro": "Āpni ki bāshāy jāchchhen?",
+  "lit": "vous · petit mot de question · à la maison · aller"
+ },
+ "0-0-3#7": {
+  "fr": "Non, je vais à la gare.",
+  "tgt": "না, আমি স্টেশনে যাচ্ছি।",
+  "ro": "Nā, āmi sṭeshone jāchchhi.",
+  "lit": "non · je · à la gare · aller"
+ },
+ "0-0-3#8": {
+  "fr": "Je vais au marché en rickshaw.",
+  "tgt": "আমি রিকশায় বাজারে যাচ্ছি।",
+  "ro": "Āmi rikshāy bājāre jāchchhi.",
+  "lit": "je · en rickshaw · au marché · aller"
+ },
+ "0-0-3#9": {
+  "fr": "Il ne va pas au marché.",
+  "tgt": "উনি বাজারে যাচ্ছেন না।",
+  "ro": "Uni bājāre jāchchhen nā.",
+  "lit": "il · au marché · aller · ne pas"
+ },
+ "0-0-4": {
+  "title": "Mon ami, ma femme"
+ },
+ "0-0-4#0": {
+  "fr": "Voici mon ami.",
+  "tgt": "ইনি আমার বন্ধু।",
+  "ro": "Ini āmār bondhu.",
+  "lit": "voici · mon · ami"
+ },
+ "0-0-4#1": {
+  "fr": "Voici ma femme.",
+  "tgt": "ইনি আমার স্ত্রী।",
+  "ro": "Ini āmār stri.",
+  "lit": "voici · ma · épouse"
+ },
+ "0-0-4#2": {
+  "fr": "Comment vous appelez-vous ?",
+  "tgt": "আপনার নাম কী?",
+  "ro": "Āpnār nām kī?",
+  "lit": "votre · nom · quoi"
+ },
+ "0-0-4#3": {
+  "fr": "Je m'appelle Paul.",
+  "tgt": "আমার নাম পল।",
+  "ro": "Āmār nām Pol.",
+  "lit": "mon · nom · Paul"
+ },
+ "0-0-4#4": {
+  "fr": "Je vais au marché avec Rina.",
+  "tgt": "আমি রিনার সাথে বাজারে যাচ্ছি।",
+  "ro": "Āmi Rinār shāthe bājāre jāchchhi.",
+  "lit": "je · de Rina · avec · au marché · aller"
+ },
+ "0-0-4#5": {
+  "fr": "Voici Rina, elle vient de Dhaka.",
+  "tgt": "ইনি রিনা, উনি ঢাকা থেকে এসেছেন।",
+  "ro": "Ini Rinā, uni Ḍhākā theke eshechhen.",
+  "lit": "voici · Rina · elle · Dhaka · de · est venue"
+ },
+ "0-0-4#6": {
+  "fr": "Mon ami habite à Dhaka.",
+  "tgt": "আমার বন্ধু ঢাকায় থাকেন।",
+  "ro": "Āmār bondhu Ḍhākāy thāken.",
+  "lit": "mon · ami · à Dhaka · habiter"
+ },
+ "0-0-4#7": {
+  "fr": "Mon amie s'appelle Rina.",
+  "tgt": "আমার বন্ধুর নাম রিনা।",
+  "ro": "Āmār bondhur nām Rinā.",
+  "lit": "mon · de l'amie · nom · Rina"
+ },
+ "0-0-4#8": {
+  "fr": "Votre ami est ici ?",
+  "tgt": "আপনার বন্ধু কি এখানে আছেন?",
+  "ro": "Āpnār bondhu ki ekhāne āchhen?",
+  "lit": "votre · ami · petit mot de question · ici · est"
+ },
+ "0-0-4#9": {
+  "fr": "Paul va à la gare avec Rina.",
+  "tgt": "পল রিনার সাথে স্টেশনে যাচ্ছেন।",
+  "ro": "Pol Rinār shāthe sṭeshone jāchchhen.",
+  "lit": "Paul · de Rina · avec · à la gare · aller"
+ }
+}
