@@ -943,5 +943,320 @@
   "tgt": "আমার পিঠা অনেক ভালো লাগে।",
   "ro": "Āmār piṭhā onek bhālo lāge.",
   "lit": "à moi · pitha · beaucoup · plaire"
+ },
+ "0-0-15": {
+  "title": "Trop de monde !"
+ },
+ "0-0-15#0": {
+  "fr": "C'est trop cher.",
+  "tgt": "এটা খুব বেশি দামি।",
+  "ro": "Eṭā khub beshi dāmi.",
+  "lit": "ceci · très · trop · cher"
+ },
+ "0-0-15#1": {
+  "fr": "La chambre est petite.",
+  "tgt": "ঘর ছোট।",
+  "ro": "Ghor chhoṭo.",
+  "lit": "chambre · petit"
+ },
+ "0-0-15#2": {
+  "fr": "Le sari est trop grand.",
+  "tgt": "শাড়িটা খুব বেশি বড়।",
+  "ro": "Shāṛiṭā khub beshi boṛo.",
+  "lit": "sari · très · trop · grand"
+ },
+ "0-0-15#3": {
+  "fr": "Il y a beaucoup de monde.",
+  "tgt": "অনেক ভিড়।",
+  "ro": "Onek bhiṛ.",
+  "lit": "beaucoup · foule"
+ },
+ "0-0-15#4": {
+  "fr": "Dans le vieux Dhaka, il y a trop de monde.",
+  "tgt": "পুরান ঢাকায় খুব বেশি ভিড়।",
+  "ro": "Purān Ḍhākāy khub beshi bhiṛ.",
+  "lit": "dans le vieux Dhaka · très · trop · foule"
+ },
+ "0-0-15#5": {
+  "fr": "C'est petit, mais c'est bien.",
+  "tgt": "ছোট, কিন্তু ভালো।",
+  "ro": "Chhoṭo, kintu bhālo.",
+  "lit": "petit · mais · bien"
+ },
+ "0-0-15#6": {
+  "fr": "Il y a trop de bruit.",
+  "tgt": "খুব বেশি শব্দ।",
+  "ro": "Khub beshi shobdo.",
+  "lit": "très · trop · bruit"
+ },
+ "0-0-15#7": {
+  "fr": "La ruelle est calme.",
+  "tgt": "গলি শান্ত।",
+  "ro": "Goli shānto.",
+  "lit": "ruelle · calme"
+ },
+ "0-0-15#8": {
+  "fr": "L'hôtel est grand, mais il est cher.",
+  "tgt": "হোটেল বড়, কিন্তু দামি।",
+  "ro": "Hoṭel boṛo, kintu dāmi.",
+  "lit": "hôtel · grand · mais · cher"
+ },
+ "0-0-15#9": {
+  "fr": "Le parc est très calme.",
+  "tgt": "পার্ক খুব শান্ত।",
+  "ro": "Pārk khub shānto.",
+  "lit": "parc · très · calme"
+ },
+ "0-0-16": {
+  "title": "Celui-ci ou celui-là ?"
+ },
+ "0-0-16#0": {
+  "fr": "Je prends celui-ci.",
+  "tgt": "আমি এটা নেব।",
+  "ro": "Āmi eṭā nebo.",
+  "lit": "je · celui-ci · prendre"
+ },
+ "0-0-16#1": {
+  "fr": "Lequel voulez-vous ?",
+  "tgt": "আপনি কোনটা চান?",
+  "ro": "Āpni konṭā chān?",
+  "lit": "vous · lequel · vouloir"
+ },
+ "0-0-16#2": {
+  "fr": "Celui-là est rouge.",
+  "tgt": "ওটা লাল।",
+  "ro": "Oṭā lāl.",
+  "lit": "celui-là · rouge"
+ },
+ "0-0-16#3": {
+  "fr": "Montrez celui-là, s'il vous plaît.",
+  "tgt": "ওটা দেখান।",
+  "ro": "Oṭā dekhān.",
+  "lit": "celui-là · montrez"
+ },
+ "0-0-16#4": {
+  "fr": "Vous avez un sari bleu ?",
+  "tgt": "আপনার কি নীল শাড়ি আছে?",
+  "ro": "Āpnār ki nil shāṛi āchhe?",
+  "lit": "à vous · petit mot de question · bleu · sari · il y a"
+ },
+ "0-0-16#5": {
+  "fr": "Montrez un autre sari, s'il vous plaît.",
+  "tgt": "অন্য শাড়ি দেখান।",
+  "ro": "Onno shāṛi dekhān.",
+  "lit": "autre · sari · montrez"
+ },
+ "0-0-16#6": {
+  "fr": "Le sari blanc coûte combien ?",
+  "tgt": "সাদা শাড়ির দাম কত?",
+  "ro": "Shādā shāṛir dām koto?",
+  "lit": "blanc · du sari · prix · combien"
+ },
+ "0-0-16#7": {
+  "fr": "Je prends le rouge.",
+  "tgt": "আমি লালটা নেব।",
+  "ro": "Āmi lālṭā nebo.",
+  "lit": "je · le rouge · prendre"
+ },
+ "0-0-16#8": {
+  "fr": "Celui-là est trop cher.",
+  "tgt": "ওটা খুব বেশি দামি।",
+  "ro": "Oṭā khub beshi dāmi.",
+  "lit": "celui-là · très · trop · cher"
+ },
+ "0-0-16#9": {
+  "fr": "Quelle couleur ?",
+  "tgt": "কোন রং?",
+  "ro": "Kon rong?",
+  "lit": "quel · couleur"
+ },
+ "0-0-17": {
+  "title": "À l'hôtel, avant Chittagong"
+ },
+ "0-0-17#0": {
+  "fr": "Je reste deux nuits.",
+  "tgt": "আমি দুই রাত থাকব।",
+  "ro": "Āmi dui rāt thākbo.",
+  "lit": "je · deux · nuit · rester"
+ },
+ "0-0-17#1": {
+  "fr": "Il y a le petit-déjeuner ?",
+  "tgt": "নাস্তা কি আছে?",
+  "ro": "Nāstā ki āchhe?",
+  "lit": "petit-déjeuner · petit mot de question · il y a"
+ },
+ "0-0-17#2": {
+  "fr": "La clé, s'il vous plaît.",
+  "tgt": "চাবি দিন।",
+  "ro": "Chābi din.",
+  "lit": "clé · donnez"
+ },
+ "0-0-17#3": {
+  "fr": "Il y a le wifi dans la chambre ?",
+  "tgt": "ঘরে কি ওয়াইফাই আছে?",
+  "ro": "Ghore ki oyāiphāi āchhe?",
+  "lit": "dans la chambre · petit mot de question · wifi · il y a"
+ },
+ "0-0-17#4": {
+  "fr": "Je veux une chambre.",
+  "tgt": "আমি একটা ঘর চাই।",
+  "ro": "Āmi ekṭā ghor chāi.",
+  "lit": "je · un · chambre · vouloir"
+ },
+ "0-0-17#5": {
+  "fr": "Après, je vais à Chittagong.",
+  "tgt": "পরে আমি চট্টগ্রামে যাব।",
+  "ro": "Pore āmi Choṭṭogrāme jābo.",
+  "lit": "après · je · à Chittagong · aller"
+ },
+ "0-0-17#6": {
+  "fr": "Le petit-déjeuner est délicieux.",
+  "tgt": "নাস্তা খুব মজার।",
+  "ro": "Nāstā khub mojār.",
+  "lit": "petit-déjeuner · très · délicieux"
+ },
+ "0-0-17#7": {
+  "fr": "Il n'y a pas de wifi.",
+  "tgt": "ওয়াইফাই নেই।",
+  "ro": "Oyāiphāi nei.",
+  "lit": "wifi · il n'y a pas"
+ },
+ "0-0-17#8": {
+  "fr": "Nous restons trois nuits.",
+  "tgt": "আমরা তিন রাত থাকব।",
+  "ro": "Āmrā tin rāt thākbo.",
+  "lit": "nous · trois · nuit · rester"
+ },
+ "0-0-17#9": {
+  "fr": "Demain, nous allons à Chittagong.",
+  "tgt": "কাল আমরা চট্টগ্রামে যাব।",
+  "ro": "Kāl āmrā Choṭṭogrāme jābo.",
+  "lit": "demain · nous · à Chittagong · aller"
+ },
+ "0-0-18": {
+  "title": "La pluie et la chaleur"
+ },
+ "0-0-18#0": {
+  "fr": "Quel temps fait-il ?",
+  "tgt": "আবহাওয়া কেমন?",
+  "ro": "Ābhāoyā kemon?",
+  "lit": "temps · comment"
+ },
+ "0-0-18#1": {
+  "fr": "Il fait très chaud.",
+  "tgt": "খুব গরম।",
+  "ro": "Khub gorom.",
+  "lit": "très · chaleur"
+ },
+ "0-0-18#2": {
+  "fr": "Il pleut.",
+  "tgt": "বৃষ্টি হচ্ছে।",
+  "ro": "Brishṭi hochchhe.",
+  "lit": "pluie · se fait"
+ },
+ "0-0-18#3": {
+  "fr": "Aujourd'hui, il fait froid.",
+  "tgt": "আজ ঠান্ডা।",
+  "ro": "Āj ṭhānḍā.",
+  "lit": "aujourd'hui · froid"
+ },
+ "0-0-18#4": {
+  "fr": "Il y a beaucoup de soleil.",
+  "tgt": "অনেক রোদ।",
+  "ro": "Onek rod.",
+  "lit": "beaucoup · soleil"
+ },
+ "0-0-18#5": {
+  "fr": "J'ai un parapluie.",
+  "tgt": "আমার ছাতা আছে।",
+  "ro": "Āmār chhātā āchhe.",
+  "lit": "à moi · parapluie · il y a"
+ },
+ "0-0-18#6": {
+  "fr": "Aujourd'hui aussi, il pleut.",
+  "tgt": "আজও বৃষ্টি হচ্ছে।",
+  "ro": "Ājo brishṭi hochchhe.",
+  "lit": "aujourd'hui aussi · pluie · se fait"
+ },
+ "0-0-18#7": {
+  "fr": "Aujourd'hui, il fait beau.",
+  "tgt": "আজ আবহাওয়া ভালো।",
+  "ro": "Āj ābhāoyā bhālo.",
+  "lit": "aujourd'hui · temps · bien"
+ },
+ "0-0-18#8": {
+  "fr": "Maintenant, c'est la mousson.",
+  "tgt": "এখন বর্ষা।",
+  "ro": "Ekhon borshā.",
+  "lit": "maintenant · mousson"
+ },
+ "0-0-18#9": {
+  "fr": "Il fait chaud, mais il pleut.",
+  "tgt": "গরম, কিন্তু বৃষ্টি হচ্ছে।",
+  "ro": "Gorom, kintu brishṭi hochchhe.",
+  "lit": "chaleur · mais · pluie · se fait"
+ },
+ "0-0-19": {
+  "title": "Parler bengali"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu bengali.",
+  "tgt": "আমি একটু বাংলা বলি।",
+  "ro": "Āmi ekṭu bānglā boli.",
+  "lit": "je · un peu · bengali · parler"
+ },
+ "0-0-19#1": {
+  "fr": "Vous parlez anglais ?",
+  "tgt": "আপনি কি ইংরেজি বলেন?",
+  "ro": "Āpni ki ingreji bolen?",
+  "lit": "vous · petit mot de question · anglais · parler"
+ },
+ "0-0-19#2": {
+  "fr": "Parlez lentement, s'il vous plaît.",
+  "tgt": "আস্তে বলুন।",
+  "ro": "Āste bolun.",
+  "lit": "lentement · parlez"
+ },
+ "0-0-19#3": {
+  "fr": "Encore une fois, s'il vous plaît.",
+  "tgt": "আবার বলুন।",
+  "ro": "Ābār bolun.",
+  "lit": "encore une fois · parlez"
+ },
+ "0-0-19#4": {
+  "fr": "Je comprends un peu.",
+  "tgt": "আমি একটু বুঝি।",
+  "ro": "Āmi ekṭu bujhi.",
+  "lit": "je · un peu · comprendre"
+ },
+ "0-0-19#5": {
+  "fr": "Mon ami parle anglais.",
+  "tgt": "আমার বন্ধু ইংরেজি বলেন।",
+  "ro": "Āmār bondhu ingreji bolen.",
+  "lit": "mon · ami · anglais · parler"
+ },
+ "0-0-19#6": {
+  "fr": "Vous comprenez ?",
+  "tgt": "আপনি কি বোঝেন?",
+  "ro": "Āpni ki bojhen?",
+  "lit": "vous · petit mot de question · comprendre"
+ },
+ "0-0-19#7": {
+  "fr": "Je ne parle pas anglais.",
+  "tgt": "আমি ইংরেজি বলি না।",
+  "ro": "Āmi ingreji boli nā.",
+  "lit": "je · anglais · parler · ne pas"
+ },
+ "0-0-19#8": {
+  "fr": "Merci beaucoup, à bientôt !",
+  "tgt": "অনেক ধন্যবাদ, আবার দেখা হবে!",
+  "ro": "Onek dhonnobād, ābār dekhā hobe!",
+  "lit": "beaucoup · merci · à bientôt"
+ },
+ "0-0-19#9": {
+  "fr": "Je parle bengali avec Rina.",
+  "tgt": "আমি রিনার সাথে বাংলা বলি।",
+  "ro": "Āmi Rinār shāthe bānglā boli.",
+  "lit": "je · de Rina · avec · bengali · parler"
  }
 }
