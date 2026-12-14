@@ -2,7 +2,7 @@
 // (adapté de ar_m1_check_script.js : hébreu sans voyelles écrites, mots à deux lectures ; la
 // partie Oreille porte sur le son raclé, voir oreille_he.js)
 const fs = require('fs'), path = require('path');
-const { plan, dict, verify, build, syl, count, HE, NIQQUD } = require('./he_m1_lib.js');
+const { plan, dict, verify, build, syl, count, readings, HE, NIQQUD } = require('./he_m1_lib.js');
 const n = parseInt(process.argv[2]); const L = plan.find(x => x.n === n);
 const file = path.join(__dirname, `he_script_0-0-${n - 1}.md`);
 if (!L) { console.log('leçon inconnue'); process.exit(1); }
@@ -44,6 +44,9 @@ for (const z of zs) {
   const parts = z[1].split(/(?<=[.?!])\s+/), ros = z[3].split(/(?<=[.?!])\s+/);
   if (parts.length !== ros.length) { err.push(`ligne ${z[2]} : nombre de phrases différent entre l'hébreu et la transcription`); continue; }
   parts.forEach((p, i) => { const e = verify(p, ros[i], D); if (e) err.push(`ligne ${z[2]} : « ${p} » : ${e}`); });
+  // un mot à deux lectures, dit seul dans sa lecture la moins courante : la voix ne la devinerait pas
+  const w = z[1].replace(/[.,?!]/g, '').trim(), R = readings(D, w);
+  if (R.length > 1 && z[3].replace(/[.,?!]/g, '').toLowerCase() !== R[0].toLowerCase()) err.push(`ligne ${z[2]} : « ${w} » dit seul (${z[3]}) : la voix lirait ${R[0]} ; le dire dans une phrase (étape M, sans mot à mot)`);
 }
 // phrases de référence et éléments nouveaux
 const bare = t => t.replace(/[\s,?.!]/g, '');

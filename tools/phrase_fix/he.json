@@ -313,5 +313,320 @@
   "tgt": "אנחנו לא נוסעים למלון.",
   "ro": "Anakhnu lo nos'im la-malon.",
   "lit": "nous · ne pas · voyager · à l'hôtel"
+ },
+ "0-0-5": {
+  "title": "Mon frère, ma sœur"
+ },
+ "0-0-5#0": {
+  "fr": "Voici mon ami.",
+  "tgt": "זה החבר שלי.",
+  "ro": "Ze ha-khaver sheli.",
+  "lit": "voici · l'ami · à moi"
+ },
+ "0-0-5#1": {
+  "fr": "Voici ma mère.",
+  "tgt": "זאת אמא שלי.",
+  "ro": "Zot ima sheli.",
+  "lit": "voici, au féminin · maman · à moi"
+ },
+ "0-0-5#2": {
+  "fr": "Voici mon père.",
+  "tgt": "זה אבא שלי.",
+  "ro": "Ze aba sheli.",
+  "lit": "voici · papa · à moi"
+ },
+ "0-0-5#3": {
+  "fr": "Mon frère habite à Paris.",
+  "tgt": "האח שלי גר בפריז.",
+  "ro": "Ha-akh sheli gar be-Pariz.",
+  "lit": "le frère · à moi · habiter · à Paris"
+ },
+ "0-0-5#4": {
+  "fr": "Je vais au marché avec ma sœur.",
+  "tgt": "אני הולך לשוק עם האחות שלי.",
+  "ro": "Ani holekh la-shuk im ha-akhot sheli.",
+  "lit": "je · aller · au marché · avec · la sœur · à moi"
+ },
+ "0-0-5#5": {
+  "fr": "Ma mère est israélienne.",
+  "tgt": "אמא שלי ישראלית.",
+  "ro": "Ima sheli yisra'elit.",
+  "lit": "maman · à moi · israélienne"
+ },
+ "0-0-5#6": {
+  "fr": "Mon ami est français.",
+  "tgt": "החבר שלי צרפתי.",
+  "ro": "Ha-khaver sheli tsarfati.",
+  "lit": "l'ami · à moi · français"
+ },
+ "0-0-5#7": {
+  "fr": "Voici ma sœur, elle habite à Haïfa.",
+  "tgt": "זאת האחות שלי, היא גרה בחיפה.",
+  "ro": "Zot ha-akhot sheli, hi gara be-Kheifa.",
+  "lit": "voici, au féminin · la sœur · à moi · elle · habiter, au féminin · à Haïfa"
+ },
+ "0-0-5#8": {
+  "fr": "Mon père va à l'aéroport.",
+  "tgt": "אבא שלי נוסע לשדה התעופה.",
+  "ro": "Aba sheli nose'a la-sde ha-te'ufa.",
+  "lit": "papa · à moi · voyager · à l'aéroport"
+ },
+ "0-0-5#9": {
+  "fr": "Nous allons à Tel Aviv avec mon frère.",
+  "tgt": "אנחנו נוסעים לתל אביב עם האח שלי.",
+  "ro": "Anakhnu nos'im le-Tel Aviv im ha-akh sheli.",
+  "lit": "nous · voyager · vers Tel Aviv · avec · le frère · à moi"
+ },
+ "0-0-6": {
+  "title": "Un café, s'il te plaît"
+ },
+ "0-0-6#0": {
+  "fr": "Je veux du thé.",
+  "tgt": "אני רוצה תה.",
+  "ro": "Ani rotse te.",
+  "lit": "je · vouloir · du thé"
+ },
+ "0-0-6#1": {
+  "fr": "Un café, s'il te plaît.",
+  "tgt": "קפה, בבקשה.",
+  "ro": "Kafe, bevakasha.",
+  "lit": "du café · s'il te plaît"
+ },
+ "0-0-6#2": {
+  "fr": "Tu veux du thé ?",
+  "tgt": "אתה רוצה תה?",
+  "ro": "Ata rotse te?",
+  "lit": "tu, à un homme · vouloir · du thé"
+ },
+ "0-0-6#3": {
+  "fr": "À une femme : tu veux du café ?",
+  "tgt": "את רוצה קפה?",
+  "ro": "At rotsa kafe?",
+  "lit": "tu, à une femme · vouloir, au féminin · du café"
+ },
+ "0-0-6#4": {
+  "fr": "Je bois de l'eau.",
+  "tgt": "אני שותה מים.",
+  "ro": "Ani shote mayim.",
+  "lit": "je · boire · de l'eau"
+ },
+ "0-0-6#5": {
+  "fr": "Non, merci.",
+  "tgt": "לא, תודה.",
+  "ro": "Lo, toda.",
+  "lit": "non · merci"
+ },
+ "0-0-6#6": {
+  "fr": "Je veux du jus, s'il te plaît.",
+  "tgt": "אני רוצה מיץ, בבקשה.",
+  "ro": "Ani rotse mits, bevakasha.",
+  "lit": "je · vouloir · du jus · s'il te plaît"
+ },
+ "0-0-6#7": {
+  "fr": "Je ne bois pas de café.",
+  "tgt": "אני לא שותה קפה.",
+  "ro": "Ani lo shote kafe.",
+  "lit": "je · ne pas · boire · du café"
+ },
+ "0-0-6#8": {
+  "fr": "Tu veux de l'eau ou du jus ?",
+  "tgt": "אתה רוצה מים או מיץ?",
+  "ro": "Ata rotse mayim o mits?",
+  "lit": "tu, à un homme · vouloir · de l'eau · ou · du jus"
+ },
+ "0-0-6#9": {
+  "fr": "Oui, du thé, merci.",
+  "tgt": "כן, תה, תודה.",
+  "ro": "Ken, te, toda.",
+  "lit": "oui · du thé · merci"
+ },
+ "0-0-7": {
+  "title": "C'est très bon !"
+ },
+ "0-0-7#0": {
+  "fr": "Le thé est chaud.",
+  "tgt": "התה חם.",
+  "ro": "Ha-te kham.",
+  "lit": "le thé · chaud"
+ },
+ "0-0-7#1": {
+  "fr": "Le café est très chaud.",
+  "tgt": "הקפה חם מאוד.",
+  "ro": "Ha-kafe kham me'od.",
+  "lit": "le café · chaud · très"
+ },
+ "0-0-7#2": {
+  "fr": "Le jus est froid.",
+  "tgt": "המיץ קר.",
+  "ro": "Ha-mits kar.",
+  "lit": "le jus · froid"
+ },
+ "0-0-7#3": {
+  "fr": "La ville est très grande.",
+  "tgt": "העיר גדולה מאוד.",
+  "ro": "Ha-ir gdola me'od.",
+  "lit": "la ville · grande · très"
+ },
+ "0-0-7#4": {
+  "fr": "La maison est petite.",
+  "tgt": "הבית קטן.",
+  "ro": "Ha-bayit katan.",
+  "lit": "la maison · petit"
+ },
+ "0-0-7#5": {
+  "fr": "L'hôtel est grand.",
+  "tgt": "המלון גדול.",
+  "ro": "Ha-malon gadol.",
+  "lit": "l'hôtel · grand"
+ },
+ "0-0-7#6": {
+  "fr": "Le thé est bon.",
+  "tgt": "התה טעים.",
+  "ro": "Ha-te ta'im.",
+  "lit": "le thé · bon"
+ },
+ "0-0-7#7": {
+  "fr": "Le café est bon ?",
+  "tgt": "הקפה טעים?",
+  "ro": "Ha-kafe ta'im?",
+  "lit": "le café · bon"
+ },
+ "0-0-7#8": {
+  "fr": "Tel Aviv est une grande ville.",
+  "tgt": "תל אביב עיר גדולה.",
+  "ro": "Tel Aviv ir gdola.",
+  "lit": "Tel Aviv · une ville · grande"
+ },
+ "0-0-7#9": {
+  "fr": "Le marché est très beau.",
+  "tgt": "השוק יפה מאוד.",
+  "ro": "Ha-shuk yafe me'od.",
+  "lit": "le marché · beau · très"
+ },
+ "0-0-8": {
+  "title": "C'est combien ?"
+ },
+ "0-0-8#0": {
+  "fr": "Ça coûte combien ?",
+  "tgt": "כמה זה עולה?",
+  "ro": "Kama ze ole?",
+  "lit": "combien · ça · coûter"
+ },
+ "0-0-8#1": {
+  "fr": "Ça coûte cinq shékels.",
+  "tgt": "זה עולה חמישה שקלים.",
+  "ro": "Ze ole khamisha shkalim.",
+  "lit": "ça · coûter · cinq · des shékels"
+ },
+ "0-0-8#2": {
+  "fr": "C'est très cher.",
+  "tgt": "זה יקר מאוד.",
+  "ro": "Ze yakar me'od.",
+  "lit": "ça · cher · très"
+ },
+ "0-0-8#3": {
+  "fr": "Ce n'est pas cher.",
+  "tgt": "זה לא יקר.",
+  "ro": "Ze lo yakar.",
+  "lit": "ça · ne pas · cher"
+ },
+ "0-0-8#4": {
+  "fr": "C'est bon marché.",
+  "tgt": "זה זול.",
+  "ro": "Ze zol.",
+  "lit": "ça · pas cher"
+ },
+ "0-0-8#5": {
+  "fr": "Le thé coûte combien ?",
+  "tgt": "כמה עולה התה?",
+  "ro": "Kama ole ha-te?",
+  "lit": "combien · coûter · le thé"
+ },
+ "0-0-8#6": {
+  "fr": "Le thé coûte quatre shékels.",
+  "tgt": "התה עולה ארבעה שקלים.",
+  "ro": "Ha-te ole arba'a shkalim.",
+  "lit": "le thé · coûter · quatre · des shékels"
+ },
+ "0-0-8#7": {
+  "fr": "Trois shékels, s'il te plaît.",
+  "tgt": "שלושה שקלים, בבקשה.",
+  "ro": "Shlosha shkalim, bevakasha.",
+  "lit": "trois · des shékels · s'il te plaît"
+ },
+ "0-0-8#8": {
+  "fr": "Un, deux, trois, quatre, cinq.",
+  "tgt": "אחד, שניים, שלושה, ארבעה, חמישה.",
+  "ro": "Ekhad, shnayim, shlosha, arba'a, khamisha.",
+  "lit": "un · deux · trois · quatre · cinq"
+ },
+ "0-0-8#9": {
+  "fr": "Le café est cher ?",
+  "tgt": "הקפה יקר?",
+  "ro": "Ha-kafe yakar?",
+  "lit": "le café · cher"
+ },
+ "0-0-9": {
+  "title": "Au café"
+ },
+ "0-0-9#0": {
+  "fr": "Du café avec du lait.",
+  "tgt": "קפה עם חלב.",
+  "ro": "Kafe im khalav.",
+  "lit": "du café · avec · du lait"
+ },
+ "0-0-9#1": {
+  "fr": "Du thé sans sucre, s'il te plaît.",
+  "tgt": "תה בלי סוכר, בבקשה.",
+  "ro": "Te bli sukar, bevakasha.",
+  "lit": "du thé · sans · du sucre · s'il te plaît"
+ },
+ "0-0-9#2": {
+  "fr": "Pardon, l'addition, s'il te plaît.",
+  "tgt": "סליחה, החשבון, בבקשה.",
+  "ro": "Slikha, ha-kheshbon, bevakasha.",
+  "lit": "pardon · l'addition · s'il te plaît"
+ },
+ "0-0-9#3": {
+  "fr": "Encore un verre d'eau, s'il te plaît.",
+  "tgt": "עוד כוס מים, בבקשה.",
+  "ro": "Od kos mayim, bevakasha.",
+  "lit": "encore un · un verre · de l'eau · s'il te plaît"
+ },
+ "0-0-9#4": {
+  "fr": "Je veux un gâteau.",
+  "tgt": "אני רוצה עוגה.",
+  "ro": "Ani rotse uga.",
+  "lit": "je · vouloir · un gâteau"
+ },
+ "0-0-9#5": {
+  "fr": "Le gâteau est très bon.",
+  "tgt": "העוגה טעימה מאוד.",
+  "ro": "Ha-uga te'ima me'od.",
+  "lit": "le gâteau · bonne · très"
+ },
+ "0-0-9#6": {
+  "fr": "Bon appétit !",
+  "tgt": "בתיאבון!",
+  "ro": "Be-te'avon!",
+  "lit": "bon appétit"
+ },
+ "0-0-9#7": {
+  "fr": "Tu veux du sucre ?",
+  "tgt": "אתה רוצה סוכר?",
+  "ro": "Ata rotse sukar?",
+  "lit": "tu, à un homme · vouloir · du sucre"
+ },
+ "0-0-9#8": {
+  "fr": "Non, sans sucre, merci.",
+  "tgt": "לא, בלי סוכר, תודה.",
+  "ro": "Lo, bli sukar, toda.",
+  "lit": "non · sans · du sucre · merci"
+ },
+ "0-0-9#9": {
+  "fr": "Un verre de thé, s'il te plaît.",
+  "tgt": "כוס תה, בבקשה.",
+  "ro": "Kos te, bevakasha.",
+  "lit": "un verre · du thé · s'il te plaît"
  }
 }

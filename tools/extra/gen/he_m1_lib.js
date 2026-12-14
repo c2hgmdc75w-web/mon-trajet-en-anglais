@@ -45,18 +45,20 @@ const pairsOf = lit => lit.split(' · ').map(x => {
 });
 // fabrique la phrase : { fr, he, ro, lit (français du mot à mot), pairs } ; errs reçoit les problèmes
 function build(fr, lit, D, errs = []) {
-  const P = pairsOf(lit), he = [], ro = [];
+  const P = pairsOf(lit), he = [], ro = [], pairs = [];
   for (const p of P) {
     if (!p.ok) { errs.push(`mot à mot mal formé : ${p.raw}`); continue; }
     let r = pick(D, p.he, p.fr);
     if (p.force) { if (!readings(D, p.he).includes(p.force)) errs.push(`« ${p.he} » ne se lit pas ${p.force}`); r = p.force; }
     if (r === undefined) errs.push(`« ${p.he} » (${p.fr}) : mot pas encore appris`);
     else if (r === null) errs.push(`« ${p.he} » (${p.fr}) : plusieurs lectures (${readings(D, p.he).join(', ')}) : écrire au mot à mot le français exact du plan`);
-    he.push(p.he + (p.comma ? ',' : '')); ro.push((r || '?') + (p.comma ? ',' : ''));
+    // un mot à deux lectures, au féminin juste après « je » : la voix ne pourrait pas le deviner
+    if (r && readings(D, p.he).length > 1 && /fémin|femme/.test(p.fr) && pairs.length && pairs[pairs.length - 1][1] === 'אני') errs.push(`« ${p.he} » (${r}) au féminin juste après « je » : la voix hébraïque lirait la forme d'homme`);
+    he.push(p.he + (p.comma ? ',' : '')); ro.push((r || '?') + (p.comma ? ',' : '')); pairs.push([p.fr, p.he, r || '?']);
   }
   const end = (fr.match(/[.?!]$/) || ['.'])[0];
   const R = ro.join(' ').replace(/^(['’]?)(.)/, (m, a, b) => a + b.toUpperCase()) + end;
-  return { fr, he: he.join(' ') + end, ro: R, lit: P.map(p => p.fr).join(' · '), pairs: P.map(p => [p.fr, p.he]) };
+  return { fr, he: he.join(' ') + end, ro: R, lit: P.map(p => p.fr).join(' · '), pairs };
 }
 // vérifie qu'une ligne hébraïque est faite de mots connus et que sa transcription est l'une de
 // ses lectures possibles ; renvoie null si tout va bien, sinon le problème

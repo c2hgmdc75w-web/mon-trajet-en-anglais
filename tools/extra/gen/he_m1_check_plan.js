@@ -1,7 +1,8 @@
 // Vérifie le plan de l'hébreu (he_m1_plan.js) : 10 éléments nouveaux au plus, 10 phrases par
 // leçon, chaque phrase n'emploie que des mots déjà introduits (éléments et formes des leçons 1
 // à n), son mot à mot est bien formé, chaque mot a une seule lecture possible dans la phrase,
-// pas de doublon, pas de voyelles écrites, pas de forme féminine ambiguë après « je ».
+// pas de doublon, pas de voyelles écrites, pas de forme féminine ambiguë après « je »
+// (ce dernier contrôle est fait dans he_m1_lib.js, pour le plan comme pour les leçons).
 // Usage : node tools/extra/gen/he_m1_check_plan.js        (ajouter -v pour voir chaque phrase)
 const { plan, dict, build, readings, HE, NIQQUD } = require('./he_m1_lib.js');
 const verbose = process.argv.includes('-v');
@@ -29,7 +30,6 @@ for (const L of plan) {
     if (seen.has(b.he)) say(`L${L.n} « ${b.he} » en double dans la leçon`); seen.add(b.he);
     if (/[«»\[\]()=]/.test(fr)) say(`L${L.n} « ${fr} » : pas de guillemets, crochets ni symboles dans le français`);
     // forme féminine écrite comme la masculine, après « je » : la voix ne peut pas la deviner
-    b.pairs.forEach(([f, h], i) => { if (/femme/.test(f) && readings(D, h).length > 1 && i > 0 && b.pairs[i - 1][1] === 'אני') say(`L${L.n} « ${fr} » : « ${h} » au féminin après « je » (s'écrit comme le masculin, la voix ne peut pas le deviner)`); });
     if (verbose) console.log(`L${L.n}  ${fr}  ${b.he}  ${b.ro}`);
   }
   for (const e of L.elements) { const k = L.phrases.filter(p => p[1].split(' · ').some(x => x.split('|')[1].replace(/,$/, '') === e[1])).length; if (!k) console.log(`  (remarque) L${L.n} élément « ${e[1]} » (${e[0]}) absent des phrases de référence`); }

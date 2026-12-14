@@ -44,7 +44,7 @@ function build1(n) {
   const H = t => out.push('', `## ${t}`, '');
   const model = (p, withLit, comment) => {
     F(p.fr); A(p.he, p.ro); W(rep(p.ro) + 0.5); A(p.he, p.ro); W(rep(p.ro) + 0.5);
-    if (withLit && p.pairs) { F('Traduction mot à mot.'); for (const [f, h] of p.pairs) { F(f); A(h, pick(D, h, f)); } }
+    if (withLit && p.pairs) { F('Traduction mot à mot.'); for (const [f, h, r] of p.pairs) { F(f); A(h, r); } }
     for (const c of [].concat(comment || [])) F(c);
   };
   const drill = (refs, first = true) => refs.forEach((r, i) => { const p = ref(r); F((first && i === 0 ? 'À toi. ' : '') + p.fr); W(ans(p.ro)); A(p.he, p.ro); W(rep(p.ro)); });
