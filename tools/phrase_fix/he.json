@@ -943,5 +943,320 @@
   "tgt": "חומוס עם פיתה, בבקשה.",
   "ro": "Khumus im pita, bevakasha.",
   "lit": "du houmous · avec · une pita · s'il te plaît"
+ },
+ "0-0-15": {
+  "title": "Hier"
+ },
+ "0-0-15#0": {
+  "fr": "Hier, je suis allé au marché.",
+  "tgt": "אתמול הלכתי לשוק.",
+  "ro": "Etmol halakhti la-shuk.",
+  "lit": "hier · je suis allé · au marché"
+ },
+ "0-0-15#1": {
+  "fr": "Il est allé au restaurant.",
+  "tgt": "הוא הלך למסעדה.",
+  "ro": "Hu halakh la-mis'ada.",
+  "lit": "il · il est allé · au restaurant"
+ },
+ "0-0-15#2": {
+  "fr": "Elle est allée à la mer.",
+  "tgt": "היא הלכה לים.",
+  "ro": "Hi halkha la-yam.",
+  "lit": "elle · elle est allée · à la mer"
+ },
+ "0-0-15#3": {
+  "fr": "Hier, nous sommes allés à la plage.",
+  "tgt": "אתמול הלכנו לחוף.",
+  "ro": "Etmol halakhnu la-khof.",
+  "lit": "hier · nous sommes allés · vers la plage"
+ },
+ "0-0-15#4": {
+  "fr": "Je suis allé à Haïfa en train.",
+  "tgt": "נסעתי לחיפה ברכבת.",
+  "ro": "Nasa'ti le-Kheifa ba-rakevet.",
+  "lit": "j'ai voyagé · vers Haïfa · en train"
+ },
+ "0-0-15#5": {
+  "fr": "Hier, nous sommes allés à Eilat.",
+  "tgt": "אתמול נסענו לאילת.",
+  "ro": "Etmol nasa'nu le-Eilat.",
+  "lit": "hier · nous avons voyagé · vers Eilat"
+ },
+ "0-0-15#6": {
+  "fr": "J'ai mangé du houmous.",
+  "tgt": "אכלתי חומוס.",
+  "ro": "Akhalti khumus.",
+  "lit": "j'ai mangé · du houmous"
+ },
+ "0-0-15#7": {
+  "fr": "Hier, j'ai mangé des falafels au marché.",
+  "tgt": "אתמול אכלתי פלאפל בשוק.",
+  "ro": "Etmol akhalti falafel ba-shuk.",
+  "lit": "hier · j'ai mangé · des falafels · au marché"
+ },
+ "0-0-15#8": {
+  "fr": "Je ne suis pas allé au bureau.",
+  "tgt": "לא הלכתי למשרד.",
+  "ro": "Lo halakhti la-misrad.",
+  "lit": "ne pas · je suis allé · vers le bureau"
+ },
+ "0-0-15#9": {
+  "fr": "Hier, il est allé à Paris.",
+  "tgt": "אתמול הוא נסע לפריז.",
+  "ro": "Etmol hu nasa le-Pariz.",
+  "lit": "hier · il · il a voyagé · vers Paris"
+ },
+ "0-0-16": {
+  "title": "Demain, et le temps"
+ },
+ "0-0-16#0": {
+  "fr": "Demain, j'irai à la mer.",
+  "tgt": "מחר אלך לים.",
+  "ro": "Makhar elekh la-yam.",
+  "lit": "demain · j'irai · à la mer"
+ },
+ "0-0-16#1": {
+  "fr": "Demain, nous irons à Haïfa.",
+  "tgt": "מחר ניסע לחיפה.",
+  "ro": "Makhar nisa le-Kheifa.",
+  "lit": "demain · nous voyagerons · vers Haïfa"
+ },
+ "0-0-16#2": {
+  "fr": "Quoi de neuf ?",
+  "tgt": "מה נשמע?",
+  "ro": "Ma nishma?",
+  "lit": "quoi · s'entend"
+ },
+ "0-0-16#3": {
+  "fr": "Ça va, merci.",
+  "tgt": "בסדר, תודה.",
+  "ro": "Beseder, toda.",
+  "lit": "ça va · merci"
+ },
+ "0-0-16#4": {
+  "fr": "Aujourd'hui, il fait très chaud.",
+  "tgt": "היום חם מאוד.",
+  "ro": "Ha-yom kham me'od.",
+  "lit": "aujourd'hui · chaud · très"
+ },
+ "0-0-16#5": {
+  "fr": "Demain, il fera froid ?",
+  "tgt": "מחר קר?",
+  "ro": "Makhar kar?",
+  "lit": "demain · froid"
+ },
+ "0-0-16#6": {
+  "fr": "Aujourd'hui, il pleut.",
+  "tgt": "היום יורד גשם.",
+  "ro": "Ha-yom yored geshem.",
+  "lit": "aujourd'hui · tomber · de la pluie"
+ },
+ "0-0-16#7": {
+  "fr": "Très bien, merci.",
+  "tgt": "טוב מאוד, תודה.",
+  "ro": "Tov me'od, toda.",
+  "lit": "bien · très · merci"
+ },
+ "0-0-16#8": {
+  "fr": "Demain, j'irai au marché avec mon ami.",
+  "tgt": "מחר אלך לשוק עם החבר שלי.",
+  "ro": "Makhar elekh la-shuk im ha-khaver sheli.",
+  "lit": "demain · j'irai · au marché · avec · l'ami · à moi"
+ },
+ "0-0-16#9": {
+  "fr": "Demain, nous n'irons pas à Eilat.",
+  "tgt": "מחר לא ניסע לאילת.",
+  "ro": "Makhar lo nisa le-Eilat.",
+  "lit": "demain · ne pas · nous voyagerons · vers Eilat"
+ },
+ "0-0-17": {
+  "title": "J'aime, je préfère"
+ },
+ "0-0-17#0": {
+  "fr": "J'aime le café.",
+  "tgt": "אני אוהב קפה.",
+  "ro": "Ani ohev kafe.",
+  "lit": "je · aimer · du café"
+ },
+ "0-0-17#1": {
+  "fr": "Une femme dit : j'aime le thé.",
+  "tgt": "אני אוהבת תה.",
+  "ro": "Ani ohevet te.",
+  "lit": "je · aimer, au féminin · du thé"
+ },
+ "0-0-17#2": {
+  "fr": "J'aime aller à la mer.",
+  "tgt": "אני אוהב ללכת לים.",
+  "ro": "Ani ohev lalekhet la-yam.",
+  "lit": "je · aimer · aller · à la mer"
+ },
+ "0-0-17#3": {
+  "fr": "Tu aimes le houmous ?",
+  "tgt": "אתה אוהב חומוס?",
+  "ro": "Ata ohev khumus?",
+  "lit": "tu, à un homme · aimer · du houmous"
+ },
+ "0-0-17#4": {
+  "fr": "À une femme : tu aimes la chakchouka ?",
+  "tgt": "את אוהבת שקשוקה?",
+  "ro": "At ohevet shakshuka?",
+  "lit": "tu, à une femme · aimer, au féminin · une chakchouka"
+ },
+ "0-0-17#5": {
+  "fr": "Je veux boire un café.",
+  "tgt": "אני רוצה לשתות קפה.",
+  "ro": "Ani rotse lishtot kafe.",
+  "lit": "je · vouloir · boire · du café"
+ },
+ "0-0-17#6": {
+  "fr": "Je veux manger des falafels.",
+  "tgt": "אני רוצה לאכול פלאפל.",
+  "ro": "Ani rotse le'ekhol falafel.",
+  "lit": "je · vouloir · manger · des falafels"
+ },
+ "0-0-17#7": {
+  "fr": "Celui-ci ou celui-là ?",
+  "tgt": "זה או זה?",
+  "ro": "Ze o ze?",
+  "lit": "ça · ou · ça"
+ },
+ "0-0-17#8": {
+  "fr": "J'aime le thé, mais je bois du café.",
+  "tgt": "אני אוהב תה, אבל אני שותה קפה.",
+  "ro": "Ani ohev te, aval ani shote kafe.",
+  "lit": "je · aimer · du thé · mais · je · boire · du café"
+ },
+ "0-0-17#9": {
+  "fr": "Ce café est très bon.",
+  "tgt": "הקפה הזה טעים מאוד.",
+  "ro": "Ha-kafe ha-ze ta'im me'od.",
+  "lit": "le café · celui-ci · bon · très"
+ },
+ "0-0-18": {
+  "title": "À l'hôtel"
+ },
+ "0-0-18#0": {
+  "fr": "J'ai une réservation.",
+  "tgt": "יש לי הזמנה.",
+  "ro": "Yesh li hazmana.",
+  "lit": "il y a · à moi · une réservation"
+ },
+ "0-0-18#1": {
+  "fr": "Tu as une chambre ?",
+  "tgt": "יש לך חדר?",
+  "ro": "Yesh lekha kheder?",
+  "lit": "il y a · à toi · une chambre"
+ },
+ "0-0-18#2": {
+  "fr": "Je n'ai pas de clé.",
+  "tgt": "אין לי מפתח.",
+  "ro": "Ein li mafte'akh.",
+  "lit": "il n'y a pas · à moi · une clé"
+ },
+ "0-0-18#3": {
+  "fr": "Je veux une chambre, s'il te plaît.",
+  "tgt": "אני רוצה חדר, בבקשה.",
+  "ro": "Ani rotse kheder, bevakasha.",
+  "lit": "je · vouloir · une chambre · s'il te plaît"
+ },
+ "0-0-18#4": {
+  "fr": "Deux nuits.",
+  "tgt": "שני לילות.",
+  "ro": "Shnei leilot.",
+  "lit": "deux · des nuits"
+ },
+ "0-0-18#5": {
+  "fr": "Il y a un petit déjeuner ?",
+  "tgt": "יש ארוחת בוקר?",
+  "ro": "Yesh arukhat boker?",
+  "lit": "il y a · un petit déjeuner"
+ },
+ "0-0-18#6": {
+  "fr": "La chambre est très grande.",
+  "tgt": "החדר גדול מאוד.",
+  "ro": "Ha-kheder gadol me'od.",
+  "lit": "la chambre · grand · très"
+ },
+ "0-0-18#7": {
+  "fr": "Je n'ai pas de réservation.",
+  "tgt": "אין לי הזמנה.",
+  "ro": "Ein li hazmana.",
+  "lit": "il n'y a pas · à moi · une réservation"
+ },
+ "0-0-18#8": {
+  "fr": "J'ai une chambre à l'hôtel.",
+  "tgt": "יש לי חדר במלון.",
+  "ro": "Yesh li kheder ba-malon.",
+  "lit": "il y a · à moi · une chambre · à l'hôtel"
+ },
+ "0-0-18#9": {
+  "fr": "La clé, s'il te plaît.",
+  "tgt": "המפתח, בבקשה.",
+  "ro": "Ha-mafte'akh, bevakasha.",
+  "lit": "la clé · s'il te plaît"
+ },
+ "0-0-19": {
+  "title": "Parler hébreu, au revoir"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu hébreu.",
+  "tgt": "אני מדבר קצת עברית.",
+  "ro": "Ani medaber ktsat ivrit.",
+  "lit": "je · parler · un peu · l'hébreu"
+ },
+ "0-0-19#1": {
+  "fr": "Une femme dit : je parle français.",
+  "tgt": "אני מדברת צרפתית.",
+  "ro": "Ani medaberet tsarfatit.",
+  "lit": "je · parler, au féminin · le français"
+ },
+ "0-0-19#2": {
+  "fr": "Tu parles anglais ?",
+  "tgt": "אתה מדבר אנגלית?",
+  "ro": "Ata medaber anglit?",
+  "lit": "tu, à un homme · parler · l'anglais"
+ },
+ "0-0-19#3": {
+  "fr": "À une femme : tu parles hébreu ?",
+  "tgt": "את מדברת עברית?",
+  "ro": "At medaberet ivrit?",
+  "lit": "tu, à une femme · parler, au féminin · l'hébreu"
+ },
+ "0-0-19#4": {
+  "fr": "Lentement, s'il te plaît.",
+  "tgt": "לאט, בבקשה.",
+  "ro": "Le'at, bevakasha.",
+  "lit": "lentement · s'il te plaît"
+ },
+ "0-0-19#5": {
+  "fr": "Je ne parle pas anglais.",
+  "tgt": "אני לא מדבר אנגלית.",
+  "ro": "Ani lo medaber anglit.",
+  "lit": "je · ne pas · parler · l'anglais"
+ },
+ "0-0-19#6": {
+  "fr": "Au revoir !",
+  "tgt": "להתראות!",
+  "ro": "Lehitra'ot!",
+  "lit": "au revoir"
+ },
+ "0-0-19#7": {
+  "fr": "Bonne journée !",
+  "tgt": "יום נעים!",
+  "ro": "Yom na'im!",
+  "lit": "bonne journée"
+ },
+ "0-0-19#8": {
+  "fr": "Merci, au revoir.",
+  "tgt": "תודה, להתראות.",
+  "ro": "Toda, lehitra'ot.",
+  "lit": "merci · au revoir"
+ },
+ "0-0-19#9": {
+  "fr": "J'apprends l'hébreu à Tel Aviv.",
+  "tgt": "אני לומד עברית בתל אביב.",
+  "ro": "Ani lomed ivrit be-Tel Aviv.",
+  "lit": "je · apprendre · l'hébreu · à Tel Aviv"
  }
 }
