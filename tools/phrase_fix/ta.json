@@ -1,0 +1,317 @@
+{
+ "0-0-0": {
+  "title": "On arrive à Chennai !"
+ },
+ "0-0-0#0": {
+  "fr": "Je suis ici.",
+  "tgt": "நான் இங்கே இருக்கிறேன்.",
+  "ro": "Nāṉ ingē irukkiṛēṉ.",
+  "lit": "je · ici · suis"
+ },
+ "0-0-0#1": {
+  "fr": "Vous êtes ici ?",
+  "tgt": "நீங்கள் இங்கே இருக்கிறீர்களா?",
+  "ro": "Nīngaḷ ingē irukkiṛīrgaḷā?",
+  "lit": "vous · ici · êtes-vous"
+ },
+ "0-0-0#2": {
+  "fr": "Il est ici.",
+  "tgt": "அவர் இங்கே இருக்கிறார்.",
+  "ro": "Avar ingē irukkiṛār.",
+  "lit": "il · ici · est"
+ },
+ "0-0-0#3": {
+  "fr": "Elle aussi est ici.",
+  "tgt": "அவரும் இங்கே இருக்கிறார்.",
+  "ro": "Avarum ingē irukkiṛār.",
+  "lit": "elle aussi · ici · est"
+ },
+ "0-0-0#4": {
+  "fr": "Bonjour, je suis ici.",
+  "tgt": "வணக்கம், நான் இங்கே இருக்கிறேன்.",
+  "ro": "Vaṇakkam, nāṉ ingē irukkiṛēṉ.",
+  "lit": "bonjour · je · ici · suis"
+ },
+ "0-0-0#5": {
+  "fr": "Vous aussi, vous êtes ici.",
+  "tgt": "நீங்களும் இங்கே இருக்கிறீர்கள்.",
+  "ro": "Nīngaḷum ingē irukkiṛīrgaḷ.",
+  "lit": "vous aussi · ici · êtes"
+ },
+ "0-0-0#6": {
+  "fr": "Il est ici ?",
+  "tgt": "அவர் இங்கே இருக்கிறாரா?",
+  "ro": "Avar ingē irukkiṛārā?",
+  "lit": "il · ici · est-il"
+ },
+ "0-0-0#7": {
+  "fr": "Bonjour, vous êtes ici ?",
+  "tgt": "வணக்கம், நீங்கள் இங்கே இருக்கிறீர்களா?",
+  "ro": "Vaṇakkam, nīngaḷ ingē irukkiṛīrgaḷā?",
+  "lit": "bonjour · vous · ici · êtes-vous"
+ },
+ "0-0-0#8": {
+  "fr": "Moi aussi, je suis ici.",
+  "tgt": "நானும் இங்கே இருக்கிறேன்.",
+  "ro": "Nāṉum ingē irukkiṛēṉ.",
+  "lit": "moi aussi · ici · suis"
+ },
+ "0-0-0#9": {
+  "fr": "Elle aussi est ici ?",
+  "tgt": "அவரும் இங்கே இருக்கிறாரா?",
+  "ro": "Avarum ingē irukkiṛārā?",
+  "lit": "elle aussi · ici · est-il"
+ },
+ "0-0-1": {
+  "title": "Vous venez d'où ?"
+ },
+ "0-0-1#0": {
+  "fr": "Je viens de France.",
+  "tgt": "நான் பிரான்ஸிலிருந்து வருகிறேன்.",
+  "ro": "Nāṉ Pirāṉsilirundu varugiṛēṉ.",
+  "lit": "je · de France · venir"
+ },
+ "0-0-1#1": {
+  "fr": "Vous venez d'où ?",
+  "tgt": "நீங்கள் எங்கிருந்து வருகிறீர்கள்?",
+  "ro": "Nīngaḷ engirundu varugiṛīrgaḷ?",
+  "lit": "vous · d'où · venir"
+ },
+ "0-0-1#2": {
+  "fr": "Il vient de Paris.",
+  "tgt": "அவர் பாரிஸிலிருந்து வருகிறார்.",
+  "ro": "Avar Pārisilirundu varugiṛār.",
+  "lit": "il · de Paris · venir"
+ },
+ "0-0-1#3": {
+  "fr": "Elle vient de Chennai.",
+  "tgt": "அவர் சென்னையிலிருந்து வருகிறார்.",
+  "ro": "Avar Chennaiyilirundu varugiṛār.",
+  "lit": "elle · de Chennai · venir"
+ },
+ "0-0-1#4": {
+  "fr": "Oui, je viens de Paris.",
+  "tgt": "ஆமாம், நான் பாரிஸிலிருந்து வருகிறேன்.",
+  "ro": "Āmām, nāṉ Pārisilirundu varugiṛēṉ.",
+  "lit": "oui · je · de Paris · venir"
+ },
+ "0-0-1#5": {
+  "fr": "Non, je viens de Chennai.",
+  "tgt": "இல்லை, நான் சென்னையிலிருந்து வருகிறேன்.",
+  "ro": "Illai, nāṉ Chennaiyilirundu varugiṛēṉ.",
+  "lit": "non · je · de Chennai · venir"
+ },
+ "0-0-1#6": {
+  "fr": "Vous venez de France ?",
+  "tgt": "நீங்கள் பிரான்ஸிலிருந்து வருகிறீர்களா?",
+  "ro": "Nīngaḷ Pirāṉsilirundu varugiṛīrgaḷā?",
+  "lit": "vous · de France · venez-vous"
+ },
+ "0-0-1#7": {
+  "fr": "Elle aussi vient de Paris ?",
+  "tgt": "அவரும் பாரிஸிலிருந்து வருகிறாரா?",
+  "ro": "Avarum Pārisilirundu varugiṛārā?",
+  "lit": "elle aussi · de Paris · vient-il"
+ },
+ "0-0-1#8": {
+  "fr": "Moi aussi, je viens de France.",
+  "tgt": "நானும் பிரான்ஸிலிருந்து வருகிறேன்.",
+  "ro": "Nāṉum Pirāṉsilirundu varugiṛēṉ.",
+  "lit": "moi aussi · de France · venir"
+ },
+ "0-0-1#9": {
+  "fr": "Il vient d'où ?",
+  "tgt": "அவர் எங்கிருந்து வருகிறார்?",
+  "ro": "Avar engirundu varugiṛār?",
+  "lit": "il · d'où · venir"
+ },
+ "0-0-2": {
+  "title": "Où habitez-vous ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Chennai.",
+  "tgt": "நான் சென்னையில் வசிக்கிறேன்.",
+  "ro": "Nāṉ Chennaiyil vachikkiṛēṉ.",
+  "lit": "je · à Chennai · habiter"
+ },
+ "0-0-2#1": {
+  "fr": "Vous habitez où ?",
+  "tgt": "நீங்கள் எங்கே வசிக்கிறீர்கள்?",
+  "ro": "Nīngaḷ engē vachikkiṛīrgaḷ?",
+  "lit": "vous · où · habiter"
+ },
+ "0-0-2#2": {
+  "fr": "Il habite à Paris.",
+  "tgt": "அவர் பாரிஸில் வசிக்கிறார்.",
+  "ro": "Avar Pārisil vachikkiṛār.",
+  "lit": "il · à Paris · habiter"
+ },
+ "0-0-2#3": {
+  "fr": "Elle habite à Chennai.",
+  "tgt": "அவர் சென்னையில் வசிக்கிறார்.",
+  "ro": "Avar Chennaiyil vachikkiṛār.",
+  "lit": "elle · à Chennai · habiter"
+ },
+ "0-0-2#4": {
+  "fr": "Nous habitons en France.",
+  "tgt": "நாங்கள் பிரான்ஸில் வசிக்கிறோம்.",
+  "ro": "Nāngaḷ Pirāṉsil vachikkiṛōm.",
+  "lit": "nous · en France · habiter"
+ },
+ "0-0-2#5": {
+  "fr": "Maintenant, j'habite en Inde.",
+  "tgt": "இப்போது நான் இந்தியாவில் வசிக்கிறேன்.",
+  "ro": "Ippōdu nāṉ Indiyāvil vachikkiṛēṉ.",
+  "lit": "maintenant · je · en Inde · habiter"
+ },
+ "0-0-2#6": {
+  "fr": "Nous sommes en Inde.",
+  "tgt": "நாங்கள் இந்தியாவில் இருக்கிறோம்.",
+  "ro": "Nāngaḷ Indiyāvil irukkiṛōm.",
+  "lit": "nous · en Inde · sommes"
+ },
+ "0-0-2#7": {
+  "fr": "Vous habitez à Chennai ?",
+  "tgt": "நீங்கள் சென்னையில் வசிக்கிறீர்களா?",
+  "ro": "Nīngaḷ Chennaiyil vachikkiṛīrgaḷā?",
+  "lit": "vous · à Chennai · habitez-vous"
+ },
+ "0-0-2#8": {
+  "fr": "Elle habite où ?",
+  "tgt": "அவர் எங்கே வசிக்கிறார்?",
+  "ro": "Avar engē vachikkiṛār?",
+  "lit": "elle · où · habiter"
+ },
+ "0-0-2#9": {
+  "fr": "Lui aussi habite à Paris.",
+  "tgt": "அவரும் பாரிஸில் வசிக்கிறார்.",
+  "ro": "Avarum Pārisil vachikkiṛār.",
+  "lit": "lui aussi · à Paris · habiter"
+ },
+ "0-0-3": {
+  "title": "Métro, auto ou taxi ?"
+ },
+ "0-0-3#0": {
+  "fr": "Je vais au marché.",
+  "tgt": "நான் சந்தைக்குப் போகிறேன்.",
+  "ro": "Nāṉ chandaikkup pōgiṛēṉ.",
+  "lit": "je · au marché · aller"
+ },
+ "0-0-3#1": {
+  "fr": "Vous allez à la gare ?",
+  "tgt": "நீங்கள் ரயில் நிலையத்துக்குப் போகிறீர்களா?",
+  "ro": "Nīngaḷ rayil nilaiyattukkup pōgiṛīrgaḷā?",
+  "lit": "vous · à la gare · allez-vous"
+ },
+ "0-0-3#2": {
+  "fr": "Il rentre à la maison en auto.",
+  "tgt": "அவர் ஆட்டோவில் வீட்டுக்குப் போகிறார்.",
+  "ro": "Avar āṭṭōvil vīṭṭukkup pōgiṛār.",
+  "lit": "il · en auto · à la maison · aller"
+ },
+ "0-0-3#3": {
+  "fr": "Nous allons à la gare en métro.",
+  "tgt": "நாங்கள் மெட்ரோவில் ரயில் நிலையத்துக்குப் போகிறோம்.",
+  "ro": "Nāngaḷ meṭrōvil rayil nilaiyattukkup pōgiṛōm.",
+  "lit": "nous · en métro · à la gare · aller"
+ },
+ "0-0-3#4": {
+  "fr": "Je ne vais pas en taxi.",
+  "tgt": "நான் டாக்ஸியில் போகவில்லை.",
+  "ro": "Nāṉ ṭāksiyil pōgavillai.",
+  "lit": "je · en taxi · ne pas aller"
+ },
+ "0-0-3#5": {
+  "fr": "Elle va au marché.",
+  "tgt": "அவர் சந்தைக்குப் போகிறார்.",
+  "ro": "Avar chandaikkup pōgiṛār.",
+  "lit": "elle · au marché · aller"
+ },
+ "0-0-3#6": {
+  "fr": "Vous rentrez à la maison ?",
+  "tgt": "நீங்கள் வீட்டுக்குப் போகிறீர்களா?",
+  "ro": "Nīngaḷ vīṭṭukkup pōgiṛīrgaḷā?",
+  "lit": "vous · à la maison · allez-vous"
+ },
+ "0-0-3#7": {
+  "fr": "Non, je vais à la gare.",
+  "tgt": "இல்லை, நான் ரயில் நிலையத்துக்குப் போகிறேன்.",
+  "ro": "Illai, nāṉ rayil nilaiyattukkup pōgiṛēṉ.",
+  "lit": "non · je · à la gare · aller"
+ },
+ "0-0-3#8": {
+  "fr": "Je vais au marché en métro.",
+  "tgt": "நான் மெட்ரோவில் சந்தைக்குப் போகிறேன்.",
+  "ro": "Nāṉ meṭrōvil chandaikkup pōgiṛēṉ.",
+  "lit": "je · en métro · au marché · aller"
+ },
+ "0-0-3#9": {
+  "fr": "Il ne va pas au marché.",
+  "tgt": "அவர் சந்தைக்குப் போகவில்லை.",
+  "ro": "Avar chandaikkup pōgavillai.",
+  "lit": "il · au marché · ne pas aller"
+ },
+ "0-0-4": {
+  "title": "Mon ami, ma femme"
+ },
+ "0-0-4#0": {
+  "fr": "Voici mon ami.",
+  "tgt": "இவர் என் நண்பர்.",
+  "ro": "Ivar eṉ naṇbar.",
+  "lit": "voici · mon · ami"
+ },
+ "0-0-4#1": {
+  "fr": "Voici ma femme.",
+  "tgt": "இவர் என் மனைவி.",
+  "ro": "Ivar eṉ maṉaivi.",
+  "lit": "voici · ma · épouse"
+ },
+ "0-0-4#2": {
+  "fr": "Comment vous appelez-vous ?",
+  "tgt": "உங்கள் பெயர் என்ன?",
+  "ro": "Ungaḷ peyar eṉṉa?",
+  "lit": "votre · nom · quoi"
+ },
+ "0-0-4#3": {
+  "fr": "Je m'appelle Thomas.",
+  "tgt": "என் பெயர் தாமஸ்.",
+  "ro": "Eṉ peyar Tāmas.",
+  "lit": "mon · nom · Thomas"
+ },
+ "0-0-4#4": {
+  "fr": "Voici Meena, elle vient de Chennai.",
+  "tgt": "இவர் மீனா, அவர் சென்னையிலிருந்து வருகிறார்.",
+  "ro": "Ivar Mīṉā, avar Chennaiyilirundu varugiṛār.",
+  "lit": "voici · Meena · elle · de Chennai · venir"
+ },
+ "0-0-4#5": {
+  "fr": "Je vais au marché avec Meena.",
+  "tgt": "நான் மீனாவுடன் சந்தைக்குப் போகிறேன்.",
+  "ro": "Nāṉ Mīṉāvuḍaṉ chandaikkup pōgiṛēṉ.",
+  "lit": "je · avec Meena · au marché · aller"
+ },
+ "0-0-4#6": {
+  "fr": "Mon ami habite à Chennai.",
+  "tgt": "என் நண்பர் சென்னையில் வசிக்கிறார்.",
+  "ro": "Eṉ naṇbar Chennaiyil vachikkiṛār.",
+  "lit": "mon · ami · à Chennai · habiter"
+ },
+ "0-0-4#7": {
+  "fr": "Ma femme aussi est ici.",
+  "tgt": "என் மனைவியும் இங்கே இருக்கிறார்.",
+  "ro": "Eṉ maṉaiviyum ingē irukkiṛār.",
+  "lit": "ma · épouse aussi · ici · est"
+ },
+ "0-0-4#8": {
+  "fr": "Il s'appelle Ravi.",
+  "tgt": "அவர் பெயர் ரவி.",
+  "ro": "Avar peyar Ravi.",
+  "lit": "il · nom · Ravi"
+ },
+ "0-0-4#9": {
+  "fr": "Ravi va à la gare avec Meena.",
+  "tgt": "ரவி மீனாவுடன் ரயில் நிலையத்துக்குப் போகிறார்.",
+  "ro": "Ravi Mīṉāvuḍaṉ rayil nilaiyattukkup pōgiṛār.",
+  "lit": "Ravi · avec Meena · à la gare · aller"
+ }
+}
