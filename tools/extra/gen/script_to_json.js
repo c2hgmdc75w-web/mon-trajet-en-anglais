@@ -10,6 +10,8 @@
 //   - **日本語** — 私は来ます。  *(Watashi wa kimasu.)* → ["z", "私は来ます。", "Watashi wa kimasu."]   japonais (romaji)
 //   - **العربية** — أَنَا مِنْ فَرَنْسَا.  *(Anā min Faransā.)* → ["z", "أَنَا مِنْ فَرَنْسَا.", "Anā min Faransā."]   arabe (transcription)
 //   - **Русский** — Я здесь.  *(Ya zdes'.)* → ["z", "Я здесь.", "Ya zdes'."]   russe (transcription)
+//   - **فارسی** — من از فرانسه هستم.  *(Man az Farânse hastam.)* → ["z", "من از فرانسه هستم.", "Man az Farânse hastam."]   persan (transcription)
+//   - **हिन्दी** — मैं यहाँ हूँ।  *(Maiṃ yahāṃ hūṃ.)* → ["z", "मैं यहाँ हूँ।", "Maiṃ yahāṃ hūṃ."]   hindi (transcription)
 //   - **VI** — Tôi đến.             → ["z", "Tôi đến."]           vietnamien (langue sans transcription)
 //   - **PL** — Jestem tutaj.        → ["z", "Jestem tutaj."]      polonais (sans transcription)
 //   - **TR** — Buradayım.           → ["z", "Buradayım."]         turc (sans transcription)
@@ -27,7 +29,7 @@ for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
   let m;
   if ((m = line.match(/^##\s+(?:\d+\.\s*)?(.+?)\s+—\s+≈?.*$/))) steps.push(['sec', m[1].replace(/\s*\(dans l'appli.*?\)/, '').trim()]);
   else if ((m = line.match(/^- \*\*FR\*\* — (.+)$/))) { const t = norm(m[1].trim()); steps.push([(/[.!?:…,]/.test(t) || t.split(/\s+/).length > 6) ? 'f' : 'fw', t]); }
-  else if ((m = line.match(/^- \*\*(?:中文|粵語|한국어|日本語|العربية|Русский)\*\* — (.+?)\s+\*\((.+)\)\*\s*$/))) steps.push(['z', m[1].trim(), m[2].trim()]);   // chinois, cantonais, coréen (romanisation), japonais (romaji), arabe et russe (transcription)
+  else if ((m = line.match(/^- \*\*(?:中文|粵語|한국어|日本語|العربية|Русский|فارسی|हिन्दी)\*\* — (.+?)\s+\*\((.+)\)\*\s*$/))) steps.push(['z', m[1].trim(), m[2].trim()]);   // chinois, cantonais, coréen (romanisation), japonais (romaji), arabe, russe, persan et hindi (transcription)
   else if ((m = line.match(/^- \*\*(?:VI|PL|TR)\*\* — (.+?)\s*$/))) steps.push(['z', m[1].trim()]);   // vietnamien, polonais, turc : pas de transcription
   else if ((m = line.match(/^- \*\(silence ([\d,\.]+) s\)\*/))) steps.push(['w', Math.round(parseFloat(m[1].replace(',', '.')) * 1000)]);
   else if (/^- /.test(line)) throw new Error('ligne non comprise : ' + line);
