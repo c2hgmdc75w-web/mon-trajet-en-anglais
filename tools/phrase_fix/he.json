@@ -628,5 +628,320 @@
   "tgt": "כוס תה, בבקשה.",
   "ro": "Kos te, bevakasha.",
   "lit": "un verre · du thé · s'il te plaît"
+ },
+ "0-0-10": {
+  "title": "Écrire, lire, acheter"
+ },
+ "0-0-10#0": {
+  "fr": "Je lis un livre.",
+  "tgt": "אני קורא ספר.",
+  "ro": "Ani kore sefer.",
+  "lit": "je · lire · un livre"
+ },
+ "0-0-10#1": {
+  "fr": "J'achète des livres.",
+  "tgt": "אני קונה ספרים.",
+  "ro": "Ani kone sfarim.",
+  "lit": "je · acheter · des livres"
+ },
+ "0-0-10#2": {
+  "fr": "Je vais dans une librairie.",
+  "tgt": "אני הולך לחנות ספרים.",
+  "ro": "Ani holekh le-khanut sfarim.",
+  "lit": "je · aller · vers un magasin · des livres"
+ },
+ "0-0-10#3": {
+  "fr": "J'écris une lettre.",
+  "tgt": "אני כותב מכתב.",
+  "ro": "Ani kotev mikhtav.",
+  "lit": "je · écrire · une lettre"
+ },
+ "0-0-10#4": {
+  "fr": "Un livre en hébreu.",
+  "tgt": "ספר בעברית.",
+  "ro": "Sefer be-ivrit.",
+  "lit": "un livre · en hébreu"
+ },
+ "0-0-10#5": {
+  "fr": "Le livre est très beau.",
+  "tgt": "הספר יפה מאוד.",
+  "ro": "Ha-sefer yafe me'od.",
+  "lit": "le livre · beau · très"
+ },
+ "0-0-10#6": {
+  "fr": "C'est quoi, l'adresse ?",
+  "tgt": "מה הכתובת?",
+  "ro": "Ma ha-ktovet?",
+  "lit": "quoi · l'adresse"
+ },
+ "0-0-10#7": {
+  "fr": "Une femme dit : j'écris une lettre.",
+  "tgt": "אני כותבת מכתב.",
+  "ro": "Ani kotevet mikhtav.",
+  "lit": "je · écrire, au féminin · une lettre"
+ },
+ "0-0-10#8": {
+  "fr": "J'achète un livre en hébreu.",
+  "tgt": "אני קונה ספר בעברית.",
+  "ro": "Ani kone sefer be-ivrit.",
+  "lit": "je · acheter · un livre · en hébreu"
+ },
+ "0-0-10#9": {
+  "fr": "Tu lis quoi ?",
+  "tgt": "מה אתה קורא?",
+  "ro": "Ma ata kore?",
+  "lit": "quoi · tu, à un homme · lire"
+ },
+ "0-0-11": {
+  "title": "Études et travail"
+ },
+ "0-0-11#0": {
+  "fr": "J'apprends l'hébreu.",
+  "tgt": "אני לומד עברית.",
+  "ro": "Ani lomed ivrit.",
+  "lit": "je · apprendre · l'hébreu"
+ },
+ "0-0-11#1": {
+  "fr": "Une femme dit : j'apprends l'hébreu.",
+  "tgt": "אני לומדת עברית.",
+  "ro": "Ani lomedet ivrit.",
+  "lit": "je · apprendre, au féminin · l'hébreu"
+ },
+ "0-0-11#2": {
+  "fr": "Il est élève.",
+  "tgt": "הוא תלמיד.",
+  "ro": "Hu talmid.",
+  "lit": "il · un élève"
+ },
+ "0-0-11#3": {
+  "fr": "Elle est élève à Haïfa.",
+  "tgt": "היא תלמידה בחיפה.",
+  "ro": "Hi talmida be-Kheifa.",
+  "lit": "elle · une élève · à Haïfa"
+ },
+ "0-0-11#4": {
+  "fr": "Je travaille au bureau.",
+  "tgt": "אני עובד במשרד.",
+  "ro": "Ani oved ba-misrad.",
+  "lit": "je · travailler · au bureau"
+ },
+ "0-0-11#5": {
+  "fr": "Elle travaille à Tel Aviv.",
+  "tgt": "היא עובדת בתל אביב.",
+  "ro": "Hi ovedet be-Tel Aviv.",
+  "lit": "elle · travailler, au féminin · à Tel Aviv"
+ },
+ "0-0-11#6": {
+  "fr": "Tu es étudiant ?",
+  "tgt": "אתה סטודנט?",
+  "ro": "Ata student?",
+  "lit": "tu, à un homme · un étudiant"
+ },
+ "0-0-11#7": {
+  "fr": "À une femme : tu es étudiante ?",
+  "tgt": "את סטודנטית?",
+  "ro": "At studentit?",
+  "lit": "tu, à une femme · une étudiante"
+ },
+ "0-0-11#8": {
+  "fr": "Je suis étudiant à l'université.",
+  "tgt": "אני סטודנט באוניברסיטה.",
+  "ro": "Ani student ba-universita.",
+  "lit": "je · un étudiant · à l'université"
+ },
+ "0-0-11#9": {
+  "fr": "Mon frère étudie à Haïfa.",
+  "tgt": "האח שלי לומד בחיפה.",
+  "ro": "Ha-akh sheli lomed be-Kheifa.",
+  "lit": "le frère · à moi · apprendre · à Haïfa"
+ },
+ "0-0-12": {
+  "title": "Il y a, il n'y a pas"
+ },
+ "0-0-12#0": {
+  "fr": "Il y a une banque ici ?",
+  "tgt": "יש פה בנק?",
+  "ro": "Yesh po bank?",
+  "lit": "il y a · ici · une banque"
+ },
+ "0-0-12#1": {
+  "fr": "Il y a des toilettes ?",
+  "tgt": "יש שירותים?",
+  "ro": "Yesh sherutim?",
+  "lit": "il y a · des toilettes"
+ },
+ "0-0-12#2": {
+  "fr": "Il n'y a pas de banque ici.",
+  "tgt": "אין פה בנק.",
+  "ro": "Ein po bank.",
+  "lit": "il n'y a pas · ici · une banque"
+ },
+ "0-0-12#3": {
+  "fr": "Il y a un restaurant près de la mer.",
+  "tgt": "יש מסעדה ליד הים.",
+  "ro": "Yesh mis'ada leyad ha-yam.",
+  "lit": "il y a · un restaurant · près de · la mer"
+ },
+ "0-0-12#4": {
+  "fr": "L'hôtel est proche.",
+  "tgt": "המלון קרוב.",
+  "ro": "Ha-malon karov.",
+  "lit": "l'hôtel · proche"
+ },
+ "0-0-12#5": {
+  "fr": "Le marché est loin ?",
+  "tgt": "השוק רחוק?",
+  "ro": "Ha-shuk rakhok?",
+  "lit": "le marché · loin"
+ },
+ "0-0-12#6": {
+  "fr": "La plage est très proche.",
+  "tgt": "החוף קרוב מאוד.",
+  "ro": "Ha-khof karov me'od.",
+  "lit": "la plage · proche · très"
+ },
+ "0-0-12#7": {
+  "fr": "Il n'y a pas de toilettes.",
+  "tgt": "אין שירותים.",
+  "ro": "Ein sherutim.",
+  "lit": "il n'y a pas · des toilettes"
+ },
+ "0-0-12#8": {
+  "fr": "La banque est près de l'hôtel.",
+  "tgt": "הבנק ליד המלון.",
+  "ro": "Ha-bank leyad ha-malon.",
+  "lit": "la banque · près de · l'hôtel"
+ },
+ "0-0-12#9": {
+  "fr": "Non, le marché n'est pas loin.",
+  "tgt": "לא, השוק לא רחוק.",
+  "ro": "Lo, ha-shuk lo rakhok.",
+  "lit": "non · le marché · ne pas · loin"
+ },
+ "0-0-13": {
+  "title": "Trouver son chemin"
+ },
+ "0-0-13#0": {
+  "fr": "Pardon, comment on va à la mer ?",
+  "tgt": "סליחה, איך מגיעים לים?",
+  "ro": "Slikha, eikh magi'im la-yam?",
+  "lit": "pardon · comment · on arrive · à la mer"
+ },
+ "0-0-13#1": {
+  "fr": "Comment on va à la gare ?",
+  "tgt": "איך מגיעים לתחנה?",
+  "ro": "Eikh magi'im la-takhana?",
+  "lit": "comment · on arrive · à la gare"
+ },
+ "0-0-13#2": {
+  "fr": "Tu vas tout droit.",
+  "tgt": "אתה הולך ישר.",
+  "ro": "Ata holekh yashar.",
+  "lit": "tu, à un homme · aller · tout droit"
+ },
+ "0-0-13#3": {
+  "fr": "Tu tournes à droite.",
+  "tgt": "אתה פונה ימינה.",
+  "ro": "Ata pone yamina.",
+  "lit": "tu, à un homme · tourner · à droite"
+ },
+ "0-0-13#4": {
+  "fr": "Tu tournes à gauche.",
+  "tgt": "אתה פונה שמאלה.",
+  "ro": "Ata pone smola.",
+  "lit": "tu, à un homme · tourner · à gauche"
+ },
+ "0-0-13#5": {
+  "fr": "Tu vas tout droit, et ensuite à droite.",
+  "tgt": "אתה הולך ישר ואז ימינה.",
+  "ro": "Ata holekh yashar ve-az yamina.",
+  "lit": "tu, à un homme · aller · tout droit · et ensuite · à droite"
+ },
+ "0-0-13#6": {
+  "fr": "À une femme : tu vas tout droit, et ensuite à gauche.",
+  "tgt": "את הולכת ישר ואז שמאלה.",
+  "ro": "At holekhet yashar ve-az smola.",
+  "lit": "tu, à une femme · aller, au féminin · tout droit · et ensuite · à gauche"
+ },
+ "0-0-13#7": {
+  "fr": "La banque est à gauche.",
+  "tgt": "הבנק שמאלה.",
+  "ro": "Ha-bank smola.",
+  "lit": "la banque · à gauche"
+ },
+ "0-0-13#8": {
+  "fr": "La plage est à droite.",
+  "tgt": "החוף ימינה.",
+  "ro": "Ha-khof yamina.",
+  "lit": "la plage · à droite"
+ },
+ "0-0-13#9": {
+  "fr": "Comment on va au marché ?",
+  "tgt": "איך מגיעים לשוק?",
+  "ro": "Eikh magi'im la-shuk?",
+  "lit": "comment · on arrive · au marché"
+ },
+ "0-0-14": {
+  "title": "Au restaurant"
+ },
+ "0-0-14#0": {
+  "fr": "Je mange du houmous.",
+  "tgt": "אני אוכל חומוס.",
+  "ro": "Ani okhel khumus.",
+  "lit": "je · manger · du houmous"
+ },
+ "0-0-14#1": {
+  "fr": "Une femme dit : je mange des falafels.",
+  "tgt": "אני אוכלת פלאפל.",
+  "ro": "Ani okhelet falafel.",
+  "lit": "je · manger, au féminin · des falafels"
+ },
+ "0-0-14#2": {
+  "fr": "Nous mangeons au restaurant.",
+  "tgt": "אנחנו אוכלים במסעדה.",
+  "ro": "Anakhnu okhlim ba-mis'ada.",
+  "lit": "nous · manger, au pluriel · au restaurant"
+ },
+ "0-0-14#3": {
+  "fr": "Le menu, s'il te plaît.",
+  "tgt": "התפריט, בבקשה.",
+  "ro": "Ha-tafrit, bevakasha.",
+  "lit": "le menu · s'il te plaît"
+ },
+ "0-0-14#4": {
+  "fr": "Une pita avec des falafels.",
+  "tgt": "פיתה עם פלאפל.",
+  "ro": "Pita im falafel.",
+  "lit": "une pita · avec · des falafels"
+ },
+ "0-0-14#5": {
+  "fr": "Je ne mange pas de viande.",
+  "tgt": "אני לא אוכל בשר.",
+  "ro": "Ani lo okhel basar.",
+  "lit": "je · ne pas · manger · de la viande"
+ },
+ "0-0-14#6": {
+  "fr": "Une salade sans viande, s'il te plaît.",
+  "tgt": "סלט בלי בשר, בבקשה.",
+  "ro": "Salat bli basar, bevakasha.",
+  "lit": "une salade · sans · de la viande · s'il te plaît"
+ },
+ "0-0-14#7": {
+  "fr": "La chakchouka est très bonne.",
+  "tgt": "השקשוקה טעימה מאוד.",
+  "ro": "Ha-shakshuka te'ima me'od.",
+  "lit": "la chakchouka · bonne · très"
+ },
+ "0-0-14#8": {
+  "fr": "Tu manges de la viande ?",
+  "tgt": "אתה אוכל בשר?",
+  "ro": "Ata okhel basar?",
+  "lit": "tu, à un homme · manger · de la viande"
+ },
+ "0-0-14#9": {
+  "fr": "Du houmous avec une pita, s'il te plaît.",
+  "tgt": "חומוס עם פיתה, בבקשה.",
+  "ro": "Khumus im pita, bevakasha.",
+  "lit": "du houmous · avec · une pita · s'il te plaît"
  }
 }

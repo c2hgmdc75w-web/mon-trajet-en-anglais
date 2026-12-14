@@ -1,1131 +1,5 @@
 {
  "notes": {
-  "0-0-10": [
-   {
-    "words": [
-     [
-      "compter",
-      "סופרים"
-     ],
-     [
-      "un",
-      "אחת"
-     ],
-     [
-      "deux",
-      "שתיים"
-     ],
-     [
-      "trois",
-      "שלוש"
-     ]
-    ],
-    "note": "Pour compter à voix haute, on utilise la forme féminine des nombres. Un se dit « akhat ».",
-    "say": {
-     "akhat": "אחת"
-    }
-   },
-   {
-    "words": [
-     [
-      "pita",
-      "פיתה"
-     ],
-     [
-      "une",
-      "אחת"
-     ],
-     [
-      "s'il te plaît",
-      "בבקשה"
-     ]
-    ],
-    "note": "Le nombre un se place après le nom, comme un adjectif. Une pita se dit « pita akhat ».",
-    "say": {
-     "pita akhat": "פיתה אחת"
-    }
-   },
-   {
-    "words": [
-     [
-      "trois",
-      "שלוש"
-     ],
-     [
-      "tomates",
-      "עגבניות"
-     ],
-     [
-      "s'il te plaît",
-      "בבקשה"
-     ]
-    ],
-    "note": "Les autres nombres se placent avant le nom. Tomates est féminin pluriel, avec la finale ot. Trois se dit « shalosh ».",
-    "say": {
-     "shalosh": "שלוש"
-    }
-   },
-   {
-    "words": [
-     [
-      "ça",
-      "זה"
-     ],
-     [
-      "coûter",
-      "עולה"
-     ],
-     [
-      "cinq",
-      "חמישה"
-     ],
-     [
-      "shekels",
-      "שקלים"
-     ]
-    ],
-    "note": "Coûter se dit avec le verbe monter. Ça coûte se dit « ze ole ».",
-    "say": {
-     "ze ole": "זה עולה"
-    }
-   },
-   {
-    "words": [
-     [
-      "deux",
-      "שני"
-     ],
-     [
-      "citrons",
-      "לימונים"
-     ],
-     [
-      "ça",
-      "זה"
-     ],
-     [
-      "tout",
-      "הכול"
-     ]
-    ],
-    "note": "Devant un nom masculin, deux se dit « shnei ». Citrons est masculin.",
-    "say": {
-     "shnei": "שני"
-    }
-   },
-   {
-    "words": [
-     [
-      "quatre",
-      "ארבע"
-     ],
-     [
-      "pitas",
-      "פיתות"
-     ],
-     [
-      "à dix",
-      "בעשרה"
-     ],
-     [
-      "shekels",
-      "שקלים"
-     ]
-    ],
-    "note": "Pour un prix, on dit à dix shekels avec le petit mot be. À dix se dit « be-asara ».",
-    "say": {
-     "be-asara": "בעשרה"
-    }
-   },
-   {
-    "words": [
-     [
-      "la pastèque",
-      "האבטיח"
-     ],
-     [
-      "coûter",
-      "עולה"
-     ],
-     [
-      "huit",
-      "שמונה"
-     ],
-     [
-      "shekels",
-      "שקלים"
-     ]
-    ],
-    "note": "Shekel est un mot masculin. Huit se dit alors « shmona ».",
-    "say": {
-     "shmona": "שמונה"
-    }
-   },
-   {
-    "words": [
-     [
-      "six",
-      "שש"
-     ],
-     [
-      "œufs",
-      "ביצים"
-     ],
-     [
-      "s'il te plaît",
-      "בבקשה"
-     ]
-    ],
-    "note": "Œufs est féminin en hébreu, malgré la finale im. Six se dit alors « shesh ».",
-    "say": {
-     "shesh": "שש"
-    }
-   },
-   {
-    "words": [
-     [
-      "neuf",
-      "תשעה"
-     ],
-     [
-      "shekels",
-      "שקלים"
-     ],
-     [
-      "au total",
-      "בסך"
-     ],
-     [
-      "tout",
-      "הכול"
-     ]
-    ],
-    "note": "En tout se dit « be-sakh ha-kol ». C'est une formule figée à retenir telle quelle.",
-    "say": {
-     "be-sakh ha-kol": "בסך הכול"
-    }
-   },
-   {
-    "words": [
-     [
-      "voici",
-      "הנה"
-     ],
-     [
-      "dix",
-      "עשרה"
-     ],
-     [
-      "shekels",
-      "שקלים"
-     ]
-    ],
-    "note": "Pour tendre quelque chose, on dit voici. Voici se dit « hine ».",
-    "say": {
-     "hine": "הנה"
-    }
-   }
-  ],
-  "0-0-11": [
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "maison",
-      "בית"
-     ],
-     [
-      "café",
-      "קפה"
-     ],
-     [
-      "près de",
-      "ליד"
-     ],
-     [
-      "l'appartement",
-      "הדירה"
-     ]
-    ],
-    "note": "Il y a se dit en un seul mot. Il y a se dit « yesh ». Le lieu café se dit maison de café.",
-    "say": {
-     "yesh": "יש"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "ici",
-      "פה"
-     ],
-     [
-      "épicerie",
-      "מכולת"
-     ]
-    ],
-    "note": "Une épicerie de quartier, c'est la petite boutique du coin. On dit « makolet ».",
-    "say": {
-     "makolet": "מכולת"
-    }
-   },
-   {
-    "words": [
-     [
-      "il n'y a pas",
-      "אין"
-     ],
-     [
-      "parking",
-      "חניה"
-     ],
-     [
-      "dans la rue",
-      "ברחוב"
-     ]
-    ],
-    "note": "Il n'y a pas se dit aussi en un seul mot. Il n'y a pas se dit « ein ».",
-    "say": {
-     "ein": "אין"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "beaucoup",
-      "הרבה"
-     ],
-     [
-      "vélos",
-      "אופניים"
-     ]
-    ],
-    "note": "Beaucoup se place avant le nom, sans petit mot de. Beaucoup se dit « harbe ».",
-    "say": {
-     "harbe": "הרבה"
-    }
-   },
-   {
-    "words": [
-     [
-      "il n'y a pas",
-      "אין"
-     ],
-     [
-      "bruit",
-      "רעש"
-     ],
-     [
-      "le soir",
-      "בערב"
-     ]
-    ],
-    "note": "Le soir se dit dans le soir. Le soir se dit « ba-erev ».",
-    "say": {
-     "ba-erev": "בערב"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "jardin",
-      "גינה"
-     ],
-     [
-      "proche",
-      "קרובה"
-     ]
-    ],
-    "note": "Jardin est féminin en hébreu. Proche prend donc la forme féminine. On dit « krova ».",
-    "say": {
-     "krova": "קרובה"
-    }
-   },
-   {
-    "words": [
-     [
-      "il n'y a pas",
-      "אין"
-     ],
-     [
-      "ascenseur",
-      "מעלית"
-     ],
-     [
-      "dans l'immeuble",
-      "בבניין"
-     ]
-    ],
-    "note": "Ascenseur vient du verbe monter en hébreu. Ascenseur se dit « ma'alit ».",
-    "say": {
-     "ma'alit": "מעלית"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "vent",
-      "רוח"
-     ],
-     [
-      "aujourd'hui",
-      "היום"
-     ]
-    ],
-    "note": "Pour la météo, on utilise aussi il y a. Vent se dit « ru'akh ».",
-    "say": {
-     "ru'akh": "רוח"
-    }
-   },
-   {
-    "words": [
-     [
-      "il n'y a pas",
-      "אין"
-     ],
-     [
-      "nuages",
-      "עננים"
-     ],
-     [
-      "ce matin",
-      "הבוקר"
-     ]
-    ],
-    "note": "Ce matin se dit littéralement le matin. Ce matin se dit « ha-boker ».",
-    "say": {
-     "ha-boker": "הבוקר"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "boulangerie",
-      "מאפייה"
-     ],
-     [
-      "dans le quartier",
-      "בשכונה"
-     ]
-    ],
-    "note": "Il y a sert aussi pour une question, avec la voix qui monte. Boulangerie se dit « ma'afiya ».",
-    "say": {
-     "ma'afiya": "מאפייה"
-    }
-   }
-  ],
-  "0-0-12": [
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "à moi",
-      "לי"
-     ],
-     [
-      "téléphone",
-      "טלפון"
-     ],
-     [
-      "nouveau",
-      "חדש"
-     ]
-    ],
-    "note": "Il n'y a pas de verbe avoir en hébreu. On dit il y a à moi. J'ai se dit « yesh li ».",
-    "say": {
-     "yesh li": "יש לי"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "à toi",
-      "לך"
-     ],
-     [
-      "chargeur",
-      "מטען"
-     ],
-     [
-      "pour moi",
-      "בשבילי"
-     ]
-    ],
-    "note": "Pour un homme, tu as se dit il y a à toi. Tu as se dit « yesh lekha ».",
-    "say": {
-     "yesh lekha": "יש לך"
-    }
-   },
-   {
-    "words": [
-     [
-      "il n'y a pas",
-      "אין"
-     ],
-     [
-      "à moi",
-      "לי"
-     ],
-     [
-      "batterie",
-      "בטרייה"
-     ]
-    ],
-    "note": "Je n'ai pas se dit il n'y a pas à moi. Je n'ai pas se dit « ein li ».",
-    "say": {
-     "ein li": "אין לי"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "à toi",
-      "לך"
-     ],
-     [
-      "petit mot du complément",
-      "את"
-     ],
-     [
-      "le numéro",
-      "המספר"
-     ],
-     [
-      "de",
-      "של"
-     ],
-     [
-      "Dana",
-      "דנה"
-     ]
-    ],
-    "note": "Devant un objet précis, avec l'article, on ajoute un petit mot. Il marque simplement le complément. On dit « et ».",
-    "say": {
-     "et": "את"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "כן"
-     ],
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "à moi",
-      "לי"
-     ],
-     [
-      "petit mot du complément",
-      "את"
-     ],
-     [
-      "le numéro",
-      "המספר"
-     ],
-     [
-      "de elle",
-      "שלה"
-     ]
-    ],
-    "note": "Son, pour une femme, se dit de elle. De elle se dit « shela ».",
-    "say": {
-     "shela": "שלה"
-    }
-   },
-   {
-    "words": [
-     [
-      "il n'y a pas",
-      "אין"
-     ],
-     [
-      "à moi",
-      "לי"
-     ],
-     [
-      "réseau",
-      "קליטה"
-     ],
-     [
-      "ici",
-      "פה"
-     ]
-    ],
-    "note": "Le réseau du téléphone se dit littéralement la réception. Réseau se dit « klita ».",
-    "say": {
-     "klita": "קליטה"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "à elle",
-      "לה"
-     ],
-     [
-      "message",
-      "הודעה"
-     ],
-     [
-      "pour toi",
-      "בשבילך"
-     ]
-    ],
-    "note": "Elle a se dit il y a à elle. Elle a se dit « yesh la ».",
-    "say": {
-     "yesh la": "יש לה"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "à toi",
-      "לך"
-     ],
-     [
-      "temps",
-      "זמן"
-     ],
-     [
-      "ce soir",
-      "הערב"
-     ]
-    ],
-    "note": "Temps, au sens de durée, se dit « zman ». On dit il y a à toi temps.",
-    "say": {
-     "zman": "זמן"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "לא"
-     ],
-     [
-      "ce soir",
-      "הערב"
-     ],
-     [
-      "il n'y a pas",
-      "אין"
-     ],
-     [
-      "à moi",
-      "לי"
-     ],
-     [
-      "temps",
-      "זמן"
-     ]
-    ],
-    "note": "Ici, ce soir se met en tête de phrase. Ensuite vient la négation. Il n'y a pas se dit « ein ».",
-    "say": {
-     "ein": "אין"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "à lui",
-      "לו"
-     ],
-     [
-      "application",
-      "אפליקציה"
-     ],
-     [
-      "pour le bus",
-      "לאוטובוס"
-     ]
-    ],
-    "note": "Il a se dit il y a à lui. Il a se dit « yesh lo ».",
-    "say": {
-     "yesh lo": "יש לו"
-    }
-   }
-  ],
-  "0-0-13": [
-   {
-    "words": [
-     [
-      "moi",
-      "אני"
-     ],
-     [
-      "aller",
-      "הולך"
-     ],
-     [
-      "vers la promenade",
-      "לטיילת"
-     ]
-    ],
-    "note": "Le petit son le collé devant un lieu veut dire vers. Avec l'article, il devient la. Vers la promenade se dit « la-tayelet ».",
-    "say": {
-     "la-tayelet": "לטיילת"
-    }
-   },
-   {
-    "words": [
-     [
-      "de Tel Aviv",
-      "מתל אביב"
-     ],
-     [
-      "à Jaffa",
-      "ליפו"
-     ],
-     [
-      "à pied",
-      "ברגל"
-     ]
-    ],
-    "note": "À pied se dit littéralement dans le pied. À pied se dit « ba-regel ».",
-    "say": {
-     "ba-regel": "ברגל"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "אני"
-     ],
-     [
-      "de Marseille",
-      "ממרסיי"
-     ]
-    ],
-    "note": "Mi collé devant une ville veut dire de. De Marseille se dit « mi-Marsei ».",
-    "say": {
-     "mi-Marsei": "ממרסיי"
-    }
-   },
-   {
-    "words": [
-     [
-      "le kiosque",
-      "הקיוסק"
-     ],
-     [
-      "sur la plage",
-      "בחוף"
-     ]
-    ],
-    "note": "Be veut dire dans ou sur. Avec l'article, il devient ba. Sur la plage se dit « ba-khof ».",
-    "say": {
-     "ba-khof": "בחוף"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "אני"
-     ],
-     [
-      "aller",
-      "נוסע"
-     ],
-     [
-      "à Jaffa",
-      "ליפו"
-     ],
-     [
-      "à vélo",
-      "באופניים"
-     ]
-    ],
-    "note": "Pour aller en véhicule, on utilise un autre verbe que pour marcher. Aller en véhicule se dit « nose'a ».",
-    "say": {
-     "nose'a": "נוסע"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "היא"
-     ],
-     [
-      "rentrer",
-      "חוזרת"
-     ],
-     [
-      "du travail",
-      "מהעבודה"
-     ]
-    ],
-    "note": "Mi suivi de l'article devient me-ha. Du travail se dit « me-ha-avoda ».",
-    "say": {
-     "me-ha-avoda": "מהעבודה"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "banc",
-      "ספסל"
-     ],
-     [
-      "à l'ombre",
-      "בצל"
-     ]
-    ],
-    "note": "Ombre se dit en une seule syllabe. À l'ombre se dit « ba-tsel ».",
-    "say": {
-     "ba-tsel": "בצל"
-    }
-   },
-   {
-    "words": [
-     [
-      "les enfants",
-      "הילדים"
-     ],
-     [
-      "aller",
-      "הולכים"
-     ],
-     [
-      "vers la mer",
-      "לים"
-     ]
-    ],
-    "note": "Aller à pied se dit avec le verbe marcher. Au pluriel, on dit « holkhim ».",
-    "say": {
-     "holkhim": "הולכים"
-    }
-   },
-   {
-    "words": [
-     [
-      "le vent",
-      "הרוח"
-     ],
-     [
-      "venir",
-      "באה"
-     ],
-     [
-      "de la mer",
-      "מהים"
-     ]
-    ],
-    "note": "Le vent est féminin en hébreu. Venir prend donc la forme féminine. On dit « ba'a ».",
-    "say": {
-     "ba'a": "באה"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "אנחנו"
-     ],
-     [
-      "boire",
-      "שותים"
-     ],
-     [
-      "jus",
-      "מיץ"
-     ],
-     [
-      "au kiosque",
-      "בקיוסק"
-     ]
-    ],
-    "note": "Avec nous, le verbe prend la finale du pluriel. Nous buvons se dit « shotim ».",
-    "say": {
-     "shotim": "שותים"
-    }
-   }
-  ],
-  "0-0-14": [
-   {
-    "words": [
-     [
-      "moi",
-      "אני"
-     ],
-     [
-      "chercher",
-      "מחפש"
-     ],
-     [
-      "chemise",
-      "חולצה"
-     ],
-     [
-      "blanche",
-      "לבנה"
-     ]
-    ],
-    "note": "L'adjectif se place toujours après le nom. Il s'accorde au féminin, comme chemise. Blanche se dit « levana ».",
-    "say": {
-     "levana": "לבנה"
-    }
-   },
-   {
-    "words": [
-     [
-      "le pantalon",
-      "המכנסיים"
-     ],
-     [
-      "le noir",
-      "השחורים"
-     ],
-     [
-      "cher",
-      "יקרים"
-     ]
-    ],
-    "note": "Pantalon est toujours pluriel en hébreu. L'adjectif noir prend l'article et le pluriel. Noir se dit « ha-shkhorim ».",
-    "say": {
-     "ha-shkhorim": "השחורים"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "אני"
-     ],
-     [
-      "aimer",
-      "אוהב"
-     ],
-     [
-      "petit mot du complément",
-      "את"
-     ],
-     [
-      "la robe",
-      "השמלה"
-     ],
-     [
-      "la rouge",
-      "האדומה"
-     ]
-    ],
-    "note": "Avec l'article devant le nom, l'adjectif prend aussi l'article. On dit la robe la rouge. La rouge se dit « ha-aduma ».",
-    "say": {
-     "ha-aduma": "האדומה"
-    }
-   },
-   {
-    "words": [
-     [
-      "chapeau",
-      "כובע"
-     ],
-     [
-      "grand",
-      "גדול"
-     ],
-     [
-      "pour la plage",
-      "לחוף"
-     ]
-    ],
-    "note": "Sans article, l'adjectif suit simplement le nom. Un grand chapeau se dit « kova gadol ».",
-    "say": {
-     "kova gadol": "כובע גדול"
-    }
-   },
-   {
-    "words": [
-     [
-      "sandales",
-      "סנדלים"
-     ],
-     [
-      "confortables",
-      "נוחים"
-     ],
-     [
-      "s'il te plaît",
-      "בבקשה"
-     ]
-    ],
-    "note": "Confortables prend la finale im, comme sandales. Confortables se dit « nokhim ».",
-    "say": {
-     "nokhim": "נוחים"
-    }
-   },
-   {
-    "words": [
-     [
-      "c'est",
-      "זאת"
-     ],
-     [
-      "tee-shirt",
-      "חולצה"
-     ],
-     [
-      "léger",
-      "קלה"
-     ]
-    ],
-    "note": "Léger se dit avec le même mot que facile. Au féminin, on dit « kala ».",
-    "say": {
-     "kala": "קלה"
-    }
-   },
-   {
-    "words": [
-     [
-      "habit",
-      "בגד"
-     ],
-     [
-      "la mer",
-      "הים"
-     ],
-     [
-      "le vert",
-      "הירוק"
-     ],
-     [
-      "petit",
-      "קטן"
-     ],
-     [
-      "trop",
-      "מדי"
-     ]
-    ],
-    "note": "Trop se place après l'adjectif. Trop se dit « midai ».",
-    "say": {
-     "midai": "מדי"
-    }
-   },
-   {
-    "words": [
-     [
-      "il y a",
-      "יש"
-     ],
-     [
-      "à toi",
-      "לך"
-     ],
-     [
-      "taille",
-      "מידה"
-     ],
-     [
-      "moyenne",
-      "בינונית"
-     ]
-    ],
-    "note": "Taille, pour les vêtements, se dit « mida ». Moyenne suit le nom, au féminin.",
-    "say": {
-     "mida": "מידה"
-    }
-   },
-   {
-    "words": [
-     [
-      "les chaussures",
-      "הנעליים"
-     ],
-     [
-      "les neuves",
-      "החדשות"
-     ],
-     [
-      "belles",
-      "יפות"
-     ]
-    ],
-    "note": "Chaussures est féminin pluriel en hébreu. Neuves prend donc la finale ot. Les neuves se dit « ha-khadashot ».",
-    "say": {
-     "ha-khadashot": "החדשות"
-    }
-   },
-   {
-    "words": [
-     [
-      "pull",
-      "סוודר"
-     ],
-     [
-      "chaud",
-      "חם"
-     ],
-     [
-      "pas",
-      "לא"
-     ],
-     [
-      "à Tel Aviv",
-      "בתל אביב"
-     ]
-    ],
-    "note": "Pull est un mot emprunté à l'anglais. Pull se dit « sveder ».",
-    "say": {
-     "sveder": "סוודר"
-    }
-   }
-  ],
   "0-0-15": [
    {
     "words": [
@@ -25696,6 +24570,7334 @@
     "w",
     3000
    ]
+  ],
+  "0-0-10": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon onze. Écrire, lire, acheter."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas découvrir une famille de mots : écrire, une lettre, une adresse. En hébreu, ils se ressemblent tous."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hébreu avant moi."
+   ],
+   [
+    "f",
+    "Du thé sans sucre, s'il te plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "תה בלי סוכר, בבקשה.",
+    "Te bli sukar, bevakasha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux un gâteau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני רוצה עוגה.",
+    "Ani rotse uga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu veux du sucre ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה רוצה סוכר?",
+    "Ata rotse sukar?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le jus est froid."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "המיץ קר.",
+    "Ha-mits kar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא הולך למלון.",
+    "Hu holekh la-malon."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé coûte combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "כמה עולה התה?",
+    "Kama ole ha-te?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un verre de thé, s'il te plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "כוס תה, בבקשה.",
+    "Kos te, bevakasha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son raclé et le h léger."
+   ],
+   [
+    "f",
+    "La pointe, avec le son raclé."
+   ],
+   [
+    "z",
+    "חוד",
+    "khod"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La splendeur, avec le h léger."
+   ],
+   [
+    "z",
+    "הוד",
+    "hod"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le son raclé, ou le h léger."
+   ],
+   [
+    "z",
+    "חוף",
+    "khof"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "הם",
+    "hem"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "להיות",
+    "lihyot"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "חלון",
+    "khalon"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "מהיר",
+    "mahir"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "חתול",
+    "khatul"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "אהבה",
+    "ahava"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Un livre"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : un livre."
+   ],
+   [
+    "z",
+    "ספר",
+    "sefer"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ספר",
+    "sefer"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Lire, pour un homme."
+   ],
+   [
+    "z",
+    "קורא",
+    "kore"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "קורא",
+    "kore"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je lis un livre."
+   ],
+   [
+    "z",
+    "אני קורא ספר.",
+    "Ani kore sefer."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני קורא ספר.",
+    "Ani kore sefer."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "lire"
+   ],
+   [
+    "z",
+    "קורא",
+    "kore"
+   ],
+   [
+    "fw",
+    "un livre"
+   ],
+   [
+    "z",
+    "ספר",
+    "sefer"
+   ],
+   [
+    "f",
+    "Acheter, pour un homme."
+   ],
+   [
+    "z",
+    "קונה",
+    "kone"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "קונה",
+    "kone"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Des livres : la fin change, pour plusieurs."
+   ],
+   [
+    "z",
+    "ספרים",
+    "sfarim"
+   ],
+   [
+    "f",
+    "J'achète des livres."
+   ],
+   [
+    "z",
+    "אני קונה ספרים.",
+    "Ani kone sfarim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני קונה ספרים.",
+    "Ani kone sfarim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je lis un livre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני קורא ספר.",
+    "Ani kore sefer."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'achète des livres."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני קונה ספרים.",
+    "Ani kone sfarim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il lit un livre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא קורא ספר.",
+    "Hu kore sefer."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Trois sons pour une idée"
+   ],
+   [
+    "f",
+    "Écrire, pour un homme."
+   ],
+   [
+    "z",
+    "כותב",
+    "kotev"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "כותב",
+    "kotev"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute bien ce mot. On y entend trois sons : k, t, v."
+   ],
+   [
+    "z",
+    "כותב",
+    "kotev"
+   ],
+   [
+    "f",
+    "En hébreu, ces trois sons portent une idée : écrire. Autour d'eux, on fabrique toute une famille de mots."
+   ],
+   [
+    "f",
+    "Une lettre : ce qu'on écrit."
+   ],
+   [
+    "z",
+    "מכתב",
+    "mikhtav"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "מכתב",
+    "mikhtav"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu entends ? Encore k, t, v. Mais ici, le k se change en son raclé."
+   ],
+   [
+    "f",
+    "J'écris une lettre."
+   ],
+   [
+    "z",
+    "אני כותב מכתב.",
+    "Ani kotev mikhtav."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני כותב מכתב.",
+    "Ani kotev mikhtav."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "écrire"
+   ],
+   [
+    "z",
+    "כותב",
+    "kotev"
+   ],
+   [
+    "fw",
+    "une lettre"
+   ],
+   [
+    "z",
+    "מכתב",
+    "mikhtav"
+   ],
+   [
+    "f",
+    "Une adresse : ce qu'on écrit sur la lettre."
+   ],
+   [
+    "z",
+    "כתובת",
+    "ktovet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "כתובת",
+    "ktovet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Toujours k, t, v."
+   ],
+   [
+    "f",
+    "Quoi :"
+   ],
+   [
+    "z",
+    "מה",
+    "ma"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "מה",
+    "ma"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est quoi, l'adresse ?"
+   ],
+   [
+    "z",
+    "מה הכתובת?",
+    "Ma ha-ktovet?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מה הכתובת?",
+    "Ma ha-ktovet?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "quoi"
+   ],
+   [
+    "z",
+    "מה",
+    "ma"
+   ],
+   [
+    "fw",
+    "l'adresse"
+   ],
+   [
+    "z",
+    "הכתובת",
+    "ha-ktovet"
+   ],
+   [
+    "f",
+    "Écoute toute la famille, à la suite. Écrire, une lettre, une adresse."
+   ],
+   [
+    "z",
+    "כותב",
+    "kotev"
+   ],
+   [
+    "z",
+    "מכתב",
+    "mikhtav"
+   ],
+   [
+    "z",
+    "כתובת",
+    "ktovet"
+   ],
+   [
+    "f",
+    "Une femme dit : j'écris une lettre."
+   ],
+   [
+    "z",
+    "אני כותבת מכתב.",
+    "Ani kotevet mikhtav."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני כותבת מכתב.",
+    "Ani kotevet mikhtav."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour une femme, écrire change à la fin."
+   ],
+   [
+    "f",
+    "À toi. J'écris une lettre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני כותב מכתב.",
+    "Ani kotev mikhtav."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est quoi, l'adresse ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מה הכתובת?",
+    "Ma ha-ktovet?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : j'écris une lettre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני כותבת מכתב.",
+    "Ani kotevet mikhtav."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il écrit une lettre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא כותב מכתב.",
+    "Hu kotev mikhtav."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Le magasin, l'hébreu"
+   ],
+   [
+    "f",
+    "Un magasin."
+   ],
+   [
+    "z",
+    "חנות",
+    "khanut"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "חנות",
+    "khanut"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le son raclé, au début."
+   ],
+   [
+    "f",
+    "Je vais dans une librairie."
+   ],
+   [
+    "z",
+    "אני הולך לחנות ספרים.",
+    "Ani holekh le-khanut sfarim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני הולך לחנות ספרים.",
+    "Ani holekh le-khanut sfarim."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Mot à mot : vers un magasin de livres."
+   ],
+   [
+    "f",
+    "L'hébreu, la langue."
+   ],
+   [
+    "z",
+    "עברית",
+    "ivrit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "עברית",
+    "ivrit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En hébreu : encore un petit son collé devant."
+   ],
+   [
+    "z",
+    "בעברית",
+    "be-ivrit"
+   ],
+   [
+    "f",
+    "Un livre en hébreu."
+   ],
+   [
+    "z",
+    "ספר בעברית.",
+    "Sefer be-ivrit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ספר בעברית.",
+    "Sefer be-ivrit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "J'achète un livre en hébreu."
+   ],
+   [
+    "z",
+    "אני קונה ספר בעברית.",
+    "Ani kone sefer be-ivrit."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני קונה ספר בעברית.",
+    "Ani kone sefer be-ivrit."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je vais dans une librairie."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני הולך לחנות ספרים.",
+    "Ani holekh le-khanut sfarim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Un livre en hébreu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ספר בעברית.",
+    "Sefer be-ivrit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'achète un livre en hébreu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני קונה ספר בעברית.",
+    "Ani kone sefer be-ivrit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je lis en hébreu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני קורא בעברית.",
+    "Ani kore be-ivrit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Quoi ?"
+   ],
+   [
+    "f",
+    "Tu lis quoi ?"
+   ],
+   [
+    "z",
+    "מה אתה קורא?",
+    "Ma ata kore?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מה אתה קורא?",
+    "Ma ata kore?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Quoi se met au début."
+   ],
+   [
+    "f",
+    "Le livre est très beau."
+   ],
+   [
+    "z",
+    "הספר יפה מאוד.",
+    "Ha-sefer yafe me'od."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הספר יפה מאוד.",
+    "Ha-sefer yafe me'od."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Tu lis quoi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מה אתה קורא?",
+    "Ma ata kore?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le livre est très beau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הספר יפה מאוד.",
+    "Ha-sefer yafe me'od."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu achètes quoi ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מה אתה קונה?",
+    "Ma ata kone?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est quoi, ça ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "מה זה?",
+    "Ma ze?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Je lis un livre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני קורא ספר.",
+    "Ani kore sefer."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'écris une lettre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני כותב מכתב.",
+    "Ani kotev mikhtav."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il achète un livre."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא קונה ספר.",
+    "Hu kone sefer."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pardon, l'addition, s'il te plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "סליחה, החשבון, בבקשה.",
+    "Slikha, ha-kheshbon, bevakasha."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est quoi, l'adresse ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מה הכתובת?",
+    "Ma ha-ktovet?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'achète un livre en hébreu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני קונה ספר בעברית.",
+    "Ani kone sefer be-ivrit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le thé coûte combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "כמה עולה התה?",
+    "Kama ole ha-te?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon frère lit un livre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "האח שלי קורא ספר.",
+    "Ha-akh sheli kore sefer."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "שלום. מה אתה קורא?",
+    "Shalom. Ma ata kore?"
+   ],
+   [
+    "z",
+    "ספר בעברית.",
+    "Sefer be-ivrit."
+   ],
+   [
+    "z",
+    "הוא יפה?",
+    "Hu yafe?"
+   ],
+   [
+    "z",
+    "כן, יפה מאוד. אני הולך לחנות ספרים.",
+    "Ken, yafe me'od. Ani holekh le-khanut sfarim."
+   ],
+   [
+    "z",
+    "גם אני.",
+    "Gam ani."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "שלום. מה אתה קורא?",
+    "Shalom. Ma ata kore?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu lis quoi ?"
+   ],
+   [
+    "z",
+    "ספר בעברית.",
+    "Sefer be-ivrit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un livre en hébreu."
+   ],
+   [
+    "z",
+    "הוא יפה?",
+    "Hu yafe?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est beau ?"
+   ],
+   [
+    "z",
+    "כן, יפה מאוד. אני הולך לחנות ספרים.",
+    "Ken, yafe me'od. Ani holekh le-khanut sfarim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, très beau. Je vais dans une librairie."
+   ],
+   [
+    "z",
+    "גם אני.",
+    "Gam ani."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "Je lis un livre."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני קורא ספר.",
+    "Ani kore sefer."
+   ],
+   [
+    "f",
+    "Je vais dans une librairie."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אני הולך לחנות ספרים.",
+    "Ani holekh le-khanut sfarim."
+   ],
+   [
+    "f",
+    "Un livre en hébreu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ספר בעברית.",
+    "Sefer be-ivrit."
+   ],
+   [
+    "f",
+    "C'est quoi, l'adresse ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "מה הכתובת?",
+    "Ma ha-ktovet?"
+   ],
+   [
+    "f",
+    "J'achète un livre en hébreu."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אני קונה ספר בעברית.",
+    "Ani kone sefer be-ivrit."
+   ],
+   [
+    "f",
+    "Tu lis quoi ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "מה אתה קורא?",
+    "Ma ata kore?"
+   ],
+   [
+    "f",
+    "Bon appétit !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "בתיאבון!",
+    "Be-te'avon!"
+   ],
+   [
+    "f",
+    "Un, deux, trois, quatre, cinq."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "אחד, שניים, שלושה, ארבעה, חמישה.",
+    "Ekhad, shnayim, shlosha, arba'a, khamisha."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon onze."
+   ],
+   [
+    "f",
+    "Demain, la leçon douze commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-11": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon douze. Études et travail."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas parler de tes études et de ton travail. Et découvrir une deuxième famille de mots."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hébreu avant moi."
+   ],
+   [
+    "f",
+    "Je vais dans une librairie."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני הולך לחנות ספרים.",
+    "Ani holekh le-khanut sfarim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le livre est très beau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הספר יפה מאוד.",
+    "Ha-sefer yafe me'od."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'achète un livre en hébreu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני קונה ספר בעברית.",
+    "Ani kone sefer be-ivrit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "זה לא יקר.",
+    "Ze lo yakar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לתחנה באוטובוס.",
+    "Anakhnu nos'im la-takhana be-otobus."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bon appétit !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "בתיאבון!",
+    "Be-te'avon!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je lis un livre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני קורא ספר.",
+    "Ani kore sefer."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son raclé et le k."
+   ],
+   [
+    "f",
+    "Oui, avec le k."
+   ],
+   [
+    "z",
+    "כן",
+    "ken"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le charme, avec le son raclé."
+   ],
+   [
+    "z",
+    "חן",
+    "khen"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le son raclé, ou le k."
+   ],
+   [
+    "z",
+    "חג",
+    "khag"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "חלון",
+    "khalon"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "קטן",
+    "katan"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "z",
+    "כסף",
+    "kesef"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "z",
+    "אח",
+    "akh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "קפה",
+    "kafe"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "z",
+    "כוס",
+    "kos"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "J'apprends l'hébreu"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : apprendre, pour un homme."
+   ],
+   [
+    "z",
+    "לומד",
+    "lomed"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "לומד",
+    "lomed"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "J'apprends l'hébreu."
+   ],
+   [
+    "z",
+    "אני לומד עברית.",
+    "Ani lomed ivrit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני לומד עברית.",
+    "Ani lomed ivrit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "apprendre"
+   ],
+   [
+    "z",
+    "לומד",
+    "lomed"
+   ],
+   [
+    "fw",
+    "l'hébreu"
+   ],
+   [
+    "z",
+    "עברית",
+    "ivrit"
+   ],
+   [
+    "f",
+    "Pour une femme :"
+   ],
+   [
+    "z",
+    "לומדת",
+    "lomedet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "לומדת",
+    "lomedet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une femme dit : j'apprends l'hébreu."
+   ],
+   [
+    "z",
+    "אני לומדת עברית.",
+    "Ani lomedet ivrit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני לומדת עברית.",
+    "Ani lomedet ivrit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Mon frère étudie à Haïfa."
+   ],
+   [
+    "z",
+    "האח שלי לומד בחיפה.",
+    "Ha-akh sheli lomed be-Kheifa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "האח שלי לומד בחיפה.",
+    "Ha-akh sheli lomed be-Kheifa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. J'apprends l'hébreu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני לומד עברית.",
+    "Ani lomed ivrit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : j'apprends l'hébreu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני לומדת עברית.",
+    "Ani lomedet ivrit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon frère étudie à Haïfa."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "האח שלי לומד בחיפה.",
+    "Ha-akh sheli lomed be-Kheifa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Trois sons : apprendre"
+   ],
+   [
+    "f",
+    "Écoute encore trois sons : l, m, d. Ils portent l'idée d'apprendre."
+   ],
+   [
+    "z",
+    "לומד",
+    "lomed"
+   ],
+   [
+    "f",
+    "Un élève : celui qui apprend."
+   ],
+   [
+    "z",
+    "תלמיד",
+    "talmid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "תלמיד",
+    "talmid"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu entends ? Encore l, m, d, au milieu du mot."
+   ],
+   [
+    "f",
+    "Il est élève."
+   ],
+   [
+    "z",
+    "הוא תלמיד.",
+    "Hu talmid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "הוא תלמיד.",
+    "Hu talmid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une élève :"
+   ],
+   [
+    "z",
+    "תלמידה",
+    "talmida"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "תלמידה",
+    "talmida"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle est élève à Haïfa."
+   ],
+   [
+    "z",
+    "היא תלמידה בחיפה.",
+    "Hi talmida be-Kheifa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא תלמידה בחיפה.",
+    "Hi talmida be-Kheifa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Écoute la famille : apprendre, un élève, une élève."
+   ],
+   [
+    "z",
+    "לומד",
+    "lomed"
+   ],
+   [
+    "z",
+    "תלמיד",
+    "talmid"
+   ],
+   [
+    "z",
+    "תלמידה",
+    "talmida"
+   ],
+   [
+    "f",
+    "À toi. Il est élève."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא תלמיד.",
+    "Hu talmid."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle est élève à Haïfa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא תלמידה בחיפה.",
+    "Hi talmida be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon frère est élève."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "האח שלי תלמיד.",
+    "Ha-akh sheli talmid."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "L'université"
+   ],
+   [
+    "f",
+    "Un étudiant."
+   ],
+   [
+    "z",
+    "סטודנט",
+    "student"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "סטודנט",
+    "student"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un mot venu d'ailleurs, facile à retenir."
+   ],
+   [
+    "f",
+    "Tu es étudiant ?"
+   ],
+   [
+    "z",
+    "אתה סטודנט?",
+    "Ata student?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה סטודנט?",
+    "Ata student?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Une étudiante."
+   ],
+   [
+    "z",
+    "סטודנטית",
+    "studentit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "סטודנטית",
+    "studentit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À une femme : tu es étudiante ?"
+   ],
+   [
+    "z",
+    "את סטודנטית?",
+    "At studentit?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "את סטודנטית?",
+    "At studentit?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À l'université."
+   ],
+   [
+    "z",
+    "באוניברסיטה",
+    "ba-universita"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "באוניברסיטה",
+    "ba-universita"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis étudiant à l'université."
+   ],
+   [
+    "z",
+    "אני סטודנט באוניברסיטה.",
+    "Ani student ba-universita."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני סטודנט באוניברסיטה.",
+    "Ani student ba-universita."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "un étudiant"
+   ],
+   [
+    "z",
+    "סטודנט",
+    "student"
+   ],
+   [
+    "fw",
+    "à l'université"
+   ],
+   [
+    "z",
+    "באוניברסיטה",
+    "ba-universita"
+   ],
+   [
+    "f",
+    "À toi. Tu es étudiant ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה סטודנט?",
+    "Ata student?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es étudiante ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "את סטודנטית?",
+    "At studentit?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis étudiant à l'université."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני סטודנט באוניברסיטה.",
+    "Ani student ba-universita."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Travailler"
+   ],
+   [
+    "f",
+    "Travailler, pour un homme."
+   ],
+   [
+    "z",
+    "עובד",
+    "oved"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "עובד",
+    "oved"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au bureau."
+   ],
+   [
+    "z",
+    "במשרד",
+    "ba-misrad"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "במשרד",
+    "ba-misrad"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je travaille au bureau."
+   ],
+   [
+    "z",
+    "אני עובד במשרד.",
+    "Ani oved ba-misrad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני עובד במשרד.",
+    "Ani oved ba-misrad."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "travailler"
+   ],
+   [
+    "z",
+    "עובד",
+    "oved"
+   ],
+   [
+    "fw",
+    "au bureau"
+   ],
+   [
+    "z",
+    "במשרד",
+    "ba-misrad"
+   ],
+   [
+    "f",
+    "Pour une femme :"
+   ],
+   [
+    "z",
+    "עובדת",
+    "ovedet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "עובדת",
+    "ovedet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle travaille à Tel Aviv."
+   ],
+   [
+    "z",
+    "היא עובדת בתל אביב.",
+    "Hi ovedet be-Tel Aviv."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא עובדת בתל אביב.",
+    "Hi ovedet be-Tel Aviv."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je travaille au bureau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני עובד במשרד.",
+    "Ani oved ba-misrad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle travaille à Tel Aviv."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא עובדת בתל אביב.",
+    "Hi ovedet be-Tel Aviv."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : je travaille au bureau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני עובדת במשרד.",
+    "Ani ovedet ba-misrad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il travaille à Haïfa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא עובד בחיפה.",
+    "Hu oved be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "J'apprends l'hébreu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני לומד עברית.",
+    "Ani lomed ivrit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle travaille à Tel Aviv."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא עובדת בתל אביב.",
+    "Hi ovedet be-Tel Aviv."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne travaille pas maintenant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני לא עובד עכשיו.",
+    "Ani lo oved akhshav."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es étudiante ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "את סטודנטית?",
+    "At studentit?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'écris une lettre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני כותב מכתב.",
+    "Ani kotev mikhtav."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami est étudiant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "החבר שלי סטודנט.",
+    "Ha-khaver sheli student."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est élève."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא תלמיד.",
+    "Hu talmid."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ça coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "כמה זה עולה?",
+    "Kama ze ole?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "שלום. אתה סטודנט?",
+    "Shalom. Ata student?"
+   ],
+   [
+    "z",
+    "כן, אני סטודנט. ואת?",
+    "Ken, ani student. Ve-at?"
+   ],
+   [
+    "z",
+    "אני עובדת בתל אביב.",
+    "Ani ovedet be-Tel Aviv."
+   ],
+   [
+    "z",
+    "אני לומד עברית.",
+    "Ani lomed ivrit."
+   ],
+   [
+    "z",
+    "באוניברסיטה?",
+    "Ba-universita?"
+   ],
+   [
+    "z",
+    "כן, בחיפה.",
+    "Ken, be-Kheifa."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "שלום. אתה סטודנט?",
+    "Shalom. Ata student?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu es étudiant ?"
+   ],
+   [
+    "z",
+    "כן, אני סטודנט. ואת?",
+    "Ken, ani student. Ve-at?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis étudiant. Et toi ?"
+   ],
+   [
+    "z",
+    "אני עובדת בתל אביב.",
+    "Ani ovedet be-Tel Aviv."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je travaille à Tel Aviv."
+   ],
+   [
+    "z",
+    "אני לומד עברית.",
+    "Ani lomed ivrit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'apprends l'hébreu."
+   ],
+   [
+    "z",
+    "באוניברסיטה?",
+    "Ba-universita?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À l'université ?"
+   ],
+   [
+    "z",
+    "כן, בחיפה.",
+    "Ken, be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, à Haïfa."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "J'apprends l'hébreu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני לומד עברית.",
+    "Ani lomed ivrit."
+   ],
+   [
+    "f",
+    "Il est élève."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא תלמיד.",
+    "Hu talmid."
+   ],
+   [
+    "f",
+    "Je travaille au bureau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני עובד במשרד.",
+    "Ani oved ba-misrad."
+   ],
+   [
+    "f",
+    "Tu es étudiant ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה סטודנט?",
+    "Ata student?"
+   ],
+   [
+    "f",
+    "Je suis étudiant à l'université."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אני סטודנט באוניברסיטה.",
+    "Ani student ba-universita."
+   ],
+   [
+    "f",
+    "Mon frère étudie à Haïfa."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "האח שלי לומד בחיפה.",
+    "Ha-akh sheli lomed be-Kheifa."
+   ],
+   [
+    "f",
+    "Une femme dit : j'écris une lettre."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני כותבת מכתב.",
+    "Ani kotevet mikhtav."
+   ],
+   [
+    "f",
+    "Un verre de thé, s'il te plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "כוס תה, בבקשה.",
+    "Kos te, bevakasha."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon douze."
+   ],
+   [
+    "f",
+    "Demain, la leçon treize commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-12": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon treize. Il y a, il n'y a pas."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas demander ce qu'il y a dans le quartier : une banque, des toilettes, un restaurant."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hébreu avant moi."
+   ],
+   [
+    "f",
+    "Elle est élève à Haïfa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא תלמידה בחיפה.",
+    "Hi talmida be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es étudiant ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה סטודנט?",
+    "Ata student?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon frère étudie à Haïfa."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "האח שלי לומד בחיפה.",
+    "Ha-akh sheli lomed be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux un gâteau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני רוצה עוגה.",
+    "Ani rotse uga."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ma mère est israélienne."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אמא שלי ישראלית.",
+    "Ima sheli yisra'elit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : j'écris une lettre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני כותבת מכתב.",
+    "Ani kotevet mikhtav."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : j'apprends l'hébreu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני לומדת עברית.",
+    "Ani lomedet ivrit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le r et le son raclé."
+   ],
+   [
+    "f",
+    "Haut, avec le r."
+   ],
+   [
+    "z",
+    "רם",
+    "ram"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Chaud, avec le son raclé."
+   ],
+   [
+    "z",
+    "חם",
+    "kham"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le r, ou le son raclé."
+   ],
+   [
+    "z",
+    "חתול",
+    "khatul"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "דירה",
+    "dira"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le r."
+   ],
+   [
+    "z",
+    "חלון",
+    "khalon"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "רק",
+    "rak"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le r."
+   ],
+   [
+    "z",
+    "עיר",
+    "ir"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le r."
+   ],
+   [
+    "z",
+    "חלב",
+    "khalav"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "שיר",
+    "shir"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le r."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Il y a"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : il y a."
+   ],
+   [
+    "z",
+    "יש",
+    "yesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "יש",
+    "yesh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une banque."
+   ],
+   [
+    "z",
+    "בנק",
+    "bank"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "בנק",
+    "bank"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Presque comme en français."
+   ],
+   [
+    "f",
+    "Il y a une banque ici ?"
+   ],
+   [
+    "z",
+    "יש פה בנק?",
+    "Yesh po bank?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "יש פה בנק?",
+    "Yesh po bank?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il y a"
+   ],
+   [
+    "z",
+    "יש",
+    "yesh"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "פה",
+    "po"
+   ],
+   [
+    "fw",
+    "une banque"
+   ],
+   [
+    "z",
+    "בנק",
+    "bank"
+   ],
+   [
+    "f",
+    "Des toilettes."
+   ],
+   [
+    "z",
+    "שירותים",
+    "sherutim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "שירותים",
+    "sherutim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il y a des toilettes ?"
+   ],
+   [
+    "z",
+    "יש שירותים?",
+    "Yesh sherutim?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "יש שירותים?",
+    "Yesh sherutim?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Il y a une banque ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "יש פה בנק?",
+    "Yesh po bank?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il y a des toilettes ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "יש שירותים?",
+    "Yesh sherutim?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y a des toilettes ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "יש פה שירותים?",
+    "Yesh po sherutim?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Il n'y a pas"
+   ],
+   [
+    "f",
+    "Il n'y a pas."
+   ],
+   [
+    "z",
+    "אין",
+    "ein"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "אין",
+    "ein"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il n'y a pas de banque ici."
+   ],
+   [
+    "z",
+    "אין פה בנק.",
+    "Ein po bank."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אין פה בנק.",
+    "Ein po bank."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il n'y a pas"
+   ],
+   [
+    "z",
+    "אין",
+    "ein"
+   ],
+   [
+    "fw",
+    "ici"
+   ],
+   [
+    "z",
+    "פה",
+    "po"
+   ],
+   [
+    "fw",
+    "une banque"
+   ],
+   [
+    "z",
+    "בנק",
+    "bank"
+   ],
+   [
+    "f",
+    "Il n'y a pas de toilettes."
+   ],
+   [
+    "z",
+    "אין שירותים.",
+    "Ein sherutim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אין שירותים.",
+    "Ein sherutim."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Il n'y a pas de banque ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אין פה בנק.",
+    "Ein po bank."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il n'y a pas de toilettes."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אין שירותים.",
+    "Ein sherutim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il n'y a pas de café."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אין קפה.",
+    "Ein kafe."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Près de"
+   ],
+   [
+    "f",
+    "Un restaurant."
+   ],
+   [
+    "z",
+    "מסעדה",
+    "mis'ada"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "מסעדה",
+    "mis'ada"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Près de :"
+   ],
+   [
+    "z",
+    "ליד",
+    "leyad"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ליד",
+    "leyad"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La mer :"
+   ],
+   [
+    "z",
+    "הים",
+    "ha-yam"
+   ],
+   [
+    "f",
+    "Il y a un restaurant près de la mer."
+   ],
+   [
+    "z",
+    "יש מסעדה ליד הים.",
+    "Yesh mis'ada leyad ha-yam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "יש מסעדה ליד הים.",
+    "Yesh mis'ada leyad ha-yam."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il y a"
+   ],
+   [
+    "z",
+    "יש",
+    "yesh"
+   ],
+   [
+    "fw",
+    "un restaurant"
+   ],
+   [
+    "z",
+    "מסעדה",
+    "mis'ada"
+   ],
+   [
+    "fw",
+    "près de"
+   ],
+   [
+    "z",
+    "ליד",
+    "leyad"
+   ],
+   [
+    "fw",
+    "la mer"
+   ],
+   [
+    "z",
+    "הים",
+    "ha-yam"
+   ],
+   [
+    "f",
+    "La banque est près de l'hôtel."
+   ],
+   [
+    "z",
+    "הבנק ליד המלון.",
+    "Ha-bank leyad ha-malon."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הבנק ליד המלון.",
+    "Ha-bank leyad ha-malon."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Il y a un restaurant près de la mer."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "יש מסעדה ליד הים.",
+    "Yesh mis'ada leyad ha-yam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La banque est près de l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הבנק ליד המלון.",
+    "Ha-bank leyad ha-malon."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y a une banque près du marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "יש בנק ליד השוק.",
+    "Yesh bank leyad ha-shuk."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Proche, loin"
+   ],
+   [
+    "f",
+    "Proche."
+   ],
+   [
+    "z",
+    "קרוב",
+    "karov"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "קרוב",
+    "karov"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "L'hôtel est proche."
+   ],
+   [
+    "z",
+    "המלון קרוב.",
+    "Ha-malon karov."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "המלון קרוב.",
+    "Ha-malon karov."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Loin."
+   ],
+   [
+    "z",
+    "רחוק",
+    "rakhok"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "רחוק",
+    "rakhok"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le r au début, le son raclé à la fin."
+   ],
+   [
+    "f",
+    "Le marché est loin ?"
+   ],
+   [
+    "z",
+    "השוק רחוק?",
+    "Ha-shuk rakhok?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "השוק רחוק?",
+    "Ha-shuk rakhok?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, le marché n'est pas loin."
+   ],
+   [
+    "z",
+    "לא, השוק לא רחוק.",
+    "Lo, ha-shuk lo rakhok."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "לא, השוק לא רחוק.",
+    "Lo, ha-shuk lo rakhok."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La plage."
+   ],
+   [
+    "z",
+    "החוף",
+    "ha-khof"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "החוף",
+    "ha-khof"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le son raclé au milieu."
+   ],
+   [
+    "f",
+    "La plage est très proche."
+   ],
+   [
+    "z",
+    "החוף קרוב מאוד.",
+    "Ha-khof karov me'od."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "החוף קרוב מאוד.",
+    "Ha-khof karov me'od."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. L'hôtel est proche."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "המלון קרוב.",
+    "Ha-malon karov."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le marché est loin ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "השוק רחוק?",
+    "Ha-shuk rakhok?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La plage est très proche."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "החוף קרוב מאוד.",
+    "Ha-khof karov me'od."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, le marché n'est pas loin."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לא, השוק לא רחוק.",
+    "Lo, ha-shuk lo rakhok."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Il y a une banque ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "יש פה בנק?",
+    "Yesh po bank?"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il y a un restaurant près de la mer."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "יש מסעדה ליד הים.",
+    "Yesh mis'ada leyad ha-yam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La banque est loin ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הבנק רחוק?",
+    "Ha-bank rakhok?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il n'y a pas de toilettes."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אין שירותים.",
+    "Ein sherutim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je travaille au bureau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני עובד במשרד.",
+    "Ani oved ba-misrad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y a un restaurant ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "יש פה מסעדה?",
+    "Yesh po mis'ada?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pardon, l'addition, s'il te plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "סליחה, החשבון, בבקשה.",
+    "Slikha, ha-kheshbon, bevakasha."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La plage est très proche."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "החוף קרוב מאוד.",
+    "Ha-khof karov me'od."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "סליחה. יש שירותים?",
+    "Slikha. Yesh sherutim?"
+   ],
+   [
+    "z",
+    "אין שירותים.",
+    "Ein sherutim."
+   ],
+   [
+    "z",
+    "יש פה בנק?",
+    "Yesh po bank?"
+   ],
+   [
+    "z",
+    "כן, ליד המלון.",
+    "Ken, leyad ha-malon."
+   ],
+   [
+    "z",
+    "זה רחוק?",
+    "Ze rakhok?"
+   ],
+   [
+    "z",
+    "לא, זה קרוב מאוד.",
+    "Lo, ze karov me'od."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "סליחה. יש שירותים?",
+    "Slikha. Yesh sherutim?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pardon. Il y a des toilettes ?"
+   ],
+   [
+    "z",
+    "אין שירותים.",
+    "Ein sherutim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il n'y a pas de toilettes."
+   ],
+   [
+    "z",
+    "יש פה בנק?",
+    "Yesh po bank?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y a une banque ici ?"
+   ],
+   [
+    "z",
+    "כן, ליד המלון.",
+    "Ken, leyad ha-malon."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, près de l'hôtel."
+   ],
+   [
+    "z",
+    "זה רחוק?",
+    "Ze rakhok?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est loin ?"
+   ],
+   [
+    "z",
+    "לא, זה קרוב מאוד.",
+    "Lo, ze karov me'od."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, c'est très proche."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "Il y a une banque ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "יש פה בנק?",
+    "Yesh po bank?"
+   ],
+   [
+    "f",
+    "Il n'y a pas de banque ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אין פה בנק.",
+    "Ein po bank."
+   ],
+   [
+    "f",
+    "L'hôtel est proche."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "המלון קרוב.",
+    "Ha-malon karov."
+   ],
+   [
+    "f",
+    "La plage est très proche."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "החוף קרוב מאוד.",
+    "Ha-khof karov me'od."
+   ],
+   [
+    "f",
+    "La banque est près de l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "הבנק ליד המלון.",
+    "Ha-bank leyad ha-malon."
+   ],
+   [
+    "f",
+    "Non, le marché n'est pas loin."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "לא, השוק לא רחוק.",
+    "Lo, ha-shuk lo rakhok."
+   ],
+   [
+    "f",
+    "Je suis étudiant à l'université."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אני סטודנט באוניברסיטה.",
+    "Ani student ba-universita."
+   ],
+   [
+    "f",
+    "Je lis un livre."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני קורא ספר.",
+    "Ani kore sefer."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon treize."
+   ],
+   [
+    "f",
+    "Demain, la leçon quatorze commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-13": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quatorze. Trouver son chemin."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas demander ton chemin, et le comprendre : tout droit, à droite, à gauche."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hébreu avant moi."
+   ],
+   [
+    "f",
+    "L'hôtel est proche."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "המלון קרוב.",
+    "Ha-malon karov."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il n'y a pas de toilettes."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אין שירותים.",
+    "Ein sherutim."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y a une banque ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "יש פה בנק?",
+    "Yesh po bank?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le livre est très beau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הספר יפה מאוד.",
+    "Ha-sefer yafe me'od."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux du jus, s'il te plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני רוצה מיץ, בבקשה.",
+    "Ani rotse mits, bevakasha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis étudiant à l'université."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני סטודנט באוניברסיטה.",
+    "Ani student ba-universita."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il n'y a pas de banque ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אין פה בנק.",
+    "Ein po bank."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son raclé et le h léger."
+   ],
+   [
+    "f",
+    "Le charme, avec le son raclé."
+   ],
+   [
+    "z",
+    "חן",
+    "khen"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Elles, avec le h léger."
+   ],
+   [
+    "z",
+    "הן",
+    "hen"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le son raclé, ou le h léger."
+   ],
+   [
+    "z",
+    "חוף",
+    "khof"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "מהיר",
+    "mahir"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "אהבה",
+    "ahava"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "חם",
+    "kham"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "הנה",
+    "hine"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "הוד",
+    "hod"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "חנות",
+    "khanut"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Comment on va ?"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : comment."
+   ],
+   [
+    "z",
+    "איך",
+    "eikh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "איך",
+    "eikh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le son raclé, à la fin."
+   ],
+   [
+    "f",
+    "On arrive."
+   ],
+   [
+    "z",
+    "מגיעים",
+    "magi'im"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "מגיעים",
+    "magi'im"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est la forme pour plusieurs : mot à mot, on arrive."
+   ],
+   [
+    "f",
+    "Pardon, comment on va à la mer ?"
+   ],
+   [
+    "z",
+    "סליחה, איך מגיעים לים?",
+    "Slikha, eikh magi'im la-yam?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "סליחה, איך מגיעים לים?",
+    "Slikha, eikh magi'im la-yam?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "pardon"
+   ],
+   [
+    "z",
+    "סליחה",
+    "slikha"
+   ],
+   [
+    "fw",
+    "comment"
+   ],
+   [
+    "z",
+    "איך",
+    "eikh"
+   ],
+   [
+    "fw",
+    "on arrive"
+   ],
+   [
+    "z",
+    "מגיעים",
+    "magi'im"
+   ],
+   [
+    "fw",
+    "à la mer"
+   ],
+   [
+    "z",
+    "לים",
+    "la-yam"
+   ],
+   [
+    "f",
+    "Pour demander le chemin, on dit : comment on arrive, à la mer ?"
+   ],
+   [
+    "f",
+    "Comment on va à la gare ?"
+   ],
+   [
+    "z",
+    "איך מגיעים לתחנה?",
+    "Eikh magi'im la-takhana?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "איך מגיעים לתחנה?",
+    "Eikh magi'im la-takhana?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Comment on va au marché ?"
+   ],
+   [
+    "z",
+    "איך מגיעים לשוק?",
+    "Eikh magi'im la-shuk?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "איך מגיעים לשוק?",
+    "Eikh magi'im la-shuk?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Pardon, comment on va à la mer ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "סליחה, איך מגיעים לים?",
+    "Slikha, eikh magi'im la-yam?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Comment on va à la gare ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "איך מגיעים לתחנה?",
+    "Eikh magi'im la-takhana?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Comment on va au marché ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "איך מגיעים לשוק?",
+    "Eikh magi'im la-shuk?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment on va à la plage ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "איך מגיעים לחוף?",
+    "Eikh magi'im la-khof?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Tout droit"
+   ],
+   [
+    "f",
+    "Tout droit."
+   ],
+   [
+    "z",
+    "ישר",
+    "yashar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ישר",
+    "yashar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu vas tout droit."
+   ],
+   [
+    "z",
+    "אתה הולך ישר.",
+    "Ata holekh yashar."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה הולך ישר.",
+    "Ata holekh yashar."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "f",
+    "tu, à un homme"
+   ],
+   [
+    "z",
+    "אתה",
+    "ata"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "הולך",
+    "holekh"
+   ],
+   [
+    "fw",
+    "tout droit"
+   ],
+   [
+    "z",
+    "ישר",
+    "yashar"
+   ],
+   [
+    "f",
+    "À toi. Tu vas tout droit."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה הולך ישר.",
+    "Ata holekh yashar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu vas tout droit."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "את הולכת ישר.",
+    "At holekhet yashar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "À droite, à gauche"
+   ],
+   [
+    "f",
+    "Tourner, pour un homme."
+   ],
+   [
+    "z",
+    "פונה",
+    "pone"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "פונה",
+    "pone"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À droite."
+   ],
+   [
+    "z",
+    "ימינה",
+    "yamina"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ימינה",
+    "yamina"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu tournes à droite."
+   ],
+   [
+    "z",
+    "אתה פונה ימינה.",
+    "Ata pone yamina."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה פונה ימינה.",
+    "Ata pone yamina."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "f",
+    "tu, à un homme"
+   ],
+   [
+    "z",
+    "אתה",
+    "ata"
+   ],
+   [
+    "fw",
+    "tourner"
+   ],
+   [
+    "z",
+    "פונה",
+    "pone"
+   ],
+   [
+    "fw",
+    "à droite"
+   ],
+   [
+    "z",
+    "ימינה",
+    "yamina"
+   ],
+   [
+    "f",
+    "À gauche."
+   ],
+   [
+    "z",
+    "שמאלה",
+    "smola"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "שמאלה",
+    "smola"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu tournes à gauche."
+   ],
+   [
+    "z",
+    "אתה פונה שמאלה.",
+    "Ata pone smola."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה פונה שמאלה.",
+    "Ata pone smola."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La banque est à gauche."
+   ],
+   [
+    "z",
+    "הבנק שמאלה.",
+    "Ha-bank smola."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הבנק שמאלה.",
+    "Ha-bank smola."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La plage est à droite."
+   ],
+   [
+    "z",
+    "החוף ימינה.",
+    "Ha-khof yamina."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "החוף ימינה.",
+    "Ha-khof yamina."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Tu tournes à droite."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה פונה ימינה.",
+    "Ata pone yamina."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu tournes à gauche."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה פונה שמאלה.",
+    "Ata pone smola."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La banque est à gauche."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הבנק שמאלה.",
+    "Ha-bank smola."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La plage est à droite."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "החוף ימינה.",
+    "Ha-khof yamina."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Et ensuite"
+   ],
+   [
+    "f",
+    "Et ensuite :"
+   ],
+   [
+    "z",
+    "ואז",
+    "ve-az"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ואז",
+    "ve-az"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore le petit son collé devant, qui veut dire et."
+   ],
+   [
+    "f",
+    "Tu vas tout droit, et ensuite à droite."
+   ],
+   [
+    "z",
+    "אתה הולך ישר ואז ימינה.",
+    "Ata holekh yashar ve-az yamina."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה הולך ישר ואז ימינה.",
+    "Ata holekh yashar ve-az yamina."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "f",
+    "tu, à un homme"
+   ],
+   [
+    "z",
+    "אתה",
+    "ata"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "הולך",
+    "holekh"
+   ],
+   [
+    "fw",
+    "tout droit"
+   ],
+   [
+    "z",
+    "ישר",
+    "yashar"
+   ],
+   [
+    "fw",
+    "et ensuite"
+   ],
+   [
+    "z",
+    "ואז",
+    "ve-az"
+   ],
+   [
+    "fw",
+    "à droite"
+   ],
+   [
+    "z",
+    "ימינה",
+    "yamina"
+   ],
+   [
+    "f",
+    "À une femme : tu vas tout droit, et ensuite à gauche."
+   ],
+   [
+    "z",
+    "את הולכת ישר ואז שמאלה.",
+    "At holekhet yashar ve-az smola."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "את הולכת ישר ואז שמאלה.",
+    "At holekhet yashar ve-az smola."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Tu vas tout droit, et ensuite à droite."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אתה הולך ישר ואז ימינה.",
+    "Ata holekh yashar ve-az yamina."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À une femme : tu vas tout droit, et ensuite à gauche."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "את הולכת ישר ואז שמאלה.",
+    "At holekhet yashar ve-az smola."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu tournes à droite, et ensuite tout droit."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אתה פונה ימינה ואז ישר.",
+    "Ata pone yamina ve-az yashar."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Comment on va à la gare ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "איך מגיעים לתחנה?",
+    "Eikh magi'im la-takhana?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu tournes à gauche."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה פונה שמאלה.",
+    "Ata pone smola."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La banque est à droite."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הבנק ימינה.",
+    "Ha-bank yamina."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La plage est très proche."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "החוף קרוב מאוד.",
+    "Ha-khof karov me'od."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu vas tout droit, et ensuite à gauche."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "את הולכת ישר ואז שמאלה.",
+    "At holekhet yashar ve-az smola."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Comment on va à la banque ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "איך מגיעים לבנק?",
+    "Eikh magi'im la-bank?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La plage est à droite."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "החוף ימינה.",
+    "Ha-khof yamina."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je travaille au bureau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני עובד במשרד.",
+    "Ani oved ba-misrad."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "סליחה, איך מגיעים לבנק?",
+    "Slikha, eikh magi'im la-bank?"
+   ],
+   [
+    "z",
+    "את הולכת ישר. ואז שמאלה.",
+    "At holekhet yashar. Ve-az smola."
+   ],
+   [
+    "z",
+    "זה רחוק?",
+    "Ze rakhok?"
+   ],
+   [
+    "z",
+    "לא, הבנק קרוב מאוד.",
+    "Lo, ha-bank karov me'od."
+   ],
+   [
+    "z",
+    "תודה!",
+    "Toda!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "סליחה, איך מגיעים לבנק?",
+    "Slikha, eikh magi'im la-bank?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pardon, comment on va à la banque ?"
+   ],
+   [
+    "z",
+    "את הולכת ישר. ואז שמאלה.",
+    "At holekhet yashar. Ve-az smola."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas tout droit. Et ensuite à gauche."
+   ],
+   [
+    "z",
+    "זה רחוק?",
+    "Ze rakhok?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est loin ?"
+   ],
+   [
+    "z",
+    "לא, הבנק קרוב מאוד.",
+    "Lo, ha-bank karov me'od."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, la banque est très proche."
+   ],
+   [
+    "z",
+    "תודה!",
+    "Toda!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "Pardon, comment on va à la mer ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "סליחה, איך מגיעים לים?",
+    "Slikha, eikh magi'im la-yam?"
+   ],
+   [
+    "f",
+    "Tu vas tout droit."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אתה הולך ישר.",
+    "Ata holekh yashar."
+   ],
+   [
+    "f",
+    "Tu tournes à gauche."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אתה פונה שמאלה.",
+    "Ata pone smola."
+   ],
+   [
+    "f",
+    "À une femme : tu vas tout droit, et ensuite à gauche."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "את הולכת ישר ואז שמאלה.",
+    "At holekhet yashar ve-az smola."
+   ],
+   [
+    "f",
+    "La plage est à droite."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "החוף ימינה.",
+    "Ha-khof yamina."
+   ],
+   [
+    "f",
+    "Comment on va au marché ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "איך מגיעים לשוק?",
+    "Eikh magi'im la-shuk?"
+   ],
+   [
+    "f",
+    "Non, le marché n'est pas loin."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "לא, השוק לא רחוק.",
+    "Lo, ha-shuk lo rakhok."
+   ],
+   [
+    "f",
+    "Une femme dit : j'apprends l'hébreu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני לומדת עברית.",
+    "Ani lomedet ivrit."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quatorze."
+   ],
+   [
+    "f",
+    "Demain, la leçon quinze commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-14": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quinze. Au restaurant."
+   ],
+   [
+    "f",
+    "Aujourd'hui, au restaurant : du houmous, des falafels, une salade. Et dire ce que tu manges."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hébreu avant moi."
+   ],
+   [
+    "f",
+    "Tu vas tout droit, et ensuite à droite."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אתה הולך ישר ואז ימינה.",
+    "Ata holekh yashar ve-az yamina."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La plage est à droite."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "החוף ימינה.",
+    "Ha-khof yamina."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment on va à la gare ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "איך מגיעים לתחנה?",
+    "Eikh magi'im la-takhana?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es étudiant ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה סטודנט?",
+    "Ata student?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café est bon ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הקפה טעים?",
+    "Ha-kafe ta'im?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, le marché n'est pas loin."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לא, השוק לא רחוק.",
+    "Lo, ha-shuk lo rakhok."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu tournes à droite."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה פונה ימינה.",
+    "Ata pone yamina."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son raclé et le k."
+   ],
+   [
+    "f",
+    "Il se lève, avec le k."
+   ],
+   [
+    "z",
+    "קם",
+    "kam"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Chaud, avec le son raclé."
+   ],
+   [
+    "z",
+    "חם",
+    "kham"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le son raclé, ou le k."
+   ],
+   [
+    "z",
+    "קל",
+    "kal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "z",
+    "בוקר",
+    "boker"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "z",
+    "ארוך",
+    "arokh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "קר",
+    "kar"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "z",
+    "חתול",
+    "khatul"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "כסף",
+    "kesef"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "z",
+    "חג",
+    "khag"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Manger"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : manger, pour un homme."
+   ],
+   [
+    "z",
+    "אוכל",
+    "okhel"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "אוכל",
+    "okhel"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Du houmous."
+   ],
+   [
+    "z",
+    "חומוס",
+    "khumus"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "חומוס",
+    "khumus"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je mange du houmous."
+   ],
+   [
+    "z",
+    "אני אוכל חומוס.",
+    "Ani okhel khumus."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני אוכל חומוס.",
+    "Ani okhel khumus."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "manger"
+   ],
+   [
+    "z",
+    "אוכל",
+    "okhel"
+   ],
+   [
+    "fw",
+    "du houmous"
+   ],
+   [
+    "z",
+    "חומוס",
+    "khumus"
+   ],
+   [
+    "f",
+    "Pour une femme :"
+   ],
+   [
+    "z",
+    "אוכלת",
+    "okhelet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "אוכלת",
+    "okhelet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Des falafels."
+   ],
+   [
+    "z",
+    "פלאפל",
+    "falafel"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "פלאפל",
+    "falafel"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une femme dit : je mange des falafels."
+   ],
+   [
+    "z",
+    "אני אוכלת פלאפל.",
+    "Ani okhelet falafel."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני אוכלת פלאפל.",
+    "Ani okhelet falafel."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je mange du houmous."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני אוכל חומוס.",
+    "Ani okhel khumus."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : je mange des falafels."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני אוכלת פלאפל.",
+    "Ani okhelet falafel."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il mange des falafels."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא אוכל פלאפל.",
+    "Hu okhel falafel."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Nous mangeons"
+   ],
+   [
+    "f",
+    "Pour nous :"
+   ],
+   [
+    "z",
+    "אוכלים",
+    "okhlim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "אוכלים",
+    "okhlim"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au restaurant, quand on y est déjà, le petit son collé devant change :"
+   ],
+   [
+    "z",
+    "במסעדה",
+    "ba-mis'ada"
+   ],
+   [
+    "f",
+    "Nous mangeons au restaurant."
+   ],
+   [
+    "z",
+    "אנחנו אוכלים במסעדה.",
+    "Anakhnu okhlim ba-mis'ada."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אנחנו אוכלים במסעדה.",
+    "Anakhnu okhlim ba-mis'ada."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "אנחנו",
+    "anakhnu"
+   ],
+   [
+    "f",
+    "manger, au pluriel"
+   ],
+   [
+    "z",
+    "אוכלים",
+    "okhlim"
+   ],
+   [
+    "fw",
+    "au restaurant"
+   ],
+   [
+    "z",
+    "במסעדה",
+    "ba-mis'ada"
+   ],
+   [
+    "f",
+    "À toi. Nous mangeons au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אנחנו אוכלים במסעדה.",
+    "Anakhnu okhlim ba-mis'ada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous mangeons du houmous."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אנחנו אוכלים חומוס.",
+    "Anakhnu okhlim khumus."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Le menu, la pita"
+   ],
+   [
+    "f",
+    "Le menu."
+   ],
+   [
+    "z",
+    "התפריט",
+    "ha-tafrit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "התפריט",
+    "ha-tafrit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le menu, s'il te plaît."
+   ],
+   [
+    "z",
+    "התפריט, בבקשה.",
+    "Ha-tafrit, bevakasha."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "התפריט, בבקשה.",
+    "Ha-tafrit, bevakasha."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Une pita."
+   ],
+   [
+    "z",
+    "פיתה",
+    "pita"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "פיתה",
+    "pita"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une pita avec des falafels."
+   ],
+   [
+    "z",
+    "פיתה עם פלאפל.",
+    "Pita im falafel."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "פיתה עם פלאפל.",
+    "Pita im falafel."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Du houmous avec une pita, s'il te plaît."
+   ],
+   [
+    "z",
+    "חומוס עם פיתה, בבקשה.",
+    "Khumus im pita, bevakasha."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "חומוס עם פיתה, בבקשה.",
+    "Khumus im pita, bevakasha."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Le menu, s'il te plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "התפריט, בבקשה.",
+    "Ha-tafrit, bevakasha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une pita avec des falafels."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "פיתה עם פלאפל.",
+    "Pita im falafel."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du houmous avec une pita, s'il te plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "חומוס עם פיתה, בבקשה.",
+    "Khumus im pita, bevakasha."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "La viande, la salade"
+   ],
+   [
+    "f",
+    "De la viande."
+   ],
+   [
+    "z",
+    "בשר",
+    "basar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "בשר",
+    "basar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je ne mange pas de viande."
+   ],
+   [
+    "z",
+    "אני לא אוכל בשר.",
+    "Ani lo okhel basar."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני לא אוכל בשר.",
+    "Ani lo okhel basar."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu manges de la viande ?"
+   ],
+   [
+    "z",
+    "אתה אוכל בשר?",
+    "Ata okhel basar?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה אוכל בשר?",
+    "Ata okhel basar?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Une salade."
+   ],
+   [
+    "z",
+    "סלט",
+    "salat"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "סלט",
+    "salat"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une salade sans viande, s'il te plaît."
+   ],
+   [
+    "z",
+    "סלט בלי בשר, בבקשה.",
+    "Salat bli basar, bevakasha."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "סלט בלי בשר, בבקשה.",
+    "Salat bli basar, bevakasha."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je ne mange pas de viande."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני לא אוכל בשר.",
+    "Ani lo okhel basar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu manges de la viande ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה אוכל בשר?",
+    "Ata okhel basar?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une salade sans viande, s'il te plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "סלט בלי בשר, בבקשה.",
+    "Salat bli basar, bevakasha."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "La chakchouka"
+   ],
+   [
+    "f",
+    "Une chakchouka : des œufs cuits dans une sauce aux tomates."
+   ],
+   [
+    "z",
+    "שקשוקה",
+    "shakshuka"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "שקשוקה",
+    "shakshuka"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La chakchouka :"
+   ],
+   [
+    "z",
+    "השקשוקה",
+    "ha-shakshuka"
+   ],
+   [
+    "f",
+    "La chakchouka est très bonne."
+   ],
+   [
+    "z",
+    "השקשוקה טעימה מאוד.",
+    "Ha-shakshuka te'ima me'od."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "השקשוקה טעימה מאוד.",
+    "Ha-shakshuka te'ima me'od."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Elle est féminine : bonne, au féminin."
+   ],
+   [
+    "f",
+    "À toi. La chakchouka est très bonne."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "השקשוקה טעימה מאוד.",
+    "Ha-shakshuka te'ima me'od."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je veux une chakchouka."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני רוצה שקשוקה.",
+    "Ani rotse shakshuka."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Je mange du houmous."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני אוכל חומוס.",
+    "Ani okhel khumus."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne mange pas de viande."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני לא אוכל בשר.",
+    "Ani lo okhel basar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas tout droit."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה הולך ישר.",
+    "Ata holekh yashar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La chakchouka est très bonne."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "השקשוקה טעימה מאוד.",
+    "Ha-shakshuka te'ima me'od."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle mange une salade."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא אוכלת סלט.",
+    "Hi okhelet salat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y a un restaurant près de la mer."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "יש מסעדה ליד הים.",
+    "Yesh mis'ada leyad ha-yam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du houmous avec une pita, s'il te plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "חומוס עם פיתה, בבקשה.",
+    "Khumus im pita, bevakasha."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je lis un livre."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני קורא ספר.",
+    "Ani kore sefer."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "שלום. אתה רוצה שקשוקה?",
+    "Shalom. Ata rotse shakshuka?"
+   ],
+   [
+    "z",
+    "לא, תודה. חומוס עם פיתה, בבקשה.",
+    "Lo, toda. Khumus im pita, bevakasha."
+   ],
+   [
+    "z",
+    "עם בשר?",
+    "Im basar?"
+   ],
+   [
+    "z",
+    "לא, בלי בשר.",
+    "Lo, bli basar."
+   ],
+   [
+    "z",
+    "בתיאבון!",
+    "Be-te'avon!"
+   ],
+   [
+    "z",
+    "תודה.",
+    "Toda."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "שלום. אתה רוצה שקשוקה?",
+    "Shalom. Ata rotse shakshuka?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu veux une chakchouka ?"
+   ],
+   [
+    "z",
+    "לא, תודה. חומוס עם פיתה, בבקשה.",
+    "Lo, toda. Khumus im pita, bevakasha."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, merci. Du houmous avec une pita, s'il te plaît."
+   ],
+   [
+    "z",
+    "עם בשר?",
+    "Im basar?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec de la viande ?"
+   ],
+   [
+    "z",
+    "לא, בלי בשר.",
+    "Lo, bli basar."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, sans viande."
+   ],
+   [
+    "z",
+    "בתיאבון!",
+    "Be-te'avon!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bon appétit !"
+   ],
+   [
+    "z",
+    "תודה.",
+    "Toda."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "Je mange du houmous."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני אוכל חומוס.",
+    "Ani okhel khumus."
+   ],
+   [
+    "f",
+    "Nous mangeons au restaurant."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אנחנו אוכלים במסעדה.",
+    "Anakhnu okhlim ba-mis'ada."
+   ],
+   [
+    "f",
+    "Une pita avec des falafels."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "פיתה עם פלאפל.",
+    "Pita im falafel."
+   ],
+   [
+    "f",
+    "Une salade sans viande, s'il te plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "סלט בלי בשר, בבקשה.",
+    "Salat bli basar, bevakasha."
+   ],
+   [
+    "f",
+    "Tu manges de la viande ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אתה אוכל בשר?",
+    "Ata okhel basar?"
+   ],
+   [
+    "f",
+    "Du houmous avec une pita, s'il te plaît."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "חומוס עם פיתה, בבקשה.",
+    "Khumus im pita, bevakasha."
+   ],
+   [
+    "f",
+    "Pardon, comment on va à la mer ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "סליחה, איך מגיעים לים?",
+    "Slikha, eikh magi'im la-yam?"
+   ],
+   [
+    "f",
+    "Il n'y a pas de banque ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אין פה בנק.",
+    "Ein po bank."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quinze."
+   ],
+   [
+    "f",
+    "Demain, la leçon seize commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
   ]
  },
  "vocab": {
@@ -26007,6 +32209,166 @@
     "fr": "pardon",
     "tgt": "סליחה",
     "ro": "slikha"
+   }
+  ],
+  "0-0-10": [
+   {
+    "fr": "j'écris",
+    "tgt": "כותב",
+    "ro": "kotev"
+   },
+   {
+    "fr": "une lettre",
+    "tgt": "מכתב",
+    "ro": "mikhtav"
+   },
+   {
+    "fr": "une adresse",
+    "tgt": "כתובת",
+    "ro": "ktovet"
+   },
+   {
+    "fr": "un livre",
+    "tgt": "ספר",
+    "ro": "sefer"
+   },
+   {
+    "fr": "je lis",
+    "tgt": "קורא",
+    "ro": "kore"
+   },
+   {
+    "fr": "j'achète",
+    "tgt": "קונה",
+    "ro": "kone"
+   }
+  ],
+  "0-0-11": [
+   {
+    "fr": "j'apprends",
+    "tgt": "לומד",
+    "ro": "lomed"
+   },
+   {
+    "fr": "j'apprends",
+    "tgt": "לומדת",
+    "ro": "lomedet"
+   },
+   {
+    "fr": "un élève",
+    "tgt": "תלמיד",
+    "ro": "talmid"
+   },
+   {
+    "fr": "une élève",
+    "tgt": "תלמידה",
+    "ro": "talmida"
+   },
+   {
+    "fr": "je travaille",
+    "tgt": "עובד",
+    "ro": "oved"
+   },
+   {
+    "fr": "je travaille",
+    "tgt": "עובדת",
+    "ro": "ovedet"
+   }
+  ],
+  "0-0-12": [
+   {
+    "fr": "des toilettes",
+    "tgt": "שירותים",
+    "ro": "sherutim"
+   },
+   {
+    "fr": "une banque",
+    "tgt": "בנק",
+    "ro": "bank"
+   },
+   {
+    "fr": "un restaurant",
+    "tgt": "מסעדה",
+    "ro": "mis'ada"
+   },
+   {
+    "fr": "proche",
+    "tgt": "קרוב",
+    "ro": "karov"
+   },
+   {
+    "fr": "loin",
+    "tgt": "רחוק",
+    "ro": "rakhok"
+   },
+   {
+    "fr": "la plage",
+    "tgt": "החוף",
+    "ro": "ha-khof"
+   }
+  ],
+  "0-0-13": [
+   {
+    "fr": "on arrive",
+    "tgt": "מגיעים",
+    "ro": "magi'im"
+   },
+   {
+    "fr": "tout droit",
+    "tgt": "ישר",
+    "ro": "yashar"
+   },
+   {
+    "fr": "tu tournes",
+    "tgt": "פונה",
+    "ro": "pone"
+   },
+   {
+    "fr": "à droite",
+    "tgt": "ימינה",
+    "ro": "yamina"
+   },
+   {
+    "fr": "à gauche",
+    "tgt": "שמאלה",
+    "ro": "smola"
+   },
+   {
+    "fr": "des toilettes",
+    "tgt": "שירותים",
+    "ro": "sherutim"
+   }
+  ],
+  "0-0-14": [
+   {
+    "fr": "je mange",
+    "tgt": "אוכל",
+    "ro": "okhel"
+   },
+   {
+    "fr": "je mange",
+    "tgt": "אוכלת",
+    "ro": "okhelet"
+   },
+   {
+    "fr": "nous mangeons",
+    "tgt": "אוכלים",
+    "ro": "okhlim"
+   },
+   {
+    "fr": "du houmous",
+    "tgt": "חומוס",
+    "ro": "khumus"
+   },
+   {
+    "fr": "des falafels",
+    "tgt": "פלאפל",
+    "ro": "falafel"
+   },
+   {
+    "fr": "une pita",
+    "tgt": "פיתה",
+    "ro": "pita"
    }
   ]
  }
