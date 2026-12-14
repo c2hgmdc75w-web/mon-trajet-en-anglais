@@ -313,5 +313,320 @@
   "tgt": "পল রিনার সাথে স্টেশনে যাচ্ছেন।",
   "ro": "Pol Rinār shāthe sṭeshone jāchchhen.",
   "lit": "Paul · de Rina · avec · à la gare · aller"
+ },
+ "0-0-5": {
+  "title": "Un thé, s'il vous plaît"
+ },
+ "0-0-5#0": {
+  "fr": "Je bois du thé.",
+  "tgt": "আমি চা খাই।",
+  "ro": "Āmi chā khāi.",
+  "lit": "je · thé · boire"
+ },
+ "0-0-5#1": {
+  "fr": "Vous buvez du café ?",
+  "tgt": "আপনি কি কফি খান?",
+  "ro": "Āpni ki kophi khān?",
+  "lit": "vous · petit mot de question · café · boire"
+ },
+ "0-0-5#2": {
+  "fr": "Je veux de l'eau.",
+  "tgt": "আমি পানি চাই।",
+  "ro": "Āmi pāni chāi.",
+  "lit": "je · eau · vouloir"
+ },
+ "0-0-5#3": {
+  "fr": "Un thé, s'il vous plaît.",
+  "tgt": "একটা চা দিন।",
+  "ro": "Ekṭā chā din.",
+  "lit": "un · thé · donnez"
+ },
+ "0-0-5#4": {
+  "fr": "Non merci, je ne veux pas de café.",
+  "tgt": "না, ধন্যবাদ। আমি কফি চাই না।",
+  "ro": "Nā, dhonnobād. Āmi kophi chāi nā.",
+  "lit": "non · merci · je · café · vouloir · ne pas"
+ },
+ "0-0-5#5": {
+  "fr": "Nous buvons du thé au lait.",
+  "tgt": "আমরা দুধ চা খাই।",
+  "ro": "Āmrā dudh chā khāi.",
+  "lit": "nous · lait · thé · boire"
+ },
+ "0-0-5#6": {
+  "fr": "De l'eau, s'il vous plaît.",
+  "tgt": "পানি দিন।",
+  "ro": "Pāni din.",
+  "lit": "eau · donnez"
+ },
+ "0-0-5#7": {
+  "fr": "Vous voulez du thé ?",
+  "tgt": "আপনি কি চা চান?",
+  "ro": "Āpni ki chā chān?",
+  "lit": "vous · petit mot de question · thé · vouloir"
+ },
+ "0-0-5#8": {
+  "fr": "Je ne bois pas de café.",
+  "tgt": "আমি কফি খাই না।",
+  "ro": "Āmi kophi khāi nā.",
+  "lit": "je · café · boire · ne pas"
+ },
+ "0-0-5#9": {
+  "fr": "Mon ami veut un café.",
+  "tgt": "আমার বন্ধু একটা কফি চান।",
+  "ro": "Āmār bondhu ekṭā kophi chān.",
+  "lit": "mon · ami · un · café · vouloir"
+ },
+ "0-0-6": {
+  "title": "C'est chaud, c'est cher"
+ },
+ "0-0-6#0": {
+  "fr": "Le thé est très chaud.",
+  "tgt": "চা খুব গরম।",
+  "ro": "Chā khub gorom.",
+  "lit": "thé · très · chaud"
+ },
+ "0-0-6#1": {
+  "fr": "L'eau est froide.",
+  "tgt": "পানি ঠান্ডা।",
+  "ro": "Pāni ṭhānḍā.",
+  "lit": "eau · froid"
+ },
+ "0-0-6#2": {
+  "fr": "C'est cher.",
+  "tgt": "এটা দামি।",
+  "ro": "Eṭā dāmi.",
+  "lit": "ceci · cher"
+ },
+ "0-0-6#3": {
+  "fr": "Ce n'est pas cher.",
+  "tgt": "এটা দামি না।",
+  "ro": "Eṭā dāmi nā.",
+  "lit": "ceci · cher · ne pas"
+ },
+ "0-0-6#4": {
+  "fr": "C'est bon marché.",
+  "tgt": "এটা সস্তা।",
+  "ro": "Eṭā shostā.",
+  "lit": "ceci · bon marché"
+ },
+ "0-0-6#5": {
+  "fr": "Le repas est délicieux.",
+  "tgt": "খাবার খুব মজার।",
+  "ro": "Khābār khub mojār.",
+  "lit": "repas · très · délicieux"
+ },
+ "0-0-6#6": {
+  "fr": "C'est très bien.",
+  "tgt": "এটা খুব ভালো।",
+  "ro": "Eṭā khub bhālo.",
+  "lit": "ceci · très · bien"
+ },
+ "0-0-6#7": {
+  "fr": "Le café est chaud ?",
+  "tgt": "কফি কি গরম?",
+  "ro": "Kophi ki gorom?",
+  "lit": "café · petit mot de question · chaud"
+ },
+ "0-0-6#8": {
+  "fr": "D'accord, merci.",
+  "tgt": "ঠিক আছে, ধন্যবাদ।",
+  "ro": "Ṭhik āchhe, dhonnobād.",
+  "lit": "d'accord · merci"
+ },
+ "0-0-6#9": {
+  "fr": "Le repas n'est pas cher.",
+  "tgt": "খাবার দামি না।",
+  "ro": "Khābār dāmi nā.",
+  "lit": "repas · cher · ne pas"
+ },
+ "0-0-7": {
+  "title": "Au marché de Kawran Bazar"
+ },
+ "0-0-7#0": {
+  "fr": "Ça coûte combien ?",
+  "tgt": "এটার দাম কত?",
+  "ro": "Eṭār dām koto?",
+  "lit": "de ceci · prix · combien"
+ },
+ "0-0-7#1": {
+  "fr": "Cent takas.",
+  "tgt": "একশো টাকা।",
+  "ro": "Eksho ṭākā.",
+  "lit": "cent · takas"
+ },
+ "0-0-7#2": {
+  "fr": "Le sari coûte combien ?",
+  "tgt": "শাড়ির দাম কত?",
+  "ro": "Shāṛir dām koto?",
+  "lit": "du sari · prix · combien"
+ },
+ "0-0-7#3": {
+  "fr": "Je prends ce sari.",
+  "tgt": "আমি এই শাড়িটা নেব।",
+  "ro": "Āmi ei shāṛiṭā nebo.",
+  "lit": "je · ce · sari · prendre"
+ },
+ "0-0-7#4": {
+  "fr": "C'est très cher.",
+  "tgt": "এটা খুব দামি।",
+  "ro": "Eṭā khub dāmi.",
+  "lit": "ceci · très · cher"
+ },
+ "0-0-7#5": {
+  "fr": "La mangue coûte combien ?",
+  "tgt": "আমের দাম কত?",
+  "ro": "Āmer dām koto?",
+  "lit": "de la mangue · prix · combien"
+ },
+ "0-0-7#6": {
+  "fr": "Je prends des mangues.",
+  "tgt": "আমি আম নেব।",
+  "ro": "Āmi ām nebo.",
+  "lit": "je · mangue · prendre"
+ },
+ "0-0-7#7": {
+  "fr": "Je vais à Kawran Bazar.",
+  "tgt": "আমি কারওয়ান বাজারে যাচ্ছি।",
+  "ro": "Āmi Kāroyān Bājāre jāchchhi.",
+  "lit": "je · à Kawran Bazar · aller"
+ },
+ "0-0-7#8": {
+  "fr": "Ce sari est beau.",
+  "tgt": "এই শাড়িটা সুন্দর।",
+  "ro": "Ei shāṛiṭā sundor.",
+  "lit": "ce · sari · beau"
+ },
+ "0-0-7#9": {
+  "fr": "Non merci, je ne prends pas.",
+  "tgt": "না, ধন্যবাদ। আমি নেব না।",
+  "ro": "Nā, dhonnobād. Āmi nebo nā.",
+  "lit": "non · merci · je · prendre · ne pas"
+ },
+ "0-0-8": {
+  "title": "Compter : deux thés et trois singaras"
+ },
+ "0-0-8#0": {
+  "fr": "Deux thés, s'il vous plaît.",
+  "tgt": "দুইটা চা দিন।",
+  "ro": "Duiṭā chā din.",
+  "lit": "deux · thé · donnez"
+ },
+ "0-0-8#1": {
+  "fr": "Trois singaras, s'il vous plaît.",
+  "tgt": "তিনটা শিঙাড়া দিন।",
+  "ro": "Tinṭā shingāṛā din.",
+  "lit": "trois · singara · donnez"
+ },
+ "0-0-8#2": {
+  "fr": "Un singara coûte combien ?",
+  "tgt": "একটা শিঙাড়ার দাম কত?",
+  "ro": "Ekṭā shingāṛār dām koto?",
+  "lit": "un · du singara · prix · combien"
+ },
+ "0-0-8#3": {
+  "fr": "Dix takas.",
+  "tgt": "দশ টাকা।",
+  "ro": "Dosh ṭākā.",
+  "lit": "dix · takas"
+ },
+ "0-0-8#4": {
+  "fr": "Deux thés et quatre singaras.",
+  "tgt": "দুইটা চা আর চারটা শিঙাড়া।",
+  "ro": "Duiṭā chā ār chārṭā shingāṛā.",
+  "lit": "deux · thé · et · quatre · singara"
+ },
+ "0-0-8#5": {
+  "fr": "Vingt takas, s'il vous plaît.",
+  "tgt": "বিশ টাকা দিন।",
+  "ro": "Bish ṭākā din.",
+  "lit": "vingt · takas · donnez"
+ },
+ "0-0-8#6": {
+  "fr": "Cinquante takas.",
+  "tgt": "পঞ্চাশ টাকা।",
+  "ro": "Ponchāsh ṭākā.",
+  "lit": "cinquante · takas"
+ },
+ "0-0-8#7": {
+  "fr": "Seulement cinq takas ?",
+  "tgt": "শুধু পাঁচ টাকা?",
+  "ro": "Shudhu pāṃch ṭākā?",
+  "lit": "seulement · cinq · takas"
+ },
+ "0-0-8#8": {
+  "fr": "Je prends deux mangues.",
+  "tgt": "আমি দুইটা আম নেব।",
+  "ro": "Āmi duiṭā ām nebo.",
+  "lit": "je · deux · mangue · prendre"
+ },
+ "0-0-8#9": {
+  "fr": "Cinq thés, s'il vous plaît.",
+  "tgt": "পাঁচটা চা দিন।",
+  "ro": "Pāṃchṭā chā din.",
+  "lit": "cinq · thé · donnez"
+ },
+ "0-0-9": {
+  "title": "Riz et poisson au restaurant"
+ },
+ "0-0-9#0": {
+  "fr": "Je mange du riz et du dal.",
+  "tgt": "আমি ভাত আর ডাল খাই।",
+  "ro": "Āmi bhāt ār ḍāl khāi.",
+  "lit": "je · riz · et · dal · manger"
+ },
+ "0-0-9#1": {
+  "fr": "Du poisson, s'il vous plaît.",
+  "tgt": "মাছ দিন।",
+  "ro": "Māchh din.",
+  "lit": "poisson · donnez"
+ },
+ "0-0-9#2": {
+  "fr": "Du riz et du poisson, s'il vous plaît.",
+  "tgt": "ভাত আর মাছ দিন।",
+  "ro": "Bhāt ār māchh din.",
+  "lit": "riz · et · poisson · donnez"
+ },
+ "0-0-9#3": {
+  "fr": "Je ne mange pas épicé.",
+  "tgt": "আমি ঝাল খাই না।",
+  "ro": "Āmi jhāl khāi nā.",
+  "lit": "je · épicé · manger · ne pas"
+ },
+ "0-0-9#4": {
+  "fr": "L'addition, s'il vous plaît.",
+  "tgt": "বিল আনুন।",
+  "ro": "Bil ānun.",
+  "lit": "addition · apportez"
+ },
+ "0-0-9#5": {
+  "fr": "Apportez de l'eau, s'il vous plaît.",
+  "tgt": "পানি আনুন।",
+  "ro": "Pāni ānun.",
+  "lit": "eau · apportez"
+ },
+ "0-0-9#6": {
+  "fr": "Vous mangez du poisson ?",
+  "tgt": "আপনি কি মাছ খান?",
+  "ro": "Āpni ki māchh khān?",
+  "lit": "vous · petit mot de question · poisson · manger"
+ },
+ "0-0-9#7": {
+  "fr": "Le dal est délicieux.",
+  "tgt": "ডাল খুব মজার।",
+  "ro": "Ḍāl khub mojār.",
+  "lit": "dal · très · délicieux"
+ },
+ "0-0-9#8": {
+  "fr": "Encore un thé, s'il vous plaît.",
+  "tgt": "আরেকটা চা দিন।",
+  "ro": "Ārekṭā chā din.",
+  "lit": "encore un · thé · donnez"
+ },
+ "0-0-9#9": {
+  "fr": "Un peu de légumes, s'il vous plaît.",
+  "tgt": "একটু সবজি দিন।",
+  "ro": "Ekṭu shobji din.",
+  "lit": "un peu · légumes · donnez"
  }
 }

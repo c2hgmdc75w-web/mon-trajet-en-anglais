@@ -1,1155 +1,5 @@
 {
  "notes": {
-  "0-0-5": [
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "riz",
-      "ভাত"
-     ],
-     [
-      "et",
-      "আর"
-     ],
-     [
-      "dal",
-      "ডাল"
-     ],
-     [
-      "manger",
-      "খাই"
-     ]
-    ],
-    "note": "Le dal, c'est la soupe de lentilles, « ḍāl ». Avec le riz, c'est le plat de tous les jours.",
-    "say": {
-     "ḍāl": "ডাল"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "chaque jour",
-      "প্রতিদিন"
-     ],
-     [
-      "riz",
-      "ভাত"
-     ],
-     [
-      "manger",
-      "খান"
-     ]
-    ],
-    "note": "Avec le vous poli, manger devient « khān ». Le verbe change selon la personne.",
-    "say": {
-     "khān": "খান"
-    }
-   },
-   {
-    "words": [
-     [
-      "tu",
-      "তুমি"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "piquant",
-      "ঝাল"
-     ],
-     [
-      "manger",
-      "খাও"
-     ]
-    ],
-    "note": "Avec tu, manger devient « khāo ». Le verbe finit par un o.",
-    "say": {
-     "khāo": "খাও"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "আমার"
-     ],
-     [
-      "fils",
-      "ছেলে"
-     ],
-     [
-      "beaucoup",
-      "অনেক"
-     ],
-     [
-      "manger",
-      "খায়"
-     ]
-    ],
-    "note": "Pour il ou elle, manger devient « khāy ». Beaucoup vient juste avant le verbe.",
-    "say": {
-     "khāy": "খায়"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "chaque jour",
-      "প্রতিদিন"
-     ],
-     [
-      "dal",
-      "ডাল"
-     ],
-     [
-      "cuisine",
-      "রান্না"
-     ],
-     [
-      "faire",
-      "করি"
-     ]
-    ],
-    "note": "Avec je, faire se dit « kori ». Il aide à former de nombreux verbes.",
-    "say": {
-     "kori": "করি"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "bien",
-      "ভালো"
-     ],
-     [
-      "cuisine",
-      "রান্না"
-     ],
-     [
-      "faire",
-      "করেন"
-     ]
-    ],
-    "note": "Avec vous, faire devient « koren ». On l'entend dans tous les verbes formés avec faire.",
-    "say": {
-     "koren": "করেন"
-    }
-   },
-   {
-    "words": [
-     [
-      "toi aussi",
-      "তুমিও"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "cuisine",
-      "রান্না"
-     ],
-     [
-      "faire",
-      "করো"
-     ]
-    ],
-    "note": "Pour dire toi aussi, on ajoute un o à tu. Cela donne « tumio ».",
-    "say": {
-     "tumio": "তুমিও"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "আমার"
-     ],
-     [
-      "sœur",
-      "বোন"
-     ],
-     [
-      "à midi",
-      "দুপুরে"
-     ],
-     [
-      "notre",
-      "আমাদের"
-     ],
-     [
-      "à la maison",
-      "বাসায়"
-     ],
-     [
-      "manger",
-      "খায়"
-     ]
-    ],
-    "note": "Chez nous, c'est à notre maison. À la maison se dit « bāshāy ».",
-    "say": {
-     "bāshāy": "বাসায়"
-    }
-   },
-   {
-    "words": [
-     [
-      "le matin",
-      "সকালে"
-     ],
-     [
-      "je",
-      "আমি"
-     ],
-     [
-      "au marché",
-      "বাজারে"
-     ],
-     [
-      "aller",
-      "যাই"
-     ]
-    ],
-    "note": "Avec je, aller se dit « jāi ». Le moment de la journée peut aussi venir en premier.",
-    "say": {
-     "jāi": "যাই"
-    }
-   },
-   {
-    "words": [
-     [
-      "et",
-      "আর"
-     ],
-     [
-      "vous",
-      "আপনি"
-     ],
-     [
-      "le matin",
-      "সকালে"
-     ],
-     [
-      "où",
-      "কোথায়"
-     ],
-     [
-      "aller",
-      "যান"
-     ]
-    ],
-    "note": "Où se dit « kothāy ». Il se place juste avant le verbe, pas en début de phrase.",
-    "say": {
-     "kothāy": "কোথায়"
-    }
-   }
-  ],
-  "0-0-6": [
-   {
-    "words": [
-     [
-      "ceci",
-      "এটা"
-     ],
-     [
-      "mon",
-      "আমার"
-     ],
-     [
-      "appartement",
-      "বাসা"
-     ]
-    ],
-    "note": "L'appartement ou la maison se dit « bāshā ». C'est le lieu où l'on habite.",
-    "say": {
-     "bāshā": "বাসা"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "আমার"
-     ],
-     [
-      "chambre",
-      "ঘর"
-     ],
-     [
-      "petite",
-      "ছোট"
-     ]
-    ],
-    "note": "Une pièce de la maison se dit « ghor ». Petit se dit simplement après, sans verbe.",
-    "say": {
-     "ghor": "ঘর"
-    }
-   },
-   {
-    "words": [
-     [
-      "votre",
-      "আপনার"
-     ],
-     [
-      "appartement",
-      "বাসা"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "joli",
-      "সুন্দর"
-     ]
-    ],
-    "note": "Votre se dit « āpnār ». Il va avec le vous poli.",
-    "say": {
-     "āpnār": "আপনার"
-    }
-   },
-   {
-    "words": [
-     [
-      "ta",
-      "তোমার"
-     ],
-     [
-      "cuisine",
-      "রান্নাঘর"
-     ],
-     [
-      "très",
-      "অনেক"
-     ],
-     [
-      "grande",
-      "বড়"
-     ]
-    ],
-    "note": "Ton ou ta se dit « tomār ». Il va avec le tu des amis.",
-    "say": {
-     "tomār": "তোমার"
-    }
-   },
-   {
-    "words": [
-     [
-      "notre",
-      "আমাদের"
-     ],
-     [
-      "balcon",
-      "বারান্দা"
-     ],
-     [
-      "de la rue",
-      "রাস্তার"
-     ],
-     [
-      "vers le côté",
-      "দিকে"
-     ]
-    ],
-    "note": "Vers se dit « dike ». Il vient après le nom, comme tous ces petits mots.",
-    "say": {
-     "dike": "দিকে"
-    }
-   },
-   {
-    "words": [
-     [
-      "leur",
-      "তাদের"
-     ],
-     [
-      "appartement",
-      "বাসা"
-     ],
-     [
-      "trois",
-      "তিন"
-     ],
-     [
-      "à l'étage",
-      "তলায়"
-     ]
-    ],
-    "note": "Leur se dit « tāder ». Il n'y a pas de différence entre leur et leurs.",
-    "say": {
-     "tāder": "তাদের"
-    }
-   },
-   {
-    "words": [
-     [
-      "votre",
-      "আপনার"
-     ],
-     [
-      "nom",
-      "নাম"
-     ],
-     [
-      "quoi",
-      "কী"
-     ]
-    ],
-    "note": "Quoi se dit « kī ». On le place à la fin, là où viendrait la réponse.",
-    "say": {
-     "kī": "কী"
-    }
-   },
-   {
-    "words": [
-     [
-      "ta",
-      "তোমার"
-     ],
-     [
-      "mère",
-      "মা"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "ici",
-      "এখানে"
-     ],
-     [
-      "habiter",
-      "থাকেন"
-     ]
-    ],
-    "note": "Pour sa mère, même entre amis, on garde la forme polie du verbe. Habiter devient « thāken ».",
-    "say": {
-     "thāken": "থাকেন"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "আমার"
-     ],
-     [
-      "du voisin",
-      "প্রতিবেশীর"
-     ],
-     [
-      "nom",
-      "নাম"
-     ],
-     [
-      "Shumon",
-      "সুমন"
-     ]
-    ],
-    "note": "Du voisin se dit « protibeshir ». On ajoute simplement un r à la fin du mot.",
-    "say": {
-     "protibeshir": "প্রতিবেশীর"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "এটা"
-     ],
-     [
-      "ma",
-      "আমার"
-     ],
-     [
-      "clé",
-      "চাবি"
-     ],
-     [
-      "ou bien",
-      "নাকি"
-     ],
-     [
-      "ta",
-      "তোমার"
-     ]
-    ],
-    "note": "Pour proposer un choix, on dit « nāki ». C'est le ou bien de la question.",
-    "say": {
-     "nāki": "নাকি"
-    }
-   }
-  ],
-  "0-0-7": [
-   {
-    "words": [
-     [
-      "ceci",
-      "এটা"
-     ],
-     [
-      "quoi",
-      "কী"
-     ]
-    ],
-    "note": "Ceci se dit « eṭā ». La phrase se résume à ceci, puis quoi.",
-    "say": {
-     "eṭā": "এটা"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "এটা"
-     ],
-     [
-      "riz",
-      "চাল"
-     ]
-    ],
-    "note": "Le riz cru se dit « chāl ». Une fois cuit, il change de nom.",
-    "say": {
-     "chāl": "চাল"
-    }
-   },
-   {
-    "words": [
-     [
-      "et",
-      "আর"
-     ],
-     [
-      "cela",
-      "ওটা"
-     ]
-    ],
-    "note": "Pour une chose plus loin, on dit « oṭā ». Le son du début change pour marquer la distance.",
-    "say": {
-     "oṭā": "ওটা"
-    }
-   },
-   {
-    "words": [
-     [
-      "cela",
-      "ওটা"
-     ],
-     [
-      "farine",
-      "আটা"
-     ]
-    ],
-    "note": "La farine se dit « āṭā ». Attention à ne pas la confondre avec cela, qui sonne presque pareil.",
-    "say": {
-     "āṭā": "আটা"
-    }
-   },
-   {
-    "words": [
-     [
-      "de ceci",
-      "এটার"
-     ],
-     [
-      "prix",
-      "দাম"
-     ],
-     [
-      "combien",
-      "কত"
-     ]
-    ],
-    "note": "Combien se dit « koto ». Pour un prix, on dit le prix de ceci, combien.",
-    "say": {
-     "koto": "কত"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "এটা"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "cher",
-      "দামি"
-     ]
-    ],
-    "note": "Cher se dit « dāmi ». Il vient du mot qui veut dire prix.",
-    "say": {
-     "dāmi": "দামি"
-    }
-   },
-   {
-    "words": [
-     [
-      "cela",
-      "ওটা"
-     ],
-     [
-      "donner",
-      "দিন"
-     ]
-    ],
-    "note": "Donnez se dit « din ». C'est la façon polie de demander quelque chose au marchand.",
-    "say": {
-     "din": "দিন"
-    }
-   },
-   {
-    "words": [
-     [
-      "ceci",
-      "এটা"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "bon",
-      "ভালো"
-     ]
-    ],
-    "note": "Pour demander si c'est bon, on place le petit mot de question après ceci. Il se dit « ki ».",
-    "say": {
-     "ki": "কি"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "হ্যাঁ"
-     ],
-     [
-      "ceci",
-      "এটা"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "frais",
-      "তাজা"
-     ]
-    ],
-    "note": "Oui se dit aussi « hyāṃ ». C'est un oui plus simple, moins cérémonieux.",
-    "say": {
-     "hyāṃ": "হ্যাঁ"
-    }
-   },
-   {
-    "words": [
-     [
-      "cela",
-      "ওটা"
-     ],
-     [
-      "mon",
-      "আমার"
-     ],
-     [
-      "du voisin",
-      "প্রতিবেশীর"
-     ],
-     [
-      "boutique",
-      "দোকান"
-     ]
-    ],
-    "note": "La boutique se dit « dokān ». Le possesseur vient devant, ici mon voisin.",
-    "say": {
-     "dokān": "দোকান"
-    }
-   }
-  ],
-  "0-0-8": [
-   {
-    "words": [
-     [
-      "le rickshaw",
-      "রিকশাটা"
-     ],
-     [
-      "là-bas",
-      "ওখানে"
-     ]
-    ],
-    "note": "Là-bas se dit « okhāne ». Ici, la phrase n'a même pas de verbe.",
-    "say": {
-     "okhāne": "ওখানে"
-    }
-   },
-   {
-    "words": [
-     [
-      "ce",
-      "এই"
-     ],
-     [
-      "le rickshaw",
-      "রিকশাটা"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "coloré",
-      "রঙিন"
-     ]
-    ],
-    "note": "Pour dire le rickshaw, on ajoute ta à la fin. Cela donne « rikshāṭā ».",
-    "say": {
-     "rikshāṭā": "রিকশাটা"
-    }
-   },
-   {
-    "words": [
-     [
-      "conducteur de rickshaw",
-      "রিকশাওয়ালা"
-     ],
-     [
-      "l'homme",
-      "লোকটা"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "bon",
-      "ভালো"
-     ]
-    ],
-    "note": "L'homme se dit ici « lokṭā ». Avec la terminaison, il s'agit d'un homme précis.",
-    "say": {
-     "lokṭā": "লোকটা"
-    }
-   },
-   {
-    "words": [
-     [
-      "un",
-      "একটা"
-     ],
-     [
-      "thé",
-      "চা"
-     ],
-     [
-      "donner",
-      "দিন"
-     ]
-    ],
-    "note": "Pour dire un, on ajoute la même petite terminaison au nombre. Un thé se dit donc « ekṭā chā ».",
-    "say": {
-     "ekṭā chā": "একটা চা"
-    }
-   },
-   {
-    "words": [
-     [
-      "deux",
-      "দুইটা"
-     ],
-     [
-      "thé",
-      "চা"
-     ],
-     [
-      "donner",
-      "দিন"
-     ]
-    ],
-    "note": "Quand on compte des objets, deux se dit « duiṭā ». Le thé reste au singulier.",
-    "say": {
-     "duiṭā": "দুইটা"
-    }
-   },
-   {
-    "words": [
-     [
-      "le livre",
-      "বইটা"
-     ],
-     [
-      "de la table",
-      "টেবিলের"
-     ],
-     [
-      "dessus",
-      "ওপর"
-     ]
-    ],
-    "note": "Sur se dit « opor ». Il vient après la table, qui prend la terminaison de.",
-    "say": {
-     "opor": "ওপর"
-    }
-   },
-   {
-    "words": [
-     [
-      "l'enfant",
-      "বাচ্চাটি"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "mignon",
-      "মিষ্টি"
-     ]
-    ],
-    "note": "La terminaison ti est plus douce et plus affectueuse. L'enfant se dit « bāchchāṭi ».",
-    "say": {
-     "bāchchāṭi": "বাচ্চাটি"
-    }
-   },
-   {
-    "words": [
-     [
-      "la maison",
-      "বাড়িটি"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "belle",
-      "সুন্দর"
-     ]
-    ],
-    "note": "Beau se dit « shundor ». On l'emploie pour une maison, un paysage ou une personne.",
-    "say": {
-     "shundor": "সুন্দর"
-    }
-   },
-   {
-    "words": [
-     [
-      "la rue",
-      "রাস্তাটা"
-     ],
-     [
-      "très",
-      "খুব"
-     ],
-     [
-      "étroite",
-      "সরু"
-     ]
-    ],
-    "note": "Étroit se dit « shoru ». Les ruelles de Dhaka le sont souvent.",
-    "say": {
-     "shoru": "সরু"
-    }
-   },
-   {
-    "words": [
-     [
-      "le prix de la course",
-      "ভাড়াটা"
-     ],
-     [
-      "combien",
-      "কত"
-     ]
-    ],
-    "note": "Le prix d'une course se dit « bhāṛāṭā ». Le même mot sert aussi pour un loyer.",
-    "say": {
-     "bhāṛāṭā": "ভাড়াটা"
-    }
-   }
-  ],
-  "0-0-9": [
-   {
-    "words": [
-     [
-      "à Dhanmondi",
-      "ধানমন্ডিতে"
-     ],
-     [
-      "un",
-      "একটা"
-     ],
-     [
-      "lac",
-      "লেক"
-     ],
-     [
-      "il y a",
-      "আছে"
-     ]
-    ],
-    "note": "Il y a se dit « āchhe ». Il se place tout à la fin, comme un verbe.",
-    "say": {
-     "āchhe": "আছে"
-    }
-   },
-   {
-    "words": [
-     [
-      "près",
-      "কাছে"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "de médicaments",
-      "ওষুধের"
-     ],
-     [
-      "boutique",
-      "দোকান"
-     ],
-     [
-      "il y a",
-      "আছে"
-     ]
-    ],
-    "note": "Une pharmacie, c'est la boutique des médicaments. Médicament se dit « oshudh ».",
-    "say": {
-     "oshudh": "ওষুধ"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "জি"
-     ],
-     [
-      "au coin",
-      "মোড়ে"
-     ],
-     [
-      "un",
-      "একটা"
-     ],
-     [
-      "il y a",
-      "আছে"
-     ]
-    ],
-    "note": "Au coin de la rue se dit « moṛe ». La réponse peut être très courte.",
-    "say": {
-     "moṛe": "মোড়ে"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "আমার"
-     ],
-     [
-      "un",
-      "একটা"
-     ],
-     [
-      "petit",
-      "ছোট"
-     ],
-     [
-      "appartement",
-      "বাসা"
-     ],
-     [
-      "il y a",
-      "আছে"
-     ]
-    ],
-    "note": "Pour dire j'ai, on dit mon, puis la chose, puis il y a. Il n'y a pas de verbe avoir. Il y a se dit « āchhe ».",
-    "say": {
-     "āchhe": "আছে"
-    }
-   },
-   {
-    "words": [
-     [
-      "votre",
-      "আপনার"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "enfants",
-      "ছেলেমেয়ে"
-     ],
-     [
-      "il y a",
-      "আছে"
-     ]
-    ],
-    "note": "Les enfants se dit « chhelemeye ». C'est simplement fils et fille collés ensemble.",
-    "say": {
-     "chhelemeye": "ছেলেমেয়ে"
-    }
-   },
-   {
-    "words": [
-     [
-      "mes",
-      "আমার"
-     ],
-     [
-      "deux",
-      "দুই"
-     ],
-     [
-      "filles",
-      "মেয়ে"
-     ],
-     [
-      "il y a",
-      "আছে"
-     ]
-    ],
-    "note": "Après un nombre, le nom reste au singulier. Deux se dit « dui ».",
-    "say": {
-     "dui": "দুই"
-    }
-   },
-   {
-    "words": [
-     [
-      "à la maison",
-      "বাসায়"
-     ],
-     [
-      "thé",
-      "চা"
-     ],
-     [
-      "il y a",
-      "আছে"
-     ]
-    ],
-    "note": "À la maison se dit « bāshāy ». Le lieu vient en premier, puis la chose qui s'y trouve.",
-    "say": {
-     "bāshāy": "বাসায়"
-    }
-   },
-   {
-    "words": [
-     [
-      "ton",
-      "তোমার"
-     ],
-     [
-      "petit mot de question",
-      "কি"
-     ],
-     [
-      "vélo",
-      "সাইকেল"
-     ],
-     [
-      "il y a",
-      "আছে"
-     ]
-    ],
-    "note": "Le vélo se dit « shāikel ». C'est un mot venu de l'anglais.",
-    "say": {
-     "shāikel": "সাইকেল"
-    }
-   },
-   {
-    "words": [
-     [
-      "dans la rue",
-      "রাস্তায়"
-     ],
-     [
-      "beaucoup",
-      "অনেক"
-     ],
-     [
-      "rickshaw",
-      "রিকশা"
-     ],
-     [
-      "il y a",
-      "আছে"
-     ]
-    ],
-    "note": "Beaucoup se dit « onek ». Le nom qui suit reste au singulier.",
-    "say": {
-     "onek": "অনেক"
-    }
-   },
-   {
-    "words": [
-     [
-      "tout près",
-      "কাছেই"
-     ],
-     [
-      "un",
-      "একটা"
-     ],
-     [
-      "bon",
-      "ভালো"
-     ],
-     [
-      "marché",
-      "বাজার"
-     ],
-     [
-      "il y a",
-      "আছে"
-     ]
-    ],
-    "note": "Pour insister, on ajoute un i à la fin du mot. Tout près se dit « kāchhei ».",
-    "say": {
-     "kāchhei": "কাছেই"
-    }
-   }
-  ],
   "0-0-10": [
    {
     "words": [
@@ -21347,6 +20197,7940 @@
     "w",
     3000
    ]
+  ],
+  "0-0-5": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon six. Un thé, s'il vous plaît."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas commander à boire, dire ce que tu veux, et dire merci."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en bengali avant moi."
+   ],
+   [
+    "f",
+    "Mon ami habite à Dhaka."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমার বন্ধু ঢাকায় থাকেন।",
+    "Āmār bondhu Ḍhākāy thāken."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Paul va à la gare avec Rina."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "পল রিনার সাথে স্টেশনে যাচ্ছেন।",
+    "Pol Rinār shāthe sṭeshone jāchchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment vous appelez-vous ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনার নাম কী?",
+    "Āpnār nām kī?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous habitez à Dhaka ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি ঢাকায় থাকেন?",
+    "Āpni ki Ḍhākāy thāken?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি বাজারে যাচ্ছি।",
+    "Āmi bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au marché avec Rina."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি রিনার সাথে বাজারে যাচ্ছি।",
+    "Āmi Rinār shāthe bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon amie s'appelle Rina."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমার বন্ধুর নাম রিনা।",
+    "Āmār bondhur nām Rinā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la langue retournée."
+   ],
+   [
+    "f",
+    "Le don : la langue contre les dents."
+   ],
+   [
+    "z",
+    "দান",
+    "dān"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La droite : la langue retournée."
+   ],
+   [
+    "z",
+    "ডান",
+    "ḍān"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si le premier son se dit la langue retournée, ou contre les dents."
+   ],
+   [
+    "z",
+    "টিন",
+    "ṭin"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "তেল",
+    "tel"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "ঠিক",
+    "ṭhik"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "তাল",
+    "tāl"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "তান",
+    "tān"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "টান",
+    "ṭān"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "ডিম",
+    "ḍim"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Le thé, le café"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : le thé."
+   ],
+   [
+    "z",
+    "চা",
+    "chā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "চা",
+    "chā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le café, un mot venu de l'anglais :"
+   ],
+   [
+    "z",
+    "কফি",
+    "kophi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "কফি",
+    "kophi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "L'eau :"
+   ],
+   [
+    "z",
+    "পানি",
+    "pāni"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "পানি",
+    "pāni"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pour dire je bois, avec je ou nous :"
+   ],
+   [
+    "z",
+    "খাই",
+    "khāi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "খাই",
+    "khāi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Petite surprise : c'est le même mot que je mange. En bengali, on mange son thé, et même son eau."
+   ],
+   [
+    "f",
+    "Je bois du thé."
+   ],
+   [
+    "z",
+    "আমি চা খাই।",
+    "Āmi chā khāi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি চা খাই।",
+    "Āmi chā khāi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "চা",
+    "chā"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "খাই",
+    "khāi"
+   ],
+   [
+    "f",
+    "Mot à mot : je, thé, mange. Le verbe à la fin."
+   ],
+   [
+    "f",
+    "Avec vous, il ou elle, la fin change :"
+   ],
+   [
+    "z",
+    "খান",
+    "khān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "খান",
+    "khān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "খাই",
+    "khāi"
+   ],
+   [
+    "z",
+    "খান",
+    "khān"
+   ],
+   [
+    "f",
+    "Vous buvez du café ?"
+   ],
+   [
+    "z",
+    "আপনি কি কফি খান?",
+    "Āpni ki kophi khān?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি কফি খান?",
+    "Āpni ki kophi khān?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vous"
+   ],
+   [
+    "z",
+    "আপনি",
+    "āpni"
+   ],
+   [
+    "fw",
+    "petit mot de question"
+   ],
+   [
+    "z",
+    "কি",
+    "ki"
+   ],
+   [
+    "fw",
+    "café"
+   ],
+   [
+    "z",
+    "কফি",
+    "kophi"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "খান",
+    "khān"
+   ],
+   [
+    "f",
+    "À toi. Je bois du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি চা খাই।",
+    "Āmi chā khāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous buvez du café ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি কফি খান?",
+    "Āpni ki kophi khān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous buvez de l'eau ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি পানি খান?",
+    "Āpni ki pāni khān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Le thé au lait"
+   ],
+   [
+    "f",
+    "Le lait :"
+   ],
+   [
+    "z",
+    "দুধ",
+    "dudh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "দুধ",
+    "dudh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le petit souffle, à la fin du mot."
+   ],
+   [
+    "f",
+    "Nous buvons du thé au lait."
+   ],
+   [
+    "z",
+    "আমরা দুধ চা খাই।",
+    "Āmrā dudh chā khāi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমরা দুধ চা খাই।",
+    "Āmrā dudh chā khāi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "আমরা",
+    "āmrā"
+   ],
+   [
+    "fw",
+    "lait"
+   ],
+   [
+    "z",
+    "দুধ",
+    "dudh"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "চা",
+    "chā"
+   ],
+   [
+    "fw",
+    "boire"
+   ],
+   [
+    "z",
+    "খাই",
+    "khāi"
+   ],
+   [
+    "f",
+    "Lait, thé : le thé au lait, la boisson de tout le Bangladesh."
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "z",
+    "আমি কফি খাই না।",
+    "Āmi kophi khāi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি কফি খাই না।",
+    "Āmi kophi khāi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et ne pas, toujours tout à la fin."
+   ],
+   [
+    "f",
+    "À toi. Nous buvons du thé au lait."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমরা দুধ চা খাই।",
+    "Āmrā dudh chā khāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি কফি খাই না।",
+    "Āmi kophi khāi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je bois du thé au lait."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি দুধ চা খাই।",
+    "Āmi dudh chā khāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous buvez du thé au lait ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি দুধ চা খান?",
+    "Āpni ki dudh chā khān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Je veux"
+   ],
+   [
+    "f",
+    "Je veux :"
+   ],
+   [
+    "z",
+    "চাই",
+    "chāi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "চাই",
+    "chāi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute bien : le thé, et je veux, se ressemblent."
+   ],
+   [
+    "z",
+    "চা",
+    "chā"
+   ],
+   [
+    "z",
+    "চাই",
+    "chāi"
+   ],
+   [
+    "f",
+    "Je veux de l'eau."
+   ],
+   [
+    "z",
+    "আমি পানি চাই।",
+    "Āmi pāni chāi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি পানি চাই।",
+    "Āmi pāni chāi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "eau"
+   ],
+   [
+    "z",
+    "পানি",
+    "pāni"
+   ],
+   [
+    "fw",
+    "vouloir"
+   ],
+   [
+    "z",
+    "চাই",
+    "chāi"
+   ],
+   [
+    "f",
+    "Avec vous, il ou elle :"
+   ],
+   [
+    "z",
+    "চান",
+    "chān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "চান",
+    "chān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous voulez du thé ?"
+   ],
+   [
+    "z",
+    "আপনি কি চা চান?",
+    "Āpni ki chā chān?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি চা চান?",
+    "Āpni ki chā chān?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non merci, je ne veux pas de café."
+   ],
+   [
+    "z",
+    "না, ধন্যবাদ। আমি কফি চাই না।",
+    "Nā, dhonnobād. Āmi kophi chāi nā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "না, ধন্যবাদ। আমি কফি চাই না।",
+    "Nā, dhonnobād. Āmi kophi chāi nā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Non, merci. Puis : je, café, veux, ne pas."
+   ],
+   [
+    "f",
+    "À toi. Je veux de l'eau."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি পানি চাই।",
+    "Āmi pāni chāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous voulez du thé ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি চা চান?",
+    "Āpni ki chā chān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non merci, je ne veux pas de café."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "না, ধন্যবাদ। আমি কফি চাই না।",
+    "Nā, dhonnobād. Āmi kophi chāi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "S'il vous plaît"
+   ],
+   [
+    "f",
+    "Pour commander poliment, donnez :"
+   ],
+   [
+    "z",
+    "দিন",
+    "din"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "দিন",
+    "din"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est notre s'il vous plaît. On le met à la fin."
+   ],
+   [
+    "f",
+    "De l'eau, s'il vous plaît."
+   ],
+   [
+    "z",
+    "পানি দিন।",
+    "Pāni din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "পানি দিন।",
+    "Pāni din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un, pour une chose :"
+   ],
+   [
+    "z",
+    "একটা",
+    "ekṭā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "একটা",
+    "ekṭā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le petit son ta, à la fin, sert à compter les choses."
+   ],
+   [
+    "f",
+    "Un thé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "একটা চা দিন।",
+    "Ekṭā chā din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একটা চা দিন।",
+    "Ekṭā chā din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "un"
+   ],
+   [
+    "z",
+    "একটা",
+    "ekṭā"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "চা",
+    "chā"
+   ],
+   [
+    "fw",
+    "donnez"
+   ],
+   [
+    "z",
+    "দিন",
+    "din"
+   ],
+   [
+    "f",
+    "Mon ami veut un café."
+   ],
+   [
+    "z",
+    "আমার বন্ধু একটা কফি চান।",
+    "Āmār bondhu ekṭā kophi chān."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমার বন্ধু একটা কফি চান।",
+    "Āmār bondhu ekṭā kophi chān."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. De l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পানি দিন।",
+    "Pāni din."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একটা চা দিন।",
+    "Ekṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mon ami veut un café."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমার বন্ধু একটা কফি চান।",
+    "Āmār bondhu ekṭā kophi chān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Un café, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একটা কফি দিন।",
+    "Ekṭā kophi din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous voulez du café ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি কফি চান?",
+    "Āpni ki kophi chān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je veux de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "না, আমি পানি চাই।",
+    "Nā, āmi pāni chāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একটা চা দিন।",
+    "Ekṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il vient de Chittagong."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "উনি চট্টগ্রাম থেকে এসেছেন।",
+    "Uni Choṭṭogrām theke eshechhen."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous buvons du thé au lait."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমরা দুধ চা খাই।",
+    "Āmrā dudh chā khāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au marché avec Rina."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি রিনার সাথে বাজারে যাচ্ছি।",
+    "Āmi Rinār shāthe bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "De l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পানি দিন।",
+    "Pāni din."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mon ami veut un café."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমার বন্ধু একটা কফি চান।",
+    "Āmār bondhu ekṭā kophi chān."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "কেমন আছেন? আপনি কি চা চান?",
+    "Kemon āchhen? Āpni ki chā chān?"
+   ],
+   [
+    "z",
+    "হ্যাঁ, একটা দুধ চা, ধন্যবাদ।",
+    "Hyāṃ, ekṭā dudh chā, dhonnobād."
+   ],
+   [
+    "z",
+    "আর আপনার বন্ধু?",
+    "Ār āpnār bondhu?"
+   ],
+   [
+    "z",
+    "উনি চা খান না। উনি পানি চান।",
+    "Uni chā khān nā. Uni pāni chān."
+   ],
+   [
+    "z",
+    "একটা দুধ চা আর পানি দিন।",
+    "Ekṭā dudh chā ār pāni din."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "কেমন আছেন? আপনি কি চা চান?",
+    "Kemon āchhen? Āpni ki chā chān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Comment allez-vous ? Vous voulez du thé ?"
+   ],
+   [
+    "z",
+    "হ্যাঁ, একটা দুধ চা, ধন্যবাদ।",
+    "Hyāṃ, ekṭā dudh chā, dhonnobād."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, un thé au lait, merci."
+   ],
+   [
+    "z",
+    "আর আপনার বন্ধু?",
+    "Ār āpnār bondhu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et votre ami ?"
+   ],
+   [
+    "z",
+    "উনি চা খান না। উনি পানি চান।",
+    "Uni chā khān nā. Uni pāni chān."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il ne boit pas de thé. Il veut de l'eau."
+   ],
+   [
+    "z",
+    "একটা দুধ চা আর পানি দিন।",
+    "Ekṭā dudh chā ār pāni din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un thé au lait et de l'eau, s'il vous plaît."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en bengali."
+   ],
+   [
+    "f",
+    "Je bois du thé."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি চা খাই।",
+    "Āmi chā khāi."
+   ],
+   [
+    "f",
+    "Je veux de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি পানি চাই।",
+    "Āmi pāni chāi."
+   ],
+   [
+    "f",
+    "Non merci, je ne veux pas de café."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "না, ধন্যবাদ। আমি কফি চাই না।",
+    "Nā, dhonnobād. Āmi kophi chāi nā."
+   ],
+   [
+    "f",
+    "De l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "পানি দিন।",
+    "Pāni din."
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি কফি খাই না।",
+    "Āmi kophi khāi nā."
+   ],
+   [
+    "f",
+    "Mon ami veut un café."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আমার বন্ধু একটা কফি চান।",
+    "Āmār bondhu ekṭā kophi chān."
+   ],
+   [
+    "f",
+    "Voici ma femme."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ইনি আমার স্ত্রী।",
+    "Ini āmār stri."
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আমরা বাসে স্টেশনে যাচ্ছি।",
+    "Āmrā bāse sṭeshone jāchchhi."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon six."
+   ],
+   [
+    "f",
+    "Demain, la leçon sept commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-6": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon sept. C'est chaud, c'est cher."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas dire si c'est chaud ou froid, cher ou bon marché, bon ou pas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en bengali avant moi."
+   ],
+   [
+    "f",
+    "Vous voulez du thé ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি চা চান?",
+    "Āpni ki chā chān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je bois du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি চা খাই।",
+    "Āmi chā khāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একটা চা দিন।",
+    "Ekṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au marché en rickshaw."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি রিকশায় বাজারে যাচ্ছি।",
+    "Āmi rikshāy bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Voici ma femme."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ইনি আমার স্ত্রী।",
+    "Ini āmār stri."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous buvons du thé au lait."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমরা দুধ চা খাই।",
+    "Āmrā dudh chā khāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne bois pas de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি কফি খাই না।",
+    "Āmi kophi khāi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la voix qui passe par le nez."
+   ],
+   [
+    "f",
+    "La boue : sans le nez."
+   ],
+   [
+    "z",
+    "কাদা",
+    "kādā"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Pleurer : par le nez."
+   ],
+   [
+    "z",
+    "কাঁদা",
+    "kāṃdā"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si une voyelle passe par le nez, ou pas."
+   ],
+   [
+    "z",
+    "আঁকা",
+    "āṃkā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "হ্যাঁ",
+    "hyāṃ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "আকাশ",
+    "ākāsh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "z",
+    "কাঁধ",
+    "kāṃdh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "চা",
+    "chā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "z",
+    "সাঁতার",
+    "sāṃtār"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "সাত",
+    "sāt"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Chaud, froid"
+   ],
+   [
+    "f",
+    "Pour décrire, encore plus simple : pas de verbe être. On dit : le thé, chaud."
+   ],
+   [
+    "f",
+    "Chaud :"
+   ],
+   [
+    "z",
+    "গরম",
+    "gorom"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "গরম",
+    "gorom"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le thé est chaud."
+   ],
+   [
+    "z",
+    "চা গরম।",
+    "Chā gorom."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "চা গরম।",
+    "Chā gorom."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très, juste avant le mot :"
+   ],
+   [
+    "z",
+    "খুব",
+    "khub"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "খুব",
+    "khub"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le souffle, au début."
+   ],
+   [
+    "f",
+    "Le thé est très chaud."
+   ],
+   [
+    "z",
+    "চা খুব গরম।",
+    "Chā khub gorom."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "চা খুব গরম।",
+    "Chā khub gorom."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "চা",
+    "chā"
+   ],
+   [
+    "fw",
+    "très"
+   ],
+   [
+    "z",
+    "খুব",
+    "khub"
+   ],
+   [
+    "fw",
+    "chaud"
+   ],
+   [
+    "z",
+    "গরম",
+    "gorom"
+   ],
+   [
+    "f",
+    "Froid :"
+   ],
+   [
+    "z",
+    "ঠান্ডা",
+    "ṭhānḍā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ঠান্ডা",
+    "ṭhānḍā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : deux fois la langue retournée."
+   ],
+   [
+    "f",
+    "L'eau est froide."
+   ],
+   [
+    "z",
+    "পানি ঠান্ডা।",
+    "Pāni ṭhānḍā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পানি ঠান্ডা।",
+    "Pāni ṭhānḍā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "eau"
+   ],
+   [
+    "z",
+    "পানি",
+    "pāni"
+   ],
+   [
+    "fw",
+    "froid"
+   ],
+   [
+    "z",
+    "ঠান্ডা",
+    "ṭhānḍā"
+   ],
+   [
+    "f",
+    "Le café est chaud ?"
+   ],
+   [
+    "z",
+    "কফি কি গরম?",
+    "Kophi ki gorom?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "কফি কি গরম?",
+    "Kophi ki gorom?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour la question, le petit mot juste après la chose."
+   ],
+   [
+    "f",
+    "À toi. Le thé est très chaud."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "চা খুব গরম।",
+    "Chā khub gorom."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'eau est froide."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পানি ঠান্ডা।",
+    "Pāni ṭhānḍā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le café est chaud ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "কফি কি গরম?",
+    "Kophi ki gorom?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé au lait est très chaud."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দুধ চা খুব গরম।",
+    "Dudh chā khub gorom."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "C'est cher"
+   ],
+   [
+    "f",
+    "Ceci, ou c'est :"
+   ],
+   [
+    "z",
+    "এটা",
+    "eṭā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "এটা",
+    "eṭā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute la langue retournée, au milieu du mot."
+   ],
+   [
+    "f",
+    "Cher :"
+   ],
+   [
+    "z",
+    "দামি",
+    "dāmi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "দামি",
+    "dāmi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est cher."
+   ],
+   [
+    "z",
+    "এটা দামি।",
+    "Eṭā dāmi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা দামি।",
+    "Eṭā dāmi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ceci"
+   ],
+   [
+    "z",
+    "এটা",
+    "eṭā"
+   ],
+   [
+    "fw",
+    "cher"
+   ],
+   [
+    "z",
+    "দামি",
+    "dāmi"
+   ],
+   [
+    "f",
+    "Mot à mot : ceci, cher. Pas de verbe."
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "z",
+    "এটা দামি না।",
+    "Eṭā dāmi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা দামি না।",
+    "Eṭā dāmi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "ceci"
+   ],
+   [
+    "z",
+    "এটা",
+    "eṭā"
+   ],
+   [
+    "fw",
+    "cher"
+   ],
+   [
+    "z",
+    "দামি",
+    "dāmi"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "না",
+    "nā"
+   ],
+   [
+    "f",
+    "Et pour ne pas : toujours tout à la fin."
+   ],
+   [
+    "f",
+    "Bon marché :"
+   ],
+   [
+    "z",
+    "সস্তা",
+    "shostā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "সস্তা",
+    "shostā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est bon marché."
+   ],
+   [
+    "z",
+    "এটা সস্তা।",
+    "Eṭā shostā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা সস্তা।",
+    "Eṭā shostā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. C'est cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা দামি।",
+    "Eṭā dāmi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা দামি না।",
+    "Eṭā dāmi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est bon marché."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা সস্তা।",
+    "Eṭā shostā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est pas bon marché."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা সস্তা না।",
+    "Eṭā shostā nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Le repas"
+   ],
+   [
+    "f",
+    "Le repas, la nourriture :"
+   ],
+   [
+    "z",
+    "খাবার",
+    "khābār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "খাবার",
+    "khābār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il vient du verbe manger."
+   ],
+   [
+    "f",
+    "Délicieux :"
+   ],
+   [
+    "z",
+    "মজার",
+    "mojār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "মজার",
+    "mojār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le repas est délicieux."
+   ],
+   [
+    "z",
+    "খাবার খুব মজার।",
+    "Khābār khub mojār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "খাবার খুব মজার।",
+    "Khābār khub mojār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "repas"
+   ],
+   [
+    "z",
+    "খাবার",
+    "khābār"
+   ],
+   [
+    "fw",
+    "très"
+   ],
+   [
+    "z",
+    "খুব",
+    "khub"
+   ],
+   [
+    "fw",
+    "délicieux"
+   ],
+   [
+    "z",
+    "মজার",
+    "mojār"
+   ],
+   [
+    "f",
+    "Le repas n'est pas cher."
+   ],
+   [
+    "z",
+    "খাবার দামি না।",
+    "Khābār dāmi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "খাবার দামি না।",
+    "Khābār dāmi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est très bien."
+   ],
+   [
+    "z",
+    "এটা খুব ভালো।",
+    "Eṭā khub bhālo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা খুব ভালো।",
+    "Eṭā khub bhālo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Le repas est délicieux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "খাবার খুব মজার।",
+    "Khābār khub mojār."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le repas n'est pas cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "খাবার দামি না।",
+    "Khābār dāmi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est très bien."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা খুব ভালো।",
+    "Eṭā khub bhālo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le repas est très bon."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "খাবার খুব ভালো।",
+    "Khābār khub bhālo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "D'accord"
+   ],
+   [
+    "f",
+    "D'accord, un petit bloc :"
+   ],
+   [
+    "z",
+    "ঠিক আছে",
+    "ṭhik āchhe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ঠিক আছে",
+    "ṭhik āchhe"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mot à mot : juste, il y a. On l'entend partout."
+   ],
+   [
+    "f",
+    "D'accord, merci."
+   ],
+   [
+    "z",
+    "ঠিক আছে, ধন্যবাদ।",
+    "Ṭhik āchhe, dhonnobād."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ঠিক আছে, ধন্যবাদ।",
+    "Ṭhik āchhe, dhonnobād."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "d'accord"
+   ],
+   [
+    "z",
+    "ঠিক আছে",
+    "ṭhik āchhe"
+   ],
+   [
+    "fw",
+    "merci"
+   ],
+   [
+    "z",
+    "ধন্যবাদ",
+    "dhonnobād"
+   ],
+   [
+    "f",
+    "À toi. D'accord, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ঠিক আছে, ধন্যবাদ।",
+    "Ṭhik āchhe, dhonnobād."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'accord, un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ঠিক আছে, একটা চা দিন।",
+    "Ṭhik āchhe, ekṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Le café est froid ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "কফি কি ঠান্ডা?",
+    "Kophi ki ṭhānḍā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il est très chaud."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "না, খুব গরম।",
+    "Nā, khub gorom."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা দামি না।",
+    "Eṭā dāmi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un thé au lait, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একটা দুধ চা দিন।",
+    "Ekṭā dudh chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le repas est délicieux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "খাবার খুব মজার।",
+    "Khābār khub mojār."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous mangez ici ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি এখানে খান?",
+    "Āpni ki ekhāne khān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'accord, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ঠিক আছে, ধন্যবাদ।",
+    "Ṭhik āchhe, dhonnobād."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne veux pas de café."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি কফি চাই না।",
+    "Āmi kophi chāi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "খাবার কি মজার?",
+    "Khābār ki mojār?"
+   ],
+   [
+    "z",
+    "হ্যাঁ, খুব মজার। আর এটা দামি না।",
+    "Hyāṃ, khub mojār. Ār eṭā dāmi nā."
+   ],
+   [
+    "z",
+    "চা কি গরম?",
+    "Chā ki gorom?"
+   ],
+   [
+    "z",
+    "না, ঠান্ডা।",
+    "Nā, ṭhānḍā."
+   ],
+   [
+    "z",
+    "ঠিক আছে। একটা কফি দিন।",
+    "Ṭhik āchhe. Ekṭā kophi din."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "খাবার কি মজার?",
+    "Khābār ki mojār?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le repas est délicieux ?"
+   ],
+   [
+    "z",
+    "হ্যাঁ, খুব মজার। আর এটা দামি না।",
+    "Hyāṃ, khub mojār. Ār eṭā dāmi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est très bon. Et ce n'est pas cher."
+   ],
+   [
+    "z",
+    "চা কি গরম?",
+    "Chā ki gorom?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le thé est chaud ?"
+   ],
+   [
+    "z",
+    "না, ঠান্ডা।",
+    "Nā, ṭhānḍā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il est froid."
+   ],
+   [
+    "z",
+    "ঠিক আছে। একটা কফি দিন।",
+    "Ṭhik āchhe. Ekṭā kophi din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'accord. Un café, s'il vous plaît."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en bengali."
+   ],
+   [
+    "f",
+    "Le thé est très chaud."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "চা খুব গরম।",
+    "Chā khub gorom."
+   ],
+   [
+    "f",
+    "C'est cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এটা দামি।",
+    "Eṭā dāmi."
+   ],
+   [
+    "f",
+    "C'est bon marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এটা সস্তা।",
+    "Eṭā shostā."
+   ],
+   [
+    "f",
+    "C'est très bien."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এটা খুব ভালো।",
+    "Eṭā khub bhālo."
+   ],
+   [
+    "f",
+    "D'accord, merci."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ঠিক আছে, ধন্যবাদ।",
+    "Ṭhik āchhe, dhonnobād."
+   ],
+   [
+    "f",
+    "Le repas n'est pas cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "খাবার দামি না।",
+    "Khābār dāmi nā."
+   ],
+   [
+    "f",
+    "Je veux de l'eau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি পানি চাই।",
+    "Āmi pāni chāi."
+   ],
+   [
+    "f",
+    "Je vais au marché avec Rina."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আমি রিনার সাথে বাজারে যাচ্ছি।",
+    "Āmi Rinār shāthe bājāre jāchchhi."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon sept."
+   ],
+   [
+    "f",
+    "Demain, la leçon huit commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-7": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon huit. Au marché de Kawran Bazar."
+   ],
+   [
+    "f",
+    "Aujourd'hui, au marché, tu vas demander un prix, et acheter."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en bengali avant moi."
+   ],
+   [
+    "f",
+    "D'accord, merci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ঠিক আছে, ধন্যবাদ।",
+    "Ṭhik āchhe, dhonnobād."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'eau est froide."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পানি ঠান্ডা।",
+    "Pāni ṭhānḍā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est bon marché."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা সস্তা।",
+    "Eṭā shostā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Paul va à la gare avec Rina."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "পল রিনার সাথে স্টেশনে যাচ্ছেন।",
+    "Pol Rinār shāthe sṭeshone jāchchhen."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis ici."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি এখানে আছি।",
+    "Āmi ekhāne āchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux de l'eau."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি পানি চাই।",
+    "Āmi pāni chāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est très bien."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা খুব ভালো।",
+    "Eṭā khub bhālo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le souffle."
+   ],
+   [
+    "f",
+    "Le riz pas encore cuit : sans souffle."
+   ],
+   [
+    "z",
+    "চাল",
+    "chāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "L'écorce : avec un souffle."
+   ],
+   [
+    "z",
+    "ছাল",
+    "chhāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si le premier son a un souffle, ou pas."
+   ],
+   [
+    "z",
+    "খুব",
+    "khub"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "জল",
+    "jol"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "ছোট",
+    "chhoṭo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "ঘুম",
+    "ghum"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "z",
+    "গান",
+    "gān"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "দান",
+    "dān"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans souffle."
+   ],
+   [
+    "z",
+    "ছাতা",
+    "chhātā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Avec souffle."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Combien ?"
+   ],
+   [
+    "f",
+    "Pour demander un prix, le bengali dit : de ceci, prix, combien ?"
+   ],
+   [
+    "f",
+    "Le prix :"
+   ],
+   [
+    "z",
+    "দাম",
+    "dām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "দাম",
+    "dām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Combien :"
+   ],
+   [
+    "z",
+    "কত",
+    "koto"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "কত",
+    "koto"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "De ceci, avec un petit son r à la fin :"
+   ],
+   [
+    "z",
+    "এটা",
+    "eṭā"
+   ],
+   [
+    "z",
+    "এটার",
+    "eṭār"
+   ],
+   [
+    "f",
+    "Ça coûte combien ?"
+   ],
+   [
+    "z",
+    "এটার দাম কত?",
+    "Eṭār dām koto?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটার দাম কত?",
+    "Eṭār dām koto?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "de ceci"
+   ],
+   [
+    "z",
+    "এটার",
+    "eṭār"
+   ],
+   [
+    "fw",
+    "prix"
+   ],
+   [
+    "z",
+    "দাম",
+    "dām"
+   ],
+   [
+    "fw",
+    "combien"
+   ],
+   [
+    "z",
+    "কত",
+    "koto"
+   ],
+   [
+    "f",
+    "Mot à mot : de ceci, prix, combien. Pas de verbe."
+   ],
+   [
+    "f",
+    "Le taka, la monnaie du Bangladesh :"
+   ],
+   [
+    "z",
+    "টাকা",
+    "ṭākā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "টাকা",
+    "ṭākā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la langue retournée, au début."
+   ],
+   [
+    "f",
+    "Cent :"
+   ],
+   [
+    "z",
+    "একশো",
+    "eksho"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "একশো",
+    "eksho"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cent takas."
+   ],
+   [
+    "z",
+    "একশো টাকা।",
+    "Eksho ṭākā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একশো টাকা।",
+    "Eksho ṭākā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "cent"
+   ],
+   [
+    "z",
+    "একশো",
+    "eksho"
+   ],
+   [
+    "fw",
+    "takas"
+   ],
+   [
+    "z",
+    "টাকা",
+    "ṭākā"
+   ],
+   [
+    "f",
+    "À toi. Ça coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটার দাম কত?",
+    "Eṭār dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cent takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একশো টাকা।",
+    "Eksho ṭākā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cent takas ? Ce n'est pas cher."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "একশো টাকা? এটা দামি না।",
+    "Eksho ṭākā? Eṭā dāmi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Au marché"
+   ],
+   [
+    "f",
+    "Kawran Bazar, le grand marché de Dhaka :"
+   ],
+   [
+    "z",
+    "কারওয়ান বাজার",
+    "Kāroyān Bājār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "কারওয়ান বাজার",
+    "Kāroyān Bājār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À Kawran Bazar, avec le petit son de café :"
+   ],
+   [
+    "z",
+    "কারওয়ান বাজারে",
+    "Kāroyān Bājāre"
+   ],
+   [
+    "f",
+    "Je vais à Kawran Bazar."
+   ],
+   [
+    "z",
+    "আমি কারওয়ান বাজারে যাচ্ছি।",
+    "Āmi Kāroyān Bājāre jāchchhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি কারওয়ান বাজারে যাচ্ছি।",
+    "Āmi Kāroyān Bājāre jāchchhi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "La boutique :"
+   ],
+   [
+    "z",
+    "দোকান",
+    "dokān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "দোকান",
+    "dokān"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Où est la boutique ?"
+   ],
+   [
+    "z",
+    "দোকান কোথায়?",
+    "Dokān kothāy?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দোকান কোথায়?",
+    "Dokān kothāy?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La mangue :"
+   ],
+   [
+    "z",
+    "আম",
+    "ām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আম",
+    "ām"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "De la mangue, avec un petit son r :"
+   ],
+   [
+    "z",
+    "আমের",
+    "āmer"
+   ],
+   [
+    "f",
+    "La mangue coûte combien ?"
+   ],
+   [
+    "z",
+    "আমের দাম কত?",
+    "Āmer dām koto?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমের দাম কত?",
+    "Āmer dām koto?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je vais à Kawran Bazar."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি কারওয়ান বাজারে যাচ্ছি।",
+    "Āmi Kāroyān Bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La mangue coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমের দাম কত?",
+    "Āmer dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Où est la boutique ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দোকান কোথায়?",
+    "Dokān kothāy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Kawran Bazar, c'est où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "কারওয়ান বাজার কোথায়?",
+    "Kāroyān Bājār kothāy?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous allez à Kawran Bazar ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কি কারওয়ান বাজারে যাচ্ছেন?",
+    "Āpni ki Kāroyān Bājāre jāchchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "কারওয়ান বাজার",
+    "Kāroyān Bājār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "কারওয়ান বাজার",
+    "Kāroyān Bājār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Le sari"
+   ],
+   [
+    "f",
+    "Le sari, le grand voile de coton ou de soie :"
+   ],
+   [
+    "z",
+    "শাড়ি",
+    "shāṛi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "শাড়ি",
+    "shāṛi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : au milieu, la langue frappe le palais."
+   ],
+   [
+    "f",
+    "Du sari, avec le petit son r :"
+   ],
+   [
+    "z",
+    "শাড়ির",
+    "shāṛir"
+   ],
+   [
+    "f",
+    "Le sari coûte combien ?"
+   ],
+   [
+    "z",
+    "শাড়ির দাম কত?",
+    "Shāṛir dām koto?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শাড়ির দাম কত?",
+    "Shāṛir dām koto?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Beau :"
+   ],
+   [
+    "z",
+    "সুন্দর",
+    "sundor"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "সুন্দর",
+    "sundor"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le sari est beau."
+   ],
+   [
+    "z",
+    "শাড়ি সুন্দর।",
+    "Shāṛi sundor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শাড়ি সুন্দর।",
+    "Shāṛi sundor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour montrer un sari précis, on dit ce, et on colle le petit son ta à la fin, comme pour compter."
+   ],
+   [
+    "z",
+    "এই",
+    "ei"
+   ],
+   [
+    "z",
+    "শাড়িটা",
+    "shāṛiṭā"
+   ],
+   [
+    "f",
+    "Ce sari est beau."
+   ],
+   [
+    "z",
+    "এই শাড়িটা সুন্দর।",
+    "Ei shāṛiṭā sundor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এই শাড়িটা সুন্দর।",
+    "Ei shāṛiṭā sundor."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Le sari coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শাড়ির দাম কত?",
+    "Shāṛir dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce sari est beau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এই শাড়িটা সুন্দর।",
+    "Ei shāṛiṭā sundor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le sari est beau."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শাড়ি সুন্দর।",
+    "Shāṛi sundor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous voulez un sari ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি শাড়ি চান?",
+    "Āpni ki shāṛi chān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La boutique est belle."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দোকান সুন্দর।",
+    "Dokān sundor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Je prends"
+   ],
+   [
+    "f",
+    "Je prends, c'est décidé :"
+   ],
+   [
+    "z",
+    "নেব",
+    "nebo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "নেব",
+    "nebo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je prends ce sari."
+   ],
+   [
+    "z",
+    "আমি এই শাড়িটা নেব।",
+    "Āmi ei shāṛiṭā nebo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি এই শাড়িটা নেব।",
+    "Āmi ei shāṛiṭā nebo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "ce"
+   ],
+   [
+    "z",
+    "এই",
+    "ei"
+   ],
+   [
+    "fw",
+    "sari"
+   ],
+   [
+    "z",
+    "শাড়িটা",
+    "shāṛiṭā"
+   ],
+   [
+    "fw",
+    "prendre"
+   ],
+   [
+    "z",
+    "নেব",
+    "nebo"
+   ],
+   [
+    "f",
+    "Mot à mot : je, ce, sari, prendrai."
+   ],
+   [
+    "f",
+    "Je prends des mangues."
+   ],
+   [
+    "z",
+    "আমি আম নেব।",
+    "Āmi ām nebo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি আম নেব।",
+    "Āmi ām nebo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non merci, je ne prends pas."
+   ],
+   [
+    "z",
+    "না, ধন্যবাদ। আমি নেব না।",
+    "Nā, dhonnobād. Āmi nebo nā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "না, ধন্যবাদ। আমি নেব না।",
+    "Nā, dhonnobād. Āmi nebo nā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Ne pas, toujours à la fin."
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "z",
+    "এটা খুব দামি।",
+    "Eṭā khub dāmi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা খুব দামি।",
+    "Eṭā khub dāmi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je prends ce sari."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি এই শাড়িটা নেব।",
+    "Āmi ei shāṛiṭā nebo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends des mangues."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি আম নেব।",
+    "Āmi ām nebo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non merci, je ne prends pas."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "না, ধন্যবাদ। আমি নেব না।",
+    "Nā, dhonnobād. Āmi nebo nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা খুব দামি।",
+    "Eṭā khub dāmi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends un sari."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি শাড়ি নেব।",
+    "Āmi shāṛi nebo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Ça coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটার দাম কত?",
+    "Eṭār dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cent takas ? C'est cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "একশো টাকা? এটা দামি।",
+    "Eksho ṭākā? Eṭā dāmi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends des mangues."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি আম নেব।",
+    "Āmi ām nebo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux un thé au lait."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি দুধ চা চাই।",
+    "Āmi dudh chā chāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce sari est beau."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এই শাড়িটা সুন্দর।",
+    "Ei shāṛiṭā sundor."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous allez à Kawran Bazar ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কি কারওয়ান বাজারে যাচ্ছেন?",
+    "Āpni ki Kāroyān Bājāre jāchchhen?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le sari coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শাড়ির দাম কত?",
+    "Shāṛir dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা দামি না।",
+    "Eṭā dāmi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "আমের দাম কত?",
+    "Āmer dām koto?"
+   ],
+   [
+    "z",
+    "একশো টাকা।",
+    "Eksho ṭākā."
+   ],
+   [
+    "z",
+    "একশো টাকা? এটা দামি!",
+    "Eksho ṭākā? Eṭā dāmi!"
+   ],
+   [
+    "z",
+    "না, এটা দামি না। এটা সস্তা।",
+    "Nā, eṭā dāmi nā. Eṭā shostā."
+   ],
+   [
+    "z",
+    "ঠিক আছে, আমি আম নেব।",
+    "Ṭhik āchhe, āmi ām nebo."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "আমের দাম কত?",
+    "Āmer dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La mangue coûte combien ?"
+   ],
+   [
+    "z",
+    "একশো টাকা।",
+    "Eksho ṭākā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cent takas."
+   ],
+   [
+    "z",
+    "একশো টাকা? এটা দামি!",
+    "Eksho ṭākā? Eṭā dāmi!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cent takas ? C'est cher !"
+   ],
+   [
+    "z",
+    "না, এটা দামি না। এটা সস্তা।",
+    "Nā, eṭā dāmi nā. Eṭā shostā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas cher. C'est bon marché."
+   ],
+   [
+    "z",
+    "ঠিক আছে, আমি আম নেব।",
+    "Ṭhik āchhe, āmi ām nebo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'accord, je prends des mangues."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en bengali."
+   ],
+   [
+    "f",
+    "Ça coûte combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এটার দাম কত?",
+    "Eṭār dām koto?"
+   ],
+   [
+    "f",
+    "Le sari coûte combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "শাড়ির দাম কত?",
+    "Shāṛir dām koto?"
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এটা খুব দামি।",
+    "Eṭā khub dāmi."
+   ],
+   [
+    "f",
+    "Je prends des mangues."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি আম নেব।",
+    "Āmi ām nebo."
+   ],
+   [
+    "f",
+    "Ce sari est beau."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "এই শাড়িটা সুন্দর।",
+    "Ei shāṛiṭā sundor."
+   ],
+   [
+    "f",
+    "Non merci, je ne prends pas."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "না, ধন্যবাদ। আমি নেব না।",
+    "Nā, dhonnobād. Āmi nebo nā."
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এটা দামি না।",
+    "Eṭā dāmi nā."
+   ],
+   [
+    "f",
+    "Nous buvons du thé au lait."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমরা দুধ চা খাই।",
+    "Āmrā dudh chā khāi."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon huit."
+   ],
+   [
+    "f",
+    "Demain, la leçon neuf commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-8": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon neuf. Compter : deux thés et trois singaras."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas compter jusqu'à cinq, payer en takas, et commander pour plusieurs."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en bengali avant moi."
+   ],
+   [
+    "f",
+    "Non merci, je ne prends pas."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "না, ধন্যবাদ। আমি নেব না।",
+    "Nā, dhonnobād. Āmi nebo nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le sari coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শাড়ির দাম কত?",
+    "Shāṛir dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La mangue coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমের দাম কত?",
+    "Āmer dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je bois du thé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি চা খাই।",
+    "Āmi chā khāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous venez d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আপনি কোথা থেকে এসেছেন?",
+    "Āpni kothā theke eshechhen?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ce n'est pas cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা দামি না।",
+    "Eṭā dāmi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à Kawran Bazar."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি কারওয়ান বাজারে যাচ্ছি।",
+    "Āmi Kāroyān Bājāre jāchchhi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la langue retournée."
+   ],
+   [
+    "f",
+    "La note de musique : la langue contre les dents."
+   ],
+   [
+    "z",
+    "তান",
+    "tān"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le geste de tirer : la langue retournée."
+   ],
+   [
+    "z",
+    "টান",
+    "ṭān"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si le premier son se dit la langue retournée, ou contre les dents."
+   ],
+   [
+    "z",
+    "টেবিল",
+    "ṭebil"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "ডাক",
+    "ḍāk"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "দশ",
+    "dosh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "দুধ",
+    "dudh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "টিকিট",
+    "ṭikiṭ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "তেল",
+    "tel"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Contre les dents."
+   ],
+   [
+    "z",
+    "ঠিক",
+    "ṭhik"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Deux, trois, quatre, cinq"
+   ],
+   [
+    "f",
+    "Deux :"
+   ],
+   [
+    "z",
+    "দুই",
+    "dui"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "দুই",
+    "dui"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Trois :"
+   ],
+   [
+    "z",
+    "তিন",
+    "tin"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "তিন",
+    "tin"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Quatre :"
+   ],
+   [
+    "z",
+    "চার",
+    "chār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "চার",
+    "chār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cinq :"
+   ],
+   [
+    "z",
+    "পাঁচ",
+    "pāṃch"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "পাঁচ",
+    "pāṃch"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la voix passe par le nez."
+   ],
+   [
+    "f",
+    "Pour un prix en takas, le nombre reste tout seul."
+   ],
+   [
+    "f",
+    "Deux takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দুই টাকা।",
+    "Dui ṭākā."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Trois takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "তিন টাকা।",
+    "Tin ṭākā."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Quatre takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "চার টাকা।",
+    "Chār ṭākā."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cinq takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পাঁচ টাকা।",
+    "Pāṃch ṭākā."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Mais pour compter des choses, on colle le petit son ta au nombre, comme dans un, que tu connais déjà."
+   ],
+   [
+    "z",
+    "একটা",
+    "ekṭā"
+   ],
+   [
+    "z",
+    "দুইটা",
+    "duiṭā"
+   ],
+   [
+    "z",
+    "তিনটা",
+    "tinṭā"
+   ],
+   [
+    "f",
+    "Deux thés, s'il vous plaît."
+   ],
+   [
+    "z",
+    "দুইটা চা দিন।",
+    "Duiṭā chā din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দুইটা চা দিন।",
+    "Duiṭā chā din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "deux"
+   ],
+   [
+    "z",
+    "দুইটা",
+    "duiṭā"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "চা",
+    "chā"
+   ],
+   [
+    "fw",
+    "donnez"
+   ],
+   [
+    "z",
+    "দিন",
+    "din"
+   ],
+   [
+    "f",
+    "À toi. Deux thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দুইটা চা দিন।",
+    "Duiṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Trois thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "তিনটা চা দিন।",
+    "Tinṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quatre cafés, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "চারটা কফি দিন।",
+    "Chārṭā kophi din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পাঁচটা চা দিন।",
+    "Pāṃchṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দুই টাকা।",
+    "Dui ṭākā."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "চার",
+    "chār"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Les singaras"
+   ],
+   [
+    "f",
+    "Le singara, le petit chausson épicé de Dhaka :"
+   ],
+   [
+    "z",
+    "শিঙাড়া",
+    "shingāṛā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "শিঙাড়া",
+    "shingāṛā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : au milieu, la langue frappe le palais."
+   ],
+   [
+    "f",
+    "Trois singaras, s'il vous plaît."
+   ],
+   [
+    "z",
+    "তিনটা শিঙাড়া দিন।",
+    "Tinṭā shingāṛā din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "তিনটা শিঙাড়া দিন।",
+    "Tinṭā shingāṛā din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "trois"
+   ],
+   [
+    "z",
+    "তিনটা",
+    "tinṭā"
+   ],
+   [
+    "fw",
+    "singara"
+   ],
+   [
+    "z",
+    "শিঙাড়া",
+    "shingāṛā"
+   ],
+   [
+    "fw",
+    "donnez"
+   ],
+   [
+    "z",
+    "দিন",
+    "din"
+   ],
+   [
+    "f",
+    "Du singara, avec le petit son r :"
+   ],
+   [
+    "z",
+    "শিঙাড়ার",
+    "shingāṛār"
+   ],
+   [
+    "f",
+    "Un singara coûte combien ?"
+   ],
+   [
+    "z",
+    "একটা শিঙাড়ার দাম কত?",
+    "Ekṭā shingāṛār dām koto?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একটা শিঙাড়ার দাম কত?",
+    "Ekṭā shingāṛār dām koto?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Deux thés et quatre singaras."
+   ],
+   [
+    "z",
+    "দুইটা চা আর চারটা শিঙাড়া।",
+    "Duiṭā chā ār chārṭā shingāṛā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "দুইটা চা আর চারটা শিঙাড়া।",
+    "Duiṭā chā ār chārṭā shingāṛā."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Trois singaras, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "তিনটা শিঙাড়া দিন।",
+    "Tinṭā shingāṛā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un singara coûte combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "একটা শিঙাড়ার দাম কত?",
+    "Ekṭā shingāṛār dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux thés et quatre singaras."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "দুইটা চা আর চারটা শিঙাড়া।",
+    "Duiṭā chā ār chārṭā shingāṛā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Trois takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "তিন টাকা।",
+    "Tin ṭākā."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Dix, vingt, cinquante"
+   ],
+   [
+    "f",
+    "Dix :"
+   ],
+   [
+    "z",
+    "দশ",
+    "dosh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "দশ",
+    "dosh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Dix takas."
+   ],
+   [
+    "z",
+    "দশ টাকা।",
+    "Dosh ṭākā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "দশ টাকা।",
+    "Dosh ṭākā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vingt :"
+   ],
+   [
+    "z",
+    "বিশ",
+    "bish"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "বিশ",
+    "bish"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vingt takas, s'il vous plaît."
+   ],
+   [
+    "z",
+    "বিশ টাকা দিন।",
+    "Bish ṭākā din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "বিশ টাকা দিন।",
+    "Bish ṭākā din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Cinquante :"
+   ],
+   [
+    "z",
+    "পঞ্চাশ",
+    "ponchāsh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "পঞ্চাশ",
+    "ponchāsh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Cinquante takas."
+   ],
+   [
+    "z",
+    "পঞ্চাশ টাকা।",
+    "Ponchāsh ṭākā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পঞ্চাশ টাকা।",
+    "Ponchāsh ṭākā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Seulement :"
+   ],
+   [
+    "z",
+    "শুধু",
+    "shudhu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "শুধু",
+    "shudhu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le souffle, au milieu."
+   ],
+   [
+    "f",
+    "Seulement cinq takas ?"
+   ],
+   [
+    "z",
+    "শুধু পাঁচ টাকা?",
+    "Shudhu pāṃch ṭākā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শুধু পাঁচ টাকা?",
+    "Shudhu pāṃch ṭākā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Dix takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দশ টাকা।",
+    "Dosh ṭākā."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vingt takas, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "বিশ টাকা দিন।",
+    "Bish ṭākā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinquante takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পঞ্চাশ টাকা।",
+    "Ponchāsh ṭākā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Seulement cinq takas ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শুধু পাঁচ টাকা?",
+    "Shudhu pāṃch ṭākā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Seulement dix takas ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শুধু দশ টাকা?",
+    "Shudhu dosh ṭākā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quatre takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "চার টাকা।",
+    "Chār ṭākā."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Je prends deux mangues"
+   ],
+   [
+    "f",
+    "Je prends deux mangues."
+   ],
+   [
+    "z",
+    "আমি দুইটা আম নেব।",
+    "Āmi duiṭā ām nebo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি দুইটা আম নেব।",
+    "Āmi duiṭā ām nebo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je prends deux mangues."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি দুইটা আম নেব।",
+    "Āmi duiṭā ām nebo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends trois mangues."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি তিনটা আম নেব।",
+    "Āmi tinṭā ām nebo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends quatre singaras."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি চারটা শিঙাড়া নেব।",
+    "Āmi chārṭā shingāṛā nebo."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Seulement deux takas ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শুধু দুই টাকা?",
+    "Shudhu dui ṭākā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Deux takas ? C'est bon marché !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "দুই টাকা? এটা সস্তা!",
+    "Dui ṭākā? Eṭā shostā!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Trois singaras, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "তিনটা শিঙাড়া দিন।",
+    "Tinṭā shingāṛā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le sari coûte combien ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শাড়ির দাম কত?",
+    "Shāṛir dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux thés et quatre singaras."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "দুইটা চা আর চারটা শিঙাড়া।",
+    "Duiṭā chā ār chārṭā shingāṛā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Trois takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "তিন টাকা।",
+    "Tin ṭākā."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Seulement cinq takas ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "শুধু পাঁচ টাকা?",
+    "Shudhu pāṃch ṭākā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinq thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পাঁচটা চা দিন।",
+    "Pāṃchṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un singara coûte combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "একটা শিঙাড়ার দাম কত?",
+    "Ekṭā shingāṛār dām koto?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "তিনটা চা আর চারটা শিঙাড়া দিন।",
+    "Tinṭā chā ār chārṭā shingāṛā din."
+   ],
+   [
+    "z",
+    "পঞ্চাশ টাকা।",
+    "Ponchāsh ṭākā."
+   ],
+   [
+    "z",
+    "শুধু পঞ্চাশ টাকা? এটা সস্তা!",
+    "Shudhu ponchāsh ṭākā? Eṭā shostā!"
+   ],
+   [
+    "z",
+    "হ্যাঁ। একটা শিঙাড়ার দাম পাঁচ টাকা।",
+    "Hyāṃ. Ekṭā shingāṛār dām pāṃch ṭākā."
+   ],
+   [
+    "z",
+    "ঠিক আছে, ধন্যবাদ!",
+    "Ṭhik āchhe, dhonnobād!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "তিনটা চা আর চারটা শিঙাড়া দিন।",
+    "Tinṭā chā ār chārṭā shingāṛā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Trois thés et quatre singaras, s'il vous plaît."
+   ],
+   [
+    "z",
+    "পঞ্চাশ টাকা।",
+    "Ponchāsh ṭākā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinquante takas."
+   ],
+   [
+    "z",
+    "শুধু পঞ্চাশ টাকা? এটা সস্তা!",
+    "Shudhu ponchāsh ṭākā? Eṭā shostā!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Seulement cinquante takas ? C'est bon marché !"
+   ],
+   [
+    "z",
+    "হ্যাঁ। একটা শিঙাড়ার দাম পাঁচ টাকা।",
+    "Hyāṃ. Ekṭā shingāṛār dām pāṃch ṭākā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. Un singara coûte cinq takas."
+   ],
+   [
+    "z",
+    "ঠিক আছে, ধন্যবাদ!",
+    "Ṭhik āchhe, dhonnobād!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "D'accord, merci !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en bengali."
+   ],
+   [
+    "f",
+    "Deux thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "দুইটা চা দিন।",
+    "Duiṭā chā din."
+   ],
+   [
+    "f",
+    "Un singara coûte combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "একটা শিঙাড়ার দাম কত?",
+    "Ekṭā shingāṛār dām koto?"
+   ],
+   [
+    "f",
+    "Deux thés et quatre singaras."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "দুইটা চা আর চারটা শিঙাড়া।",
+    "Duiṭā chā ār chārṭā shingāṛā."
+   ],
+   [
+    "f",
+    "Cinquante takas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "পঞ্চাশ টাকা।",
+    "Ponchāsh ṭākā."
+   ],
+   [
+    "f",
+    "Je prends deux mangues."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি দুইটা আম নেব।",
+    "Āmi duiṭā ām nebo."
+   ],
+   [
+    "f",
+    "Cinq thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "পাঁচটা চা দিন।",
+    "Pāṃchṭā chā din."
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এটা খুব দামি।",
+    "Eṭā khub dāmi."
+   ],
+   [
+    "f",
+    "C'est très bien."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "এটা খুব ভালো।",
+    "Eṭā khub bhālo."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon neuf."
+   ],
+   [
+    "f",
+    "Demain, la leçon dix commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-9": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon dix. Riz et poisson au restaurant."
+   ],
+   [
+    "f",
+    "Aujourd'hui, au restaurant, tu vas commander un repas bengali, et demander l'addition."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en bengali avant moi."
+   ],
+   [
+    "f",
+    "Deux thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দুইটা চা দিন।",
+    "Duiṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Dix takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দশ টাকা।",
+    "Dosh ṭākā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Cinquante takas."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পঞ্চাশ টাকা।",
+    "Ponchāsh ṭākā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "L'eau est froide."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পানি ঠান্ডা।",
+    "Pāni ṭhānḍā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "উনি প্যারিসে থাকেন।",
+    "Uni Pyārise thāken."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est très cher."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "এটা খুব দামি।",
+    "Eṭā khub dāmi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends deux mangues."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি দুইটা আম নেব।",
+    "Āmi duiṭā ām nebo."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la voix qui passe par le nez."
+   ],
+   [
+    "f",
+    "L'obstacle : sans le nez."
+   ],
+   [
+    "z",
+    "বাধা",
+    "bādhā"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Attaché : par le nez."
+   ],
+   [
+    "z",
+    "বাঁধা",
+    "bāṃdhā"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si une voyelle passe par le nez, ou pas."
+   ],
+   [
+    "z",
+    "সাঁতার",
+    "sāṃtār"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "চাঁদ",
+    "chāṃd"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "কাটা",
+    "kāṭā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "z",
+    "বাঁশ",
+    "bāṃsh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "আঁকা",
+    "āṃkā"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Par le nez."
+   ],
+   [
+    "z",
+    "আকাশ",
+    "ākāsh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "z",
+    "সাত",
+    "sāt"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Sans le nez."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Riz, dal et poisson"
+   ],
+   [
+    "f",
+    "Le riz cuit :"
+   ],
+   [
+    "z",
+    "ভাত",
+    "bhāt"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ভাত",
+    "bhāt"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le souffle, au début."
+   ],
+   [
+    "f",
+    "Le dal, le plat de lentilles :"
+   ],
+   [
+    "z",
+    "ডাল",
+    "ḍāl"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ডাল",
+    "ḍāl"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : la langue retournée."
+   ],
+   [
+    "f",
+    "Je mange du riz et du dal."
+   ],
+   [
+    "z",
+    "আমি ভাত আর ডাল খাই।",
+    "Āmi bhāt ār ḍāl khāi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি ভাত আর ডাল খাই।",
+    "Āmi bhāt ār ḍāl khāi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "riz"
+   ],
+   [
+    "z",
+    "ভাত",
+    "bhāt"
+   ],
+   [
+    "fw",
+    "et"
+   ],
+   [
+    "z",
+    "আর",
+    "ār"
+   ],
+   [
+    "fw",
+    "dal"
+   ],
+   [
+    "z",
+    "ডাল",
+    "ḍāl"
+   ],
+   [
+    "fw",
+    "manger"
+   ],
+   [
+    "z",
+    "খাই",
+    "khāi"
+   ],
+   [
+    "f",
+    "Le poisson :"
+   ],
+   [
+    "z",
+    "মাছ",
+    "māchh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "মাছ",
+    "māchh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au Bangladesh, on mange du riz et du poisson tous les jours."
+   ],
+   [
+    "f",
+    "Du poisson, s'il vous plaît."
+   ],
+   [
+    "z",
+    "মাছ দিন।",
+    "Māchh din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "মাছ দিন।",
+    "Māchh din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du riz et du poisson, s'il vous plaît."
+   ],
+   [
+    "z",
+    "ভাত আর মাছ দিন।",
+    "Bhāt ār māchh din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ভাত আর মাছ দিন।",
+    "Bhāt ār māchh din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous mangez du poisson ?"
+   ],
+   [
+    "z",
+    "আপনি কি মাছ খান?",
+    "Āpni ki māchh khān?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি মাছ খান?",
+    "Āpni ki māchh khān?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je mange du riz et du dal."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি ভাত আর ডাল খাই।",
+    "Āmi bhāt ār ḍāl khāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Du poisson, s'il vous plaît."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "মাছ দিন।",
+    "Māchh din."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Du riz et du poisson, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ভাত আর মাছ দিন।",
+    "Bhāt ār māchh din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous mangez du poisson ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি মাছ খান?",
+    "Āpni ki māchh khān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Épicé"
+   ],
+   [
+    "f",
+    "Épicé, ou le piment :"
+   ],
+   [
+    "z",
+    "ঝাল",
+    "jhāl"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ঝাল",
+    "jhāl"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le souffle, au début."
+   ],
+   [
+    "f",
+    "Je ne mange pas épicé."
+   ],
+   [
+    "z",
+    "আমি ঝাল খাই না।",
+    "Āmi jhāl khāi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি ঝাল খাই না।",
+    "Āmi jhāl khāi nā."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "আমি",
+    "āmi"
+   ],
+   [
+    "fw",
+    "épicé"
+   ],
+   [
+    "z",
+    "ঝাল",
+    "jhāl"
+   ],
+   [
+    "fw",
+    "manger"
+   ],
+   [
+    "z",
+    "খাই",
+    "khāi"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "না",
+    "nā"
+   ],
+   [
+    "f",
+    "Les légumes :"
+   ],
+   [
+    "z",
+    "সবজি",
+    "shobji"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "সবজি",
+    "shobji"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Les légumes sont épicés ?"
+   ],
+   [
+    "z",
+    "সবজি কি ঝাল?",
+    "Shobji ki jhāl?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "সবজি কি ঝাল?",
+    "Shobji ki jhāl?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je ne mange pas épicé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আমি ঝাল খাই না।",
+    "Āmi jhāl khāi nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Les légumes sont épicés ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "সবজি কি ঝাল?",
+    "Shobji ki jhāl?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le dal est très épicé."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ডাল খুব ঝাল।",
+    "Ḍāl khub jhāl."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous mangez des légumes ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি সবজি খান?",
+    "Āpni ki shobji khān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Encore, un peu"
+   ],
+   [
+    "f",
+    "Encore un, pour une chose :"
+   ],
+   [
+    "z",
+    "আরেকটা",
+    "ārekṭā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আরেকটা",
+    "ārekṭā"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On y entend un, à la fin."
+   ],
+   [
+    "f",
+    "Encore un thé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "আরেকটা চা দিন।",
+    "Ārekṭā chā din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আরেকটা চা দিন।",
+    "Ārekṭā chā din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "encore un"
+   ],
+   [
+    "z",
+    "আরেকটা",
+    "ārekṭā"
+   ],
+   [
+    "fw",
+    "thé"
+   ],
+   [
+    "z",
+    "চা",
+    "chā"
+   ],
+   [
+    "fw",
+    "donnez"
+   ],
+   [
+    "z",
+    "দিন",
+    "din"
+   ],
+   [
+    "f",
+    "Un peu :"
+   ],
+   [
+    "z",
+    "একটু",
+    "ekṭu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "একটু",
+    "ekṭu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un peu de légumes, s'il vous plaît."
+   ],
+   [
+    "z",
+    "একটু সবজি দিন।",
+    "Ekṭu shobji din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একটু সবজি দিন।",
+    "Ekṭu shobji din."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "un peu"
+   ],
+   [
+    "z",
+    "একটু",
+    "ekṭu"
+   ],
+   [
+    "fw",
+    "légumes"
+   ],
+   [
+    "z",
+    "সবজি",
+    "shobji"
+   ],
+   [
+    "fw",
+    "donnez"
+   ],
+   [
+    "z",
+    "দিন",
+    "din"
+   ],
+   [
+    "f",
+    "Le dal est délicieux."
+   ],
+   [
+    "z",
+    "ডাল খুব মজার।",
+    "Ḍāl khub mojār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ডাল খুব মজার।",
+    "Ḍāl khub mojār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Encore un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আরেকটা চা দিন।",
+    "Ārekṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un peu de légumes, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একটু সবজি দিন।",
+    "Ekṭu shobji din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le dal est délicieux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ডাল খুব মজার।",
+    "Ḍāl khub mojār."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un peu de riz, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "একটু ভাত দিন।",
+    "Ekṭu bhāt din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "L'addition"
+   ],
+   [
+    "f",
+    "Apportez, poliment :"
+   ],
+   [
+    "z",
+    "আনুন",
+    "ānun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "আনুন",
+    "ānun"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comme donnez, il se met à la fin."
+   ],
+   [
+    "f",
+    "L'addition, un mot venu de l'anglais :"
+   ],
+   [
+    "z",
+    "বিল",
+    "bil"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "বিল",
+    "bil"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "z",
+    "বিল আনুন।",
+    "Bil ānun."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "বিল আনুন।",
+    "Bil ānun."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "addition"
+   ],
+   [
+    "z",
+    "বিল",
+    "bil"
+   ],
+   [
+    "fw",
+    "apportez"
+   ],
+   [
+    "z",
+    "আনুন",
+    "ānun"
+   ],
+   [
+    "f",
+    "Apportez de l'eau, s'il vous plaît."
+   ],
+   [
+    "z",
+    "পানি আনুন।",
+    "Pāni ānun."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পানি আনুন।",
+    "Pāni ānun."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "বিল আনুন।",
+    "Bil ānun."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Apportez de l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পানি আনুন।",
+    "Pāni ānun."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Apportez du thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "চা আনুন।",
+    "Chā ānun."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous mangez épicé ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আপনি কি ঝাল খান?",
+    "Āpni ki jhāl khān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, un peu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "হ্যাঁ, একটু।",
+    "Hyāṃ, ekṭu."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Du riz et du poisson, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "ভাত আর মাছ দিন।",
+    "Bhāt ār māchh din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Deux thés, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "দুইটা চা দিন।",
+    "Duiṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Encore un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "আরেকটা চা দিন।",
+    "Ārekṭā chā din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le repas est délicieux."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "খাবার খুব মজার।",
+    "Khābār khub mojār."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Apportez de l'eau, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "পানি আনুন।",
+    "Pāni ānun."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je mange du riz et du dal."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আমি ভাত আর ডাল খাই।",
+    "Āmi bhāt ār ḍāl khāi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "আপনি কি ভাত আর মাছ চান?",
+    "Āpni ki bhāt ār māchh chān?"
+   ],
+   [
+    "z",
+    "হ্যাঁ, আর একটু ডাল দিন।",
+    "Hyāṃ, ār ekṭu ḍāl din."
+   ],
+   [
+    "z",
+    "ডাল কি ঝাল?",
+    "Ḍāl ki jhāl?"
+   ],
+   [
+    "z",
+    "না, ঝাল না।",
+    "Nā, jhāl nā."
+   ],
+   [
+    "z",
+    "খুব ভালো। আরেকটা চা আর বিল আনুন।",
+    "Khub bhālo. Ārekṭā chā ār bil ānun."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "আপনি কি ভাত আর মাছ চান?",
+    "Āpni ki bhāt ār māchh chān?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous voulez du riz et du poisson ?"
+   ],
+   [
+    "z",
+    "হ্যাঁ, আর একটু ডাল দিন।",
+    "Hyāṃ, ār ekṭu ḍāl din."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, et un peu de dal, s'il vous plaît."
+   ],
+   [
+    "z",
+    "ডাল কি ঝাল?",
+    "Ḍāl ki jhāl?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le dal est épicé ?"
+   ],
+   [
+    "z",
+    "না, ঝাল না।",
+    "Nā, jhāl nā."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas épicé."
+   ],
+   [
+    "z",
+    "খুব ভালো। আরেকটা চা আর বিল আনুন।",
+    "Khub bhālo. Ārekṭā chā ār bil ānun."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Encore un thé, et l'addition, s'il vous plaît."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en bengali."
+   ],
+   [
+    "f",
+    "Je mange du riz et du dal."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "আমি ভাত আর ডাল খাই।",
+    "Āmi bhāt ār ḍāl khāi."
+   ],
+   [
+    "f",
+    "Du riz et du poisson, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "ভাত আর মাছ দিন।",
+    "Bhāt ār māchh din."
+   ],
+   [
+    "f",
+    "L'addition, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "বিল আনুন।",
+    "Bil ānun."
+   ],
+   [
+    "f",
+    "Vous mangez du poisson ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আপনি কি মাছ খান?",
+    "Āpni ki māchh khān?"
+   ],
+   [
+    "f",
+    "Encore un thé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "আরেকটা চা দিন।",
+    "Ārekṭā chā din."
+   ],
+   [
+    "f",
+    "Un peu de légumes, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "একটু সবজি দিন।",
+    "Ekṭu shobji din."
+   ],
+   [
+    "f",
+    "Vingt takas, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "বিশ টাকা দিন।",
+    "Bish ṭākā din."
+   ],
+   [
+    "f",
+    "Je vais à Kawran Bazar."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "আমি কারওয়ান বাজারে যাচ্ছি।",
+    "Āmi Kāroyān Bājāre jāchchhi."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon dix."
+   ],
+   [
+    "f",
+    "Demain, la leçon onze commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
   ]
  },
  "vocab": {
@@ -21493,6 +28277,166 @@
     "fr": "aller",
     "tgt": "যাচ্ছি",
     "ro": "jāchchhi"
+   }
+  ],
+  "0-0-5": [
+   {
+    "fr": "le thé",
+    "tgt": "চা",
+    "ro": "chā"
+   },
+   {
+    "fr": "le café",
+    "tgt": "কফি",
+    "ro": "kophi"
+   },
+   {
+    "fr": "l'eau",
+    "tgt": "পানি",
+    "ro": "pāni"
+   },
+   {
+    "fr": "manger ou boire",
+    "tgt": "খাই",
+    "ro": "khāi"
+   },
+   {
+    "fr": "manger ou boire",
+    "tgt": "খান",
+    "ro": "khān"
+   },
+   {
+    "fr": "vouloir",
+    "tgt": "চাই",
+    "ro": "chāi"
+   }
+  ],
+  "0-0-6": [
+   {
+    "fr": "chaud",
+    "tgt": "গরম",
+    "ro": "gorom"
+   },
+   {
+    "fr": "froid",
+    "tgt": "ঠান্ডা",
+    "ro": "ṭhānḍā"
+   },
+   {
+    "fr": "cher",
+    "tgt": "দামি",
+    "ro": "dāmi"
+   },
+   {
+    "fr": "bon marché",
+    "tgt": "সস্তা",
+    "ro": "shostā"
+   },
+   {
+    "fr": "le repas",
+    "tgt": "খাবার",
+    "ro": "khābār"
+   },
+   {
+    "fr": "délicieux",
+    "tgt": "মজার",
+    "ro": "mojār"
+   }
+  ],
+  "0-0-7": [
+   {
+    "fr": "le prix",
+    "tgt": "দাম",
+    "ro": "dām"
+   },
+   {
+    "fr": "takas",
+    "tgt": "টাকা",
+    "ro": "ṭākā"
+   },
+   {
+    "fr": "cent",
+    "tgt": "একশো",
+    "ro": "eksho"
+   },
+   {
+    "fr": "je prends",
+    "tgt": "নেব",
+    "ro": "nebo"
+   },
+   {
+    "fr": "le sari",
+    "tgt": "শাড়ি",
+    "ro": "shāṛi"
+   },
+   {
+    "fr": "la mangue",
+    "tgt": "আম",
+    "ro": "ām"
+   }
+  ],
+  "0-0-8": [
+   {
+    "fr": "deux",
+    "tgt": "দুই",
+    "ro": "dui"
+   },
+   {
+    "fr": "trois",
+    "tgt": "তিন",
+    "ro": "tin"
+   },
+   {
+    "fr": "quatre",
+    "tgt": "চার",
+    "ro": "chār"
+   },
+   {
+    "fr": "cinq",
+    "tgt": "পাঁচ",
+    "ro": "pāṃch"
+   },
+   {
+    "fr": "dix",
+    "tgt": "দশ",
+    "ro": "dosh"
+   },
+   {
+    "fr": "vingt",
+    "tgt": "বিশ",
+    "ro": "bish"
+   }
+  ],
+  "0-0-9": [
+   {
+    "fr": "le riz",
+    "tgt": "ভাত",
+    "ro": "bhāt"
+   },
+   {
+    "fr": "le dal",
+    "tgt": "ডাল",
+    "ro": "ḍāl"
+   },
+   {
+    "fr": "le poisson",
+    "tgt": "মাছ",
+    "ro": "māchh"
+   },
+   {
+    "fr": "épicé",
+    "tgt": "ঝাল",
+    "ro": "jhāl"
+   },
+   {
+    "fr": "l'addition",
+    "tgt": "বিল",
+    "ro": "bil"
+   },
+   {
+    "fr": "apportez",
+    "tgt": "আনুন",
+    "ro": "ānun"
    }
   ]
  }
