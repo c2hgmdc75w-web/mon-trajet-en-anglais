@@ -43,7 +43,7 @@ Script écrit par `ta_m1_gen.js` à partir de `ta_m1_plan.js` et `ta_m1_lecons.j
 - *(silence 3,0 s)*
 - **FR** — C'est petit, mais c'est bien.
 - *(silence 6,0 s)*
-- **தமிழ்** — சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.  *(Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.)*
+- **தமிழ்** — சிறியதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.  *(Chiṛiyadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.)*
 - *(silence 3,0 s)*
 - **FR** — Très bien. Tu n'as rien oublié.
 

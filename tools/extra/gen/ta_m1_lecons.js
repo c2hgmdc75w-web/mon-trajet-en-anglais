@@ -668,7 +668,7 @@ module.exports = [
        ['M', 9],
        ['d', 6, 7, 9] ] },
      { t: 'Petit, grand', s: [
-       ['w', 'சின்னதாக', 'Petit :'],
+       ['w', 'சிறியதாக', 'Petit :'],
        ['M', 1],
        ['w', 'பெரியதாக', 'Grand :'],
        ['M', 2],
@@ -679,7 +679,7 @@ module.exports = [
        ['M', 8],
        ['d', 5, 8] ] },
    ],
-   mix: [['La chambre est très petite.', 'அறை மிகவும் சின்னதாக இருக்கிறது.'], ['Le parc est calme, mais il est loin.', 'பூங்கா அமைதியாக இருக்கிறது, ஆனால் தூரம்.'], 3,
+   mix: [['La chambre est très petite.', 'அறை மிகவும் சிறியதாக இருக்கிறது.'], ['Le parc est calme, mais il est loin.', 'பூங்கா அமைதியாக இருக்கிறது, ஆனால் தூரம்.'], 3,
      ["C'est cher, mais c'est beau.", 'விலை அதிகம், ஆனால் அழகாக இருக்கிறது.'], 6, 0, ['La rue est très calme.', 'தெரு மிகவும் அமைதியாக இருக்கிறது.']],
    conv: [4, ['Oui, et il y a trop de bruit.', 'ஆமாம், சத்தம் அதிகமாக இருக்கிறது.'], ['Allons au parc. Le parc est calme.', 'பூங்காவுக்குப் போகலாம். பூங்கா அமைதியாக இருக்கிறது.'],
      ['Le parc est loin ?', 'பூங்கா தூரமா?'], ["Non, ce n'est pas loin.", 'இல்லை, தூரம் இல்லை.']] },

@@ -5,7 +5,7 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 La partie 3 (Oreille) est écrite par `oreille_ta.js`.
 Script écrit par `ta_m1_gen.js` à partir de `ta_m1_plan.js` et `ta_m1_lecons.js` : on corrige la description, puis on relance le générateur.
 
-**Contenu de la leçon :** 8 éléments nouveaux (அதிகமாக, ஆனால், சின்னதாக, பெரியதாக, கூட்டம், சத்தம், அமைதியாக, தெரு).
+**Contenu de la leçon :** 8 éléments nouveaux (அதிகமாக, ஆனால், சிறியதாக, பெரியதாக, கூட்டம், சத்தம், அமைதியாக, தெரு).
 **Verbe à la fin, petites fins collées au nom, un seul niveau de politesse (நீங்கள்).** Tamoul standard, celui que lit la voix de l'iPhone.
 **Production :** l'élève essaie de dire la réponse en tamoul *avant* la voix, tout au long de la leçon.
 
@@ -175,17 +175,17 @@ Script écrit par `ta_m1_gen.js` à partir de `ta_m1_plan.js` et `ta_m1_lecons.j
 - **தமிழ்** — பூங்கா மிகவும் அமைதியாக இருக்கிறது.  *(Pūngā migavum amaidiyāga irukkiṛadu.)*
 - *(silence 4,0 s)*
 
-## 6. Petit, grand — ≈ 1 min 20 s
+## 6. Petit, grand — ≈ 1 min 25 s
 
 - **FR** — Petit :
-- **தமிழ்** — சின்னதாக  *(chiṉṉadāga)*
+- **தமிழ்** — சிறியதாக  *(chiṛiyadāga)*
 - *(silence 2,5 s)*
-- **தமிழ்** — சின்னதாக  *(chiṉṉadāga)*
+- **தமிழ்** — சிறியதாக  *(chiṛiyadāga)*
 - *(silence 2,5 s)*
 - **FR** — La chambre est petite.
-- **தமிழ்** — அறை சின்னதாக இருக்கிறது.  *(Aṛai chiṉṉadāga irukkiṛadu.)*
+- **தமிழ்** — அறை சிறியதாக இருக்கிறது.  *(Aṛai chiṛiyadāga irukkiṛadu.)*
 - *(silence 4,0 s)*
-- **தமிழ்** — அறை சின்னதாக இருக்கிறது.  *(Aṛai chiṉṉadāga irukkiṛadu.)*
+- **தமிழ்** — அறை சிறியதாக இருக்கிறது.  *(Aṛai chiṛiyadāga irukkiṛadu.)*
 - *(silence 4,0 s)*
 - **FR** — Grand :
 - **தமிழ்** — பெரியதாக  *(periyadāga)*
@@ -198,15 +198,15 @@ Script écrit par `ta_m1_gen.js` à partir de `ta_m1_plan.js` et `ta_m1_lecons.j
 - **தமிழ்** — சட்டை மிகவும் பெரியதாக இருக்கிறது.  *(Chaṭṭai migavum periyadāga irukkiṛadu.)*
 - *(silence 4,5 s)*
 - **FR** — À toi. La chambre est petite.
-- *(silence 4,5 s)*
-- **தமிழ்** — அறை சின்னதாக இருக்கிறது.  *(Aṛai chiṉṉadāga irukkiṛadu.)*
+- *(silence 5,0 s)*
+- **தமிழ்** — அறை சிறியதாக இருக்கிறது.  *(Aṛai chiṛiyadāga irukkiṛadu.)*
 - *(silence 3,5 s)*
 - **FR** — La chemise est très grande.
 - *(silence 5,5 s)*
 - **தமிழ்** — சட்டை மிகவும் பெரியதாக இருக்கிறது.  *(Chaṭṭai migavum periyadāga irukkiṛadu.)*
 - *(silence 4,0 s)*
 
-## 7. Mais — ≈ 1 min 40 s
+## 7. Mais — ≈ 1 min 45 s
 
 - **FR** — Mais :
 - **தமிழ்** — ஆனால்  *(āṉāl)*
@@ -214,13 +214,13 @@ Script écrit par `ta_m1_gen.js` à partir de `ta_m1_plan.js` et `ta_m1_lecons.j
 - **தமிழ்** — ஆனால்  *(āṉāl)*
 - *(silence 2,5 s)*
 - **FR** — C'est petit, mais c'est bien.
-- **தமிழ்** — சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.  *(Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.)*
+- **தமிழ்** — சிறியதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.  *(Chiṛiyadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.)*
 - *(silence 5,0 s)*
-- **தமிழ்** — சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.  *(Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.)*
+- **தமிழ்** — சிறியதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.  *(Chiṛiyadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.)*
 - *(silence 5,0 s)*
 - **FR** — Traduction mot à mot.
 - **FR** — petit
-- **தமிழ்** — சின்னதாக  *(chiṉṉadāga)*
+- **தமிழ்** — சிறியதாக  *(chiṛiyadāga)*
 - **FR** — est
 - **தமிழ்** — இருக்கிறது  *(irukkiṛadu)*
 - **FR** — mais
@@ -236,7 +236,7 @@ Script écrit par `ta_m1_gen.js` à partir de `ta_m1_plan.js` et `ta_m1_lecons.j
 - *(silence 5,0 s)*
 - **FR** — À toi. C'est petit, mais c'est bien.
 - *(silence 6,0 s)*
-- **தமிழ்** — சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.  *(Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.)*
+- **தமிழ்** — சிறியதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.  *(Chiṛiyadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.)*
 - *(silence 4,5 s)*
 - **FR** — L'hôtel est grand, mais il est cher.
 - *(silence 6,0 s)*
@@ -247,8 +247,8 @@ Script écrit par `ta_m1_gen.js` à partir de `ta_m1_plan.js` et `ta_m1_lecons.j
 
 - **FR** — Maintenant, on mélange tout.
 - **FR** — La chambre est très petite.
-- *(silence 5,0 s)*
-- **தமிழ்** — அறை மிகவும் சின்னதாக இருக்கிறது.  *(Aṛai migavum chiṉṉadāga irukkiṛadu.)*
+- *(silence 5,5 s)*
+- **தமிழ்** — அறை மிகவும் சிறியதாக இருக்கிறது.  *(Aṛai migavum chiṛiyadāga irukkiṛadu.)*
 - *(silence 4,0 s)*
 - **FR** — Le parc est calme, mais il est loin.
 - *(silence 5,5 s)*

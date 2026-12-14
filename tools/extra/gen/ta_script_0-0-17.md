@@ -338,7 +338,7 @@ Script écrit par `ta_m1_gen.js` à partir de `ta_m1_plan.js` et `ta_m1_lecons.j
 - **தமிழ்** — அதைக் காட்டுங்கள்.  *(Adaik kāṭṭungaḷ.)*
 - **FR** — C'est petit, mais c'est bien.
 - *(silence 6,0 s)*
-- **தமிழ்** — சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.  *(Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.)*
+- **தமிழ்** — சிறியதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.  *(Chiṛiyadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.)*
 
 ## 11. Clôture — ≈ 0 min 15 s
 
