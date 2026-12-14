@@ -120,7 +120,7 @@ même principe que `oreille_hi.js`).
   (plus parlé que নয়) ; « খাবার খুব মজার » ; « দুইটা » (on dit aussi দুটো) ; « আমার বন্ধু … থাকেন »
   (forme polie pour un ami) ; « অনেক ভিড় » et « খুব বেশি শব্দ » sans verbe ; « আজ ঠান্ডা » ;
   « আবার দেখা হবে » pour à bientôt.
-- **Modules 2 et 3 non ajustés** (étape 4) : ils emploient encore তুমি (tu) à côté de আপনি, et des formes
+- **Modules 2 et 3 non ajustés** (étape 4) : ils emploient encore তুমি (tu) à côté de আপনি (57 phrases dans les modules 2 et 3 du niveau 1), et des formes
   pas encore vues.
 - Le résumé du projet, la méthode et le playbook ne sont pas mis à jour (consigne). À faire au rassemblement :
   `CLAUDE.md` (chaîne du bengali, commandes ci-dessous) et la ligne Bengali de la méthode par groupes.
