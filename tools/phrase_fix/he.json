@@ -1,0 +1,317 @@
+{
+ "0-0-0": {
+  "title": "Bonjour !"
+ },
+ "0-0-0#0": {
+  "fr": "Bonjour.",
+  "tgt": "שלום.",
+  "ro": "Shalom.",
+  "lit": "bonjour"
+ },
+ "0-0-0#1": {
+  "fr": "Je suis de France.",
+  "tgt": "אני מצרפת.",
+  "ro": "Ani mi-Tsarfat.",
+  "lit": "je · de France"
+ },
+ "0-0-0#2": {
+  "fr": "Il est de France.",
+  "tgt": "הוא מצרפת.",
+  "ro": "Hu mi-Tsarfat.",
+  "lit": "il · de France"
+ },
+ "0-0-0#3": {
+  "fr": "Tu es de France ?",
+  "tgt": "אתה מצרפת?",
+  "ro": "Ata mi-Tsarfat?",
+  "lit": "tu, à un homme · de France"
+ },
+ "0-0-0#4": {
+  "fr": "À une femme : tu es de France ?",
+  "tgt": "את מצרפת?",
+  "ro": "At mi-Tsarfat?",
+  "lit": "tu, à une femme · de France"
+ },
+ "0-0-0#5": {
+  "fr": "Oui, je suis de France.",
+  "tgt": "כן, אני מצרפת.",
+  "ro": "Ken, ani mi-Tsarfat.",
+  "lit": "oui · je · de France"
+ },
+ "0-0-0#6": {
+  "fr": "Elle est de France.",
+  "tgt": "היא מצרפת.",
+  "ro": "Hi mi-Tsarfat.",
+  "lit": "elle · de France"
+ },
+ "0-0-0#7": {
+  "fr": "Il est de France ?",
+  "tgt": "הוא מצרפת?",
+  "ro": "Hu mi-Tsarfat?",
+  "lit": "il · de France"
+ },
+ "0-0-0#8": {
+  "fr": "Oui, elle est de France.",
+  "tgt": "כן, היא מצרפת.",
+  "ro": "Ken, hi mi-Tsarfat.",
+  "lit": "oui · elle · de France"
+ },
+ "0-0-0#9": {
+  "fr": "Bonjour, tu es de France ?",
+  "tgt": "שלום, אתה מצרפת?",
+  "ro": "Shalom, ata mi-Tsarfat?",
+  "lit": "bonjour · tu, à un homme · de France"
+ },
+ "0-0-1": {
+  "title": "D'où viens-tu ?"
+ },
+ "0-0-1#0": {
+  "fr": "Je suis français.",
+  "tgt": "אני צרפתי.",
+  "ro": "Ani tsarfati.",
+  "lit": "je · français"
+ },
+ "0-0-1#1": {
+  "fr": "Une femme dit : je suis française.",
+  "tgt": "אני צרפתייה.",
+  "ro": "Ani tsarfatiya.",
+  "lit": "je · française"
+ },
+ "0-0-1#2": {
+  "fr": "Tu viens d'où ?",
+  "tgt": "מאיפה אתה?",
+  "ro": "Me'eifo ata?",
+  "lit": "d'où · tu, à un homme"
+ },
+ "0-0-1#3": {
+  "fr": "À une femme : tu viens d'où ?",
+  "tgt": "מאיפה את?",
+  "ro": "Me'eifo at?",
+  "lit": "d'où · tu, à une femme"
+ },
+ "0-0-1#4": {
+  "fr": "Il est de Tel Aviv.",
+  "tgt": "הוא מתל אביב.",
+  "ro": "Hu mi-Tel Aviv.",
+  "lit": "il · de Tel Aviv"
+ },
+ "0-0-1#5": {
+  "fr": "Elle est israélienne.",
+  "tgt": "היא ישראלית.",
+  "ro": "Hi yisra'elit.",
+  "lit": "elle · israélienne"
+ },
+ "0-0-1#6": {
+  "fr": "Tu es israélien ?",
+  "tgt": "אתה ישראלי?",
+  "ro": "Ata yisra'eli?",
+  "lit": "tu, à un homme · israélien"
+ },
+ "0-0-1#7": {
+  "fr": "Non, je suis français.",
+  "tgt": "לא, אני צרפתי.",
+  "ro": "Lo, ani tsarfati.",
+  "lit": "non · je · français"
+ },
+ "0-0-1#8": {
+  "fr": "Il est israélien et elle est française.",
+  "tgt": "הוא ישראלי והיא צרפתייה.",
+  "ro": "Hu yisra'eli ve-hi tsarfatiya.",
+  "lit": "il · israélien · et elle · française"
+ },
+ "0-0-1#9": {
+  "fr": "Elle est de Tel Aviv ?",
+  "tgt": "היא מתל אביב?",
+  "ro": "Hi mi-Tel Aviv?",
+  "lit": "elle · de Tel Aviv"
+ },
+ "0-0-2": {
+  "title": "Où habites-tu ?"
+ },
+ "0-0-2#0": {
+  "fr": "J'habite à Paris.",
+  "tgt": "אני גר בפריז.",
+  "ro": "Ani gar be-Pariz.",
+  "lit": "je · habiter · à Paris"
+ },
+ "0-0-2#1": {
+  "fr": "Tu habites où ?",
+  "tgt": "איפה אתה גר?",
+  "ro": "Eifo ata gar?",
+  "lit": "où · tu, à un homme · habiter"
+ },
+ "0-0-2#2": {
+  "fr": "À une femme : tu habites où ?",
+  "tgt": "איפה את גרה?",
+  "ro": "Eifo at gara?",
+  "lit": "où · tu, à une femme · habiter, au féminin"
+ },
+ "0-0-2#3": {
+  "fr": "Il habite à Haïfa.",
+  "tgt": "הוא גר בחיפה.",
+  "ro": "Hu gar be-Kheifa.",
+  "lit": "il · habiter · à Haïfa"
+ },
+ "0-0-2#4": {
+  "fr": "Elle habite à Tel Aviv.",
+  "tgt": "היא גרה בתל אביב.",
+  "ro": "Hi gara be-Tel Aviv.",
+  "lit": "elle · habiter, au féminin · à Tel Aviv"
+ },
+ "0-0-2#5": {
+  "fr": "Tu habites à Tel Aviv ?",
+  "tgt": "אתה גר בתל אביב?",
+  "ro": "Ata gar be-Tel Aviv?",
+  "lit": "tu, à un homme · habiter · à Tel Aviv"
+ },
+ "0-0-2#6": {
+  "fr": "Oui, j'habite à Tel Aviv.",
+  "tgt": "כן, אני גר בתל אביב.",
+  "ro": "Ken, ani gar be-Tel Aviv.",
+  "lit": "oui · je · habiter · à Tel Aviv"
+ },
+ "0-0-2#7": {
+  "fr": "Il habite ici ?",
+  "tgt": "הוא גר פה?",
+  "ro": "Hu gar po?",
+  "lit": "il · habiter · ici"
+ },
+ "0-0-2#8": {
+  "fr": "Non, il habite à Paris.",
+  "tgt": "לא, הוא גר בפריז.",
+  "ro": "Lo, hu gar be-Pariz.",
+  "lit": "non · il · habiter · à Paris"
+ },
+ "0-0-2#9": {
+  "fr": "Elle aussi habite à Haïfa.",
+  "tgt": "גם היא גרה בחיפה.",
+  "ro": "Gam hi gara be-Kheifa.",
+  "lit": "aussi · elle · habiter, au féminin · à Haïfa"
+ },
+ "0-0-3": {
+  "title": "Je vais au marché"
+ },
+ "0-0-3#0": {
+  "fr": "Je vais au marché.",
+  "tgt": "אני הולך לשוק.",
+  "ro": "Ani holekh la-shuk.",
+  "lit": "je · aller · au marché"
+ },
+ "0-0-3#1": {
+  "fr": "Tu vas où ?",
+  "tgt": "לאן אתה הולך?",
+  "ro": "Le'an ata holekh?",
+  "lit": "vers où · tu, à un homme · aller"
+ },
+ "0-0-3#2": {
+  "fr": "À une femme : tu vas où ?",
+  "tgt": "לאן את הולכת?",
+  "ro": "Le'an at holekhet?",
+  "lit": "vers où · tu, à une femme · aller, au féminin"
+ },
+ "0-0-3#3": {
+  "fr": "Il va à l'hôtel.",
+  "tgt": "הוא הולך למלון.",
+  "ro": "Hu holekh la-malon.",
+  "lit": "il · aller · à l'hôtel"
+ },
+ "0-0-3#4": {
+  "fr": "Elle va au restaurant.",
+  "tgt": "היא הולכת למסעדה.",
+  "ro": "Hi holekhet la-mis'ada.",
+  "lit": "elle · aller, au féminin · au restaurant"
+ },
+ "0-0-3#5": {
+  "fr": "Je ne vais pas au marché.",
+  "tgt": "אני לא הולך לשוק.",
+  "ro": "Ani lo holekh la-shuk.",
+  "lit": "je · ne pas · aller · au marché"
+ },
+ "0-0-3#6": {
+  "fr": "Tu vas à la mer ?",
+  "tgt": "אתה הולך לים?",
+  "ro": "Ata holekh la-yam?",
+  "lit": "tu, à un homme · aller · à la mer"
+ },
+ "0-0-3#7": {
+  "fr": "Maintenant, je vais à l'hôtel.",
+  "tgt": "עכשיו אני הולך למלון.",
+  "ro": "Akhshav ani holekh la-malon.",
+  "lit": "maintenant · je · aller · à l'hôtel"
+ },
+ "0-0-3#8": {
+  "fr": "Il ne va pas au restaurant.",
+  "tgt": "הוא לא הולך למסעדה.",
+  "ro": "Hu lo holekh la-mis'ada.",
+  "lit": "il · ne pas · aller · au restaurant"
+ },
+ "0-0-3#9": {
+  "fr": "Non, je vais à la mer.",
+  "tgt": "לא, אני הולך לים.",
+  "ro": "Lo, ani holekh la-yam.",
+  "lit": "non · je · aller · à la mer"
+ },
+ "0-0-4": {
+  "title": "Taxi, bus ou train ?"
+ },
+ "0-0-4#0": {
+  "fr": "Je vais en taxi.",
+  "tgt": "אני נוסע במונית.",
+  "ro": "Ani nose'a be-monit.",
+  "lit": "je · voyager · en taxi"
+ },
+ "0-0-4#1": {
+  "fr": "Nous allons à l'aéroport.",
+  "tgt": "אנחנו נוסעים לשדה התעופה.",
+  "ro": "Anakhnu nos'im la-sde ha-te'ufa.",
+  "lit": "nous · voyager · à l'aéroport"
+ },
+ "0-0-4#2": {
+  "fr": "Tu vas en bus ?",
+  "tgt": "אתה נוסע באוטובוס?",
+  "ro": "Ata nose'a be-otobus?",
+  "lit": "tu, à un homme · voyager · en bus"
+ },
+ "0-0-4#3": {
+  "fr": "En taxi ou en bus ?",
+  "tgt": "במונית או באוטובוס?",
+  "ro": "Be-monit o be-otobus?",
+  "lit": "en taxi · ou · en bus"
+ },
+ "0-0-4#4": {
+  "fr": "Nous allons à la gare en bus.",
+  "tgt": "אנחנו נוסעים לתחנה באוטובוס.",
+  "ro": "Anakhnu nos'im la-takhana be-otobus.",
+  "lit": "nous · voyager · à la gare · en bus"
+ },
+ "0-0-4#5": {
+  "fr": "Il va à l'aéroport en train.",
+  "tgt": "הוא נוסע לשדה התעופה ברכבת.",
+  "ro": "Hu nose'a la-sde ha-te'ufa ba-rakevet.",
+  "lit": "il · voyager · à l'aéroport · en train"
+ },
+ "0-0-4#6": {
+  "fr": "Je ne vais pas en train.",
+  "tgt": "אני לא נוסע ברכבת.",
+  "ro": "Ani lo nose'a ba-rakevet.",
+  "lit": "je · ne pas · voyager · en train"
+ },
+ "0-0-4#7": {
+  "fr": "Nous allons au marché en taxi.",
+  "tgt": "אנחנו נוסעים לשוק במונית.",
+  "ro": "Anakhnu nos'im la-shuk be-monit.",
+  "lit": "nous · voyager · au marché · en taxi"
+ },
+ "0-0-4#8": {
+  "fr": "À la gare ou à l'aéroport ?",
+  "tgt": "לתחנה או לשדה התעופה?",
+  "ro": "La-takhana o la-sde ha-te'ufa?",
+  "lit": "à la gare · ou · à l'aéroport"
+ },
+ "0-0-4#9": {
+  "fr": "Nous n'allons pas à l'hôtel.",
+  "tgt": "אנחנו לא נוסעים למלון.",
+  "ro": "Anakhnu lo nos'im la-malon.",
+  "lit": "nous · ne pas · voyager · à l'hôtel"
+ }
+}

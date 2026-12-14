@@ -1,931 +1,5 @@
 {
  "notes": {
-  "0-0-0": [
-   {
-    "words": [
-     [
-      "béni",
-      "ברוך"
-     ],
-     [
-      "l'arrivant",
-      "הבא"
-     ],
-     [
-      "à Tel Aviv",
-      "לתל אביב"
-     ]
-    ],
-    "note": "Pour accueillir quelqu'un, on dit littéralement béni celui qui vient. Bienvenue se dit « barukh ha-ba ».",
-    "say": {
-     "barukh ha-ba": "ברוך הבא"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "אני"
-     ],
-     [
-      "étudiant",
-      "סטודנט"
-     ],
-     [
-      "à Tel Aviv",
-      "בתל אביב"
-     ]
-    ],
-    "note": "En hébreu, le verbe être disparaît au présent. On dit simplement moi étudiant. Je se dit « ani ».",
-    "say": {
-     "ani": "אני"
-    }
-   },
-   {
-    "words": [
-     [
-      "moi",
-      "אני"
-     ],
-     [
-      "français",
-      "צרפתי"
-     ]
-    ],
-    "note": "Pour dire sa nationalité, on place juste l'adjectif après je. Pas de verbe être au milieu. Français se dit « tsarfati ».",
-    "say": {
-     "tsarfati": "צרפתי"
-    }
-   },
-   {
-    "words": [
-     [
-      "David",
-      "דוד"
-     ],
-     [
-      "touriste",
-      "תייר"
-     ]
-    ],
-    "note": "Ici aussi, aucun verbe être entre le prénom et le mot touriste. On dit simplement David touriste. Touriste se dit « tayar ».",
-    "say": {
-     "tayar": "תייר"
-    }
-   },
-   {
-    "words": [
-     [
-      "l'hôtel",
-      "המלון"
-     ],
-     [
-      "près de",
-      "ליד"
-     ],
-     [
-      "la mer",
-      "הים"
-     ]
-    ],
-    "note": "Le petit son ha devant un nom veut dire le ou la. Il se colle au mot. La mer se dit « ha-yam ».",
-    "say": {
-     "ha-yam": "הים"
-    }
-   },
-   {
-    "words": [
-     [
-      "le passeport",
-      "הדרכון"
-     ],
-     [
-      "dans le sac",
-      "בתיק"
-     ]
-    ],
-    "note": "Dans se dit avec un petit son b collé au mot. Avec l'article, il devient ba. Dans le sac se dit « ba-tik ».",
-    "say": {
-     "ba-tik": "בתיק"
-    }
-   },
-   {
-    "words": [
-     [
-      "toi",
-      "אתה"
-     ],
-     [
-      "fatigué",
-      "עייף"
-     ],
-     [
-      "après",
-      "אחרי"
-     ],
-     [
-      "le vol",
-      "הטיסה"
-     ]
-    ],
-    "note": "Pour poser une question, on garde la phrase telle quelle. Seule la voix monte à la fin. Fatigué se dit « ayef ».",
-    "say": {
-     "ayef": "עייף"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "כן"
-     ],
-     [
-      "moi",
-      "אני"
-     ],
-     [
-      "très",
-      "מאוד"
-     ],
-     [
-      "fatigué",
-      "עייף"
-     ]
-    ],
-    "note": "Le mot très peut se placer avant ou après l'adjectif. Très se dit « me'od ».",
-    "say": {
-     "me'od": "מאוד"
-    }
-   },
-   {
-    "words": [
-     [
-      "le taxi",
-      "המונית"
-     ],
-     [
-      "ici",
-      "פה"
-     ]
-    ],
-    "note": "Pas de verbe être, donc on dit juste le taxi ici. Ici se dit « po ».",
-    "say": {
-     "po": "פה"
-    }
-   },
-   {
-    "words": [
-     [
-      "Tel Aviv",
-      "תל אביב"
-     ],
-     [
-      "belle",
-      "יפה"
-     ],
-     [
-      "très",
-      "מאוד"
-     ]
-    ],
-    "note": "Les villes sont féminines en hébreu. L'adjectif prend donc la forme féminine. Belle se dit « yafa ».",
-    "say": {
-     "yafa": "יפה"
-    }
-   }
-  ],
-  "0-0-1": [
-   {
-    "words": [
-     [
-      "matin",
-      "בוקר"
-     ],
-     [
-      "bon",
-      "טוב"
-     ],
-     [
-      "Yoni",
-      "יוני"
-     ]
-    ],
-    "note": "Le matin, on se salue en disant matin bon. L'adjectif se place après le nom. Bonjour se dit « boker tov ».",
-    "say": {
-     "boker tov": "בוקר טוב"
-    }
-   },
-   {
-    "words": [
-     [
-      "café",
-      "קפה"
-     ],
-     [
-      "un",
-      "אחד"
-     ],
-     [
-      "pour moi",
-      "בשבילי"
-     ],
-     [
-      "s'il te plaît",
-      "בבקשה"
-     ]
-    ],
-    "note": "Pour demander poliment, on ajoute un mot à la fin. Il veut dire à la fois s'il te plaît et s'il vous plaît. On dit « bevakasha ».",
-    "say": {
-     "bevakasha": "בבקשה"
-    }
-   },
-   {
-    "words": [
-     [
-      "avec",
-      "עם"
-     ],
-     [
-      "lait",
-      "חלב"
-     ]
-    ],
-    "note": "Avec se dit en un seul petit mot. On le place devant le nom, comme en français. Avec se dit « im ».",
-    "say": {
-     "im": "עם"
-    }
-   },
-   {
-    "words": [
-     [
-      "oui",
-      "כן"
-     ],
-     [
-      "avec",
-      "עם"
-     ],
-     [
-      "un peu",
-      "קצת"
-     ],
-     [
-      "lait",
-      "חלב"
-     ]
-    ],
-    "note": "Pour un peu de lait, pas besoin de petit mot de. On dit juste un peu lait. Un peu se dit « ktsat ».",
-    "say": {
-     "ktsat": "קצת"
-    }
-   },
-   {
-    "words": [
-     [
-      "le café",
-      "הקפה"
-     ],
-     [
-      "chaud",
-      "חם"
-     ]
-    ],
-    "note": "En hébreu, on appuie souvent sur la dernière syllabe. Écoute bien le café, qui se dit « ha-kafe ».",
-    "say": {
-     "ha-kafe": "הקפה"
-    }
-   },
-   {
-    "words": [
-     [
-      "le boulevard",
-      "השדרה"
-     ],
-     [
-      "joli",
-      "יפה"
-     ],
-     [
-      "très",
-      "מאוד"
-     ]
-    ],
-    "note": "Le boulevard est un mot féminin en hébreu. L'adjectif joli prend donc la forme féminine. Joli se dit ici « yafa ».",
-    "say": {
-     "yafa": "יפה"
-    }
-   },
-   {
-    "words": [
-     [
-      "les arbres",
-      "העצים"
-     ],
-     [
-      "grands",
-      "גדולים"
-     ]
-    ],
-    "note": "Au pluriel masculin, les mots finissent souvent par im. L'adjectif suit le nom et prend aussi im. Grands se dit « gdolim ».",
-    "say": {
-     "gdolim": "גדולים"
-    }
-   },
-   {
-    "words": [
-     [
-      "le gâteau",
-      "העוגה"
-     ],
-     [
-      "délicieux",
-      "טעימה"
-     ]
-    ],
-    "note": "Gâteau est féminin en hébreu. Délicieux prend donc un a final. On dit « te'ima ».",
-    "say": {
-     "te'ima": "טעימה"
-    }
-   },
-   {
-    "words": [
-     [
-      "merci",
-      "תודה"
-     ],
-     [
-      "ça",
-      "זה"
-     ],
-     [
-      "parfait",
-      "מושלם"
-     ]
-    ],
-    "note": "Pour dire c'est, on utilise un petit mot qui veut dire ça. Ensuite vient l'adjectif, sans verbe. Parfait se dit « mushlam ».",
-    "say": {
-     "mushlam": "מושלם"
-    }
-   },
-   {
-    "words": [
-     [
-      "jour",
-      "יום"
-     ],
-     [
-      "bon",
-      "טוב"
-     ],
-     [
-      "Dana",
-      "דנה"
-     ]
-    ],
-    "note": "Comme pour le matin, on souhaite un jour bon. L'adjectif vient après le nom. Bonne journée se dit « yom tov ».",
-    "say": {
-     "yom tov": "יום טוב"
-    }
-   }
-  ],
-  "0-0-2": [
-   {
-    "words": [
-     [
-      "la mer",
-      "הים"
-     ],
-     [
-      "bleue",
-      "כחול"
-     ]
-    ],
-    "note": "L'article le ou la se dit ha, collé au nom. Il ne change ni au masculin ni au féminin. La mer se dit « ha-yam ».",
-    "say": {
-     "ha-yam": "הים"
-    }
-   },
-   {
-    "words": [
-     [
-      "le soleil",
-      "השמש"
-     ],
-     [
-      "fort",
-      "חזקה"
-     ],
-     [
-      "aujourd'hui",
-      "היום"
-     ]
-    ],
-    "note": "Aujourd'hui se dit littéralement le jour. C'est encore l'article ha, collé au mot jour. Aujourd'hui se dit « ha-yom ».",
-    "say": {
-     "ha-yom": "היום"
-    }
-   },
-   {
-    "words": [
-     [
-      "quelle",
-      "איזה"
-     ],
-     [
-      "chaleur",
-      "חום"
-     ],
-     [
-      "aujourd'hui",
-      "היום"
-     ]
-    ],
-    "note": "Pour s'exclamer, on commence par un petit mot. Quelle se dit « eize ». Ensuite vient le nom, sans article.",
-    "say": {
-     "eize": "איזה"
-    }
-   },
-   {
-    "words": [
-     [
-      "le sable",
-      "החול"
-     ],
-     [
-      "brûlant",
-      "לוהט"
-     ]
-    ],
-    "note": "Le sable est masculin, donc brûlant reste au masculin. Brûlant se dit « lohet ».",
-    "say": {
-     "lohet": "לוהט"
-    }
-   },
-   {
-    "words": [
-     [
-      "les eaux",
-      "המים"
-     ],
-     [
-      "froides",
-      "קרים"
-     ]
-    ],
-    "note": "L'eau est toujours au pluriel en hébreu. On dit donc les eaux froides. Froides se dit « karim ».",
-    "say": {
-     "karim": "קרים"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "לא"
-     ],
-     [
-      "les eaux",
-      "המים"
-     ],
-     [
-      "agréables",
-      "נעימים"
-     ]
-    ],
-    "note": "Le même petit mot sert à dire non et ne pas. Non se dit « lo ».",
-    "say": {
-     "lo": "לא"
-    }
-   },
-   {
-    "words": [
-     [
-      "la serviette",
-      "המגבת"
-     ],
-     [
-      "sur",
-      "על"
-     ],
-     [
-      "le sable",
-      "החול"
-     ]
-    ],
-    "note": "Sur se place devant le nom, comme en français. Sur le sable se dit « al ha-khol ».",
-    "say": {
-     "al ha-khol": "על החול"
-    }
-   },
-   {
-    "words": [
-     [
-      "le parasol",
-      "השמשייה"
-     ],
-     [
-      "grand",
-      "גדולה"
-     ]
-    ],
-    "note": "Parasol vient du mot soleil en hébreu. C'est un mot féminin. Grand devient donc « gdola ».",
-    "say": {
-     "gdola": "גדולה"
-    }
-   },
-   {
-    "words": [
-     [
-      "les cieux",
-      "השמיים"
-     ],
-     [
-      "clairs",
-      "בהירים"
-     ]
-    ],
-    "note": "Le ciel est toujours au pluriel en hébreu, comme l'eau. L'adjectif prend donc la marque du pluriel. Clairs se dit « behirim ».",
-    "say": {
-     "behirim": "בהירים"
-    }
-   },
-   {
-    "words": [
-     [
-      "la plage",
-      "החוף"
-     ],
-     [
-      "pleine",
-      "מלא"
-     ],
-     [
-      "gens",
-      "אנשים"
-     ]
-    ],
-    "note": "Pour dire plein de monde, on dit plein gens. Il n'y a pas de petit mot de entre les deux. Gens se dit « anashim ».",
-    "say": {
-     "anashim": "אנשים"
-    }
-   }
-  ],
-  "0-0-3": [
-   {
-    "words": [
-     [
-      "le marché",
-      "השוק"
-     ],
-     [
-      "immense",
-      "ענק"
-     ]
-    ],
-    "note": "Le marché est masculin en hébreu. Immense se dit « anak ». C'est aussi le mot pour géant.",
-    "say": {
-     "anak": "ענק"
-    }
-   },
-   {
-    "words": [
-     [
-      "la boutique",
-      "החנות"
-     ],
-     [
-      "petite",
-      "קטנה"
-     ]
-    ],
-    "note": "La boutique est féminine, alors petit prend un a à la fin. Petite se dit « ktana ».",
-    "say": {
-     "ktana": "קטנה"
-    }
-   },
-   {
-    "words": [
-     [
-      "la tomate",
-      "העגבנייה"
-     ],
-     [
-      "rouge",
-      "אדומה"
-     ]
-    ],
-    "note": "Au féminin, l'adjectif finit souvent par a. Rouge au féminin se dit « aduma ».",
-    "say": {
-     "aduma": "אדומה"
-    }
-   },
-   {
-    "words": [
-     [
-      "le poivron",
-      "הפלפל"
-     ],
-     [
-      "rouge",
-      "אדום"
-     ]
-    ],
-    "note": "Le poivron est masculin, donc rouge garde sa forme de base. Rouge au masculin se dit « adom ».",
-    "say": {
-     "adom": "אדום"
-    }
-   },
-   {
-    "words": [
-     [
-      "la pastèque",
-      "האבטיח"
-     ],
-     [
-      "sucrée",
-      "מתוק"
-     ]
-    ],
-    "note": "Pastèque est masculin en hébreu, même si c'est féminin en français. Sucré reste donc au masculin. On dit « matok ».",
-    "say": {
-     "matok": "מתוק"
-    }
-   },
-   {
-    "words": [
-     [
-      "la figue",
-      "התאנה"
-     ],
-     [
-      "sucrée",
-      "מתוקה"
-     ]
-    ],
-    "note": "Figue est féminin en hébreu aussi. Sucrée se dit alors « metuka ».",
-    "say": {
-     "metuka": "מתוקה"
-    }
-   },
-   {
-    "words": [
-     [
-      "le vendeur",
-      "המוכר"
-     ],
-     [
-      "sympathique",
-      "נחמד"
-     ]
-    ],
-    "note": "Sympathique est un mot très courant pour parler des gens. Au masculin, on dit « nekhmad ».",
-    "say": {
-     "nekhmad": "נחמד"
-    }
-   },
-   {
-    "words": [
-     [
-      "la vendeuse",
-      "המוכרת"
-     ],
-     [
-      "sympathique",
-      "נחמדה"
-     ],
-     [
-      "très",
-      "מאוד"
-     ]
-    ],
-    "note": "Au féminin, beaucoup de noms de métier finissent par et. Vendeuse se dit « ha-mokheret ».",
-    "say": {
-     "ha-mokheret": "המוכרת"
-    }
-   },
-   {
-    "words": [
-     [
-      "les épices",
-      "התבלינים"
-     ],
-     [
-      "fraîches",
-      "טריים"
-     ]
-    ],
-    "note": "Épices est masculin pluriel en hébreu, avec la finale im. L'adjectif suit avec la même finale. Fraîches se dit « triyim ».",
-    "say": {
-     "triyim": "טריים"
-    }
-   },
-   {
-    "words": [
-     [
-      "les olives",
-      "הזיתים"
-     ],
-     [
-      "délicieuses",
-      "טעימים"
-     ]
-    ],
-    "note": "Olive est masculin en hébreu. Au pluriel, on ajoute im. Les olives se dit « ha-zeitim ».",
-    "say": {
-     "ha-zeitim": "הזיתים"
-    }
-   }
-  ],
-  "0-0-4": [
-   {
-    "words": [
-     [
-      "moi",
-      "אני"
-     ],
-     [
-      "le voisin",
-      "השכן"
-     ],
-     [
-      "le nouveau",
-      "החדש"
-     ]
-    ],
-    "note": "Nouveau suit le nom et prend lui aussi l'article. On dit le voisin le nouveau. Le nouveau se dit « he-khadash ».",
-    "say": {
-     "he-khadash": "החדש"
-    }
-   },
-   {
-    "words": [
-     [
-      "toi",
-      "אתה"
-     ],
-     [
-      "d'ici",
-      "מפה"
-     ]
-    ],
-    "note": "Le petit son mi collé devant un mot veut dire de. D'ici se dit « mi-po ».",
-    "say": {
-     "mi-po": "מפה"
-    }
-   },
-   {
-    "words": [
-     [
-      "et toi",
-      "ואת"
-     ],
-     [
-      "Noa",
-      "נועה"
-     ],
-     [
-      "toi",
-      "את"
-     ],
-     [
-      "d'ici",
-      "מפה"
-     ]
-    ],
-    "note": "Pour parler à une femme, tu se dit « at ». À un homme, on emploie un autre mot.",
-    "say": {
-     "at": "את"
-    }
-   },
-   {
-    "words": [
-     [
-      "lui",
-      "הוא"
-     ],
-     [
-      "musicien",
-      "מוזיקאי"
-     ]
-    ],
-    "note": "Il se dit en une syllabe, sans verbe être derrière. Il se dit « hu ».",
-    "say": {
-     "hu": "הוא"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "היא"
-     ],
-     [
-      "médecin",
-      "רופאה"
-     ]
-    ],
-    "note": "Elle se dit simplement « hi ». Ensuite, le métier suit directement.",
-    "say": {
-     "hi": "היא"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "היא"
-     ],
-     [
-      "à l'étage",
-      "בקומה"
-     ],
-     [
-      "troisième",
-      "השלישית"
-     ]
-    ],
-    "note": "Les nombres d'ordre suivent le nom avec l'article. On dit l'étage le troisième. Troisième se dit « ha-shlishit ».",
-    "say": {
-     "ha-shlishit": "השלישית"
-    }
-   },
-   {
-    "words": [
-     [
-      "toi",
-      "את"
-     ],
-     [
-      "étudiante",
-      "סטודנטית"
-     ],
-     [
-      "Maya",
-      "מאיה"
-     ]
-    ],
-    "note": "Pour une étudiante, on ajoute it à la fin du mot. Étudiante se dit « studentit ».",
-    "say": {
-     "studentit": "סטודנטית"
-    }
-   },
-   {
-    "words": [
-     [
-      "non",
-      "לא"
-     ],
-     [
-      "moi",
-      "אני"
-     ],
-     [
-      "professeure",
-      "מורה"
-     ],
-     [
-      "de yoga",
-      "ליוגה"
-     ]
-    ],
-    "note": "Pour une femme qui enseigne, on dit « mora ». Le petit le devant yoga veut dire de ou pour.",
-    "say": {
-     "mora": "מורה"
-    }
-   },
-   {
-    "words": [
-     [
-      "lui",
-      "הוא"
-     ],
-     [
-      "de Haïfa",
-      "מחיפה"
-     ]
-    ],
-    "note": "Pour dire d'où l'on vient, on colle mi devant la ville. De Haïfa se dit « mi-Kheifa ».",
-    "say": {
-     "mi-Kheifa": "מחיפה"
-    }
-   },
-   {
-    "words": [
-     [
-      "elle",
-      "היא"
-     ],
-     [
-      "de Paris",
-      "מפריז"
-     ]
-    ],
-    "note": "Toujours sans verbe être, on dit elle de Paris. De Paris se dit « mi-Pariz ».",
-    "say": {
-     "mi-Pariz": "מפריז"
-    }
-   }
-  ],
   "0-0-5": [
    {
     "words": [
@@ -13283,44 +12357,7252 @@
   "0-0-2": null,
   "0-0-3": null,
   "0-0-4": {
-   "title": "Ce que tu sais déjà : leçons 1 à 5",
-   "example": "Tu es étudiante, Maya ? — <b>את</b> סטודנטית, מאיה?",
-   "body": "Tu as fait cinq leçons. Voici l'essentiel à retenir. Premièrement, au présent, pas de verbe être : « ani student », mot à mot moi, étudiant, veut dire je suis étudiant. Deuxièmement, la syllabe forte est souvent la dernière : « toda », merci, « mushlam », parfait. Troisièmement, le, la, les se disent avec un petit son collé au début du mot : « Yam », mer, devient « ha-yam », la mer. Quatrièmement, tout s'accorde au masculin ou au féminin : « matok », sucré, devient « metuka » au féminin, comme dans « ha-te'ena metuka », la figue est sucrée. Enfin, les pronoms : « ani, ata, at, hu, hi », je, tu pour un homme, tu pour une femme, il, elle.",
-   "exampleRo": "At studentit, Maya?",
-   "lit": "toi · étudiante · Maya ?"
+   "title": "Ce que tu sais déjà sur les phrases hébraïques",
+   "example": "Nous n'allons pas à l'hôtel. — אנחנו <b>לא</b> נוסעים למלון.",
+   "body": "Tu as fait cinq leçons. Voici ce que tu as déjà compris, sans cours de grammaire. Premièrement, au présent, pas de verbe être. Je suis de France se dit « ani mi-Tsarfat », mot à mot moi, de France. Deuxièmement, il y a deux façons de dire tu : « ata » à un homme, « at » à une femme. Troisièmement, au présent, le verbe ne change pas avec je, tu ou il, mais avec homme ou femme : « holekh » pour un homme, « holekhet » pour une femme. Avec nous, il prend une autre fin : « anakhnu nos'im », nous allons. Quatrièmement, pour poser une question, on garde la phrase, et la voix monte : « ata mi-Tsarfat ? », tu es de France ? Pour dire ne pas, on met « lo » devant le verbe : « ani lo holekh », je ne vais pas. Enfin, de, à et vers se disent avec un petit son collé au début du mot : « mi-Tsarfat », de France, « be-Pariz », à Paris, « la-shuk », au marché.",
+   "exampleRo": "Anakhnu lo nos'im la-malon.",
+   "lit": "nous · ne pas · voyager · à l'hôtel"
   },
   "0-0-5": null,
   "0-0-6": null,
   "0-0-7": null,
   "0-0-8": null,
   "0-0-9": {
-   "title": "Ce que tu sais déjà : leçons 6 à 10",
-   "example": "Maya travaille à Jaffa. — מאיה <b>עובדת</b> ביפו.",
-   "body": "Tu as fait dix leçons. Voici l'essentiel des cinq dernières. Premièrement, pour poser une question, la voix monte à la fin, ou on commence par « ha'im » : « Ha'im ha-pita triya ? », la pita est fraîche ? Deuxièmement, pour dire non, on met « lo » devant le mot : « ha-otobus lo yakar », le bus n'est pas cher. Troisièmement, de se dit « shel » : « Ha-mirpeset shel Dana », le balcon de Dana, et mon se dit « sheli » : « ha-dira sheli », mon appartement. Quatrièmement, « ze » veut dire ceci pour un nom masculin, et « zot » pour un nom féminin : « ze khumus », c'est du houmous. Enfin, le verbe au présent a quatre formes, selon qu'on parle d'un homme, d'une femme, de plusieurs hommes ou de plusieurs femmes : « oved », « ovedet », « ovdim », « ovdot ».",
-   "exampleRo": "Maya ovedet be-Yafo.",
-   "lit": "Maya · travaillant · à-Jaffa"
+   "title": "Le, mon, voici, combien",
+   "example": "Le gâteau est très bon. — העוגה <b>טעימה</b> מאוד.",
+   "body": "Tu as fait dix leçons. Voici ce que tu as compris depuis la leçon six. Premièrement, le, la et les se disent avec un petit son collé devant le nom : « ha-akh », le frère, « ha-ir », la ville. Deuxièmement, mon se dit à moi, après le nom : « ha-akh sheli », mon frère, mot à mot le frère à moi. Troisièmement, voici se dit « ze » pour un homme ou une chose au masculin, et « zot » au féminin. Quatrièmement, le mot qui décrit se met après le nom, et il prend la fin du féminin : « ha-bayit katan », la maison est petite, mais « ha-ir gdola », la ville est grande. Pas de mot pour du ou un : « ani rotse te », je veux du thé. Pour dire très, on ajoute « me'od » après le mot. Enfin, pour un prix, on demande « kama ze ole ? », ça coûte combien ? Et on compte : « ekhad, shnayim, shlosha, arba'a, khamisha ».",
+   "exampleRo": "Ha-uga te'ima me'od.",
+   "lit": "le gâteau · bonne · très"
   },
   "0-0-10": null,
   "0-0-11": null,
   "0-0-12": null,
   "0-0-13": null,
   "0-0-14": {
-   "title": "Ce que tu sais déjà : leçons 11 à 15",
-   "example": "Je cherche une chemise blanche. — אני מחפש חולצה <b>לבנה</b>.",
-   "body": "Tu as fait quinze leçons. Voici l'essentiel des cinq dernières. Premièrement, compter : « akhat, shtayim, shalosh, arba, khamesh », un, deux, trois, quatre, cinq. Deuxièmement, « yesh » veut dire il y a, et « ein » il n'y a pas : « yesh po makolet ? », il y a une épicerie ici ? Troisièmement, pour dire j'ai, on dit il y a à moi : « Yesh li telefon khadash », j'ai un téléphone neuf, et « ein li zman », je n'ai pas le temps. Quatrièmement, dans, vers et de sont de petits sons collés au début du mot : « Mi-Tel Aviv le-Yafo ba-regel », de Tel-Aviv à Jaffa, à pied. Enfin, l'adjectif se place après le nom : « bayit gadol », une grande maison, « khultsa levana », une chemise blanche.",
-   "exampleRo": "Ani mekhapes khultsa levana.",
-   "lit": "moi · cherchant · chemise · blanche"
+   "title": "Les familles de mots, il y a, le chemin",
+   "example": "Nous mangeons au restaurant. — אנחנו <b>אוכלים</b> במסעדה.",
+   "body": "Tu as fait quinze leçons. Voici ce que tu as compris depuis la leçon onze. Premièrement, en hébreu, trois sons portent une idée, et on fabrique des mots autour d'eux. K, t, v, c'est écrire : « kotev », j'écris, « mikhtav », une lettre, « ktovet », une adresse. Parfois, le k se change en son raclé, comme dans une lettre. L, m, d, c'est apprendre : « lomed », j'apprends, « talmid », un élève, celui qui apprend. Deuxièmement, il y a se dit « yesh », et il n'y a pas, « ein » : « yesh po bank ? », il y a une banque ici ? Troisièmement, pour le chemin : « yashar », tout droit, « yamina », à droite, « smola », à gauche. Et pour demander : « eikh magi'im la-yam ? », comment on va à la mer ? Enfin, la fin du verbe dit pour qui : « okhel » pour un homme, « okhelet » pour une femme, « okhlim » pour plusieurs.",
+   "exampleRo": "Anakhnu okhlim ba-mis'ada.",
+   "lit": "nous · manger, au pluriel · au restaurant"
   },
   "0-0-15": null,
   "0-0-16": null,
   "0-0-17": null,
   "0-0-18": null,
   "0-0-19": {
-   "title": "Ce que tu sais déjà : leçons 16 à 20",
-   "example": "Pardon, encore une fois, s'il te plaît. — <b>סליחה</b>, עוד פעם, <b>בבקשה</b>.",
-   "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, les petits mots des questions : « ma, mi, eifo, matai, kama », quoi, qui, où, quand, combien. Deuxièmement, aussi se dit « gam », placé devant le mot : « Gam ani », moi aussi. Troisièmement, vouloir se dit « rotse » pour un homme : « ani rotse falafel », je veux un falafel, et autrement pour une femme : « Noa rotsa lirkod », Noa veut danser. Quatrièmement, pour l'heure, on demande « ma ha-sha'a ? » et on répond par exemple « ha-sha'a shmone », il est huit heures. Enfin, les formules magiques : « shalom, toda, bevakasha, slikha », bonjour, merci, s'il te plaît, pardon. Tu as maintenant de quoi te débrouiller dans les situations de tous les jours.",
-   "exampleRo": "Slikha, od pa'am, bevakasha.",
-   "lit": "pardon · encore · fois · s'il-te-plaît"
+   "title": "Le passé, le futur, avoir",
+   "example": "Je parle un peu hébreu. — אני <b>מדבר</b> קצת עברית.",
+   "body": "Tu as fini le module. Voici l'essentiel des cinq dernières leçons. Premièrement, au passé, c'est la fin du verbe qui dit qui parle : « halakhti », je suis allé, « halakhnu », nous sommes allés, « halakh », il est allé, « halkha », elle est allée. Deuxièmement, au futur, c'est le début du verbe : « elekh », j'irai, « nisa », nous irons. Troisièmement, j'ai se dit mot à mot il y a à moi : « yesh li hazmana », j'ai une réservation. Et je n'ai pas se dit : « ein li ». Quatrièmement, après je veux ou j'aime, le deuxième verbe ne change jamais : « ani rotse lishtot kafe », je veux boire un café. Enfin, au présent, pour une femme, le verbe change toujours à la fin : « medaber », « medaberet », je parle. Tu as maintenant de quoi te débrouiller en hébreu, au quotidien.",
+   "exampleRo": "Ani medaber ktsat ivrit.",
+   "lit": "je · parler · un peu · l'hébreu"
   }
+ },
+ "scripts": {
+  "0-0-0": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon un. Bonjour !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases."
+   ],
+   [
+    "f",
+    "Quand tu entends de l'hébreu, répète à voix haute pendant le silence."
+   ],
+   [
+    "f",
+    "Quand je te demande de traduire, essaie de répondre en hébreu avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+   ],
+   [
+    "sec",
+    "Bonjour, je"
+   ],
+   [
+    "f",
+    "Premier mot : bonjour."
+   ],
+   [
+    "z",
+    "שלום",
+    "shalom"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "שלום",
+    "shalom"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il veut dire aussi : la paix. On le dit à tout le monde, et même pour dire au revoir."
+   ],
+   [
+    "f",
+    "Deuxième mot : je."
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La France."
+   ],
+   [
+    "z",
+    "צרפת",
+    "Tsarfat"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "צרפת",
+    "Tsarfat"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute : le r se dit au fond de la gorge, comme en français."
+   ],
+   [
+    "f",
+    "Pour dire de France, on colle un petit son devant le mot. Écoute :"
+   ],
+   [
+    "z",
+    "מצרפת",
+    "mi-Tsarfat"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "מצרפת",
+    "mi-Tsarfat"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En hébreu, pas besoin de verbe être. On dit simplement : moi, de France."
+   ],
+   [
+    "f",
+    "Je suis de France."
+   ],
+   [
+    "z",
+    "אני מצרפת.",
+    "Ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני מצרפת.",
+    "Ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "de France"
+   ],
+   [
+    "z",
+    "מצרפת",
+    "mi-Tsarfat"
+   ],
+   [
+    "f",
+    "Et voilà : je suis de France."
+   ],
+   [
+    "f",
+    "À toi. Bonjour."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "שלום.",
+    "Shalom."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La France."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "צרפת.",
+    "Tsarfat."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני מצרפת.",
+    "Ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Il, elle"
+   ],
+   [
+    "f",
+    "Pour dire il."
+   ],
+   [
+    "z",
+    "הוא",
+    "hu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "הוא",
+    "hu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et pour dire elle."
+   ],
+   [
+    "z",
+    "היא",
+    "hi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "היא",
+    "hi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il et elle se ressemblent beaucoup. Seul le son de la fin change."
+   ],
+   [
+    "f",
+    "Il est de France."
+   ],
+   [
+    "z",
+    "הוא מצרפת.",
+    "Hu mi-Tsarfat."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא מצרפת.",
+    "Hu mi-Tsarfat."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "הוא",
+    "hu"
+   ],
+   [
+    "fw",
+    "de France"
+   ],
+   [
+    "z",
+    "מצרפת",
+    "mi-Tsarfat"
+   ],
+   [
+    "f",
+    "Elle est de France."
+   ],
+   [
+    "z",
+    "היא מצרפת.",
+    "Hi mi-Tsarfat."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא מצרפת.",
+    "Hi mi-Tsarfat."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu remarques ? Je, il, elle : toujours pas de verbe être."
+   ],
+   [
+    "f",
+    "À toi. Elle est de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא מצרפת.",
+    "Hi mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא מצרפת.",
+    "Hu mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני מצרפת.",
+    "Ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Deux façons de dire tu"
+   ],
+   [
+    "f",
+    "En hébreu, il y a deux façons de dire tu. Une pour parler à un homme, une pour parler à une femme."
+   ],
+   [
+    "f",
+    "À un homme, on dit :"
+   ],
+   [
+    "z",
+    "אתה",
+    "ata"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "אתה",
+    "ata"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Deux petites syllabes."
+   ],
+   [
+    "f",
+    "À une femme, on dit :"
+   ],
+   [
+    "z",
+    "את",
+    "at"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "את",
+    "at"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une seule syllabe, plus courte."
+   ],
+   [
+    "f",
+    "Dans ces leçons, quand je dis tu, c'est à un homme. Quand on parle à une femme, je le dis avant la phrase : à une femme."
+   ],
+   [
+    "f",
+    "Et je te fais parler comme un homme. Quand une femme dit autrement, je le préciserai aussi."
+   ],
+   [
+    "f",
+    "À toi. Tu es de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה מצרפת.",
+    "Ata mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "את מצרפת.",
+    "At mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא מצרפת.",
+    "Hi mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Poser une question"
+   ],
+   [
+    "f",
+    "Pour poser une question, on garde la même phrase. Seule la voix monte, à la fin."
+   ],
+   [
+    "f",
+    "Tu es de France ?"
+   ],
+   [
+    "z",
+    "אתה מצרפת?",
+    "Ata mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה מצרפת?",
+    "Ata mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "f",
+    "tu, à un homme"
+   ],
+   [
+    "z",
+    "אתה",
+    "ata"
+   ],
+   [
+    "fw",
+    "de France"
+   ],
+   [
+    "z",
+    "מצרפת",
+    "mi-Tsarfat"
+   ],
+   [
+    "f",
+    "Écoute bien la voix monter, sur le dernier mot."
+   ],
+   [
+    "f",
+    "À une femme : tu es de France ?"
+   ],
+   [
+    "z",
+    "את מצרפת?",
+    "At mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "את מצרפת?",
+    "At mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et à une femme, seul le tu change."
+   ],
+   [
+    "f",
+    "À toi. Tu es de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה מצרפת?",
+    "Ata mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "את מצרפת?",
+    "At mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא מצרפת?",
+    "Hu mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא מצרפת?",
+    "Hi mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Oui"
+   ],
+   [
+    "f",
+    "Pour répondre oui :"
+   ],
+   [
+    "z",
+    "כן",
+    "ken"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "כן",
+    "ken"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un son court et net."
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "z",
+    "כן, אני מצרפת.",
+    "Ken, ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "כן, אני מצרפת.",
+    "Ken, ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "oui"
+   ],
+   [
+    "z",
+    "כן",
+    "ken"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "de France"
+   ],
+   [
+    "z",
+    "מצרפת",
+    "mi-Tsarfat"
+   ],
+   [
+    "f",
+    "Oui, elle est de France."
+   ],
+   [
+    "z",
+    "כן, היא מצרפת.",
+    "Ken, hi mi-Tsarfat."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "כן, היא מצרפת.",
+    "Ken, hi mi-Tsarfat."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Oui, je suis de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "כן, אני מצרפת.",
+    "Ken, ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, elle est de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "כן, היא מצרפת.",
+    "Ken, hi mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, tu es de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "שלום, אתה מצרפת?",
+    "Shalom, ata mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "כן, הוא מצרפת.",
+    "Ken, hu mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On récapitule"
+   ],
+   [
+    "f",
+    "On reprend tout. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "Je suis de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני מצרפת.",
+    "Ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה מצרפת?",
+    "Ata mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "את מצרפת?",
+    "At mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא מצרפת.",
+    "Hu mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "כן, אני מצרפת.",
+    "Ken, ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : bonjour, tu es de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "שלום, את מצרפת?",
+    "Shalom, at mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, elle est de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "כן, היא מצרפת.",
+    "Ken, hi mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא מצרפת.",
+    "Hi mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "שלום, אתה מצרפת?",
+    "Shalom, ata mi-Tsarfat?"
+   ],
+   [
+    "z",
+    "כן, אני מצרפת. את מצרפת?",
+    "Ken, ani mi-Tsarfat. At mi-Tsarfat?"
+   ],
+   [
+    "z",
+    "כן, אני מצרפת. הוא מצרפת?",
+    "Ken, ani mi-Tsarfat. Hu mi-Tsarfat?"
+   ],
+   [
+    "z",
+    "כן, הוא מצרפת.",
+    "Ken, hu mi-Tsarfat."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "שלום, אתה מצרפת?",
+    "Shalom, ata mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour, tu es de France ?"
+   ],
+   [
+    "z",
+    "כן, אני מצרפת. את מצרפת?",
+    "Ken, ani mi-Tsarfat. At mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France. Tu es de France ?"
+   ],
+   [
+    "z",
+    "כן, אני מצרפת. הוא מצרפת?",
+    "Ken, ani mi-Tsarfat. Hu mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France. Il est de France ?"
+   ],
+   [
+    "z",
+    "כן, הוא מצרפת.",
+    "Ken, hu mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, il est de France."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "שלום.",
+    "Shalom."
+   ],
+   [
+    "f",
+    "Il est de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא מצרפת.",
+    "Hu mi-Tsarfat."
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "כן, אני מצרפת.",
+    "Ken, ani mi-Tsarfat."
+   ],
+   [
+    "f",
+    "À une femme : tu es de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "את מצרפת?",
+    "At mi-Tsarfat?"
+   ],
+   [
+    "f",
+    "Tu es de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה מצרפת?",
+    "Ata mi-Tsarfat?"
+   ],
+   [
+    "f",
+    "Elle est de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא מצרפת.",
+    "Hi mi-Tsarfat."
+   ],
+   [
+    "f",
+    "Oui, elle est de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "כן, היא מצרפת.",
+    "Ken, hi mi-Tsarfat."
+   ],
+   [
+    "f",
+    "Bonjour, tu es de France ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "שלום, אתה מצרפת?",
+    "Shalom, ata mi-Tsarfat?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire une dizaine de phrases en hébreu. Tu as fini la première leçon."
+   ],
+   [
+    "f",
+    "Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-1": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon deux. D'où viens-tu ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire d'où tu viens, et à dire non."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hébreu avant moi."
+   ],
+   [
+    "f",
+    "Il est de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא מצרפת.",
+    "Hu mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "כן, אני מצרפת.",
+    "Ken, ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, elle est de France."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "כן, היא מצרפת.",
+    "Ken, hi mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "שלום.",
+    "Shalom."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה מצרפת?",
+    "Ata mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא מצרפת?",
+    "Hu mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "את מצרפת?",
+    "At mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. L'hébreu a un son de gorge que le français n'a pas : le son raclé. Deux mots peuvent ne différer que par lui."
+   ],
+   [
+    "f",
+    "On le confond facilement avec trois autres sons. On les écoute un par un."
+   ],
+   [
+    "f",
+    "Premièrement, le son raclé et le h léger."
+   ],
+   [
+    "f",
+    "Le son raclé frotte au fond de la gorge, comme la jota espagnole. Le h léger est un simple souffle, comme en anglais."
+   ],
+   [
+    "f",
+    "Le charme, avec le son raclé."
+   ],
+   [
+    "z",
+    "חן",
+    "khen"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Elles, avec le h léger."
+   ],
+   [
+    "z",
+    "הן",
+    "hen"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Deuxièmement, le son raclé et le k."
+   ],
+   [
+    "f",
+    "Le k claque, puis s'arrête net. Le son raclé, lui, frotte et dure, au fond de la gorge."
+   ],
+   [
+    "f",
+    "Oui, avec le k."
+   ],
+   [
+    "z",
+    "כן",
+    "ken"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le charme, avec le son raclé."
+   ],
+   [
+    "z",
+    "חן",
+    "khen"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Troisièmement, le r et le son raclé."
+   ],
+   [
+    "f",
+    "Le r de l'hébreu se fait au fond de la gorge, comme le r français, avec la voix. Le son raclé se fait au même endroit, mais il frotte, sans la voix."
+   ],
+   [
+    "f",
+    "Haut, avec le r."
+   ],
+   [
+    "z",
+    "רם",
+    "ram"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Chaud, avec le son raclé."
+   ],
+   [
+    "z",
+    "חם",
+    "kham"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Aujourd'hui, on s'entraîne sur le son raclé et le h léger."
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends le son raclé, ou le h léger."
+   ],
+   [
+    "z",
+    "חג",
+    "khag"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "הם",
+    "hem"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "לחם",
+    "lekhem"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "הר",
+    "har"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "מהר",
+    "maher"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "חם",
+    "kham"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "חוף",
+    "khof"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "f",
+    "Très bien. Ton oreille s'affine à chaque leçon."
+   ],
+   [
+    "sec",
+    "Français, française"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : français."
+   ],
+   [
+    "z",
+    "צרפתי",
+    "tsarfati"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "צרפתי",
+    "tsarfati"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "z",
+    "אני צרפתי.",
+    "Ani tsarfati."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני צרפתי.",
+    "Ani tsarfati."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "français"
+   ],
+   [
+    "z",
+    "צרפתי",
+    "tsarfati"
+   ],
+   [
+    "f",
+    "Toujours pas de verbe être : moi, français."
+   ],
+   [
+    "f",
+    "Au féminin, la fin change. Française :"
+   ],
+   [
+    "z",
+    "צרפתייה",
+    "tsarfatiya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "צרפתייה",
+    "tsarfatiya"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "z",
+    "אני צרפתייה.",
+    "Ani tsarfatiya."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני צרפתייה.",
+    "Ani tsarfatiya."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Tu entends ? Seule la fin change."
+   ],
+   [
+    "f",
+    "À toi. Je suis français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני צרפתי.",
+    "Ani tsarfati."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני צרפתייה.",
+    "Ani tsarfatiya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est française."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא צרפתייה.",
+    "Hi tsarfatiya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est français."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא צרפתי.",
+    "Hu tsarfati."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Non"
+   ],
+   [
+    "f",
+    "Pour dire non :"
+   ],
+   [
+    "z",
+    "לא",
+    "lo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "לא",
+    "lo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un mot très court."
+   ],
+   [
+    "f",
+    "Non, je suis français."
+   ],
+   [
+    "z",
+    "לא, אני צרפתי.",
+    "Lo, ani tsarfati."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "לא, אני צרפתי.",
+    "Lo, ani tsarfati."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "non"
+   ],
+   [
+    "z",
+    "לא",
+    "lo"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "français"
+   ],
+   [
+    "z",
+    "צרפתי",
+    "tsarfati"
+   ],
+   [
+    "f",
+    "À toi. Non, je suis français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לא, אני צרפתי.",
+    "Lo, ani tsarfati."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, elle est française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לא, היא צרפתייה.",
+    "Lo, hi tsarfatiya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Tel Aviv"
+   ],
+   [
+    "f",
+    "Tel Aviv, la grande ville au bord de la mer."
+   ],
+   [
+    "z",
+    "תל אביב",
+    "Tel Aviv"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "תל אביב",
+    "Tel Aviv"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "On le dit presque comme en français."
+   ],
+   [
+    "f",
+    "De Tel Aviv : toujours le petit son collé devant."
+   ],
+   [
+    "z",
+    "מתל אביב",
+    "mi-Tel Aviv"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "מתל אביב",
+    "mi-Tel Aviv"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est de Tel Aviv."
+   ],
+   [
+    "z",
+    "הוא מתל אביב.",
+    "Hu mi-Tel Aviv."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא מתל אביב.",
+    "Hu mi-Tel Aviv."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "הוא",
+    "hu"
+   ],
+   [
+    "fw",
+    "de Tel Aviv"
+   ],
+   [
+    "z",
+    "מתל אביב",
+    "mi-Tel Aviv"
+   ],
+   [
+    "f",
+    "Israélien :"
+   ],
+   [
+    "z",
+    "ישראלי",
+    "yisra'eli"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ישראלי",
+    "yisra'eli"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Et israélienne :"
+   ],
+   [
+    "z",
+    "ישראלית",
+    "yisra'elit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ישראלית",
+    "yisra'elit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Au féminin, la fin change encore."
+   ],
+   [
+    "f",
+    "Elle est israélienne."
+   ],
+   [
+    "z",
+    "היא ישראלית.",
+    "Hi yisra'elit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא ישראלית.",
+    "Hi yisra'elit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Elle est israélienne."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא ישראלית.",
+    "Hi yisra'elit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es israélien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה ישראלי?",
+    "Ata yisra'eli?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu es israélienne ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "את ישראלית?",
+    "At yisra'elit?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est de Tel Aviv ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא מתל אביב?",
+    "Hi mi-Tel Aviv?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Et, d'où viens-tu ?"
+   ],
+   [
+    "f",
+    "Pour dire et, un tout petit son, collé au mot qui suit."
+   ],
+   [
+    "f",
+    "Et elle se dit :"
+   ],
+   [
+    "z",
+    "והיא",
+    "ve-hi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "והיא",
+    "ve-hi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il est israélien et elle est française."
+   ],
+   [
+    "z",
+    "הוא ישראלי והיא צרפתייה.",
+    "Hu yisra'eli ve-hi tsarfatiya."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא ישראלי והיא צרפתייה.",
+    "Hu yisra'eli ve-hi tsarfatiya."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "הוא",
+    "hu"
+   ],
+   [
+    "fw",
+    "israélien"
+   ],
+   [
+    "z",
+    "ישראלי",
+    "yisra'eli"
+   ],
+   [
+    "fw",
+    "et elle"
+   ],
+   [
+    "z",
+    "והיא",
+    "ve-hi"
+   ],
+   [
+    "fw",
+    "française"
+   ],
+   [
+    "z",
+    "צרפתייה",
+    "tsarfatiya"
+   ],
+   [
+    "f",
+    "Maintenant, la question. D'où se dit :"
+   ],
+   [
+    "z",
+    "מאיפה",
+    "me'eifo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "מאיפה",
+    "me'eifo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le petit son du début est celui de : de France."
+   ],
+   [
+    "f",
+    "Pour demander d'où quelqu'un vient, on dit simplement : d'où, toi ?"
+   ],
+   [
+    "f",
+    "Tu viens d'où ?"
+   ],
+   [
+    "z",
+    "מאיפה אתה?",
+    "Me'eifo ata?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מאיפה אתה?",
+    "Me'eifo ata?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "d'où"
+   ],
+   [
+    "z",
+    "מאיפה",
+    "me'eifo"
+   ],
+   [
+    "f",
+    "tu, à un homme"
+   ],
+   [
+    "z",
+    "אתה",
+    "ata"
+   ],
+   [
+    "f",
+    "À une femme : tu viens d'où ?"
+   ],
+   [
+    "z",
+    "מאיפה את?",
+    "Me'eifo at?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מאיפה את?",
+    "Me'eifo at?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et à une femme, seul le tu change."
+   ],
+   [
+    "f",
+    "À toi. Tu viens d'où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "מאיפה אתה?",
+    "Me'eifo ata?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מאיפה את?",
+    "Me'eifo at?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle vient d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מאיפה היא?",
+    "Me'eifo hi?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et elle est israélienne."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "והיא ישראלית.",
+    "Ve-hi yisra'elit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu es israélien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה ישראלי?",
+    "Ata yisra'eli?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est israélien et elle est française."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "הוא ישראלי והיא צרפתייה.",
+    "Hu yisra'eli ve-hi tsarfatiya."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je suis israélien."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני ישראלי.",
+    "Ani yisra'eli."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מאיפה את?",
+    "Me'eifo at?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je suis de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לא, אני מצרפת.",
+    "Lo, ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני צרפתייה.",
+    "Ani tsarfatiya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est de Tel Aviv ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא מתל אביב?",
+    "Hi mi-Tel Aviv?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "שלום. מאיפה אתה?",
+    "Shalom. Me'eifo ata?"
+   ],
+   [
+    "z",
+    "אני צרפתי. ואת?",
+    "Ani tsarfati. Ve-at?"
+   ],
+   [
+    "z",
+    "אני ישראלית. אני מתל אביב.",
+    "Ani yisra'elit. Ani mi-Tel Aviv."
+   ],
+   [
+    "z",
+    "היא צרפתייה?",
+    "Hi tsarfatiya?"
+   ],
+   [
+    "z",
+    "לא, היא ישראלית.",
+    "Lo, hi yisra'elit."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "שלום. מאיפה אתה?",
+    "Shalom. Me'eifo ata?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu viens d'où ?"
+   ],
+   [
+    "z",
+    "אני צרפתי. ואת?",
+    "Ani tsarfati. Ve-at?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis français. Et toi ?"
+   ],
+   [
+    "z",
+    "אני ישראלית. אני מתל אביב.",
+    "Ani yisra'elit. Ani mi-Tel Aviv."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis israélienne. Je suis de Tel Aviv."
+   ],
+   [
+    "z",
+    "היא צרפתייה?",
+    "Hi tsarfatiya?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est française ?"
+   ],
+   [
+    "z",
+    "לא, היא ישראלית.",
+    "Lo, hi yisra'elit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, elle est israélienne."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "Je suis français."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני צרפתי.",
+    "Ani tsarfati."
+   ],
+   [
+    "f",
+    "Tu viens d'où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "מאיפה אתה?",
+    "Me'eifo ata?"
+   ],
+   [
+    "f",
+    "Il est de Tel Aviv."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא מתל אביב.",
+    "Hu mi-Tel Aviv."
+   ],
+   [
+    "f",
+    "Tu es israélien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אתה ישראלי?",
+    "Ata yisra'eli?"
+   ],
+   [
+    "f",
+    "Il est israélien et elle est française."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "הוא ישראלי והיא צרפתייה.",
+    "Hu yisra'eli ve-hi tsarfatiya."
+   ],
+   [
+    "f",
+    "Elle est de Tel Aviv ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא מתל אביב?",
+    "Hi mi-Tel Aviv?"
+   ],
+   [
+    "f",
+    "Il est de France ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא מצרפת?",
+    "Hu mi-Tsarfat?"
+   ],
+   [
+    "f",
+    "Bonjour, tu es de France ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "שלום, אתה מצרפת?",
+    "Shalom, ata mi-Tsarfat?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon deux."
+   ],
+   [
+    "f",
+    "Demain, la leçon trois commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-2": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon trois. Où habites-tu ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu habites. Et tu vas découvrir comment le verbe hébreu change pour une femme."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hébreu avant moi."
+   ],
+   [
+    "f",
+    "À une femme : tu viens d'où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "מאיפה את?",
+    "Me'eifo at?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es israélien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה ישראלי?",
+    "Ata yisra'eli?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle est de Tel Aviv ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא מתל אביב?",
+    "Hi mi-Tel Aviv?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de France ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא מצרפת?",
+    "Hu mi-Tsarfat?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני צרפתייה.",
+    "Ani tsarfatiya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est de Tel Aviv."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא מתל אביב.",
+    "Hu mi-Tel Aviv."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est israélien et elle est française."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "הוא ישראלי והיא צרפתייה.",
+    "Hu yisra'eli ve-hi tsarfatiya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, le son raclé et le k."
+   ],
+   [
+    "f",
+    "Le k claque, puis s'arrête net. Le son raclé, lui, frotte et dure, au fond de la gorge."
+   ],
+   [
+    "f",
+    "Oui, avec le k."
+   ],
+   [
+    "z",
+    "כן",
+    "ken"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le charme, avec le son raclé."
+   ],
+   [
+    "z",
+    "חן",
+    "khen"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends le son raclé, ou le k."
+   ],
+   [
+    "z",
+    "חתול",
+    "khatul"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "מלך",
+    "melekh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "כמה",
+    "kama"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "z",
+    "חם",
+    "kham"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "חלון",
+    "khalon"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "מקום",
+    "makom"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "z",
+    "כסף",
+    "kesef"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le k."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "J'habite à Paris"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : habiter, pour un homme."
+   ],
+   [
+    "z",
+    "גר",
+    "gar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "גר",
+    "gar"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En hébreu, ce verbe ne change pas avec je, tu ou il. Il change avec homme ou femme."
+   ],
+   [
+    "f",
+    "À Paris. Le petit son collé devant veut dire : à."
+   ],
+   [
+    "z",
+    "בפריז",
+    "be-Pariz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "בפריז",
+    "be-Pariz"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "z",
+    "אני גר בפריז.",
+    "Ani gar be-Pariz."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני גר בפריז.",
+    "Ani gar be-Pariz."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "גר",
+    "gar"
+   ],
+   [
+    "fw",
+    "à Paris"
+   ],
+   [
+    "z",
+    "בפריז",
+    "be-Pariz"
+   ],
+   [
+    "f",
+    "On garde je : le verbe, seul, ne dit pas qui parle."
+   ],
+   [
+    "f",
+    "À toi. J'habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני גר בפריז.",
+    "Ani gar be-Pariz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite en France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני גר בצרפת.",
+    "Ani gar be-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Tel Aviv."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני גר בתל אביב.",
+    "Ani gar be-Tel Aviv."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Tu habites, il habite"
+   ],
+   [
+    "f",
+    "Pour tu et pour il, c'est le même mot. Écoute :"
+   ],
+   [
+    "f",
+    "Tu habites à Tel Aviv ?"
+   ],
+   [
+    "z",
+    "אתה גר בתל אביב?",
+    "Ata gar be-Tel Aviv?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה גר בתל אביב?",
+    "Ata gar be-Tel Aviv?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour la question, la voix monte à la fin."
+   ],
+   [
+    "f",
+    "Haïfa, une grande ville au bord de la mer, au nord."
+   ],
+   [
+    "z",
+    "חיפה",
+    "Kheifa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "חיפה",
+    "Kheifa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le premier son frotte au fond de la gorge. On va bientôt le travailler."
+   ],
+   [
+    "f",
+    "Il habite à Haïfa."
+   ],
+   [
+    "z",
+    "הוא גר בחיפה.",
+    "Hu gar be-Kheifa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא גר בחיפה.",
+    "Hu gar be-Kheifa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "הוא",
+    "hu"
+   ],
+   [
+    "fw",
+    "habiter"
+   ],
+   [
+    "z",
+    "גר",
+    "gar"
+   ],
+   [
+    "fw",
+    "à Haïfa"
+   ],
+   [
+    "z",
+    "בחיפה",
+    "be-Kheifa"
+   ],
+   [
+    "f",
+    "À toi. Tu habites à Tel Aviv ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה גר בתל אביב?",
+    "Ata gar be-Tel Aviv?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Paris ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא גר בפריז?",
+    "Hu gar be-Pariz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Haïfa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא גר בחיפה.",
+    "Hu gar be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Pour une femme"
+   ],
+   [
+    "f",
+    "Pour une femme, le verbe s'allonge à la fin. Écoute :"
+   ],
+   [
+    "z",
+    "גרה",
+    "gara"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "גרה",
+    "gara"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle habite à Tel Aviv."
+   ],
+   [
+    "z",
+    "היא גרה בתל אביב.",
+    "Hi gara be-Tel Aviv."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא גרה בתל אביב.",
+    "Hi gara be-Tel Aviv."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "elle"
+   ],
+   [
+    "z",
+    "היא",
+    "hi"
+   ],
+   [
+    "f",
+    "habiter, au féminin"
+   ],
+   [
+    "z",
+    "גרה",
+    "gara"
+   ],
+   [
+    "fw",
+    "à Tel Aviv"
+   ],
+   [
+    "z",
+    "בתל אביב",
+    "be-Tel Aviv"
+   ],
+   [
+    "f",
+    "C'est pareil pour je, quand c'est une femme qui parle. Et pour tu, quand on parle à une femme."
+   ],
+   [
+    "f",
+    "À toi. Elle habite à Tel Aviv."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא גרה בתל אביב.",
+    "Hi gara be-Tel Aviv."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : j'habite à Haïfa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני גרה בחיפה.",
+    "Ani gara be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu habites à Tel Aviv ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "את גרה בתל אביב?",
+    "At gara be-Tel Aviv?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Où habites-tu ?"
+   ],
+   [
+    "f",
+    "Où se dit :"
+   ],
+   [
+    "z",
+    "איפה",
+    "eifo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "איפה",
+    "eifo"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "z",
+    "איפה אתה גר?",
+    "Eifo ata gar?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "איפה אתה גר?",
+    "Eifo ata gar?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Où se met au début."
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "z",
+    "איפה את גרה?",
+    "Eifo at gara?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "איפה את גרה?",
+    "Eifo at gara?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "איפה אתה גר?",
+    "Eifo ata gar?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "איפה את גרה?",
+    "Eifo at gara?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite où ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "איפה הוא גר?",
+    "Eifo hu gar?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "איפה היא גרה?",
+    "Eifo hi gara?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Ici, aussi"
+   ],
+   [
+    "f",
+    "Pour dire ici :"
+   ],
+   [
+    "z",
+    "פה",
+    "po"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "פה",
+    "po"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il habite ici ?"
+   ],
+   [
+    "z",
+    "הוא גר פה?",
+    "Hu gar po?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "הוא גר פה?",
+    "Hu gar po?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pour dire aussi :"
+   ],
+   [
+    "z",
+    "גם",
+    "gam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "גם",
+    "gam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il se met devant le mot : aussi elle."
+   ],
+   [
+    "f",
+    "Elle aussi habite à Haïfa."
+   ],
+   [
+    "z",
+    "גם היא גרה בחיפה.",
+    "Gam hi gara be-Kheifa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "גם היא גרה בחיפה.",
+    "Gam hi gara be-Kheifa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Oui, j'habite à Tel Aviv."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "כן, אני גר בתל אביב.",
+    "Ken, ani gar be-Tel Aviv."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לא, הוא גר בפריז.",
+    "Lo, hu gar be-Pariz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi habite à Haïfa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "גם היא גרה בחיפה.",
+    "Gam hi gara be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi aussi, j'habite ici."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "גם אני גר פה.",
+    "Gam ani gar po."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle habite ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא גרה פה?",
+    "Hi gara po?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Oui, j'habite à Tel Aviv."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "כן, אני גר בתל אביב.",
+    "Ken, ani gar be-Tel Aviv."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לא, הוא גר בפריז.",
+    "Lo, hu gar be-Pariz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites à Haïfa ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה גר בחיפה?",
+    "Ata gar be-Kheifa?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, j'habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לא, אני גר בפריז.",
+    "Lo, ani gar be-Pariz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "איפה אתה גר?",
+    "Eifo ata gar?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu habites à Paris ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "את גרה בפריז?",
+    "At gara be-Pariz?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Haïfa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא גר בחיפה.",
+    "Hu gar be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני גר בפריז.",
+    "Ani gar be-Pariz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "שלום. איפה אתה גר?",
+    "Shalom. Eifo ata gar?"
+   ],
+   [
+    "z",
+    "אני גר בפריז. ואת?",
+    "Ani gar be-Pariz. Ve-at?"
+   ],
+   [
+    "z",
+    "אני גרה בחיפה.",
+    "Ani gara be-Kheifa."
+   ],
+   [
+    "z",
+    "הוא גר פה?",
+    "Hu gar po?"
+   ],
+   [
+    "z",
+    "לא, הוא גר בפריז.",
+    "Lo, hu gar be-Pariz."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "שלום. איפה אתה גר?",
+    "Shalom. Eifo ata gar?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu habites où ?"
+   ],
+   [
+    "z",
+    "אני גר בפריז. ואת?",
+    "Ani gar be-Pariz. Ve-at?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Paris. Et toi ?"
+   ],
+   [
+    "z",
+    "אני גרה בחיפה.",
+    "Ani gara be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Haïfa."
+   ],
+   [
+    "z",
+    "הוא גר פה?",
+    "Hu gar po?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite ici ?"
+   ],
+   [
+    "z",
+    "לא, הוא גר בפריז.",
+    "Lo, hu gar be-Pariz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, il habite à Paris."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני גר בפריז.",
+    "Ani gar be-Pariz."
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "איפה את גרה?",
+    "Eifo at gara?"
+   ],
+   [
+    "f",
+    "Elle habite à Tel Aviv."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "היא גרה בתל אביב.",
+    "Hi gara be-Tel Aviv."
+   ],
+   [
+    "f",
+    "Oui, j'habite à Tel Aviv."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "כן, אני גר בתל אביב.",
+    "Ken, ani gar be-Tel Aviv."
+   ],
+   [
+    "f",
+    "Non, il habite à Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "לא, הוא גר בפריז.",
+    "Lo, hu gar be-Pariz."
+   ],
+   [
+    "f",
+    "Elle aussi habite à Haïfa."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "גם היא גרה בחיפה.",
+    "Gam hi gara be-Kheifa."
+   ],
+   [
+    "f",
+    "Il est israélien et elle est française."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "הוא ישראלי והיא צרפתייה.",
+    "Hu yisra'eli ve-hi tsarfatiya."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "שלום.",
+    "Shalom."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon trois."
+   ],
+   [
+    "f",
+    "Demain, la leçon quatre commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-3": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon quatre. Je vais au marché."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu vas, et à dire ne pas."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hébreu avant moi."
+   ],
+   [
+    "f",
+    "Elle habite à Tel Aviv."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא גרה בתל אביב.",
+    "Hi gara be-Tel Aviv."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite ici ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא גר פה?",
+    "Hu gar po?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'habite à Paris."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני גר בפריז.",
+    "Ani gar be-Pariz."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je suis de France."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "כן, אני מצרפת.",
+    "Ken, ani mi-Tsarfat."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est israélien et elle est française."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "הוא ישראלי והיא צרפתייה.",
+    "Hu yisra'eli ve-hi tsarfatiya."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "איפה את גרה?",
+    "Eifo at gara?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu habites à Tel Aviv ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה גר בתל אביב?",
+    "Ata gar be-Tel Aviv?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Aujourd'hui, le r et le son raclé."
+   ],
+   [
+    "f",
+    "Le r de l'hébreu se fait au fond de la gorge, comme le r français, avec la voix. Le son raclé se fait au même endroit, mais il frotte, sans la voix."
+   ],
+   [
+    "f",
+    "Haut, avec le r."
+   ],
+   [
+    "z",
+    "רם",
+    "ram"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Chaud, avec le son raclé."
+   ],
+   [
+    "z",
+    "חם",
+    "kham"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi. Je dis un mot, parfois un mot que tu ne connais pas encore : le sens ne compte pas."
+   ],
+   [
+    "f",
+    "Dis seulement si tu entends le r, ou le son raclé."
+   ],
+   [
+    "z",
+    "חלון",
+    "khalon"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "חמש",
+    "khamesh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "דירה",
+    "dira"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le r."
+   ],
+   [
+    "z",
+    "חוב",
+    "khov"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "ערב",
+    "erev"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le r."
+   ],
+   [
+    "z",
+    "חלב",
+    "khalav"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "פרי",
+    "pri"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le r."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Je vais au marché"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : aller, à pied, pour un homme."
+   ],
+   [
+    "z",
+    "הולך",
+    "holekh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "הולך",
+    "holekh"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comme pour habiter, le même mot sert pour je, tu et il."
+   ],
+   [
+    "f",
+    "Au marché. Le petit son collé devant veut dire : vers le."
+   ],
+   [
+    "z",
+    "לשוק",
+    "la-shuk"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "לשוק",
+    "la-shuk"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "z",
+    "אני הולך לשוק.",
+    "Ani holekh la-shuk."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני הולך לשוק.",
+    "Ani holekh la-shuk."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "הולך",
+    "holekh"
+   ],
+   [
+    "fw",
+    "au marché"
+   ],
+   [
+    "z",
+    "לשוק",
+    "la-shuk"
+   ],
+   [
+    "f",
+    "Pour une femme, le verbe change à la fin. Écoute :"
+   ],
+   [
+    "z",
+    "הולכת",
+    "holekhet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "הולכת",
+    "holekhet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Une femme dit : je vais au marché."
+   ],
+   [
+    "z",
+    "אני הולכת לשוק.",
+    "Ani holekhet la-shuk."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני הולכת לשוק.",
+    "Ani holekhet la-shuk."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je vais au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני הולך לשוק.",
+    "Ani holekh la-shuk."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Une femme dit : je vais au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני הולכת לשוק.",
+    "Ani holekhet la-shuk."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va au marché."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא הולך לשוק.",
+    "Hu holekh la-shuk."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "L'hôtel, le restaurant, la mer"
+   ],
+   [
+    "f",
+    "À l'hôtel."
+   ],
+   [
+    "z",
+    "למלון",
+    "la-malon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "למלון",
+    "la-malon"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il va à l'hôtel."
+   ],
+   [
+    "z",
+    "הוא הולך למלון.",
+    "Hu holekh la-malon."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא הולך למלון.",
+    "Hu holekh la-malon."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "il"
+   ],
+   [
+    "z",
+    "הוא",
+    "hu"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "הולך",
+    "holekh"
+   ],
+   [
+    "fw",
+    "à l'hôtel"
+   ],
+   [
+    "z",
+    "למלון",
+    "la-malon"
+   ],
+   [
+    "f",
+    "Au restaurant."
+   ],
+   [
+    "z",
+    "למסעדה",
+    "la-mis'ada"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "למסעדה",
+    "la-mis'ada"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "z",
+    "היא הולכת למסעדה.",
+    "Hi holekhet la-mis'ada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "היא הולכת למסעדה.",
+    "Hi holekhet la-mis'ada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À la mer."
+   ],
+   [
+    "z",
+    "לים",
+    "la-yam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "לים",
+    "la-yam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tel Aviv et Haïfa sont au bord de la mer."
+   ],
+   [
+    "f",
+    "Tu vas à la mer ?"
+   ],
+   [
+    "z",
+    "אתה הולך לים?",
+    "Ata holekh la-yam?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אתה הולך לים?",
+    "Ata holekh la-yam?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour la question, la voix monte."
+   ],
+   [
+    "f",
+    "À toi. Il va à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא הולך למלון.",
+    "Hu holekh la-malon."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא הולכת למסעדה.",
+    "Hi holekhet la-mis'ada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas à la mer ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה הולך לים?",
+    "Ata holekh la-yam?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu vas au restaurant ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "את הולכת למסעדה?",
+    "At holekhet la-mis'ada?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Ne pas"
+   ],
+   [
+    "f",
+    "Pour dire ne pas, on prend le mot non, et on le met devant le verbe."
+   ],
+   [
+    "z",
+    "לא",
+    "lo"
+   ],
+   [
+    "f",
+    "Je ne vais pas au marché."
+   ],
+   [
+    "z",
+    "אני לא הולך לשוק.",
+    "Ani lo holekh la-shuk."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני לא הולך לשוק.",
+    "Ani lo holekh la-shuk."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "ne pas"
+   ],
+   [
+    "z",
+    "לא",
+    "lo"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "הולך",
+    "holekh"
+   ],
+   [
+    "fw",
+    "au marché"
+   ],
+   [
+    "z",
+    "לשוק",
+    "la-shuk"
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "z",
+    "הוא לא הולך למסעדה.",
+    "Hu lo holekh la-mis'ada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "הוא לא הולך למסעדה.",
+    "Hu lo holekh la-mis'ada."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je ne vais pas au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני לא הולך לשוק.",
+    "Ani lo holekh la-shuk."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא לא הולך למסעדה.",
+    "Hu lo holekh la-mis'ada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle ne va pas à la mer."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "היא לא הולכת לים.",
+    "Hi lo holekhet la-yam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Où vas-tu ? Maintenant"
+   ],
+   [
+    "f",
+    "Pour demander où l'on va, un autre mot : vers où."
+   ],
+   [
+    "z",
+    "לאן",
+    "le'an"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "לאן",
+    "le'an"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "z",
+    "לאן אתה הולך?",
+    "Le'an ata holekh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "לאן אתה הולך?",
+    "Le'an ata holekh?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "vers où"
+   ],
+   [
+    "z",
+    "לאן",
+    "le'an"
+   ],
+   [
+    "f",
+    "tu, à un homme"
+   ],
+   [
+    "z",
+    "אתה",
+    "ata"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "הולך",
+    "holekh"
+   ],
+   [
+    "f",
+    "À une femme : tu vas où ?"
+   ],
+   [
+    "z",
+    "לאן את הולכת?",
+    "Le'an at holekhet?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "לאן את הולכת?",
+    "Le'an at holekhet?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pour dire maintenant :"
+   ],
+   [
+    "z",
+    "עכשיו",
+    "akhshav"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "עכשיו",
+    "akhshav"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le son qui frotte, au milieu."
+   ],
+   [
+    "f",
+    "Maintenant, je vais à l'hôtel."
+   ],
+   [
+    "z",
+    "עכשיו אני הולך למלון.",
+    "Akhshav ani holekh la-malon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "עכשיו אני הולך למלון.",
+    "Akhshav ani holekh la-malon."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Tu vas où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לאן אתה הולך?",
+    "Le'an ata holekh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu vas où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לאן את הולכת?",
+    "Le'an at holekhet?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, je vais à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "עכשיו אני הולך למלון.",
+    "Akhshav ani holekh la-malon."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Non, je vais à la mer."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לא, אני הולך לים.",
+    "Lo, ani holekh la-yam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, je vais au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "עכשיו אני הולך לשוק.",
+    "Akhshav ani holekh la-shuk."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Tu vas à la mer ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה הולך לים?",
+    "Ata holekh la-yam?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא לא הולך למסעדה.",
+    "Hu lo holekh la-mis'ada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au restaurant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני הולך למסעדה.",
+    "Ani holekh la-mis'ada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu vas où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לאן את הולכת?",
+    "Le'an at holekhet?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant, elle va à la mer."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "עכשיו היא הולכת לים.",
+    "Akhshav hi holekhet la-yam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je ne vais pas au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני לא הולך לשוק.",
+    "Ani lo holekh la-shuk."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא הולך למלון.",
+    "Hu holekh la-malon."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il habite à Haïfa ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא גר בחיפה?",
+    "Hu gar be-Kheifa?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "שלום. לאן אתה הולך?",
+    "Shalom. Le'an ata holekh?"
+   ],
+   [
+    "z",
+    "אני הולך לשוק. ואת?",
+    "Ani holekh la-shuk. Ve-at?"
+   ],
+   [
+    "z",
+    "אני הולכת לים. אתה הולך לים?",
+    "Ani holekhet la-yam. Ata holekh la-yam?"
+   ],
+   [
+    "z",
+    "לא, אני הולך למלון.",
+    "Lo, ani holekh la-malon."
+   ],
+   [
+    "z",
+    "עכשיו?",
+    "Akhshav?"
+   ],
+   [
+    "z",
+    "כן, עכשיו.",
+    "Ken, akhshav."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "שלום. לאן אתה הולך?",
+    "Shalom. Le'an ata holekh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. Tu vas où ?"
+   ],
+   [
+    "z",
+    "אני הולך לשוק. ואת?",
+    "Ani holekh la-shuk. Ve-at?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au marché. Et toi ?"
+   ],
+   [
+    "z",
+    "אני הולכת לים. אתה הולך לים?",
+    "Ani holekhet la-yam. Ata holekh la-yam?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à la mer. Tu vas à la mer ?"
+   ],
+   [
+    "z",
+    "לא, אני הולך למלון.",
+    "Lo, ani holekh la-malon."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, je vais à l'hôtel."
+   ],
+   [
+    "z",
+    "עכשיו?",
+    "Akhshav?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Maintenant ?"
+   ],
+   [
+    "z",
+    "כן, עכשיו.",
+    "Ken, akhshav."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, maintenant."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני הולך לשוק.",
+    "Ani holekh la-shuk."
+   ],
+   [
+    "f",
+    "À une femme : tu vas où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "לאן את הולכת?",
+    "Le'an at holekhet?"
+   ],
+   [
+    "f",
+    "Elle va au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "היא הולכת למסעדה.",
+    "Hi holekhet la-mis'ada."
+   ],
+   [
+    "f",
+    "Tu vas à la mer ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אתה הולך לים?",
+    "Ata holekh la-yam?"
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "הוא לא הולך למסעדה.",
+    "Hu lo holekh la-mis'ada."
+   ],
+   [
+    "f",
+    "Non, je vais à la mer."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "לא, אני הולך לים.",
+    "Lo, ani holekh la-yam."
+   ],
+   [
+    "f",
+    "Elle aussi habite à Haïfa."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "גם היא גרה בחיפה.",
+    "Gam hi gara be-Kheifa."
+   ],
+   [
+    "f",
+    "Une femme dit : je suis française."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני צרפתייה.",
+    "Ani tsarfatiya."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon quatre."
+   ],
+   [
+    "f",
+    "Demain, la leçon cinq commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-4": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon cinq. Taxi, bus ou train ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire nous, et à parler du taxi, du bus et du train."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en hébreu avant moi."
+   ],
+   [
+    "f",
+    "Je ne vais pas au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני לא הולך לשוק.",
+    "Ani lo holekh la-shuk."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il ne va pas au restaurant."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא לא הולך למסעדה.",
+    "Hu lo holekh la-mis'ada."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לאן אתה הולך?",
+    "Le'an ata holekh?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu es israélien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה ישראלי?",
+    "Ata yisra'eli?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle aussi habite à Haïfa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "גם היא גרה בחיפה.",
+    "Gam hi gara be-Kheifa."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va à l'hôtel."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "הוא הולך למלון.",
+    "Hu holekh la-malon."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas à la mer ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה הולך לים?",
+    "Ata holekh la-yam?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son raclé et le h léger."
+   ],
+   [
+    "f",
+    "La pointe, avec le son raclé."
+   ],
+   [
+    "z",
+    "חוד",
+    "khod"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La splendeur, avec le h léger."
+   ],
+   [
+    "z",
+    "הוד",
+    "hod"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends le son raclé, ou le h léger."
+   ],
+   [
+    "z",
+    "הוא",
+    "hu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "חג",
+    "khag"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "הלו",
+    "halo"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "חוף",
+    "khof"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "חלון",
+    "khalon"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "z",
+    "הן",
+    "hen"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le h léger."
+   ],
+   [
+    "z",
+    "אח",
+    "akh"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le son raclé."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Nous"
+   ],
+   [
+    "f",
+    "Premier mot nouveau : nous."
+   ],
+   [
+    "z",
+    "אנחנו",
+    "anakhnu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "אנחנו",
+    "anakhnu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le son qui frotte, au milieu."
+   ],
+   [
+    "f",
+    "Pour aller en voiture, en bus ou en train, l'hébreu a un autre verbe. Pour un homme :"
+   ],
+   [
+    "z",
+    "נוסע",
+    "nose'a"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "נוסע",
+    "nose'a"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À pied, on garde le verbe de la leçon quatre."
+   ],
+   [
+    "f",
+    "En taxi."
+   ],
+   [
+    "z",
+    "במונית",
+    "be-monit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "במונית",
+    "be-monit"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le petit son collé devant veut dire : en."
+   ],
+   [
+    "f",
+    "Je vais en taxi."
+   ],
+   [
+    "z",
+    "אני נוסע במונית.",
+    "Ani nose'a be-monit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "אני נוסע במונית.",
+    "Ani nose'a be-monit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "אני",
+    "ani"
+   ],
+   [
+    "fw",
+    "voyager"
+   ],
+   [
+    "z",
+    "נוסע",
+    "nose'a"
+   ],
+   [
+    "fw",
+    "en taxi"
+   ],
+   [
+    "z",
+    "במונית",
+    "be-monit"
+   ],
+   [
+    "f",
+    "Avec nous, le verbe prend une autre fin. Écoute :"
+   ],
+   [
+    "z",
+    "נוסעים",
+    "nos'im"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "נוסעים",
+    "nos'im"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "À l'aéroport. Mot à mot : vers le champ de l'envol."
+   ],
+   [
+    "z",
+    "לשדה התעופה",
+    "la-sde ha-te'ufa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "לשדה התעופה",
+    "la-sde ha-te'ufa"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Nous allons à l'aéroport."
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לשדה התעופה.",
+    "Anakhnu nos'im la-sde ha-te'ufa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לשדה התעופה.",
+    "Anakhnu nos'im la-sde ha-te'ufa."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "nous"
+   ],
+   [
+    "z",
+    "אנחנו",
+    "anakhnu"
+   ],
+   [
+    "fw",
+    "voyager"
+   ],
+   [
+    "z",
+    "נוסעים",
+    "nos'im"
+   ],
+   [
+    "fw",
+    "à l'aéroport"
+   ],
+   [
+    "z",
+    "לשדה התעופה",
+    "la-sde ha-te'ufa"
+   ],
+   [
+    "f",
+    "À toi. Je vais en taxi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני נוסע במונית.",
+    "Ani nose'a be-monit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à l'aéroport."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לשדה התעופה.",
+    "Anakhnu nos'im la-sde ha-te'ufa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à la mer."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לים.",
+    "Anakhnu nos'im la-yam."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Le bus, le train"
+   ],
+   [
+    "f",
+    "En bus."
+   ],
+   [
+    "z",
+    "באוטובוס",
+    "be-otobus"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "באוטובוס",
+    "be-otobus"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Un mot venu du français, dit à la façon hébraïque."
+   ],
+   [
+    "f",
+    "Tu vas en bus ?"
+   ],
+   [
+    "z",
+    "אתה נוסע באוטובוס?",
+    "Ata nose'a be-otobus?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אתה נוסע באוטובוס?",
+    "Ata nose'a be-otobus?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "En train."
+   ],
+   [
+    "z",
+    "ברכבת",
+    "ba-rakevet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ברכבת",
+    "ba-rakevet"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le r, au fond de la gorge, au début."
+   ],
+   [
+    "f",
+    "Il va à l'aéroport en train."
+   ],
+   [
+    "z",
+    "הוא נוסע לשדה התעופה ברכבת.",
+    "Hu nose'a la-sde ha-te'ufa ba-rakevet."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "הוא נוסע לשדה התעופה ברכבת.",
+    "Hu nose'a la-sde ha-te'ufa ba-rakevet."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Tu vas en bus ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אתה נוסע באוטובוס?",
+    "Ata nose'a be-otobus?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il va à l'aéroport en train."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "הוא נוסע לשדה התעופה ברכבת.",
+    "Hu nose'a la-sde ha-te'ufa ba-rakevet."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Je ne vais pas en train."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני לא נוסע ברכבת.",
+    "Ani lo nose'a ba-rakevet."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Ou, la gare"
+   ],
+   [
+    "f",
+    "Pour dire ou, un tout petit mot :"
+   ],
+   [
+    "z",
+    "או",
+    "o"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "או",
+    "o"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "En taxi ou en bus ?"
+   ],
+   [
+    "z",
+    "במונית או באוטובוס?",
+    "Be-monit o be-otobus?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "במונית או באוטובוס?",
+    "Be-monit o be-otobus?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "en taxi"
+   ],
+   [
+    "z",
+    "במונית",
+    "be-monit"
+   ],
+   [
+    "fw",
+    "ou"
+   ],
+   [
+    "z",
+    "או",
+    "o"
+   ],
+   [
+    "fw",
+    "en bus"
+   ],
+   [
+    "z",
+    "באוטובוס",
+    "be-otobus"
+   ],
+   [
+    "f",
+    "À la gare."
+   ],
+   [
+    "z",
+    "לתחנה",
+    "la-takhana"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "לתחנה",
+    "la-takhana"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le son qui frotte, au milieu."
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לתחנה באוטובוס.",
+    "Anakhnu nos'im la-takhana be-otobus."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לתחנה באוטובוס.",
+    "Anakhnu nos'im la-takhana be-otobus."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À la gare ou à l'aéroport ?"
+   ],
+   [
+    "z",
+    "לתחנה או לשדה התעופה?",
+    "La-takhana o la-sde ha-te'ufa?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "לתחנה או לשדה התעופה?",
+    "La-takhana o la-sde ha-te'ufa?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. En taxi ou en bus ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "במונית או באוטובוס?",
+    "Be-monit o be-otobus?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לתחנה באוטובוס.",
+    "Anakhnu nos'im la-takhana be-otobus."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À la gare ou à l'aéroport ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "לתחנה או לשדה התעופה?",
+    "La-takhana o la-sde ha-te'ufa?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Pour une femme, et nous"
+   ],
+   [
+    "f",
+    "Une femme dit autrement : le verbe change à la fin. Pour un homme, puis pour une femme :"
+   ],
+   [
+    "z",
+    "נוסע",
+    "nose'a"
+   ],
+   [
+    "z",
+    "נוסעת",
+    "nosa'at"
+   ],
+   [
+    "f",
+    "À toi. Une femme dit : je vais en taxi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני נוסעת במונית.",
+    "Ani nosa'at be-monit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À une femme : tu vas en bus ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "את נוסעת באוטובוס?",
+    "At nosa'at be-otobus?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons au marché en taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לשוק במונית.",
+    "Anakhnu nos'im la-shuk be-monit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אנחנו לא נוסעים למלון.",
+    "Anakhnu lo nos'im la-malon."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Je ne vais pas en train."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני לא נוסע ברכבת.",
+    "Ani lo nose'a ba-rakevet."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אנחנו לא נוסעים למלון.",
+    "Anakhnu lo nos'im la-malon."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je vais à la gare en taxi."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אני נוסע לתחנה במונית.",
+    "Ani nose'a la-takhana be-monit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "En taxi ou en bus ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "במונית או באוטובוס?",
+    "Be-monit o be-otobus?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "אני הולך לשוק.",
+    "Ani holekh la-shuk."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons au marché en taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לשוק במונית.",
+    "Anakhnu nos'im la-shuk be-monit."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous allons à l'aéroport."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לשדה התעופה.",
+    "Anakhnu nos'im la-sde ha-te'ufa."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il va à l'aéroport en train."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "הוא נוסע לשדה התעופה ברכבת.",
+    "Hu nose'a la-sde ha-te'ufa ba-rakevet."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation entre une femme et un homme. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "אתה נוסע לשדה התעופה?",
+    "Ata nose'a la-sde ha-te'ufa?"
+   ],
+   [
+    "z",
+    "כן, אני נוסע לשדה התעופה. ואת?",
+    "Ken, ani nose'a la-sde ha-te'ufa. Ve-at?"
+   ],
+   [
+    "z",
+    "אני נוסעת לתחנה. ברכבת.",
+    "Ani nosa'at la-takhana. Ba-rakevet."
+   ],
+   [
+    "z",
+    "אני נוסע במונית.",
+    "Ani nose'a be-monit."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "אתה נוסע לשדה התעופה?",
+    "Ata nose'a la-sde ha-te'ufa?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas à l'aéroport ?"
+   ],
+   [
+    "z",
+    "כן, אני נוסע לשדה התעופה. ואת?",
+    "Ken, ani nose'a la-sde ha-te'ufa. Ve-at?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je vais à l'aéroport. Et toi ?"
+   ],
+   [
+    "z",
+    "אני נוסעת לתחנה. ברכבת.",
+    "Ani nosa'at la-takhana. Ba-rakevet."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je vais à la gare. En train."
+   ],
+   [
+    "z",
+    "אני נוסע במונית.",
+    "Ani nose'a be-monit."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, je vais en taxi."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en hébreu."
+   ],
+   [
+    "f",
+    "Je vais en taxi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני נוסע במונית.",
+    "Ani nose'a be-monit."
+   ],
+   [
+    "f",
+    "Tu vas en bus ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אתה נוסע באוטובוס?",
+    "Ata nose'a be-otobus?"
+   ],
+   [
+    "f",
+    "Nous allons à la gare en bus."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "אנחנו נוסעים לתחנה באוטובוס.",
+    "Anakhnu nos'im la-takhana be-otobus."
+   ],
+   [
+    "f",
+    "Je ne vais pas en train."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אני לא נוסע ברכבת.",
+    "Ani lo nose'a ba-rakevet."
+   ],
+   [
+    "f",
+    "À la gare ou à l'aéroport ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "לתחנה או לשדה התעופה?",
+    "La-takhana o la-sde ha-te'ufa?"
+   ],
+   [
+    "f",
+    "Nous n'allons pas à l'hôtel."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "אנחנו לא נוסעים למלון.",
+    "Anakhnu lo nos'im la-malon."
+   ],
+   [
+    "f",
+    "Je vais au marché."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "אני הולך לשוק.",
+    "Ani holekh la-shuk."
+   ],
+   [
+    "f",
+    "À une femme : tu habites où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "איפה את גרה?",
+    "Eifo at gara?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon cinq."
+   ],
+   [
+    "f",
+    "Demain, la leçon six commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ]
+ },
+ "vocab": {
+  "0-0-0": [
+   {
+    "fr": "bonjour",
+    "tgt": "שלום",
+    "ro": "shalom"
+   },
+   {
+    "fr": "la France",
+    "tgt": "צרפת",
+    "ro": "Tsarfat"
+   },
+   {
+    "fr": "de France",
+    "tgt": "מצרפת",
+    "ro": "mi-Tsarfat"
+   },
+   {
+    "fr": "oui",
+    "tgt": "כן",
+    "ro": "ken"
+   }
+  ],
+  "0-0-1": [
+   {
+    "fr": "français",
+    "tgt": "צרפתי",
+    "ro": "tsarfati"
+   },
+   {
+    "fr": "française",
+    "tgt": "צרפתייה",
+    "ro": "tsarfatiya"
+   },
+   {
+    "fr": "Tel Aviv",
+    "tgt": "תל אביב",
+    "ro": "Tel Aviv"
+   },
+   {
+    "fr": "israélien",
+    "tgt": "ישראלי",
+    "ro": "yisra'eli"
+   },
+   {
+    "fr": "israélienne",
+    "tgt": "ישראלית",
+    "ro": "yisra'elit"
+   },
+   {
+    "fr": "bonjour",
+    "tgt": "שלום",
+    "ro": "shalom"
+   }
+  ],
+  "0-0-2": [
+   {
+    "fr": "j'habite",
+    "tgt": "גר",
+    "ro": "gar"
+   },
+   {
+    "fr": "j'habite",
+    "tgt": "גרה",
+    "ro": "gara"
+   },
+   {
+    "fr": "à Paris",
+    "tgt": "בפריז",
+    "ro": "be-Pariz"
+   },
+   {
+    "fr": "Haïfa",
+    "tgt": "חיפה",
+    "ro": "Kheifa"
+   },
+   {
+    "fr": "français",
+    "tgt": "צרפתי",
+    "ro": "tsarfati"
+   },
+   {
+    "fr": "française",
+    "tgt": "צרפתייה",
+    "ro": "tsarfatiya"
+   }
+  ],
+  "0-0-3": [
+   {
+    "fr": "je vais",
+    "tgt": "הולך",
+    "ro": "holekh"
+   },
+   {
+    "fr": "je vais",
+    "tgt": "הולכת",
+    "ro": "holekhet"
+   },
+   {
+    "fr": "au marché",
+    "tgt": "לשוק",
+    "ro": "la-shuk"
+   },
+   {
+    "fr": "à la mer",
+    "tgt": "לים",
+    "ro": "la-yam"
+   },
+   {
+    "fr": "à l'hôtel",
+    "tgt": "למלון",
+    "ro": "la-malon"
+   },
+   {
+    "fr": "au restaurant",
+    "tgt": "למסעדה",
+    "ro": "la-mis'ada"
+   }
+  ],
+  "0-0-4": [
+   {
+    "fr": "nous allons",
+    "tgt": "נוסעים",
+    "ro": "nos'im"
+   },
+   {
+    "fr": "je vais",
+    "tgt": "נוסע",
+    "ro": "nose'a"
+   },
+   {
+    "fr": "en taxi",
+    "tgt": "במונית",
+    "ro": "be-monit"
+   },
+   {
+    "fr": "en bus",
+    "tgt": "באוטובוס",
+    "ro": "be-otobus"
+   },
+   {
+    "fr": "en train",
+    "tgt": "ברכבת",
+    "ro": "ba-rakevet"
+   },
+   {
+    "fr": "à l'aéroport",
+    "tgt": "לשדה התעופה",
+    "ro": "la-sde ha-te'ufa"
+   }
+  ]
  }
 }
