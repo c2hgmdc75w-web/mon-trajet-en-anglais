@@ -628,5 +628,320 @@
   "tgt": "একটু সবজি দিন।",
   "ro": "Ekṭu shobji din.",
   "lit": "un peu · légumes · donnez"
+ },
+ "0-0-10": {
+  "title": "Que faites-vous ?"
+ },
+ "0-0-10#0": {
+  "fr": "Je suis touriste.",
+  "tgt": "আমি পর্যটক।",
+  "ro": "Āmi porjoṭok.",
+  "lit": "je · touriste"
+ },
+ "0-0-10#1": {
+  "fr": "Que faites-vous ?",
+  "tgt": "আপনি কী করেন?",
+  "ro": "Āpni kī koren?",
+  "lit": "vous · quoi · faire"
+ },
+ "0-0-10#2": {
+  "fr": "Je suis médecin.",
+  "tgt": "আমি ডাক্তার।",
+  "ro": "Āmi ḍāktār.",
+  "lit": "je · médecin"
+ },
+ "0-0-10#3": {
+  "fr": "Ma femme est ingénieure.",
+  "tgt": "আমার স্ত্রী ইঞ্জিনিয়ার।",
+  "ro": "Āmār stri injiniyār.",
+  "lit": "ma · épouse · ingénieur"
+ },
+ "0-0-10#4": {
+  "fr": "Je travaille à Paris.",
+  "tgt": "আমি প্যারিসে কাজ করি।",
+  "ro": "Āmi Pyārise kāj kori.",
+  "lit": "je · à Paris · travail · faire"
+ },
+ "0-0-10#5": {
+  "fr": "Aujourd'hui, je suis en vacances.",
+  "tgt": "আজ আমি ছুটিতে আছি।",
+  "ro": "Āj āmi chhuṭite āchhi.",
+  "lit": "aujourd'hui · je · en vacances · suis"
+ },
+ "0-0-10#6": {
+  "fr": "Mon ami travaille dans un bureau.",
+  "tgt": "আমার বন্ধু অফিসে কাজ করেন।",
+  "ro": "Āmār bondhu ophise kāj koren.",
+  "lit": "mon · ami · au bureau · travail · faire"
+ },
+ "0-0-10#7": {
+  "fr": "Vous êtes en vacances ?",
+  "tgt": "আপনি কি ছুটিতে আছেন?",
+  "ro": "Āpni ki chhuṭite āchhen?",
+  "lit": "vous · petit mot de question · en vacances · êtes"
+ },
+ "0-0-10#8": {
+  "fr": "Lui aussi est médecin.",
+  "tgt": "উনিও ডাক্তার।",
+  "ro": "Unio ḍāktār.",
+  "lit": "lui aussi · médecin"
+ },
+ "0-0-10#9": {
+  "fr": "Je ne travaille pas à Dhaka.",
+  "tgt": "আমি ঢাকায় কাজ করি না।",
+  "ro": "Āmi Ḍhākāy kāj kori nā.",
+  "lit": "je · à Dhaka · travail · faire · ne pas"
+ },
+ "0-0-11": {
+  "title": "Il y a, j'ai"
+ },
+ "0-0-11#0": {
+  "fr": "J'ai un billet.",
+  "tgt": "আমার টিকিট আছে।",
+  "ro": "Āmār ṭikiṭ āchhe.",
+  "lit": "à moi · billet · il y a"
+ },
+ "0-0-11#1": {
+  "fr": "Vous avez un téléphone ?",
+  "tgt": "আপনার কি ফোন আছে?",
+  "ro": "Āpnār ki phon āchhe?",
+  "lit": "à vous · petit mot de question · téléphone · il y a"
+ },
+ "0-0-11#2": {
+  "fr": "Il y a un stand de thé ici ?",
+  "tgt": "এখানে কি চায়ের দোকান আছে?",
+  "ro": "Ekhāne ki chāyer dokān āchhe?",
+  "lit": "ici · petit mot de question · stand de thé · il y a"
+ },
+ "0-0-11#3": {
+  "fr": "L'hôtel est près d'ici.",
+  "tgt": "হোটেল এখান থেকে কাছে।",
+  "ro": "Hoṭel ekhān theke kāchhe.",
+  "lit": "hôtel · ici · de · près"
+ },
+ "0-0-11#4": {
+  "fr": "Je n'ai pas d'argent.",
+  "tgt": "আমার টাকা নেই।",
+  "ro": "Āmār ṭākā nei.",
+  "lit": "à moi · argent · il n'y a pas"
+ },
+ "0-0-11#5": {
+  "fr": "Vous avez une chambre ?",
+  "tgt": "আপনার কি ঘর আছে?",
+  "ro": "Āpnār ki ghor āchhe?",
+  "lit": "à vous · petit mot de question · chambre · il y a"
+ },
+ "0-0-11#6": {
+  "fr": "Il n'y a pas de stand de thé ici.",
+  "tgt": "এখানে চায়ের দোকান নেই।",
+  "ro": "Ekhāne chāyer dokān nei.",
+  "lit": "ici · stand de thé · il n'y a pas"
+ },
+ "0-0-11#7": {
+  "fr": "J'ai un téléphone.",
+  "tgt": "আমার ফোন আছে।",
+  "ro": "Āmār phon āchhe.",
+  "lit": "à moi · téléphone · il y a"
+ },
+ "0-0-11#8": {
+  "fr": "La chambre est très bien.",
+  "tgt": "ঘর খুব ভালো।",
+  "ro": "Ghor khub bhālo.",
+  "lit": "chambre · très · bien"
+ },
+ "0-0-11#9": {
+  "fr": "Oui, j'ai de l'argent.",
+  "tgt": "হ্যাঁ, আমার টাকা আছে।",
+  "ro": "Hyāṃ, āmār ṭākā āchhe.",
+  "lit": "oui · à moi · argent · il y a"
+ },
+ "0-0-12": {
+  "title": "Où est le fort de Lalbagh ?"
+ },
+ "0-0-12#0": {
+  "fr": "Où est la gare ?",
+  "tgt": "স্টেশন কোথায়?",
+  "ro": "Sṭeshon kothāy?",
+  "lit": "gare · où"
+ },
+ "0-0-12#1": {
+  "fr": "Excusez-moi, où sont les toilettes ?",
+  "tgt": "মাফ করবেন, টয়লেট কোথায়?",
+  "ro": "Māph korben, ṭoyleṭ kothāy?",
+  "lit": "excusez-moi · toilettes · où"
+ },
+ "0-0-12#2": {
+  "fr": "Le musée est là-bas.",
+  "tgt": "জাদুঘর ওখানে।",
+  "ro": "Jādughor okhāne.",
+  "lit": "musée · là-bas"
+ },
+ "0-0-12#3": {
+  "fr": "Allez tout droit.",
+  "tgt": "সোজা যান।",
+  "ro": "Shojā jān.",
+  "lit": "tout droit · allez"
+ },
+ "0-0-12#4": {
+  "fr": "Allez à droite.",
+  "tgt": "ডানে যান।",
+  "ro": "Ḍāne jān.",
+  "lit": "à droite · allez"
+ },
+ "0-0-12#5": {
+  "fr": "Le fort de Lalbagh est loin ?",
+  "tgt": "লালবাগ কেল্লা কি দূরে?",
+  "ro": "Lālbāg Kellā ki dūre?",
+  "lit": "fort de Lalbagh · petit mot de question · loin"
+ },
+ "0-0-12#6": {
+  "fr": "Non, ce n'est pas loin.",
+  "tgt": "না, দূরে না।",
+  "ro": "Nā, dūre nā.",
+  "lit": "non · loin · ne pas"
+ },
+ "0-0-12#7": {
+  "fr": "Allez à gauche.",
+  "tgt": "বামে যান।",
+  "ro": "Bāme jān.",
+  "lit": "à gauche · allez"
+ },
+ "0-0-12#8": {
+  "fr": "Le marché est loin d'ici ?",
+  "tgt": "বাজার কি এখান থেকে দূরে?",
+  "ro": "Bājār ki ekhān theke dūre?",
+  "lit": "marché · petit mot de question · ici · de · loin"
+ },
+ "0-0-12#9": {
+  "fr": "Excusez-moi, où est le fort de Lalbagh ?",
+  "tgt": "মাফ করবেন, লালবাগ কেল্লা কোথায়?",
+  "ro": "Māph korben, Lālbāg Kellā kothāy?",
+  "lit": "excusez-moi · fort de Lalbagh · où"
+ },
+ "0-0-13": {
+  "title": "Allons-y !"
+ },
+ "0-0-13#0": {
+  "fr": "Allons-y !",
+  "tgt": "চলুন!",
+  "ro": "Cholun!",
+  "lit": "allons-y"
+ },
+ "0-0-13#1": {
+  "fr": "Allons au parc.",
+  "tgt": "চলুন, পার্কে যাই।",
+  "ro": "Cholun, pārke jāi.",
+  "lit": "allons-y · au parc · aller"
+ },
+ "0-0-13#2": {
+  "fr": "Demain, allons au marché.",
+  "tgt": "কাল চলুন বাজারে যাই।",
+  "ro": "Kāl cholun bājāre jāi.",
+  "lit": "demain · allons-y · au marché · aller"
+ },
+ "0-0-13#3": {
+  "fr": "Ce soir, allons voir un film.",
+  "tgt": "আজ সন্ধ্যায় চলুন সিনেমা দেখতে যাই।",
+  "ro": "Āj shondhyāy cholun sinemā dekhte jāi.",
+  "lit": "aujourd'hui · le soir · allons-y · film · voir · aller"
+ },
+ "0-0-13#4": {
+  "fr": "Allons nous promener.",
+  "tgt": "চলুন ঘুরতে যাই।",
+  "ro": "Cholun ghurte jāi.",
+  "lit": "allons-y · se promener · aller"
+ },
+ "0-0-13#5": {
+  "fr": "Demain matin, je vais à la gare.",
+  "tgt": "কাল সকালে আমি স্টেশনে যাচ্ছি।",
+  "ro": "Kāl shokāle āmi sṭeshone jāchchhi.",
+  "lit": "demain · le matin · je · à la gare · aller"
+ },
+ "0-0-13#6": {
+  "fr": "Allons au parc avec Rina.",
+  "tgt": "চলুন, রিনার সাথে পার্কে যাই।",
+  "ro": "Cholun, Rinār shāthe pārke jāi.",
+  "lit": "allons-y · de Rina · avec · au parc · aller"
+ },
+ "0-0-13#7": {
+  "fr": "Allons-y en rickshaw.",
+  "tgt": "চলুন, রিকশায় যাই।",
+  "ro": "Cholun, rikshāy jāi.",
+  "lit": "allons-y · en rickshaw · aller"
+ },
+ "0-0-13#8": {
+  "fr": "Le soir, je bois du thé.",
+  "tgt": "সন্ধ্যায় আমি চা খাই।",
+  "ro": "Shondhyāy āmi chā khāi.",
+  "lit": "le soir · je · thé · boire"
+ },
+ "0-0-13#9": {
+  "fr": "Demain, allons au lac.",
+  "tgt": "কাল চলুন লেকে যাই।",
+  "ro": "Kāl cholun leke jāi.",
+  "lit": "demain · allons-y · au lac · aller"
+ },
+ "0-0-14": {
+  "title": "Ce que j'aime manger"
+ },
+ "0-0-14#0": {
+  "fr": "J'aime le thé.",
+  "tgt": "আমার চা ভালো লাগে।",
+  "ro": "Āmār chā bhālo lāge.",
+  "lit": "à moi · thé · plaire"
+ },
+ "0-0-14#1": {
+  "fr": "Vous aimez la cuisine bengalie ?",
+  "tgt": "আপনার কি বাঙালি খাবার ভালো লাগে?",
+  "ro": "Āpnār ki bāngāli khābār bhālo lāge?",
+  "lit": "à vous · petit mot de question · bengali · nourriture · plaire"
+ },
+ "0-0-14#2": {
+  "fr": "J'aime beaucoup l'ilish.",
+  "tgt": "আমার ইলিশ মাছ খুব ভালো লাগে।",
+  "ro": "Āmār ilish māchh khub bhālo lāge.",
+  "lit": "à moi · ilish · poisson · très · plaire"
+ },
+ "0-0-14#3": {
+  "fr": "Je n'aime pas le piment.",
+  "tgt": "আমার ঝাল ভালো লাগে না।",
+  "ro": "Āmār jhāl bhālo lāge nā.",
+  "lit": "à moi · piment · plaire · ne pas"
+ },
+ "0-0-14#4": {
+  "fr": "Les légumes sont très épicés.",
+  "tgt": "সবজি খুব ঝাল।",
+  "ro": "Shobji khub jhāl.",
+  "lit": "légumes · très · épicé"
+ },
+ "0-0-14#5": {
+  "fr": "Un yaourt sucré, s'il vous plaît.",
+  "tgt": "একটা মিষ্টি দই দিন।",
+  "ro": "Ekṭā mishṭi doi din.",
+  "lit": "un · sucré · yaourt · donnez"
+ },
+ "0-0-14#6": {
+  "fr": "Ma femme aime les douceurs.",
+  "tgt": "আমার স্ত্রীর মিষ্টি ভালো লাগে।",
+  "ro": "Āmār strir mishṭi bhālo lāge.",
+  "lit": "ma · de femme · douceurs · plaire"
+ },
+ "0-0-14#7": {
+  "fr": "Qu'est-ce que vous aimez ?",
+  "tgt": "আপনার কী ভালো লাগে?",
+  "ro": "Āpnār kī bhālo lāge?",
+  "lit": "à vous · quoi · plaire"
+ },
+ "0-0-14#8": {
+  "fr": "Je mange du poisson avec du riz.",
+  "tgt": "আমি ভাতের সাথে মাছ খাই।",
+  "ro": "Āmi bhāter shāthe māchh khāi.",
+  "lit": "je · du riz · avec · poisson · manger"
+ },
+ "0-0-14#9": {
+  "fr": "J'aime beaucoup le pitha.",
+  "tgt": "আমার পিঠা অনেক ভালো লাগে।",
+  "ro": "Āmār piṭhā onek bhālo lāge.",
+  "lit": "à moi · pitha · beaucoup · plaire"
  }
 }
