@@ -628,5 +628,320 @@
   "tgt": "கொஞ்சம் சாதம் கொடுங்கள்.",
   "ro": "Koñjam chādam koḍungaḷ.",
   "lit": "un peu · riz · donnez"
+ },
+ "0-0-10": {
+  "title": "Que faites-vous ?"
+ },
+ "0-0-10#0": {
+  "fr": "Je suis touriste.",
+  "tgt": "நான் சுற்றுலாப் பயணி.",
+  "ro": "Nāṉ chuṛṛulāp payaṇi.",
+  "lit": "je · touriste"
+ },
+ "0-0-10#1": {
+  "fr": "Que faites-vous ?",
+  "tgt": "நீங்கள் என்ன வேலை செய்கிறீர்கள்?",
+  "ro": "Nīngaḷ eṉṉa vēlai cheygiṛīrgaḷ?",
+  "lit": "vous · quoi · travail · faire"
+ },
+ "0-0-10#2": {
+  "fr": "Je suis médecin.",
+  "tgt": "நான் மருத்துவர்.",
+  "ro": "Nāṉ maruttuvar.",
+  "lit": "je · médecin"
+ },
+ "0-0-10#3": {
+  "fr": "Ma femme est ingénieure.",
+  "tgt": "என் மனைவி பொறியாளர்.",
+  "ro": "Eṉ maṉaivi poṛiyāḷar.",
+  "lit": "ma · épouse · ingénieur"
+ },
+ "0-0-10#4": {
+  "fr": "Je travaille à Paris.",
+  "tgt": "நான் பாரிஸில் வேலை செய்கிறேன்.",
+  "ro": "Nāṉ Pārisil vēlai cheygiṛēṉ.",
+  "lit": "je · à Paris · travail · faire"
+ },
+ "0-0-10#5": {
+  "fr": "Aujourd'hui, je suis en vacances.",
+  "tgt": "இன்று நான் விடுமுறையில் இருக்கிறேன்.",
+  "ro": "Iṉṛu nāṉ viḍumuṛaiyil irukkiṛēṉ.",
+  "lit": "aujourd'hui · je · en vacances · suis"
+ },
+ "0-0-10#6": {
+  "fr": "Mon ami travaille dans un bureau.",
+  "tgt": "என் நண்பர் அலுவலகத்தில் வேலை செய்கிறார்.",
+  "ro": "Eṉ naṇbar aluvalagattil vēlai cheygiṛār.",
+  "lit": "mon · ami · au bureau · travail · faire"
+ },
+ "0-0-10#7": {
+  "fr": "Vous êtes en vacances ?",
+  "tgt": "நீங்கள் விடுமுறையில் இருக்கிறீர்களா?",
+  "ro": "Nīngaḷ viḍumuṛaiyil irukkiṛīrgaḷā?",
+  "lit": "vous · en vacances · êtes-vous"
+ },
+ "0-0-10#8": {
+  "fr": "Lui aussi est médecin.",
+  "tgt": "அவரும் மருத்துவர்.",
+  "ro": "Avarum maruttuvar.",
+  "lit": "lui aussi · médecin"
+ },
+ "0-0-10#9": {
+  "fr": "Je ne travaille pas à Chennai.",
+  "tgt": "நான் சென்னையில் வேலை செய்யவில்லை.",
+  "ro": "Nāṉ Chennaiyil vēlai cheyyavillai.",
+  "lit": "je · à Chennai · travail · ne pas faire"
+ },
+ "0-0-11": {
+  "title": "J'ai, il y a"
+ },
+ "0-0-11#0": {
+  "fr": "J'ai un billet.",
+  "tgt": "என்னிடம் டிக்கெட் இருக்கிறது.",
+  "ro": "Eṉṉiḍam ṭikkeṭ irukkiṛadu.",
+  "lit": "chez moi · billet · est"
+ },
+ "0-0-11#1": {
+  "fr": "Vous avez un téléphone ?",
+  "tgt": "உங்களிடம் போன் இருக்கிறதா?",
+  "ro": "Ungaḷiḍam pōṉ irukkiṛadā?",
+  "lit": "chez vous · téléphone · est ?"
+ },
+ "0-0-11#2": {
+  "fr": "Il y a un restaurant ici ?",
+  "tgt": "இங்கே உணவகம் இருக்கிறதா?",
+  "ro": "Ingē uṇavagam irukkiṛadā?",
+  "lit": "ici · restaurant · est ?"
+ },
+ "0-0-11#3": {
+  "fr": "L'hôtel est près d'ici.",
+  "tgt": "ஹோட்டல் இங்கே அருகில் இருக்கிறது.",
+  "ro": "Hōṭṭal ingē arugil irukkiṛadu.",
+  "lit": "hôtel · ici · près · est"
+ },
+ "0-0-11#4": {
+  "fr": "Je n'ai pas d'argent.",
+  "tgt": "என்னிடம் பணம் இல்லை.",
+  "ro": "Eṉṉiḍam paṇam illai.",
+  "lit": "chez moi · argent · non"
+ },
+ "0-0-11#5": {
+  "fr": "Vous avez une chambre ?",
+  "tgt": "உங்களிடம் அறை இருக்கிறதா?",
+  "ro": "Ungaḷiḍam aṛai irukkiṛadā?",
+  "lit": "chez vous · chambre · est ?"
+ },
+ "0-0-11#6": {
+  "fr": "Il n'y a pas de restaurant ici.",
+  "tgt": "இங்கே உணவகம் இல்லை.",
+  "ro": "Ingē uṇavagam illai.",
+  "lit": "ici · restaurant · non"
+ },
+ "0-0-11#7": {
+  "fr": "J'ai un téléphone.",
+  "tgt": "என்னிடம் போன் இருக்கிறது.",
+  "ro": "Eṉṉiḍam pōṉ irukkiṛadu.",
+  "lit": "chez moi · téléphone · est"
+ },
+ "0-0-11#8": {
+  "fr": "La chambre est très bien.",
+  "tgt": "அறை மிகவும் நன்றாக இருக்கிறது.",
+  "ro": "Aṛai migavum naṉṛāga irukkiṛadu.",
+  "lit": "chambre · très · bien · est"
+ },
+ "0-0-11#9": {
+  "fr": "Oui, j'ai de l'argent.",
+  "tgt": "ஆமாம், என்னிடம் பணம் இருக்கிறது.",
+  "ro": "Āmām, eṉṉiḍam paṇam irukkiṛadu.",
+  "lit": "oui · chez moi · argent · est"
+ },
+ "0-0-12": {
+  "title": "Où est la plage de Marina ?"
+ },
+ "0-0-12#0": {
+  "fr": "Où est la gare ?",
+  "tgt": "ரயில் நிலையம் எங்கே?",
+  "ro": "Rayil nilaiyam engē?",
+  "lit": "gare · où"
+ },
+ "0-0-12#1": {
+  "fr": "Excusez-moi, où sont les toilettes ?",
+  "tgt": "மன்னிக்கவும், கழிப்பறை எங்கே?",
+  "ro": "Maṉṉikkavum, kaḻippaṛai engē?",
+  "lit": "excusez-moi · toilettes · où"
+ },
+ "0-0-12#2": {
+  "fr": "Le musée est là-bas.",
+  "tgt": "அருங்காட்சியகம் அங்கே இருக்கிறது.",
+  "ro": "Arungāṭchiyagam angē irukkiṛadu.",
+  "lit": "musée · là-bas · est"
+ },
+ "0-0-12#3": {
+  "fr": "Allez tout droit.",
+  "tgt": "நேராகப் போங்கள்.",
+  "ro": "Nērāgap pōngaḷ.",
+  "lit": "tout droit · allez"
+ },
+ "0-0-12#4": {
+  "fr": "Allez à droite.",
+  "tgt": "வலது பக்கம் போங்கள்.",
+  "ro": "Valadu pakkam pōngaḷ.",
+  "lit": "à droite · allez"
+ },
+ "0-0-12#5": {
+  "fr": "La plage de Marina est loin ?",
+  "tgt": "மெரினா கடற்கரை தூரமா?",
+  "ro": "Meriṉā kaḍaṛkarai tūramā?",
+  "lit": "plage de Marina · loin ?"
+ },
+ "0-0-12#6": {
+  "fr": "Non, ce n'est pas loin.",
+  "tgt": "இல்லை, தூரம் இல்லை.",
+  "ro": "Illai, tūram illai.",
+  "lit": "non · loin · non"
+ },
+ "0-0-12#7": {
+  "fr": "Allez à gauche.",
+  "tgt": "இடது பக்கம் போங்கள்.",
+  "ro": "Iḍadu pakkam pōngaḷ.",
+  "lit": "à gauche · allez"
+ },
+ "0-0-12#8": {
+  "fr": "Le marché est loin d'ici ?",
+  "tgt": "சந்தை இங்கிருந்து தூரமா?",
+  "ro": "Chandai ingirundu tūramā?",
+  "lit": "marché · d'ici · loin ?"
+ },
+ "0-0-12#9": {
+  "fr": "Excusez-moi, où est la plage de Marina ?",
+  "tgt": "மன்னிக்கவும், மெரினா கடற்கரை எங்கே?",
+  "ro": "Maṉṉikkavum, Meriṉā kaḍaṛkarai engē?",
+  "lit": "excusez-moi · plage de Marina · où"
+ },
+ "0-0-13": {
+  "title": "Allons-y !"
+ },
+ "0-0-13#0": {
+  "fr": "Allons-y !",
+  "tgt": "போகலாம்!",
+  "ro": "Pōgalām!",
+  "lit": "allons-y"
+ },
+ "0-0-13#1": {
+  "fr": "Allons au parc.",
+  "tgt": "பூங்காவுக்குப் போகலாம்.",
+  "ro": "Pūngāvukkup pōgalām.",
+  "lit": "au parc · allons-y"
+ },
+ "0-0-13#2": {
+  "fr": "Demain, allons au marché.",
+  "tgt": "நாளை சந்தைக்குப் போகலாம்.",
+  "ro": "Nāḷai chandaikkup pōgalām.",
+  "lit": "demain · au marché · allons-y"
+ },
+ "0-0-13#3": {
+  "fr": "Ce soir, allons voir un film.",
+  "tgt": "இன்று மாலையில் படம் பார்க்கப் போகலாம்.",
+  "ro": "Iṉṛu mālaiyil paḍam pārkkap pōgalām.",
+  "lit": "aujourd'hui · le soir · film · voir · allons-y"
+ },
+ "0-0-13#4": {
+  "fr": "Allons nous promener.",
+  "tgt": "நடக்கப் போகலாம்.",
+  "ro": "Naḍakkap pōgalām.",
+  "lit": "marcher · allons-y"
+ },
+ "0-0-13#5": {
+  "fr": "Demain matin, je vais à la gare.",
+  "tgt": "நாளை காலையில் நான் ரயில் நிலையத்துக்குப் போகிறேன்.",
+  "ro": "Nāḷai kālaiyil nāṉ rayil nilaiyattukkup pōgiṛēṉ.",
+  "lit": "demain · le matin · je · à la gare · aller"
+ },
+ "0-0-13#6": {
+  "fr": "Allons au parc avec Meena.",
+  "tgt": "மீனாவுடன் பூங்காவுக்குப் போகலாம்.",
+  "ro": "Mīṉāvuḍaṉ pūngāvukkup pōgalām.",
+  "lit": "avec Meena · au parc · allons-y"
+ },
+ "0-0-13#7": {
+  "fr": "Venez, allons-y en auto.",
+  "tgt": "வாருங்கள், ஆட்டோவில் போகலாம்.",
+  "ro": "Vārungaḷ, āṭṭōvil pōgalām.",
+  "lit": "venez · en auto · allons-y"
+ },
+ "0-0-13#8": {
+  "fr": "Le soir, je bois du thé.",
+  "tgt": "மாலையில் நான் டீ குடிக்கிறேன்.",
+  "ro": "Mālaiyil nāṉ ṭī kuḍikkiṛēṉ.",
+  "lit": "le soir · je · thé · boire"
+ },
+ "0-0-13#9": {
+  "fr": "Demain, allons à la plage.",
+  "tgt": "நாளை கடற்கரைக்குப் போகலாம்.",
+  "ro": "Nāḷai kaḍaṛkaraikkup pōgalām.",
+  "lit": "demain · à la plage · allons-y"
+ },
+ "0-0-14": {
+  "title": "Ce que j'aime manger"
+ },
+ "0-0-14#0": {
+  "fr": "J'aime le café.",
+  "tgt": "எனக்குக் காப்பி பிடிக்கும்.",
+  "ro": "Eṉakkuk kāppi piḍikkum.",
+  "lit": "à moi · café · plaire"
+ },
+ "0-0-14#1": {
+  "fr": "Vous aimez la cuisine tamoule ?",
+  "tgt": "உங்களுக்குத் தமிழ்ச் சாப்பாடு பிடிக்குமா?",
+  "ro": "Ungaḷukkut tamiḻch chāppāḍu piḍikkumā?",
+  "lit": "à vous · tamoul · repas · plaît-il"
+ },
+ "0-0-14#2": {
+  "fr": "J'aime beaucoup la noix de coco.",
+  "tgt": "எனக்குத் தேங்காய் மிகவும் பிடிக்கும்.",
+  "ro": "Eṉakkut tēngāy migavum piḍikkum.",
+  "lit": "à moi · noix de coco · très · plaire"
+ },
+ "0-0-14#3": {
+  "fr": "Je n'aime pas le piment.",
+  "tgt": "எனக்கு மிளகாய் பிடிக்காது.",
+  "ro": "Eṉakku miḷagāy piḍikkādu.",
+  "lit": "à moi · piment · ne pas plaire"
+ },
+ "0-0-14#4": {
+  "fr": "Les légumes sont épicés.",
+  "tgt": "காய்கறி காரமாக இருக்கிறது.",
+  "ro": "Kāygaṛi kāramāga irukkiṛadu.",
+  "lit": "légumes · épicé · est"
+ },
+ "0-0-14#5": {
+  "fr": "Du yaourt, s'il vous plaît.",
+  "tgt": "தயிர் கொடுங்கள்.",
+  "ro": "Tayir koḍungaḷ.",
+  "lit": "yaourt · donnez"
+ },
+ "0-0-14#6": {
+  "fr": "Ma femme aime les douceurs.",
+  "tgt": "என் மனைவிக்கு இனிப்பு பிடிக்கும்.",
+  "ro": "Eṉ maṉaivikku iṉippu piḍikkum.",
+  "lit": "ma · à épouse · douceurs · plaire"
+ },
+ "0-0-14#7": {
+  "fr": "Qu'est-ce que vous aimez ?",
+  "tgt": "உங்களுக்கு என்ன பிடிக்கும்?",
+  "ro": "Ungaḷukku eṉṉa piḍikkum?",
+  "lit": "à vous · quoi · plaire"
+ },
+ "0-0-14#8": {
+  "fr": "Je mange du riz avec du yaourt.",
+  "tgt": "நான் தயிருடன் சாதம் சாப்பிடுகிறேன்.",
+  "ro": "Nāṉ tayiruḍaṉ chādam chāppiḍugiṛēṉ.",
+  "lit": "je · avec yaourt · riz · manger"
+ },
+ "0-0-14#9": {
+  "fr": "Le yaourt est froid.",
+  "tgt": "தயிர் குளிர்ச்சியாக இருக்கிறது.",
+  "ro": "Tayir kuḷirchchiyāga irukkiṛadu.",
+  "lit": "yaourt · froid · est"
  }
 }
