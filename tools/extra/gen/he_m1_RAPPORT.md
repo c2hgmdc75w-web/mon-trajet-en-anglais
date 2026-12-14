@@ -20,7 +20,7 @@ Le module 1 de l'hébreu est entièrement réécrit avec la nouvelle méthode, s
 | Installation | `he_m1_apply.js` | Faite : 20 leçons installées |
 
 Envoyé sur la branche en quatre fois, après contrôle de chaque bloc de 5 leçons (`0aa8b20`, `f504f12`,
-`477ee01`, puis le dernier bloc avec ce compte rendu).
+`477ee01`, `c502ff6`).
 
 **Comment on corrige.** Une phrase hébraïque n'est jamais écrite à la main : elle est fabriquée à
 partir de son mot à mot (`« je|אני · de France|מצרפת »`), avec les mots du plan. L'hébreu, la
