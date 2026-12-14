@@ -1,1175 +1,5 @@
 {
  "notes": {
-  "0-0-15": [
-   {
-    "words": [
-     [
-      "pardon",
-      "மன்னிக்கவும்"
-     ],
-     [
-      "heure",
-      "மணி"
-     ],
-     [
-      "quoi",
-      "என்ன"
-     ]
-    ],
-    "note": "Pour demander l'heure, on dit heure, quoi. Heure se dit « maṇi ».",
-    "say": {
-     "maṇi": "மணி"
-    }
-   },
-   {
-    "words": [
-     [
-      "heure",
-      "மணி"
-     ],
-     [
-      "sept",
-      "ஏழு"
-     ]
-    ],
-    "note": "Pour donner l'heure, on dit heure, puis le nombre. Il est sept heures se dit « maṇi ēḻu ».",
-    "say": {
-     "maṇi ēḻu": "மணி ஏழு"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "chaque jour",
-      "தினமும்"
-     ],
-     [
-      "six",
-      "ஆறு"
-     ],
-     [
-      "à l'heure",
-      "மணிக்கு"
-     ],
-     [
-      "se lever",
-      "எழுந்திருக்கிறேன்"
-     ]
-    ],
-    "note": "La fin à s'ajoute au mot heure. À six heures se dit « āṛu maṇikku ».",
-    "say": {
-     "āṛu maṇikku": "ஆறு மணிக்கு"
-    }
-   },
-   {
-    "words": [
-     [
-      "bus",
-      "பேருந்து"
-     ],
-     [
-      "huit",
-      "எட்டு"
-     ],
-     [
-      "à l'heure",
-      "மணிக்கு"
-     ],
-     [
-      "venir",
-      "வரும்"
-     ]
-    ],
-    "note": "Huit se dit « eṭṭu ». Le verbe sans personne exprime ici une habitude.",
-    "say": {
-     "eṭṭu": "எட்டு"
-    }
-   },
-   {
-    "words": [
-     [
-      "notre",
-      "எங்கள்"
-     ],
-     [
-      "bureau",
-      "அலுவலகம்"
-     ],
-     [
-      "neuf",
-      "ஒன்பது"
-     ],
-     [
-      "à l'heure",
-      "மணிக்குத்"
-     ],
-     [
-      "ouvrir",
-      "திறக்கும்"
-     ]
-    ],
-    "note": "Pour un horaire régulier, le verbe a une forme simple. Ouvre se dit « tiṛakkum ».",
-    "say": {
-     "tiṛakkum": "திறக்கும்"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "une",
-      "ஒரு"
-     ],
-     [
-      "à l'heure",
-      "மணிக்கு"
-     ],
-     [
-      "midi",
-      "மதிய"
-     ],
-     [
-      "repas",
-      "உணவு"
-     ],
-     [
-      "manger",
-      "சாப்பிடுகிறேன்"
-     ]
-    ],
-    "note": "Le déjeuner, c'est le repas de midi. Repas se dit « uṇavu ».",
-    "say": {
-     "uṇavu": "உணவு"
-    }
-   },
-   {
-    "words": [
-     [
-      "heure",
-      "மணி"
-     ],
-     [
-      "cinq et demie",
-      "ஐந்தரை"
-     ]
-    ],
-    "note": "Et demie se colle au nombre. Cinq heures et demie se dit « aindarai ».",
-    "say": {
-     "aindarai": "ஐந்தரை"
-    }
-   },
-   {
-    "words": [
-     [
-      "six",
-      "ஆறு"
-     ],
-     [
-      "à l'heure",
-      "மணிக்குப்"
-     ],
-     [
-      "pouvoir se voir",
-      "பார்க்கலாமா"
-     ]
-    ],
-    "note": "On se voit, c'est on peut voir. On se voit, en question, se dit « pārkkalāmā ».",
-    "say": {
-     "pārkkalāmā": "பார்க்கலாமா"
-    }
-   },
-   {
-    "words": [
-     [
-      "le soir",
-      "மாலையில்"
-     ],
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "sept",
-      "ஏழு"
-     ],
-     [
-      "à l'heure",
-      "மணிக்கு"
-     ],
-     [
-      "à la maison",
-      "வீட்டுக்கு"
-     ],
-     [
-      "venir",
-      "வருகிறேன்"
-     ]
-    ],
-    "note": "Rentrer, c'est venir à la maison. À la maison se dit « vīṭṭukku ».",
-    "say": {
-     "vīṭṭukku": "வீட்டுக்கு"
-    }
-   },
-   {
-    "words": [
-     [
-      "heure",
-      "மணி"
-     ],
-     [
-      "déjà",
-      "ஏற்கனவே"
-     ],
-     [
-      "dix",
-      "பத்து"
-     ]
-    ],
-    "note": "Déjà se dit « ēṛkaṉavē ». On le place juste après le mot heure.",
-    "say": {
-     "ēṛkaṉavē": "ஏற்கனவே"
-    }
-   }
-  ],
-  "0-0-16": [
-   {
-    "words": [
-     [
-      "à moi",
-      "எனக்கு"
-     ],
-     [
-      "un",
-      "ஒரு"
-     ],
-     [
-      "dosa",
-      "தோசை"
-     ],
-     [
-      "falloir",
-      "வேண்டும்"
-     ]
-    ],
-    "note": "Pour dire je voudrais, on dit à moi, il faut. Il faut se dit « vēṇḍum ».",
-    "say": {
-     "vēṇḍum": "வேண்டும்"
-    }
-   },
-   {
-    "words": [
-     [
-      "à vous",
-      "உங்களுக்கு"
-     ],
-     [
-      "quoi",
-      "என்ன"
-     ],
-     [
-      "falloir",
-      "வேண்டும்"
-     ]
-    ],
-    "note": "C'est la question du serveur. Que désirez-vous se dit « eṉṉa vēṇḍum ».",
-    "say": {
-     "eṉṉa vēṇḍum": "என்ன வேண்டும்"
-    }
-   },
-   {
-    "words": [
-     [
-      "à nous",
-      "எங்களுக்கு"
-     ],
-     [
-      "bananier",
-      "வாழை"
-     ],
-     [
-      "feuille",
-      "இலைச்"
-     ],
-     [
-      "repas",
-      "சாப்பாடு"
-     ],
-     [
-      "falloir",
-      "வேண்டும்"
-     ]
-    ],
-    "note": "Le repas servi sur une feuille de bananier est une tradition. Repas se dit « chāppāḍu ».",
-    "say": {
-     "chāppāḍu": "சாப்பாடு"
-    }
-   },
-   {
-    "words": [
-     [
-      "eau",
-      "தண்ணீர்"
-     ],
-     [
-      "falloir",
-      "வேண்டுமா"
-     ]
-    ],
-    "note": "Eau se dit « taṇṇīr ». On l'offre toujours en premier au restaurant.",
-    "say": {
-     "taṇṇīr": "தண்ணீர்"
-    }
-   },
-   {
-    "words": [
-     [
-      "ne pas falloir",
-      "வேண்டாம்"
-     ],
-     [
-      "merci",
-      "நன்றி"
-     ]
-    ],
-    "note": "Pour refuser poliment, on dit pas besoin. Pas besoin se dit « vēṇḍām ».",
-    "say": {
-     "vēṇḍām": "வேண்டாம்"
-    }
-   },
-   {
-    "words": [
-     [
-      "à moi",
-      "எனக்குச்"
-     ],
-     [
-      "sucre",
-      "சர்க்கரை"
-     ],
-     [
-      "sans",
-      "இல்லாத"
-     ],
-     [
-      "café",
-      "காப்பி"
-     ],
-     [
-      "falloir",
-      "வேண்டும்"
-     ]
-    ],
-    "note": "Sans se dit « illāda ». Il se place après ce qui manque.",
-    "say": {
-     "illāda": "இல்லாத"
-    }
-   },
-   {
-    "words": [
-     [
-      "à moi",
-      "எனக்கு"
-     ],
-     [
-      "une",
-      "ஒரு"
-     ],
-     [
-      "cuillère",
-      "கரண்டி"
-     ],
-     [
-      "falloir",
-      "வேண்டும்"
-     ]
-    ],
-    "note": "Cuillère se dit « karaṇḍi ». Beaucoup de Tamouls mangent avec la main droite.",
-    "say": {
-     "karaṇḍi": "கரண்டி"
-    }
-   },
-   {
-    "words": [
-     [
-      "ma",
-      "என்"
-     ],
-     [
-      "à la fille",
-      "மகளுக்கு"
-     ],
-     [
-      "glace",
-      "ஐஸ்கிரீம்"
-     ],
-     [
-      "falloir",
-      "வேண்டும்"
-     ]
-    ],
-    "note": "Glace se dit « aiskirīm ». C'est le mot anglais, prononcé à la tamoule.",
-    "say": {
-     "aiskirīm": "ஐஸ்கிரீம்"
-    }
-   },
-   {
-    "words": [
-     [
-      "auprès du caissier",
-      "காசாளரிடம்"
-     ],
-     [
-      "argent",
-      "பணம்"
-     ],
-     [
-      "payer",
-      "கட்ட"
-     ],
-     [
-      "falloir",
-      "வேண்டும்"
-     ]
-    ],
-    "note": "Il faut payer, c'est payer, il faut. Argent se dit « paṇam ».",
-    "say": {
-     "paṇam": "பணம்"
-    }
-   },
-   {
-    "words": [
-     [
-      "encore",
-      "இன்னும்"
-     ],
-     [
-      "un peu",
-      "கொஞ்சம்"
-     ],
-     [
-      "chutney",
-      "சட்னி"
-     ],
-     [
-      "falloir",
-      "வேண்டும்"
-     ]
-    ],
-    "note": "Encore se dit « iṉṉum ». Très utile pour se faire resservir.",
-    "say": {
-     "iṉṉum": "இன்னும்"
-    }
-   }
-  ],
-  "0-0-17": [
-   {
-    "words": [
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "le matin",
-      "காலையில்"
-     ],
-     [
-      "tôt",
-      "சீக்கிரம்"
-     ],
-     [
-      "se lever",
-      "எழுந்திருக்கிறேன்"
-     ]
-    ],
-    "note": "Tôt se dit « chīkkiram ». Il se place juste avant le verbe.",
-    "say": {
-     "chīkkiram": "சீக்கிரம்"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "se laver",
-      "குளிக்கிறேன்"
-     ]
-    ],
-    "note": "Prendre une douche, c'est un seul verbe en tamoul. Je me lave se dit « kuḷikkiṛēṉ ».",
-    "say": {
-     "kuḷikkiṛēṉ": "குளிக்கிறேன்"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "café",
-      "காப்பி"
-     ],
-     [
-      "préparer",
-      "போடுகிறேன்"
-     ]
-    ],
-    "note": "Pour faire le café, on dit mettre le café. Je mets se dit « pōḍugiṛēṉ ».",
-    "say": {
-     "pōḍugiṛēṉ": "போடுகிறேன்"
-    }
-   },
-   {
-    "words": [
-     [
-      "ensuite",
-      "பிறகு"
-     ],
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "journal",
-      "செய்தித்தாள்"
-     ],
-     [
-      "lire",
-      "படிக்கிறேன்"
-     ]
-    ],
-    "note": "Ensuite se dit « piṛagu ». Il ouvre la phrase pour enchaîner les actions.",
-    "say": {
-     "piṛagu": "பிறகு"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "deux",
-      "இரண்டு"
-     ],
-     [
-      "idli",
-      "இட்லி"
-     ],
-     [
-      "manger",
-      "சாப்பிடுகிறேன்"
-     ]
-    ],
-    "note": "Avec je, le verbe finit toujours de la même façon. Je mange se dit « chāppiḍugiṛēṉ ».",
-    "say": {
-     "chāppiḍugiṛēṉ": "சாப்பிடுகிறேன்"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "huit",
-      "எட்டு"
-     ],
-     [
-      "à l'heure",
-      "மணிக்கு"
-     ],
-     [
-      "de la maison",
-      "வீட்டிலிருந்து"
-     ],
-     [
-      "partir",
-      "கிளம்புகிறேன்"
-     ]
-    ],
-    "note": "De chez moi se dit « vīṭṭilirundu ». La fin indique d'où l'on part.",
-    "say": {
-     "vīṭṭilirundu": "வீட்டிலிருந்து"
-    }
-   },
-   {
-    "words": [
-     [
-      "vous",
-      "நீங்கள்"
-     ],
-     [
-      "quoi",
-      "என்ன"
-     ],
-     [
-      "faire",
-      "செய்கிறீர்கள்"
-     ]
-    ],
-    "note": "Vous faites se dit « cheygiṛīrgaḷ ». La question sert aussi à demander le métier de quelqu'un.",
-    "say": {
-     "cheygiṛīrgaḷ": "செய்கிறீர்கள்"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "sur l'ordinateur",
-      "கணினியில்"
-     ],
-     [
-      "travail",
-      "வேலை"
-     ],
-     [
-      "faire",
-      "செய்கிறேன்"
-     ]
-    ],
-    "note": "Sur l'ordinateur se dit « kaṇiṉiyil ». On utilise la même fin que pour dans.",
-    "say": {
-     "kaṇiṉiyil": "கணினியில்"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "என்"
-     ],
-     [
-      "épouse",
-      "மனைவி"
-     ],
-     [
-      "bien",
-      "நன்றாகச்"
-     ],
-     [
-      "cuisiner",
-      "சமைக்கிறாள்"
-     ]
-    ],
-    "note": "Elle cuisine se dit « chamaikkiṛāḷ ». La fin du verbe montre que c'est une femme.",
-    "say": {
-     "chamaikkiṛāḷ": "சமைக்கிறாள்"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "chaque jour",
-      "தினமும்"
-     ],
-     [
-      "tamoul",
-      "தமிழ்"
-     ],
-     [
-      "apprendre",
-      "கற்றுக்கொள்கிறேன்"
-     ]
-    ],
-    "note": "Chaque jour se dit « tiṉamum ». C'est le secret pour progresser.",
-    "say": {
-     "tiṉamum": "தினமும்"
-    }
-   }
-  ],
-  "0-0-18": [
-   {
-    "words": [
-     [
-      "moi et",
-      "நானும்"
-     ],
-     [
-      "mon",
-      "என்"
-     ],
-     [
-      "épouse et",
-      "மனைவியும்"
-     ],
-     [
-      "sur la plage",
-      "கடற்கரையில்"
-     ],
-     [
-      "marcher",
-      "நடக்கிறோம்"
-     ]
-    ],
-    "note": "Pour relier deux noms, on colle une petite fin à chacun. Moi et se dit « nāṉum ».",
-    "say": {
-     "nāṉum": "நானும்"
-    }
-   },
-   {
-    "words": [
-     [
-      "le vent et",
-      "காற்றும்"
-     ],
-     [
-      "la mer et",
-      "கடலும்"
-     ],
-     [
-      "agréable",
-      "இனிமையாக"
-     ],
-     [
-      "être",
-      "இருக்கின்றன"
-     ]
-    ],
-    "note": "Le vent et la mer prennent tous deux la fin du et. Mer se dit « kaḍal ».",
-    "say": {
-     "kaḍal": "கடல்"
-    }
-   },
-   {
-    "words": [
-     [
-      "à moi aussi",
-      "எனக்கும்"
-     ],
-     [
-      "mer",
-      "கடல்"
-     ],
-     [
-      "plaire",
-      "பிடிக்கும்"
-     ]
-    ],
-    "note": "La même fin veut dire aussi. Moi aussi se dit « eṉakkum ».",
-    "say": {
-     "eṉakkum": "எனக்கும்"
-    }
-   },
-   {
-    "words": [
-     [
-      "enfants aussi",
-      "குழந்தைகளும்"
-     ],
-     [
-      "venir",
-      "வருகிறார்கள்"
-     ]
-    ],
-    "note": "Ils viennent se dit « varugiṛārgaḷ ». Le verbe montre qu'ils sont plusieurs.",
-    "say": {
-     "varugiṛārgaḷ": "வருகிறார்கள்"
-    }
-   },
-   {
-    "words": [
-     [
-      "nous",
-      "நாங்கள்"
-     ],
-     [
-      "cacahuètes et",
-      "வேர்க்கடலையும்"
-     ],
-     [
-      "thé et",
-      "டீயும்"
-     ],
-     [
-      "acheter",
-      "வாங்குகிறோம்"
-     ]
-    ],
-    "note": "Thé se dit « ṭī ». C'est le thé au lait bien sucré, vendu sur la plage.",
-    "say": {
-     "ṭī": "டீ"
-    }
-   },
-   {
-    "words": [
-     [
-      "aujourd'hui",
-      "இன்று"
-     ],
-     [
-      "soir",
-      "மாலை"
-     ],
-     [
-      "Ravi aussi",
-      "ரவியும்"
-     ],
-     [
-      "venir",
-      "வருகிறான்"
-     ]
-    ],
-    "note": "Ce soir, c'est aujourd'hui soir. Ce soir se dit « iṉṛu mālai ».",
-    "say": {
-     "iṉṛu mālai": "இன்று மாலை"
-    }
-   },
-   {
-    "words": [
-     [
-      "sur la plage",
-      "கடற்கரையில்"
-     ],
-     [
-      "marchands et",
-      "வியாபாரிகளும்"
-     ],
-     [
-      "familles et",
-      "குடும்பங்களும்"
-     ],
-     [
-      "y avoir",
-      "இருக்கிறார்கள்"
-     ]
-    ],
-    "note": "Pour des personnes, il y a prend une forme plurielle. Il y a se dit alors « irukkiṛārgaḷ ».",
-    "say": {
-     "irukkiṛārgaḷ": "இருக்கிறார்கள்"
-    }
-   },
-   {
-    "words": [
-     [
-      "le matin aussi",
-      "காலையிலும்"
-     ],
-     [
-      "plage",
-      "கடற்கரை"
-     ],
-     [
-      "beau",
-      "அழகாக"
-     ],
-     [
-      "être",
-      "இருக்கிறது"
-     ]
-    ],
-    "note": "Belle se dit ici « aḻagāga ». Cette forme décrit comment est une chose.",
-    "say": {
-     "aḻagāga": "அழகாக"
-    }
-   },
-   {
-    "words": [
-     [
-      "mon",
-      "என்"
-     ],
-     [
-      "ami et",
-      "நண்பரும்"
-     ],
-     [
-      "son",
-      "அவர்"
-     ],
-     [
-      "épouse et",
-      "மனைவியும்"
-     ],
-     [
-      "là-bas",
-      "அங்கே"
-     ],
-     [
-      "attendre",
-      "காத்திருக்கிறார்கள்"
-     ]
-    ],
-    "note": "Ils attendent se dit « kāttirukkiṛārgaḷ ». C'est un long mot, on peut le dire lentement.",
-    "say": {
-     "kāttirukkiṛārgaḷ": "காத்திருக்கிறார்கள்"
-    }
-   },
-   {
-    "words": [
-     [
-      "je",
-      "நான்"
-     ],
-     [
-      "français et",
-      "பிரெஞ்சும்"
-     ],
-     [
-      "un peu",
-      "கொஞ்சம்"
-     ],
-     [
-      "tamoul et",
-      "தமிழும்"
-     ],
-     [
-      "parler",
-      "பேசுகிறேன்"
-     ]
-    ],
-    "note": "Je parle se dit « pēchugiṛēṉ ». C'est la phrase parfaite pour se présenter.",
-    "say": {
-     "pēchugiṛēṉ": "பேசுகிறேன்"
-    }
-   }
-  ],
-  "0-0-19": [
-   {
-    "words": [
-     [
-      "pour tout",
-      "எல்லாவற்றுக்கும்"
-     ],
-     [
-      "grand",
-      "மிக்க"
-     ],
-     [
-      "merci",
-      "நன்றி"
-     ]
-    ],
-    "note": "Un grand merci se dit « mikka naṉṛi ». On le dit pour remercier vraiment.",
-    "say": {
-     "mikka naṉṛi": "மிக்க நன்றி"
-    }
-   },
-   {
-    "words": [
-     [
-      "pardon",
-      "மன்னிக்கவும்"
-     ],
-     [
-      "à moi",
-      "எனக்குப்"
-     ],
-     [
-      "ne pas comprendre",
-      "புரியவில்லை"
-     ]
-    ],
-    "note": "Je n'ai pas compris, c'est à moi, pas compris. Pas compris se dit « puriyavillai ».",
-    "say": {
-     "puriyavillai": "புரியவில்லை"
-    }
-   },
-   {
-    "words": [
-     [
-      "pas grave",
-      "பரவாயில்லை"
-     ],
-     [
-      "ne pas s'inquiéter",
-      "கவலைப்படாதீர்கள்"
-     ]
-    ],
-    "note": "Ce n'est pas grave se dit « paravāyillai ». C'est la formule magique pour rassurer.",
-    "say": {
-     "paravāyillai": "பரவாயில்லை"
-    }
-   },
-   {
-    "words": [
-     [
-      "premier",
-      "முதல்"
-     ],
-     [
-      "partie",
-      "பகுதி"
-     ],
-     [
-      "finir",
-      "முடிந்தது"
-     ]
-    ],
-    "note": "C'est fini se dit « muḍindadu ». C'est une forme du passé.",
-    "say": {
-     "muḍindadu": "முடிந்தது"
-    }
-   },
-   {
-    "words": [
-     [
-      "maintenant",
-      "இப்போது"
-     ],
-     [
-      "nous",
-      "நாம்"
-     ],
-     [
-      "un peu",
-      "கொஞ்சம்"
-     ],
-     [
-      "tamoul",
-      "தமிழ்"
-     ],
-     [
-      "parler",
-      "பேசுகிறோம்"
-     ]
-    ],
-    "note": "Maintenant se dit « ippōdu ». Ici, nous inclut celui qui écoute.",
-    "say": {
-     "ippōdu": "இப்போது"
-    }
-   },
-   {
-    "words": [
-     [
-      "Chennai",
-      "சென்னை"
-     ],
-     [
-      "maintenant",
-      "இப்போது"
-     ],
-     [
-      "notre",
-      "நம்"
-     ],
-     [
-      "maison",
-      "வீடு"
-     ]
-    ],
-    "note": "Notre maison se dit « nam vīḍu ». Ce notre inclut la personne à qui l'on parle.",
-    "say": {
-     "nam vīḍu": "நம் வீடு"
-    }
-   },
-   {
-    "words": [
-     [
-      "à vous",
-      "உங்களுக்கு"
-     ],
-     [
-      "merci",
-      "நன்றி"
-     ],
-     [
-      "de nouveau",
-      "மீண்டும்"
-     ],
-     [
-      "se rencontrer",
-      "சந்திப்போம்"
-     ]
-    ],
-    "note": "Pour dire à la prochaine, on dit nous nous reverrons. À la prochaine se dit « mīṇḍum chandippōm ».",
-    "say": {
-     "mīṇḍum chandippōm": "மீண்டும் சந்திப்போம்"
-    }
-   },
-   {
-    "words": [
-     [
-      "pardon",
-      "மன்னிக்கவும்"
-     ],
-     [
-      "de nouveau",
-      "மீண்டும்"
-     ],
-     [
-      "dire",
-      "சொல்லுங்கள்"
-     ]
-    ],
-    "note": "Pardon se dit « maṉṉikkavum ». C'est le mot magique pour faire répéter.",
-    "say": {
-     "maṉṉikkavum": "மன்னிக்கவும்"
-    }
-   },
-   {
-    "words": [
-     [
-      "bientôt",
-      "விரைவில்"
-     ],
-     [
-      "nous",
-      "நாம்"
-     ],
-     [
-      "à Pondichéry",
-      "புதுச்சேரிக்குப்"
-     ],
-     [
-      "voyage",
-      "பயணம்"
-     ],
-     [
-      "aller",
-      "போகிறோம்"
-     ]
-    ],
-    "note": "Pondichéry se dit « Puduchchēri ». C'est l'ancienne ville française au sud de Chennai.",
-    "say": {
-     "Puduchchēri": "புதுச்சேரி"
-    }
-   },
-   {
-    "words": [
-     [
-      "félicitations",
-      "பாராட்டுகள்"
-     ],
-     [
-      "en continuant",
-      "தொடர்ந்து"
-     ],
-     [
-      "effort",
-      "முயற்சி"
-     ],
-     [
-      "faire",
-      "செய்யுங்கள்"
-     ]
-    ],
-    "note": "Bravo se dit « pārāṭṭugaḷ ». Ce mot veut dire littéralement félicitations.",
-    "say": {
-     "pārāṭṭugaḷ": "பாராட்டுகள்"
-    }
-   }
-  ],
   "0-1-0": [
    {
     "words": [
@@ -32060,6 +30890,6810 @@
     "w",
     3000
    ]
+  ],
+  "0-0-15": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon seize. Trop de monde !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas dire que c'est trop, que c'est petit ou grand, et nuancer avec mais."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en tamoul avant moi."
+   ],
+   [
+    "f",
+    "Ma femme aime les douceurs."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "என் மனைவிக்கு இனிப்பு பிடிக்கும்.",
+    "Eṉ maṉaivikku iṉippu piḍikkum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le yaourt est froid."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "தயிர் குளிர்ச்சியாக இருக்கிறது.",
+    "Tayir kuḷirchchiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'aime beaucoup la noix de coco."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "எனக்குத் தேங்காய் மிகவும் பிடிக்கும்.",
+    "Eṉakkut tēngāy migavum piḍikkum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allez à gauche."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "இடது பக்கம் போங்கள்.",
+    "Iḍadu pakkam pōngaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends deux dosas."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "நான் இரண்டு தோசை வாங்குகிறேன்.",
+    "Nāṉ iraṇḍu tōchai vāngugiṛēṉ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allons-y !"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "போகலாம்!",
+    "Pōgalām!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Les légumes sont épicés."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "காய்கறி காரமாக இருக்கிறது.",
+    "Kāygaṛi kāramāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la langue retournée, sur le son de lune."
+   ],
+   [
+    "f",
+    "La queue : la langue en avant."
+   ],
+   [
+    "z",
+    "வால்",
+    "vāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "L'épée : la langue retournée."
+   ],
+   [
+    "z",
+    "வாள்",
+    "vāḷ"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends la langue retournée, ou la langue en avant."
+   ],
+   [
+    "z",
+    "இலை",
+    "ilai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "ஆள்",
+    "āḷ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "சாலை",
+    "chālai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "பல்",
+    "pal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "மிளகு",
+    "miḷagu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "மலை",
+    "malai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "வெள்ளை",
+    "veḷḷai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Trop"
+   ],
+   [
+    "f",
+    "Tu connais beaucoup, dans prix beaucoup. Pour dire trop, ou beaucoup, devant est, on dit :"
+   ],
+   [
+    "f",
+    "Trop, ou beaucoup :"
+   ],
+   [
+    "z",
+    "அதிகமாக",
+    "adigamāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "அதிகமாக",
+    "adigamāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est trop cher."
+   ],
+   [
+    "z",
+    "விலை அதிகமாக இருக்கிறது.",
+    "Vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "விலை அதிகமாக இருக்கிறது.",
+    "Vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "prix"
+   ],
+   [
+    "z",
+    "விலை",
+    "vilai"
+   ],
+   [
+    "fw",
+    "trop"
+   ],
+   [
+    "z",
+    "அதிகமாக",
+    "adigamāga"
+   ],
+   [
+    "fw",
+    "est"
+   ],
+   [
+    "z",
+    "இருக்கிறது",
+    "irukkiṛadu"
+   ],
+   [
+    "f",
+    "Mot à mot : prix, trop, est."
+   ],
+   [
+    "f",
+    "La foule, du monde :"
+   ],
+   [
+    "z",
+    "கூட்டம்",
+    "kūṭṭam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "கூட்டம்",
+    "kūṭṭam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le milieu : la langue retournée."
+   ],
+   [
+    "f",
+    "Il y a beaucoup de monde."
+   ],
+   [
+    "z",
+    "கூட்டம் அதிகமாக இருக்கிறது.",
+    "Kūṭṭam adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "கூட்டம் அதிகமாக இருக்கிறது.",
+    "Kūṭṭam adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À Mylapore, il y a trop de monde."
+   ],
+   [
+    "z",
+    "மயிலாப்பூரில் கூட்டம் மிகவும் அதிகமாக இருக்கிறது.",
+    "Mayilāppūril kūṭṭam migavum adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "மயிலாப்பூரில் கூட்டம் மிகவும் அதிகமாக இருக்கிறது.",
+    "Mayilāppūril kūṭṭam migavum adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "f",
+    "À toi. C'est trop cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "விலை அதிகமாக இருக்கிறது.",
+    "Vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il y a beaucoup de monde."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "கூட்டம் அதிகமாக இருக்கிறது.",
+    "Kūṭṭam adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À Mylapore, il y a trop de monde."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "மயிலாப்பூரில் கூட்டம் மிகவும் அதிகமாக இருக்கிறது.",
+    "Mayilāppūril kūṭṭam migavum adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "sec",
+    "Le bruit, le calme"
+   ],
+   [
+    "f",
+    "Le bruit :"
+   ],
+   [
+    "z",
+    "சத்தம்",
+    "chattam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "சத்தம்",
+    "chattam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il y a trop de bruit."
+   ],
+   [
+    "z",
+    "சத்தம் அதிகமாக இருக்கிறது.",
+    "Chattam adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "சத்தம் அதிகமாக இருக்கிறது.",
+    "Chattam adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Calme :"
+   ],
+   [
+    "z",
+    "அமைதியாக",
+    "amaidiyāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "அமைதியாக",
+    "amaidiyāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La rue :"
+   ],
+   [
+    "z",
+    "தெரு",
+    "teru"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "தெரு",
+    "teru"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La rue est calme."
+   ],
+   [
+    "z",
+    "தெரு அமைதியாக இருக்கிறது.",
+    "Teru amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "தெரு அமைதியாக இருக்கிறது.",
+    "Teru amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le parc est très calme."
+   ],
+   [
+    "z",
+    "பூங்கா மிகவும் அமைதியாக இருக்கிறது.",
+    "Pūngā migavum amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "பூங்கா மிகவும் அமைதியாக இருக்கிறது.",
+    "Pūngā migavum amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Il y a trop de bruit."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "சத்தம் அதிகமாக இருக்கிறது.",
+    "Chattam adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La rue est calme."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "தெரு அமைதியாக இருக்கிறது.",
+    "Teru amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le parc est très calme."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "பூங்கா மிகவும் அமைதியாக இருக்கிறது.",
+    "Pūngā migavum amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Petit, grand"
+   ],
+   [
+    "f",
+    "Petit :"
+   ],
+   [
+    "z",
+    "சின்னதாக",
+    "chiṉṉadāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "சின்னதாக",
+    "chiṉṉadāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La chambre est petite."
+   ],
+   [
+    "z",
+    "அறை சின்னதாக இருக்கிறது.",
+    "Aṛai chiṉṉadāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "அறை சின்னதாக இருக்கிறது.",
+    "Aṛai chiṉṉadāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Grand :"
+   ],
+   [
+    "z",
+    "பெரியதாக",
+    "periyadāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "பெரியதாக",
+    "periyadāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La chemise est très grande."
+   ],
+   [
+    "z",
+    "சட்டை மிகவும் பெரியதாக இருக்கிறது.",
+    "Chaṭṭai migavum periyadāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "சட்டை மிகவும் பெரியதாக இருக்கிறது.",
+    "Chaṭṭai migavum periyadāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. La chambre est petite."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "அறை சின்னதாக இருக்கிறது.",
+    "Aṛai chiṉṉadāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La chemise est très grande."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "சட்டை மிகவும் பெரியதாக இருக்கிறது.",
+    "Chaṭṭai migavum periyadāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Mais"
+   ],
+   [
+    "f",
+    "Mais :"
+   ],
+   [
+    "z",
+    "ஆனால்",
+    "āṉāl"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ஆனால்",
+    "āṉāl"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "C'est petit, mais c'est bien."
+   ],
+   [
+    "z",
+    "சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.",
+    "Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.",
+    "Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "petit"
+   ],
+   [
+    "z",
+    "சின்னதாக",
+    "chiṉṉadāga"
+   ],
+   [
+    "fw",
+    "est"
+   ],
+   [
+    "z",
+    "இருக்கிறது",
+    "irukkiṛadu"
+   ],
+   [
+    "fw",
+    "mais"
+   ],
+   [
+    "z",
+    "ஆனால்",
+    "āṉāl"
+   ],
+   [
+    "fw",
+    "bien"
+   ],
+   [
+    "z",
+    "நன்றாக",
+    "naṉṛāga"
+   ],
+   [
+    "fw",
+    "est"
+   ],
+   [
+    "z",
+    "இருக்கிறது",
+    "irukkiṛadu"
+   ],
+   [
+    "f",
+    "L'hôtel est grand, mais il est cher."
+   ],
+   [
+    "z",
+    "ஹோட்டல் பெரியதாக இருக்கிறது, ஆனால் விலை அதிகம்.",
+    "Hōṭṭal periyadāga irukkiṛadu, āṉāl vilai adigam."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "ஹோட்டல் பெரியதாக இருக்கிறது, ஆனால் விலை அதிகம்.",
+    "Hōṭṭal periyadāga irukkiṛadu, āṉāl vilai adigam."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "f",
+    "À toi. C'est petit, mais c'est bien."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.",
+    "Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "L'hôtel est grand, mais il est cher."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "ஹோட்டல் பெரியதாக இருக்கிறது, ஆனால் விலை அதிகம்.",
+    "Hōṭṭal periyadāga irukkiṛadu, āṉāl vilai adigam."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "La chambre est très petite."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "அறை மிகவும் சின்னதாக இருக்கிறது.",
+    "Aṛai migavum chiṉṉadāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le parc est calme, mais il est loin."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "பூங்கா அமைதியாக இருக்கிறது, ஆனால் தூரம்.",
+    "Pūngā amaidiyāga irukkiṛadu, āṉāl tūram."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il y a beaucoup de monde."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "கூட்டம் அதிகமாக இருக்கிறது.",
+    "Kūṭṭam adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est cher, mais c'est beau."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "விலை அதிகம், ஆனால் அழகாக இருக்கிறது.",
+    "Vilai adigam, āṉāl aḻagāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il y a trop de bruit."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "சத்தம் அதிகமாக இருக்கிறது.",
+    "Chattam adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "C'est trop cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "விலை அதிகமாக இருக்கிறது.",
+    "Vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La rue est très calme."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "தெரு மிகவும் அமைதியாக இருக்கிறது.",
+    "Teru migavum amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "மயிலாப்பூரில் கூட்டம் மிகவும் அதிகமாக இருக்கிறது.",
+    "Mayilāppūril kūṭṭam migavum adigamāga irukkiṛadu."
+   ],
+   [
+    "z",
+    "ஆமாம், சத்தம் அதிகமாக இருக்கிறது.",
+    "Āmām, chattam adigamāga irukkiṛadu."
+   ],
+   [
+    "z",
+    "பூங்காவுக்குப் போகலாம். பூங்கா அமைதியாக இருக்கிறது.",
+    "Pūngāvukkup pōgalām. Pūngā amaidiyāga irukkiṛadu."
+   ],
+   [
+    "z",
+    "பூங்கா தூரமா?",
+    "Pūngā tūramā?"
+   ],
+   [
+    "z",
+    "இல்லை, தூரம் இல்லை.",
+    "Illai, tūram illai."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "மயிலாப்பூரில் கூட்டம் மிகவும் அதிகமாக இருக்கிறது.",
+    "Mayilāppūril kūṭṭam migavum adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "À Mylapore, il y a trop de monde."
+   ],
+   [
+    "z",
+    "ஆமாம், சத்தம் அதிகமாக இருக்கிறது.",
+    "Āmām, chattam adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, et il y a trop de bruit."
+   ],
+   [
+    "z",
+    "பூங்காவுக்குப் போகலாம். பூங்கா அமைதியாக இருக்கிறது.",
+    "Pūngāvukkup pōgalām. Pūngā amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Allons au parc. Le parc est calme."
+   ],
+   [
+    "z",
+    "பூங்கா தூரமா?",
+    "Pūngā tūramā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le parc est loin ?"
+   ],
+   [
+    "z",
+    "இல்லை, தூரம் இல்லை.",
+    "Illai, tūram illai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non, ce n'est pas loin."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en tamoul."
+   ],
+   [
+    "f",
+    "C'est trop cher."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "விலை அதிகமாக இருக்கிறது.",
+    "Vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "f",
+    "La chemise est très grande."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "சட்டை மிகவும் பெரியதாக இருக்கிறது.",
+    "Chaṭṭai migavum periyadāga irukkiṛadu."
+   ],
+   [
+    "f",
+    "À Mylapore, il y a trop de monde."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "மயிலாப்பூரில் கூட்டம் மிகவும் அதிகமாக இருக்கிறது.",
+    "Mayilāppūril kūṭṭam migavum adigamāga irukkiṛadu."
+   ],
+   [
+    "f",
+    "Il y a trop de bruit."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "சத்தம் அதிகமாக இருக்கிறது.",
+    "Chattam adigamāga irukkiṛadu."
+   ],
+   [
+    "f",
+    "L'hôtel est grand, mais il est cher."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "ஹோட்டல் பெரியதாக இருக்கிறது, ஆனால் விலை அதிகம்.",
+    "Hōṭṭal periyadāga irukkiṛadu, āṉāl vilai adigam."
+   ],
+   [
+    "f",
+    "Le parc est très calme."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "பூங்கா மிகவும் அமைதியாக இருக்கிறது.",
+    "Pūngā migavum amaidiyāga irukkiṛadu."
+   ],
+   [
+    "f",
+    "Vous aimez la cuisine tamoule ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "உங்களுக்குத் தமிழ்ச் சாப்பாடு பிடிக்குமா?",
+    "Ungaḷukkut tamiḻch chāppāḍu piḍikkumā?"
+   ],
+   [
+    "f",
+    "Ce soir, allons voir un film."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "இன்று மாலையில் படம் பார்க்கப் போகலாம்.",
+    "Iṉṛu mālaiyil paḍam pārkkap pōgalām."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon seize."
+   ],
+   [
+    "f",
+    "Demain, la leçon dix-sept commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-16": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon dix-sept. Celui-ci ou celui-là ?"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas choisir : celui-ci ou celui-là, la couleur, un autre."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en tamoul avant moi."
+   ],
+   [
+    "f",
+    "La rue est calme."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "தெரு அமைதியாக இருக்கிறது.",
+    "Teru amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est trop cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "விலை அதிகமாக இருக்கிறது.",
+    "Vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y a beaucoup de monde."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "கூட்டம் அதிகமாக இருக்கிறது.",
+    "Kūṭṭam adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le soir, je bois du thé."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "மாலையில் நான் டீ குடிக்கிறேன்.",
+    "Mālaiyil nāṉ ṭī kuḍikkiṛēṉ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Un peu de riz, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "கொஞ்சம் சாதம் கொடுங்கள்.",
+    "Koñjam chādam koḍungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous aimez la cuisine tamoule ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "உங்களுக்குத் தமிழ்ச் சாப்பாடு பிடிக்குமா?",
+    "Ungaḷukkut tamiḻch chāppāḍu piḍikkumā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est petit, mais c'est bien."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.",
+    "Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la langue retournée, sur le son de nez."
+   ],
+   [
+    "f",
+    "L'esprit : la langue en avant."
+   ],
+   [
+    "z",
+    "மனம்",
+    "maṉam"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Le parfum : la langue retournée."
+   ],
+   [
+    "z",
+    "மணம்",
+    "maṇam"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends la langue retournée, ou la langue en avant."
+   ],
+   [
+    "z",
+    "ஐந்து",
+    "aindu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "பணம்",
+    "paṇam"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "பனி",
+    "paṉi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "நன்றி",
+    "naṉṛi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "எண்",
+    "eṇ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "தேன்",
+    "tēṉ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "இரண்டு",
+    "iraṇḍu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Celui-ci"
+   ],
+   [
+    "f",
+    "Tu connais ceci. Pour la chose précise que l'on prend, ceci prend une petite fin :"
+   ],
+   [
+    "z",
+    "இது",
+    "idu"
+   ],
+   [
+    "f",
+    "Celui-ci :"
+   ],
+   [
+    "z",
+    "இதை",
+    "idai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "இதை",
+    "idai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je prends celui-ci."
+   ],
+   [
+    "z",
+    "நான் இதை வாங்குகிறேன்.",
+    "Nāṉ idai vāngugiṛēṉ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "நான் இதை வாங்குகிறேன்.",
+    "Nāṉ idai vāngugiṛēṉ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "நான்",
+    "nāṉ"
+   ],
+   [
+    "fw",
+    "celui-ci"
+   ],
+   [
+    "z",
+    "இதை",
+    "idai"
+   ],
+   [
+    "fw",
+    "acheter"
+   ],
+   [
+    "z",
+    "வாங்குகிறேன்",
+    "vāngugiṛēṉ"
+   ],
+   [
+    "f",
+    "À toi. Je prends celui-ci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "நான் இதை வாங்குகிறேன்.",
+    "Nāṉ idai vāngugiṛēṉ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Celui-là"
+   ],
+   [
+    "f",
+    "Cela, ou celui-là, se dit :"
+   ],
+   [
+    "z",
+    "அது",
+    "adu"
+   ],
+   [
+    "f",
+    "Celui-là, la chose précise :"
+   ],
+   [
+    "z",
+    "அதை",
+    "adai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "அதை",
+    "adai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Montrez, poliment :"
+   ],
+   [
+    "z",
+    "காட்டுங்கள்",
+    "kāṭṭungaḷ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "காட்டுங்கள்",
+    "kāṭṭungaḷ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Montrez celui-là, s'il vous plaît."
+   ],
+   [
+    "z",
+    "அதைக் காட்டுங்கள்.",
+    "Adaik kāṭṭungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "அதைக் காட்டுங்கள்.",
+    "Adaik kāṭṭungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "celui-là"
+   ],
+   [
+    "z",
+    "அதை",
+    "adai"
+   ],
+   [
+    "fw",
+    "montrez"
+   ],
+   [
+    "z",
+    "காட்டுங்கள்",
+    "kāṭṭungaḷ"
+   ],
+   [
+    "f",
+    "À toi. Montrez celui-là, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "அதைக் காட்டுங்கள்.",
+    "Adaik kāṭṭungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Montrez celui-ci, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "இதைக் காட்டுங்கள்.",
+    "Idaik kāṭṭungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Les couleurs"
+   ],
+   [
+    "f",
+    "La couleur :"
+   ],
+   [
+    "z",
+    "நிறம்",
+    "niṛam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "நிறம்",
+    "niṛam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Rouge :"
+   ],
+   [
+    "z",
+    "சிவப்பு",
+    "chivappu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "சிவப்பு",
+    "chivappu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Celui-là est rouge."
+   ],
+   [
+    "z",
+    "அது சிவப்பு.",
+    "Adu chivappu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "அது சிவப்பு.",
+    "Adu chivappu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je veux la couleur rouge."
+   ],
+   [
+    "z",
+    "எனக்குச் சிவப்பு நிறம் வேண்டும்.",
+    "Eṉakkuch chivappu niṛam vēṇḍum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "எனக்குச் சிவப்பு நிறம் வேண்டும்.",
+    "Eṉakkuch chivappu niṛam vēṇḍum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Blanc :"
+   ],
+   [
+    "z",
+    "வெள்ளை",
+    "veḷḷai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "வெள்ளை",
+    "veḷḷai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le milieu : la langue retournée, sur le son de lune."
+   ],
+   [
+    "f",
+    "La chemise blanche coûte combien ?"
+   ],
+   [
+    "z",
+    "வெள்ளைச் சட்டை எவ்வளவு?",
+    "Veḷḷaich chaṭṭai evvaḷavu?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "வெள்ளைச் சட்டை எவ்வளவு?",
+    "Veḷḷaich chaṭṭai evvaḷavu?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Bleu, devant un nom :"
+   ],
+   [
+    "z",
+    "நீல",
+    "nīla"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "நீல",
+    "nīla"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous avez une chemise bleue ?"
+   ],
+   [
+    "z",
+    "உங்களிடம் நீலச் சட்டை இருக்கிறதா?",
+    "Ungaḷiḍam nīlach chaṭṭai irukkiṛadā?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "உங்களிடம் நீலச் சட்டை இருக்கிறதா?",
+    "Ungaḷiḍam nīlach chaṭṭai irukkiṛadā?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Celui-là est rouge."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "அது சிவப்பு.",
+    "Adu chivappu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je veux la couleur rouge."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "எனக்குச் சிவப்பு நிறம் வேண்டும்.",
+    "Eṉakkuch chivappu niṛam vēṇḍum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "La chemise blanche coûte combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "வெள்ளைச் சட்டை எவ்வளவு?",
+    "Veḷḷaich chaṭṭai evvaḷavu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous avez une chemise bleue ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "உங்களிடம் நீலச் சட்டை இருக்கிறதா?",
+    "Ungaḷiḍam nīlach chaṭṭai irukkiṛadā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Lequel ?"
+   ],
+   [
+    "f",
+    "Lequel :"
+   ],
+   [
+    "z",
+    "எது",
+    "edu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "எது",
+    "edu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Lequel voulez-vous ?"
+   ],
+   [
+    "z",
+    "உங்களுக்கு எது வேண்டும்?",
+    "Ungaḷukku edu vēṇḍum?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "உங்களுக்கு எது வேண்டும்?",
+    "Ungaḷukku edu vēṇḍum?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "à vous"
+   ],
+   [
+    "z",
+    "உங்களுக்கு",
+    "ungaḷukku"
+   ],
+   [
+    "fw",
+    "lequel"
+   ],
+   [
+    "z",
+    "எது",
+    "edu"
+   ],
+   [
+    "fw",
+    "il faut"
+   ],
+   [
+    "z",
+    "வேண்டும்",
+    "vēṇḍum"
+   ],
+   [
+    "f",
+    "Quel, devant un nom :"
+   ],
+   [
+    "z",
+    "எந்த",
+    "enda"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "எந்த",
+    "enda"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Quelle couleur ?"
+   ],
+   [
+    "z",
+    "எந்த நிறம்?",
+    "Enda niṛam?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "எந்த நிறம்?",
+    "Enda niṛam?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Lequel voulez-vous ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "உங்களுக்கு எது வேண்டும்?",
+    "Ungaḷukku edu vēṇḍum?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quelle couleur ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "எந்த நிறம்?",
+    "Enda niṛam?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Un autre"
+   ],
+   [
+    "f",
+    "Un autre :"
+   ],
+   [
+    "z",
+    "வேறு",
+    "vēṛu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "வேறு",
+    "vēṛu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Montrez une autre chemise, s'il vous plaît."
+   ],
+   [
+    "z",
+    "வேறு சட்டை காட்டுங்கள்.",
+    "Vēṛu chaṭṭai kāṭṭungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "வேறு சட்டை காட்டுங்கள்.",
+    "Vēṛu chaṭṭai kāṭṭungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Celui-là est trop cher."
+   ],
+   [
+    "z",
+    "அது விலை அதிகமாக இருக்கிறது.",
+    "Adu vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "அது விலை அதிகமாக இருக்கிறது.",
+    "Adu vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Montrez une autre chemise, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "வேறு சட்டை காட்டுங்கள்.",
+    "Vēṛu chaṭṭai kāṭṭungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Celui-là est trop cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "அது விலை அதிகமாக இருக்கிறது.",
+    "Adu vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Je prends la chemise blanche."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "நான் வெள்ளைச் சட்டை வாங்குகிறேன்.",
+    "Nāṉ veḷḷaich chaṭṭai vāngugiṛēṉ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Celui-ci coûte combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "இது எவ்வளவு?",
+    "Idu evvaḷavu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quelle chemise ?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "எந்தச் சட்டை?",
+    "Endach chaṭṭai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Montrez celui-là, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "அதைக் காட்டுங்கள்.",
+    "Adaik kāṭṭungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il me faut une chemise bleue."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "எனக்கு நீலச் சட்டை வேண்டும்.",
+    "Eṉakku nīlach chaṭṭai vēṇḍum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je prends celui-ci."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "நான் இதை வாங்குகிறேன்.",
+    "Nāṉ idai vāngugiṛēṉ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Celui-là est trop cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "அது விலை அதிகமாக இருக்கிறது.",
+    "Adu vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "வணக்கம்! உங்களிடம் நீலச் சட்டை இருக்கிறதா?",
+    "Vaṇakkam! Ungaḷiḍam nīlach chaṭṭai irukkiṛadā?"
+   ],
+   [
+    "z",
+    "ஆமாம். உங்களுக்கு எது வேண்டும்?",
+    "Āmām. Ungaḷukku edu vēṇḍum?"
+   ],
+   [
+    "z",
+    "அதைக் காட்டுங்கள்.",
+    "Adaik kāṭṭungaḷ."
+   ],
+   [
+    "z",
+    "அழகாக இருக்கிறது. நூறு ரூபாய்.",
+    "Aḻagāga irukkiṛadu. Nūṛu rūbāy."
+   ],
+   [
+    "z",
+    "நான் இதை வாங்குகிறேன்.",
+    "Nāṉ idai vāngugiṛēṉ."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "வணக்கம்! உங்களிடம் நீலச் சட்டை இருக்கிறதா?",
+    "Vaṇakkam! Ungaḷiḍam nīlach chaṭṭai irukkiṛadā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour ! Vous avez une chemise bleue ?"
+   ],
+   [
+    "z",
+    "ஆமாம். உங்களுக்கு எது வேண்டும்?",
+    "Āmām. Ungaḷukku edu vēṇḍum?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. Lequel voulez-vous ?"
+   ],
+   [
+    "z",
+    "அதைக் காட்டுங்கள்.",
+    "Adaik kāṭṭungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Montrez celui-là, s'il vous plaît."
+   ],
+   [
+    "z",
+    "அழகாக இருக்கிறது. நூறு ரூபாய்.",
+    "Aḻagāga irukkiṛadu. Nūṛu rūbāy."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est beau. Cent roupies."
+   ],
+   [
+    "z",
+    "நான் இதை வாங்குகிறேன்.",
+    "Nāṉ idai vāngugiṛēṉ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je prends celui-ci."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en tamoul."
+   ],
+   [
+    "f",
+    "Je prends celui-ci."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "நான் இதை வாங்குகிறேன்.",
+    "Nāṉ idai vāngugiṛēṉ."
+   ],
+   [
+    "f",
+    "Celui-là est rouge."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "அது சிவப்பு.",
+    "Adu chivappu."
+   ],
+   [
+    "f",
+    "Vous avez une chemise bleue ?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "உங்களிடம் நீலச் சட்டை இருக்கிறதா?",
+    "Ungaḷiḍam nīlach chaṭṭai irukkiṛadā?"
+   ],
+   [
+    "f",
+    "La chemise blanche coûte combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "வெள்ளைச் சட்டை எவ்வளவு?",
+    "Veḷḷaich chaṭṭai evvaḷavu?"
+   ],
+   [
+    "f",
+    "Celui-là est trop cher."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "அது விலை அதிகமாக இருக்கிறது.",
+    "Adu vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "f",
+    "Quelle couleur ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "எந்த நிறம்?",
+    "Enda niṛam?"
+   ],
+   [
+    "f",
+    "La chemise est très grande."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "சட்டை மிகவும் பெரியதாக இருக்கிறது.",
+    "Chaṭṭai migavum periyadāga irukkiṛadu."
+   ],
+   [
+    "f",
+    "Les légumes sont épicés."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "காய்கறி காரமாக இருக்கிறது.",
+    "Kāygaṛi kāramāga irukkiṛadu."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon dix-sept."
+   ],
+   [
+    "f",
+    "Demain, la leçon dix-huit commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-17": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon dix-huit. À l'hôtel, avant Pondichéry."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas prendre une chambre d'hôtel, et dire où tu vas ensuite."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en tamoul avant moi."
+   ],
+   [
+    "f",
+    "Celui-là est trop cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "அது விலை அதிகமாக இருக்கிறது.",
+    "Adu vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Lequel voulez-vous ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "உங்களுக்கு எது வேண்டும்?",
+    "Ungaḷukku edu vēṇḍum?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous avez une chemise bleue ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "உங்களிடம் நீலச் சட்டை இருக்கிறதா?",
+    "Ungaḷiḍam nīlach chaṭṭai irukkiṛadā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le yaourt est froid."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "தயிர் குளிர்ச்சியாக இருக்கிறது.",
+    "Tayir kuḷirchchiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je suis touriste."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "நான் சுற்றுலாப் பயணி.",
+    "Nāṉ chuṛṛulāp payaṇi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La chemise est très grande."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "சட்டை மிகவும் பெரியதாக இருக்கிறது.",
+    "Chaṭṭai migavum periyadāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La chemise blanche coûte combien ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "வெள்ளைச் சட்டை எவ்வளவு?",
+    "Veḷḷaich chaṭṭai evvaḷavu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la langue retournée, sur le son de table."
+   ],
+   [
+    "f",
+    "L'oreille : la langue en avant."
+   ],
+   [
+    "z",
+    "காது",
+    "kādu"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La forêt : la langue retournée."
+   ],
+   [
+    "z",
+    "காடு",
+    "kāḍu"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends la langue retournée, ou la langue en avant."
+   ],
+   [
+    "z",
+    "மாடு",
+    "māḍu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "இது",
+    "idu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "பத்து",
+    "pattu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "பெட்டி",
+    "peṭṭi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "சாதம்",
+    "chādam"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "கடை",
+    "kaḍai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "விதை",
+    "vidai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Une chambre"
+   ],
+   [
+    "f",
+    "Il me faut une chambre."
+   ],
+   [
+    "z",
+    "எனக்கு ஒரு அறை வேண்டும்.",
+    "Eṉakku oru aṛai vēṇḍum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "எனக்கு ஒரு அறை வேண்டும்.",
+    "Eṉakku oru aṛai vēṇḍum."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "La nuit :"
+   ],
+   [
+    "z",
+    "இரவு",
+    "iravu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "இரவு",
+    "iravu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je resterai :"
+   ],
+   [
+    "z",
+    "தங்குவேன்",
+    "tanguvēṉ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "தங்குவேன்",
+    "tanguvēṉ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La fin du verbe change : c'est pour plus tard."
+   ],
+   [
+    "f",
+    "Je reste deux nuits."
+   ],
+   [
+    "z",
+    "நான் இரண்டு இரவு தங்குவேன்.",
+    "Nāṉ iraṇḍu iravu tanguvēṉ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "நான் இரண்டு இரவு தங்குவேன்.",
+    "Nāṉ iraṇḍu iravu tanguvēṉ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "நான்",
+    "nāṉ"
+   ],
+   [
+    "fw",
+    "deux"
+   ],
+   [
+    "z",
+    "இரண்டு",
+    "iraṇḍu"
+   ],
+   [
+    "fw",
+    "nuit"
+   ],
+   [
+    "z",
+    "இரவு",
+    "iravu"
+   ],
+   [
+    "fw",
+    "rester"
+   ],
+   [
+    "z",
+    "தங்குவேன்",
+    "tanguvēṉ"
+   ],
+   [
+    "f",
+    "Mot à mot : je, deux, nuit, resterai. Après un nombre, toujours pas de pluriel."
+   ],
+   [
+    "f",
+    "Avec nous :"
+   ],
+   [
+    "z",
+    "தங்குவோம்",
+    "tanguvōm"
+   ],
+   [
+    "f",
+    "Nous restons trois nuits."
+   ],
+   [
+    "z",
+    "நாங்கள் மூன்று இரவு தங்குவோம்.",
+    "Nāngaḷ mūṉṛu iravu tanguvōm."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "நாங்கள் மூன்று இரவு தங்குவோம்.",
+    "Nāngaḷ mūṉṛu iravu tanguvōm."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je reste deux nuits."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "நான் இரண்டு இரவு தங்குவேன்.",
+    "Nāṉ iraṇḍu iravu tanguvēṉ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous restons trois nuits."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "நாங்கள் மூன்று இரவு தங்குவோம்.",
+    "Nāngaḷ mūṉṛu iravu tanguvōm."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il me faut une chambre."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "எனக்கு ஒரு அறை வேண்டும்.",
+    "Eṉakku oru aṛai vēṇḍum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "La clé, le wifi"
+   ],
+   [
+    "f",
+    "La clé :"
+   ],
+   [
+    "z",
+    "சாவி",
+    "chāvi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "சாவி",
+    "chāvi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La clé, s'il vous plaît."
+   ],
+   [
+    "z",
+    "சாவி கொடுங்கள்.",
+    "Chāvi koḍungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "சாவி கொடுங்கள்.",
+    "Chāvi koḍungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Dans la chambre :"
+   ],
+   [
+    "z",
+    "அறையில்",
+    "aṛaiyil"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "அறையில்",
+    "aṛaiyil"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Le wifi, dit à la tamoule :"
+   ],
+   [
+    "z",
+    "வைஃபை",
+    "vaifai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "வைஃபை",
+    "vaifai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il y a le wifi dans la chambre ?"
+   ],
+   [
+    "z",
+    "அறையில் வைஃபை இருக்கிறதா?",
+    "Aṛaiyil vaifai irukkiṛadā?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "அறையில் வைஃபை இருக்கிறதா?",
+    "Aṛaiyil vaifai irukkiṛadā?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "dans la chambre"
+   ],
+   [
+    "z",
+    "அறையில்",
+    "aṛaiyil"
+   ],
+   [
+    "fw",
+    "wifi"
+   ],
+   [
+    "z",
+    "வைஃபை",
+    "vaifai"
+   ],
+   [
+    "f",
+    "est ?"
+   ],
+   [
+    "z",
+    "இருக்கிறதா",
+    "irukkiṛadā"
+   ],
+   [
+    "f",
+    "Il n'y a pas de wifi."
+   ],
+   [
+    "z",
+    "வைஃபை இல்லை.",
+    "Vaifai illai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "வைஃபை இல்லை.",
+    "Vaifai illai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. La clé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "சாவி கொடுங்கள்.",
+    "Chāvi koḍungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y a le wifi dans la chambre ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "அறையில் வைஃபை இருக்கிறதா?",
+    "Aṛaiyil vaifai irukkiṛadā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il n'y a pas de wifi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "வைஃபை இல்லை.",
+    "Vaifai illai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Le petit-déjeuner"
+   ],
+   [
+    "f",
+    "Le petit-déjeuner, mot à mot repas du matin :"
+   ],
+   [
+    "z",
+    "காலை உணவு",
+    "kālai uṇavu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "காலை உணவு",
+    "kālai uṇavu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il y a le petit-déjeuner ?"
+   ],
+   [
+    "z",
+    "காலை உணவு இருக்கிறதா?",
+    "Kālai uṇavu irukkiṛadā?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "காலை உணவு இருக்கிறதா?",
+    "Kālai uṇavu irukkiṛadā?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Le petit-déjeuner est délicieux."
+   ],
+   [
+    "z",
+    "காலை உணவு சுவையாக இருக்கிறது.",
+    "Kālai uṇavu chuvaiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "காலை உணவு சுவையாக இருக்கிறது.",
+    "Kālai uṇavu chuvaiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. Il y a le petit-déjeuner ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "காலை உணவு இருக்கிறதா?",
+    "Kālai uṇavu irukkiṛadā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le petit-déjeuner est délicieux."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "காலை உணவு சுவையாக இருக்கிறது.",
+    "Kālai uṇavu chuvaiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "Après, Pondichéry"
+   ],
+   [
+    "f",
+    "Après, plus tard :"
+   ],
+   [
+    "z",
+    "பிறகு",
+    "piṛagu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "பிறகு",
+    "piṛagu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Pondichéry, l'ancienne ville française au bord de la mer, puis à Pondichéry :"
+   ],
+   [
+    "z",
+    "பாண்டிச்சேரி",
+    "Pāṇḍichchēri"
+   ],
+   [
+    "f",
+    "À Pondichéry :"
+   ],
+   [
+    "z",
+    "பாண்டிச்சேரிக்கு",
+    "Pāṇḍichchērikku"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "பாண்டிச்சேரிக்கு",
+    "Pāṇḍichchērikku"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Après, je vais à Pondichéry."
+   ],
+   [
+    "z",
+    "பிறகு நான் பாண்டிச்சேரிக்குப் போகிறேன்.",
+    "Piṛagu nāṉ Pāṇḍichchērikkup pōgiṛēṉ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "பிறகு நான் பாண்டிச்சேரிக்குப் போகிறேன்.",
+    "Piṛagu nāṉ Pāṇḍichchērikkup pōgiṛēṉ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "après"
+   ],
+   [
+    "z",
+    "பிறகு",
+    "piṛagu"
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "நான்",
+    "nāṉ"
+   ],
+   [
+    "fw",
+    "à Pondichéry"
+   ],
+   [
+    "z",
+    "பாண்டிச்சேரிக்கு",
+    "Pāṇḍichchērikku"
+   ],
+   [
+    "fw",
+    "aller"
+   ],
+   [
+    "z",
+    "போகிறேன்",
+    "pōgiṛēṉ"
+   ],
+   [
+    "f",
+    "Demain, nous allons à Pondichéry."
+   ],
+   [
+    "z",
+    "நாளை நாங்கள் பாண்டிச்சேரிக்குப் போகிறோம்.",
+    "Nāḷai nāngaḷ Pāṇḍichchērikkup pōgiṛōm."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "நாளை நாங்கள் பாண்டிச்சேரிக்குப் போகிறோம்.",
+    "Nāḷai nāngaḷ Pāṇḍichchērikkup pōgiṛōm."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Après, je vais à Pondichéry."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "பிறகு நான் பாண்டிச்சேரிக்குப் போகிறேன்.",
+    "Piṛagu nāṉ Pāṇḍichchērikkup pōgiṛēṉ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Demain, nous allons à Pondichéry."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "நாளை நாங்கள் பாண்டிச்சேரிக்குப் போகிறோம்.",
+    "Nāḷai nāngaḷ Pāṇḍichchērikkup pōgiṛōm."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Il me faut deux chambres."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "எனக்கு இரண்டு அறை வேண்டும்.",
+    "Eṉakku iraṇḍu aṛai vēṇḍum."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Nous restons deux nuits."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "நாங்கள் இரண்டு இரவு தங்குவோம்.",
+    "Nāngaḷ iraṇḍu iravu tanguvōm."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il y a le wifi dans la chambre ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "அறையில் வைஃபை இருக்கிறதா?",
+    "Aṛaiyil vaifai irukkiṛadā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Après, nous allons à la plage."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "பிறகு நாங்கள் கடற்கரைக்குப் போகிறோம்.",
+    "Piṛagu nāngaḷ kaḍaṛkaraikkup pōgiṛōm."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il y a le petit-déjeuner ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "காலை உணவு இருக்கிறதா?",
+    "Kālai uṇavu irukkiṛadā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Du café, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "காப்பி கொடுங்கள்.",
+    "Kāppi koḍungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, nous allons à Pondichéry."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "நாளை நாங்கள் பாண்டிச்சேரிக்குப் போகிறோம்.",
+    "Nāḷai nāngaḷ Pāṇḍichchērikkup pōgiṛōm."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "வணக்கம்! எனக்கு ஒரு அறை வேண்டும்.",
+    "Vaṇakkam! Eṉakku oru aṛai vēṇḍum."
+   ],
+   [
+    "z",
+    "நான் இரண்டு இரவு தங்குவேன்.",
+    "Nāṉ iraṇḍu iravu tanguvēṉ."
+   ],
+   [
+    "z",
+    "அறையில் வைஃபை இருக்கிறதா?",
+    "Aṛaiyil vaifai irukkiṛadā?"
+   ],
+   [
+    "z",
+    "ஆமாம். சாவி இங்கே இருக்கிறது.",
+    "Āmām. Chāvi ingē irukkiṛadu."
+   ],
+   [
+    "z",
+    "நன்றி! பிறகு நான் பாண்டிச்சேரிக்குப் போகிறேன்.",
+    "Naṉṛi! Piṛagu nāṉ Pāṇḍichchērikkup pōgiṛēṉ."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "வணக்கம்! எனக்கு ஒரு அறை வேண்டும்.",
+    "Vaṇakkam! Eṉakku oru aṛai vēṇḍum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour ! Il me faut une chambre."
+   ],
+   [
+    "z",
+    "நான் இரண்டு இரவு தங்குவேன்.",
+    "Nāṉ iraṇḍu iravu tanguvēṉ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je reste deux nuits."
+   ],
+   [
+    "z",
+    "அறையில் வைஃபை இருக்கிறதா?",
+    "Aṛaiyil vaifai irukkiṛadā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il y a le wifi dans la chambre ?"
+   ],
+   [
+    "z",
+    "ஆமாம். சாவி இங்கே இருக்கிறது.",
+    "Āmām. Chāvi ingē irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui. La clé est ici."
+   ],
+   [
+    "z",
+    "நன்றி! பிறகு நான் பாண்டிச்சேரிக்குப் போகிறேன்.",
+    "Naṉṛi! Piṛagu nāṉ Pāṇḍichchērikkup pōgiṛēṉ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Merci ! Après, je vais à Pondichéry."
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en tamoul."
+   ],
+   [
+    "f",
+    "Je reste deux nuits."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "நான் இரண்டு இரவு தங்குவேன்.",
+    "Nāṉ iraṇḍu iravu tanguvēṉ."
+   ],
+   [
+    "f",
+    "La clé, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "சாவி கொடுங்கள்.",
+    "Chāvi koḍungaḷ."
+   ],
+   [
+    "f",
+    "Il me faut une chambre."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "எனக்கு ஒரு அறை வேண்டும்.",
+    "Eṉakku oru aṛai vēṇḍum."
+   ],
+   [
+    "f",
+    "Le petit-déjeuner est délicieux."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "காலை உணவு சுவையாக இருக்கிறது.",
+    "Kālai uṇavu chuvaiyāga irukkiṛadu."
+   ],
+   [
+    "f",
+    "Nous restons trois nuits."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "நாங்கள் மூன்று இரவு தங்குவோம்.",
+    "Nāngaḷ mūṉṛu iravu tanguvōm."
+   ],
+   [
+    "f",
+    "Demain, nous allons à Pondichéry."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "நாளை நாங்கள் பாண்டிச்சேரிக்குப் போகிறோம்.",
+    "Nāḷai nāngaḷ Pāṇḍichchērikkup pōgiṛōm."
+   ],
+   [
+    "f",
+    "Montrez celui-là, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "அதைக் காட்டுங்கள்.",
+    "Adaik kāṭṭungaḷ."
+   ],
+   [
+    "f",
+    "C'est petit, mais c'est bien."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.",
+    "Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon dix-huit."
+   ],
+   [
+    "f",
+    "Demain, la leçon dix-neuf commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-18": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon dix-neuf. La pluie et le soleil."
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas parler du temps qu'il fait : la pluie, le soleil, la mer."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en tamoul avant moi."
+   ],
+   [
+    "f",
+    "Demain, nous allons à Pondichéry."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "நாளை நாங்கள் பாண்டிச்சேரிக்குப் போகிறோம்.",
+    "Nāḷai nāngaḷ Pāṇḍichchērikkup pōgiṛōm."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La clé, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "சாவி கொடுங்கள்.",
+    "Chāvi koḍungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Après, je vais à Pondichéry."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "பிறகு நான் பாண்டிச்சேரிக்குப் போகிறேன்.",
+    "Piṛagu nāṉ Pāṇḍichchērikkup pōgiṛēṉ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "C'est trop cher."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "விலை அதிகமாக இருக்கிறது.",
+    "Vilai adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous avez un téléphone ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "உங்களிடம் போன் இருக்கிறதா?",
+    "Ungaḷiḍam pōṉ irukkiṛadā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Montrez celui-là, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "அதைக் காட்டுங்கள்.",
+    "Adaik kāṭṭungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il n'y a pas de wifi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "வைஃபை இல்லை.",
+    "Vaifai illai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, le son qui donne son nom au tamoul."
+   ],
+   [
+    "f",
+    "La queue : la langue en avant."
+   ],
+   [
+    "z",
+    "வால்",
+    "vāl"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "Vivre : la langue roulée."
+   ],
+   [
+    "z",
+    "வாழ்",
+    "vāḻ"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends la langue roulée, ou la langue en avant."
+   ],
+   [
+    "z",
+    "நல்ல",
+    "nalla"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "வாழை",
+    "vāḻai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue roulée."
+   ],
+   [
+    "z",
+    "தமிழ்",
+    "tamiḻ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue roulée."
+   ],
+   [
+    "z",
+    "வேலை",
+    "vēlai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "கிழமை",
+    "kiḻamai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue roulée."
+   ],
+   [
+    "z",
+    "வழி",
+    "vaḻi"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue roulée."
+   ],
+   [
+    "z",
+    "கல்",
+    "kal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Quel temps fait-il ?"
+   ],
+   [
+    "f",
+    "Le temps, la météo :"
+   ],
+   [
+    "z",
+    "வானிலை",
+    "vāṉilai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "வானிலை",
+    "vāṉilai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Comment :"
+   ],
+   [
+    "z",
+    "எப்படி",
+    "eppaḍi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "எப்படி",
+    "eppaḍi"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Quel temps fait-il ?"
+   ],
+   [
+    "z",
+    "வானிலை எப்படி இருக்கிறது?",
+    "Vāṉilai eppaḍi irukkiṛadu?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "வானிலை எப்படி இருக்கிறது?",
+    "Vāṉilai eppaḍi irukkiṛadu?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "temps"
+   ],
+   [
+    "z",
+    "வானிலை",
+    "vāṉilai"
+   ],
+   [
+    "fw",
+    "comment"
+   ],
+   [
+    "z",
+    "எப்படி",
+    "eppaḍi"
+   ],
+   [
+    "fw",
+    "est"
+   ],
+   [
+    "z",
+    "இருக்கிறது",
+    "irukkiṛadu"
+   ],
+   [
+    "f",
+    "Mot à mot : temps, comment, est."
+   ],
+   [
+    "f",
+    "Aujourd'hui, il fait beau."
+   ],
+   [
+    "z",
+    "இன்று வானிலை நன்றாக இருக்கிறது.",
+    "Iṉṛu vāṉilai naṉṛāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "இன்று வானிலை நன்றாக இருக்கிறது.",
+    "Iṉṛu vāṉilai naṉṛāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Quel temps fait-il ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "வானிலை எப்படி இருக்கிறது?",
+    "Vāṉilai eppaḍi irukkiṛadu?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Aujourd'hui, il fait beau."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "இன்று வானிலை நன்றாக இருக்கிறது.",
+    "Iṉṛu vāṉilai naṉṛāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "La pluie"
+   ],
+   [
+    "f",
+    "La pluie :"
+   ],
+   [
+    "z",
+    "மழை",
+    "maḻai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "மழை",
+    "maḻai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Tu l'as entendu dans l'oreille : le son du mot tamoul."
+   ],
+   [
+    "f",
+    "Tombe, pour la pluie :"
+   ],
+   [
+    "z",
+    "பெய்கிறது",
+    "peygiṛadu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "பெய்கிறது",
+    "peygiṛadu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il pleut."
+   ],
+   [
+    "z",
+    "மழை பெய்கிறது.",
+    "Maḻai peygiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "மழை பெய்கிறது.",
+    "Maḻai peygiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "pluie"
+   ],
+   [
+    "z",
+    "மழை",
+    "maḻai"
+   ],
+   [
+    "fw",
+    "tomber"
+   ],
+   [
+    "z",
+    "பெய்கிறது",
+    "peygiṛadu"
+   ],
+   [
+    "f",
+    "Mot à mot : pluie, tombe."
+   ],
+   [
+    "f",
+    "Aujourd'hui aussi :"
+   ],
+   [
+    "z",
+    "இன்றும்",
+    "iṉṛum"
+   ],
+   [
+    "f",
+    "Aujourd'hui aussi, il pleut."
+   ],
+   [
+    "z",
+    "இன்றும் மழை பெய்கிறது.",
+    "Iṉṛum maḻai peygiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "இன்றும் மழை பெய்கிறது.",
+    "Iṉṛum maḻai peygiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Le parapluie :"
+   ],
+   [
+    "z",
+    "குடை",
+    "kuḍai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "குடை",
+    "kuḍai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Écoute le milieu : la langue retournée."
+   ],
+   [
+    "f",
+    "J'ai un parapluie."
+   ],
+   [
+    "z",
+    "என்னிடம் குடை இருக்கிறது.",
+    "Eṉṉiḍam kuḍai irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "என்னிடம் குடை இருக்கிறது.",
+    "Eṉṉiḍam kuḍai irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Il pleut."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "மழை பெய்கிறது.",
+    "Maḻai peygiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Aujourd'hui aussi, il pleut."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "இன்றும் மழை பெய்கிறது.",
+    "Iṉṛum maḻai peygiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'ai un parapluie."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "என்னிடம் குடை இருக்கிறது.",
+    "Eṉṉiḍam kuḍai irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "Soleil, froid"
+   ],
+   [
+    "f",
+    "Le soleil, et sa chaleur :"
+   ],
+   [
+    "z",
+    "வெயில்",
+    "veyil"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "வெயில்",
+    "veyil"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il y a du soleil."
+   ],
+   [
+    "z",
+    "வெயில் இருக்கிறது.",
+    "Veyil irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "வெயில் இருக்கிறது.",
+    "Veyil irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il fait très chaud."
+   ],
+   [
+    "z",
+    "வெயில் மிகவும் அதிகமாக இருக்கிறது.",
+    "Veyil migavum adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "வெயில் மிகவும் அதிகமாக இருக்கிறது.",
+    "Veyil migavum adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "Froid, pour le temps :"
+   ],
+   [
+    "z",
+    "குளிராக",
+    "kuḷirāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "குளிராக",
+    "kuḷirāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Aujourd'hui, il fait froid."
+   ],
+   [
+    "z",
+    "இன்று குளிராக இருக்கிறது.",
+    "Iṉṛu kuḷirāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "இன்று குளிராக இருக்கிறது.",
+    "Iṉṛu kuḷirāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Il y a du soleil."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "வெயில் இருக்கிறது.",
+    "Veyil irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il fait très chaud."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "வெயில் மிகவும் அதிகமாக இருக்கிறது.",
+    "Veyil migavum adigamāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Aujourd'hui, il fait froid."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "இன்று குளிராக இருக்கிறது.",
+    "Iṉṛu kuḷirāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il y a du soleil, mais il pleut."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "வெயில் இருக்கிறது, ஆனால் மழை பெய்கிறது.",
+    "Veyil irukkiṛadu, āṉāl maḻai peygiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "sec",
+    "La mer"
+   ],
+   [
+    "f",
+    "La mer :"
+   ],
+   [
+    "z",
+    "கடல்",
+    "kaḍal"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "கடல்",
+    "kaḍal"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "La mer est calme aujourd'hui."
+   ],
+   [
+    "z",
+    "இன்று கடல் அமைதியாக இருக்கிறது.",
+    "Iṉṛu kaḍal amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "இன்று கடல் அமைதியாக இருக்கிறது.",
+    "Iṉṛu kaḍal amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "f",
+    "À toi. La mer est calme aujourd'hui."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "இன்று கடல் அமைதியாக இருக்கிறது.",
+    "Iṉṛu kaḍal amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "La mer est belle."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "கடல் அழகாக இருக்கிறது.",
+    "Kaḍal aḻagāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous avez un parapluie ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "உங்களிடம் குடை இருக்கிறதா?",
+    "Ungaḷiḍam kuḍai irukkiṛadā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il pleut beaucoup."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "மழை அதிகமாகப் பெய்கிறது.",
+    "Maḻai adigamāgap peygiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Aujourd'hui, il fait beau."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "இன்று வானிலை நன்றாக இருக்கிறது.",
+    "Iṉṛu vāṉilai naṉṛāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il fait très chaud ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "வெயில் அதிகமாக இருக்கிறதா?",
+    "Veyil adigamāga irukkiṛadā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Aujourd'hui, il fait froid."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "இன்று குளிராக இருக்கிறது.",
+    "Iṉṛu kuḷirāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Allons à la plage. Il y a du soleil."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "கடற்கரைக்குப் போகலாம். வெயில் இருக்கிறது.",
+    "Kaḍaṛkaraikkup pōgalām. Veyil irukkiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Il y a du soleil, mais il pleut."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "வெயில் இருக்கிறது, ஆனால் மழை பெய்கிறது.",
+    "Veyil irukkiṛadu, āṉāl maḻai peygiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "வானிலை எப்படி இருக்கிறது?",
+    "Vāṉilai eppaḍi irukkiṛadu?"
+   ],
+   [
+    "z",
+    "மழை பெய்கிறது.",
+    "Maḻai peygiṛadu."
+   ],
+   [
+    "z",
+    "என்னிடம் குடை இருக்கிறது!",
+    "Eṉṉiḍam kuḍai irukkiṛadu!"
+   ],
+   [
+    "z",
+    "நாளை?",
+    "Nāḷai?"
+   ],
+   [
+    "z",
+    "நாளை கடற்கரைக்குப் போகலாம்!",
+    "Nāḷai kaḍaṛkaraikkup pōgalām!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "வானிலை எப்படி இருக்கிறது?",
+    "Vāṉilai eppaḍi irukkiṛadu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Quel temps fait-il ?"
+   ],
+   [
+    "z",
+    "மழை பெய்கிறது.",
+    "Maḻai peygiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il pleut."
+   ],
+   [
+    "z",
+    "என்னிடம் குடை இருக்கிறது!",
+    "Eṉṉiḍam kuḍai irukkiṛadu!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Moi, j'ai un parapluie !"
+   ],
+   [
+    "z",
+    "நாளை?",
+    "Nāḷai?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et demain ?"
+   ],
+   [
+    "z",
+    "நாளை கடற்கரைக்குப் போகலாம்!",
+    "Nāḷai kaḍaṛkaraikkup pōgalām!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demain, allons à la plage !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en tamoul."
+   ],
+   [
+    "f",
+    "Quel temps fait-il ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "வானிலை எப்படி இருக்கிறது?",
+    "Vāṉilai eppaḍi irukkiṛadu?"
+   ],
+   [
+    "f",
+    "Il pleut."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "மழை பெய்கிறது.",
+    "Maḻai peygiṛadu."
+   ],
+   [
+    "f",
+    "Il y a du soleil."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "வெயில் இருக்கிறது.",
+    "Veyil irukkiṛadu."
+   ],
+   [
+    "f",
+    "Aujourd'hui aussi, il pleut."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "இன்றும் மழை பெய்கிறது.",
+    "Iṉṛum maḻai peygiṛadu."
+   ],
+   [
+    "f",
+    "La mer est calme aujourd'hui."
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "z",
+    "இன்று கடல் அமைதியாக இருக்கிறது.",
+    "Iṉṛu kaḍal amaidiyāga irukkiṛadu."
+   ],
+   [
+    "f",
+    "Il y a du soleil, mais il pleut."
+   ],
+   [
+    "w",
+    6000
+   ],
+   [
+    "z",
+    "வெயில் இருக்கிறது, ஆனால் மழை பெய்கிறது.",
+    "Veyil irukkiṛadu, āṉāl maḻai peygiṛadu."
+   ],
+   [
+    "f",
+    "Il me faut une chambre."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "எனக்கு ஒரு அறை வேண்டும்.",
+    "Eṉakku oru aṛai vēṇḍum."
+   ],
+   [
+    "f",
+    "La chemise blanche coûte combien ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "வெள்ளைச் சட்டை எவ்வளவு?",
+    "Veḷḷaich chaṭṭai evvaḷavu?"
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini la leçon dix-neuf."
+   ],
+   [
+    "f",
+    "Demain, la leçon vingt commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-19": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Leçon vingt. Parler tamoul."
+   ],
+   [
+    "f",
+    "Aujourd'hui, dernière leçon du module : tu vas parler des langues, dire si tu comprends, et demander de parler lentement."
+   ],
+   [
+    "sec",
+    "Rappel"
+   ],
+   [
+    "f",
+    "On commence par quelques phrases que tu connais. Dis-les en tamoul avant moi."
+   ],
+   [
+    "f",
+    "Quel temps fait-il ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "வானிலை எப்படி இருக்கிறது?",
+    "Vāṉilai eppaḍi irukkiṛadu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Aujourd'hui, il fait froid."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "இன்று குளிராக இருக்கிறது.",
+    "Iṉṛu kuḷirāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Aujourd'hui aussi, il pleut."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "இன்றும் மழை பெய்கிறது.",
+    "Iṉṛum maḻai peygiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Lequel voulez-vous ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "உங்களுக்கு எது வேண்டும்?",
+    "Ungaḷukku edu vēṇḍum?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le musée est là-bas."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "அருங்காட்சியகம் அங்கே இருக்கிறது.",
+    "Arungāṭchiyagam angē irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il me faut une chambre."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "எனக்கு ஒரு அறை வேண்டும்.",
+    "Eṉakku oru aṛai vēṇḍum."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "La mer est calme aujourd'hui."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "இன்று கடல் அமைதியாக இருக்கிறது.",
+    "Iṉṛu kaḍal amaidiyāga irukkiṛadu."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "sec",
+    "Oreille"
+   ],
+   [
+    "f",
+    "On entraîne ton oreille. Pour rappel, la langue retournée, sur le son de lune."
+   ],
+   [
+    "f",
+    "L'art : la langue en avant."
+   ],
+   [
+    "z",
+    "கலை",
+    "kalai"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "La mauvaise herbe : la langue retournée."
+   ],
+   [
+    "z",
+    "களை",
+    "kaḷai"
+   ],
+   [
+    "w",
+    1500
+   ],
+   [
+    "f",
+    "À toi : pour chaque mot, dis si tu entends la langue retournée, ou la langue en avant."
+   ],
+   [
+    "z",
+    "நல்ல",
+    "nalla"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "உள்ளே",
+    "uḷḷē"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "ஆள்",
+    "āḷ"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "மலை",
+    "malai"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "z",
+    "தள்ளு",
+    "taḷḷu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "மிளகு",
+    "miḷagu"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue retournée."
+   ],
+   [
+    "z",
+    "பல்",
+    "pal"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Langue en avant."
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "sec",
+    "Parler"
+   ],
+   [
+    "f",
+    "Je parle :"
+   ],
+   [
+    "z",
+    "பேசுகிறேன்",
+    "pēchugiṛēṉ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "பேசுகிறேன்",
+    "pēchugiṛēṉ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je parle un peu tamoul."
+   ],
+   [
+    "z",
+    "நான் கொஞ்சம் தமிழ் பேசுகிறேன்.",
+    "Nāṉ koñjam tamiḻ pēchugiṛēṉ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "நான் கொஞ்சம் தமிழ் பேசுகிறேன்.",
+    "Nāṉ koñjam tamiḻ pēchugiṛēṉ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "z",
+    "நான்",
+    "nāṉ"
+   ],
+   [
+    "fw",
+    "un peu"
+   ],
+   [
+    "z",
+    "கொஞ்சம்",
+    "koñjam"
+   ],
+   [
+    "fw",
+    "tamoul"
+   ],
+   [
+    "z",
+    "தமிழ்",
+    "tamiḻ"
+   ],
+   [
+    "fw",
+    "parler"
+   ],
+   [
+    "z",
+    "பேசுகிறேன்",
+    "pēchugiṛēṉ"
+   ],
+   [
+    "f",
+    "L'anglais :"
+   ],
+   [
+    "z",
+    "ஆங்கிலம்",
+    "āngilam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "ஆங்கிலம்",
+    "āngilam"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Avec vous :"
+   ],
+   [
+    "z",
+    "பேசுகிறீர்கள்",
+    "pēchugiṛīrgaḷ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "பேசுகிறீர்கள்",
+    "pēchugiṛīrgaḷ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Vous parlez tamoul."
+   ],
+   [
+    "z",
+    "நீங்கள் தமிழ் பேசுகிறீர்கள்.",
+    "Nīngaḷ tamiḻ pēchugiṛīrgaḷ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "நீங்கள் தமிழ் பேசுகிறீர்கள்.",
+    "Nīngaḷ tamiḻ pēchugiṛīrgaḷ."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Vous parlez anglais ?"
+   ],
+   [
+    "z",
+    "நீங்கள் ஆங்கிலம் பேசுகிறீர்களா?",
+    "Nīngaḷ āngilam pēchugiṛīrgaḷā?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "நீங்கள் ஆங்கிலம் பேசுகிறீர்களா?",
+    "Nīngaḷ āngilam pēchugiṛīrgaḷā?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Avec il ou elle :"
+   ],
+   [
+    "z",
+    "பேசுகிறார்",
+    "pēchugiṛār"
+   ],
+   [
+    "f",
+    "Ma femme parle anglais."
+   ],
+   [
+    "z",
+    "என் மனைவி ஆங்கிலம் பேசுகிறார்.",
+    "Eṉ maṉaivi āngilam pēchugiṛār."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "என் மனைவி ஆங்கிலம் பேசுகிறார்.",
+    "Eṉ maṉaivi āngilam pēchugiṛār."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Je parle un peu tamoul."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "நான் கொஞ்சம் தமிழ் பேசுகிறேன்.",
+    "Nāṉ koñjam tamiḻ pēchugiṛēṉ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous parlez anglais ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "நீங்கள் ஆங்கிலம் பேசுகிறீர்களா?",
+    "Nīngaḷ āngilam pēchugiṛīrgaḷā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ma femme parle anglais."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "என் மனைவி ஆங்கிலம் பேசுகிறார்.",
+    "Eṉ maṉaivi āngilam pēchugiṛār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je parle tamoul avec Meena."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "நான் மீனாவுடன் தமிழ் பேசுகிறேன்.",
+    "Nāṉ Mīṉāvuḍaṉ tamiḻ pēchugiṛēṉ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "பேசுகிறீர்கள்",
+    "pēchugiṛīrgaḷ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "sec",
+    "Comprendre"
+   ],
+   [
+    "f",
+    "Pour dire je comprends, le tamoul dit : à moi, c'est compris."
+   ],
+   [
+    "f",
+    "C'est compris :"
+   ],
+   [
+    "z",
+    "புரிகிறது",
+    "purigiṛadu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "புரிகிறது",
+    "purigiṛadu"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je comprends un peu."
+   ],
+   [
+    "z",
+    "எனக்குக் கொஞ்சம் புரிகிறது.",
+    "Eṉakkuk koñjam purigiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "எனக்குக் கொஞ்சம் புரிகிறது.",
+    "Eṉakkuk koñjam purigiṛadu."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "à moi"
+   ],
+   [
+    "z",
+    "எனக்கு",
+    "eṉakku"
+   ],
+   [
+    "fw",
+    "un peu"
+   ],
+   [
+    "z",
+    "கொஞ்சம்",
+    "koñjam"
+   ],
+   [
+    "fw",
+    "compris"
+   ],
+   [
+    "z",
+    "புரிகிறது",
+    "purigiṛadu"
+   ],
+   [
+    "f",
+    "Vous comprenez ?"
+   ],
+   [
+    "z",
+    "உங்களுக்குப் புரிகிறதா?",
+    "Ungaḷukkup purigiṛadā?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "உங்களுக்குப் புரிகிறதா?",
+    "Ungaḷukkup purigiṛadā?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Pas compris :"
+   ],
+   [
+    "z",
+    "புரியவில்லை",
+    "puriyavillai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "புரியவில்லை",
+    "puriyavillai"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Je ne comprends pas."
+   ],
+   [
+    "z",
+    "எனக்குப் புரியவில்லை.",
+    "Eṉakkup puriyavillai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "எனக்குப் புரியவில்லை.",
+    "Eṉakkup puriyavillai."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Je comprends un peu."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "எனக்குக் கொஞ்சம் புரிகிறது.",
+    "Eṉakkuk koñjam purigiṛadu."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Vous comprenez ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "உங்களுக்குப் புரிகிறதா?",
+    "Ungaḷukkup purigiṛadā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne comprends pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "எனக்குப் புரியவில்லை.",
+    "Eṉakkup puriyavillai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Lentement"
+   ],
+   [
+    "f",
+    "Lentement :"
+   ],
+   [
+    "z",
+    "மெதுவாக",
+    "meduvāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "மெதுவாக",
+    "meduvāga"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Parlez, poliment :"
+   ],
+   [
+    "z",
+    "பேசுங்கள்",
+    "pēchungaḷ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "பேசுங்கள்",
+    "pēchungaḷ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Parlez lentement, s'il vous plaît."
+   ],
+   [
+    "z",
+    "மெதுவாகப் பேசுங்கள்.",
+    "Meduvāgap pēchungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "மெதுவாகப் பேசுங்கள்.",
+    "Meduvāgap pēchungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Traduction mot à mot."
+   ],
+   [
+    "fw",
+    "lentement"
+   ],
+   [
+    "z",
+    "மெதுவாக",
+    "meduvāga"
+   ],
+   [
+    "fw",
+    "parlez"
+   ],
+   [
+    "z",
+    "பேசுங்கள்",
+    "pēchungaḷ"
+   ],
+   [
+    "f",
+    "À toi. Parlez lentement, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "மெதுவாகப் பேசுங்கள்.",
+    "Meduvāgap pēchungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "Encore une fois"
+   ],
+   [
+    "f",
+    "Encore une fois :"
+   ],
+   [
+    "z",
+    "மீண்டும்",
+    "mīṇḍum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "மீண்டும்",
+    "mīṇḍum"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Dites, poliment :"
+   ],
+   [
+    "z",
+    "சொல்லுங்கள்",
+    "chollungaḷ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "சொல்லுங்கள்",
+    "chollungaḷ"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Encore une fois, s'il vous plaît."
+   ],
+   [
+    "z",
+    "மீண்டும் சொல்லுங்கள்.",
+    "Mīṇḍum chollungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "மீண்டும் சொல்லுங்கள்.",
+    "Mīṇḍum chollungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "À toi. Encore une fois, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "மீண்டும் சொல்லுங்கள்.",
+    "Mīṇḍum chollungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Excusez-moi, encore une fois, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "மன்னிக்கவும், மீண்டும் சொல்லுங்கள்.",
+    "Maṉṉikkavum, mīṇḍum chollungaḷ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "sec",
+    "À bientôt"
+   ],
+   [
+    "f",
+    "Pour un grand merci :"
+   ],
+   [
+    "z",
+    "மிக்க நன்றி",
+    "Mikka naṉṛi"
+   ],
+   [
+    "f",
+    "À bientôt, mot à mot encore, nous nous verrons :"
+   ],
+   [
+    "z",
+    "மீண்டும் சந்திப்போம்",
+    "mīṇḍum chandippōm"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "z",
+    "மீண்டும் சந்திப்போம்",
+    "mīṇḍum chandippōm"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Merci beaucoup, à bientôt !"
+   ],
+   [
+    "z",
+    "மிக்க நன்றி, மீண்டும் சந்திப்போம்!",
+    "Mikka naṉṛi, mīṇḍum chandippōm!"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "மிக்க நன்றி, மீண்டும் சந்திப்போம்!",
+    "Mikka naṉṛi, mīṇḍum chandippōm!"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "À toi. Merci beaucoup, à bientôt !"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "மிக்க நன்றி, மீண்டும் சந்திப்போம்!",
+    "Mikka naṉṛi, mīṇḍum chandippōm!"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Merci, à bientôt !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "நன்றி, மீண்டும் சந்திப்போம்!",
+    "Naṉṛi, mīṇḍum chandippōm!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "sec",
+    "On mélange"
+   ],
+   [
+    "f",
+    "Maintenant, on mélange tout."
+   ],
+   [
+    "f",
+    "Vous parlez tamoul ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "நீங்கள் தமிழ் பேசுகிறீர்களா?",
+    "Nīngaḷ tamiḻ pēchugiṛīrgaḷā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Oui, je parle un peu tamoul."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "ஆமாம், நான் கொஞ்சம் தமிழ் பேசுகிறேன்.",
+    "Āmām, nāṉ koñjam tamiḻ pēchugiṛēṉ."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Je ne comprends pas."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "எனக்குப் புரியவில்லை.",
+    "Eṉakkup puriyavillai."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Parlez lentement, s'il vous plaît."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "மெதுவாகப் பேசுங்கள்.",
+    "Meduvāgap pēchungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Meena parle anglais."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "மீனா ஆங்கிலம் பேசுகிறார்.",
+    "Mīṉā āngilam pēchugiṛār."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Encore une fois, s'il vous plaît."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "z",
+    "மீண்டும் சொல்லுங்கள்.",
+    "Mīṇḍum chollungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous comprenez ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "உங்களுக்குப் புரிகிறதா?",
+    "Ungaḷukkup purigiṛadā?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Très bien. Tu fais déjà tes propres phrases."
+   ],
+   [
+    "sec",
+    "Petite conversation"
+   ],
+   [
+    "f",
+    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+   ],
+   [
+    "z",
+    "வணக்கம்! நீங்கள் ஆங்கிலம் பேசுகிறீர்களா?",
+    "Vaṇakkam! Nīngaḷ āngilam pēchugiṛīrgaḷā?"
+   ],
+   [
+    "z",
+    "இல்லை. நீங்கள் தமிழ் பேசுகிறீர்களா?",
+    "Illai. Nīngaḷ tamiḻ pēchugiṛīrgaḷā?"
+   ],
+   [
+    "z",
+    "ஆமாம், கொஞ்சம். மெதுவாகப் பேசுங்கள்.",
+    "Āmām, koñjam. Meduvāgap pēchungaḷ."
+   ],
+   [
+    "z",
+    "உங்களுக்குப் புரிகிறதா?",
+    "Ungaḷukkup purigiṛadā?"
+   ],
+   [
+    "z",
+    "ஆமாம், எனக்குப் புரிகிறது. மிக்க நன்றி, மீண்டும் சந்திப்போம்!",
+    "Āmām, eṉakkup purigiṛadu. Mikka naṉṛi, mīṇḍum chandippōm!"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Encore une fois, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "வணக்கம்! நீங்கள் ஆங்கிலம் பேசுகிறீர்களா?",
+    "Vaṇakkam! Nīngaḷ āngilam pēchugiṛīrgaḷā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour ! Vous parlez anglais ?"
+   ],
+   [
+    "z",
+    "இல்லை. நீங்கள் தமிழ் பேசுகிறீர்களா?",
+    "Illai. Nīngaḷ tamiḻ pēchugiṛīrgaḷā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Non. Vous parlez tamoul ?"
+   ],
+   [
+    "z",
+    "ஆமாம், கொஞ்சம். மெதுவாகப் பேசுங்கள்.",
+    "Āmām, koñjam. Meduvāgap pēchungaḷ."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, un peu. Parlez lentement, s'il vous plaît."
+   ],
+   [
+    "z",
+    "உங்களுக்குப் புரிகிறதா?",
+    "Ungaḷukkup purigiṛadā?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Vous comprenez ?"
+   ],
+   [
+    "z",
+    "ஆமாம், எனக்குப் புரிகிறது. மிக்க நன்றி, மீண்டும் சந்திப்போம்!",
+    "Āmām, eṉakkup purigiṛadu. Mikka naṉṛi, mīṇḍum chandippōm!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Oui, je comprends. Merci beaucoup, à bientôt !"
+   ],
+   [
+    "sec",
+    "Test"
+   ],
+   [
+    "f",
+    "Le test. Je dis une phrase en français, tu la dis en tamoul."
+   ],
+   [
+    "f",
+    "Je parle un peu tamoul."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "நான் கொஞ்சம் தமிழ் பேசுகிறேன்.",
+    "Nāṉ koñjam tamiḻ pēchugiṛēṉ."
+   ],
+   [
+    "f",
+    "Parlez lentement, s'il vous plaît."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "மெதுவாகப் பேசுங்கள்.",
+    "Meduvāgap pēchungaḷ."
+   ],
+   [
+    "f",
+    "Je comprends un peu."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "எனக்குக் கொஞ்சம் புரிகிறது.",
+    "Eṉakkuk koñjam purigiṛadu."
+   ],
+   [
+    "f",
+    "Vous comprenez ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "உங்களுக்குப் புரிகிறதா?",
+    "Ungaḷukkup purigiṛadā?"
+   ],
+   [
+    "f",
+    "Merci beaucoup, à bientôt !"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "மிக்க நன்றி, மீண்டும் சந்திப்போம்!",
+    "Mikka naṉṛi, mīṇḍum chandippōm!"
+   ],
+   [
+    "f",
+    "Je parle tamoul avec Meena."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "நான் மீனாவுடன் தமிழ் பேசுகிறேன்.",
+    "Nāṉ Mīṉāvuḍaṉ tamiḻ pēchugiṛēṉ."
+   ],
+   [
+    "f",
+    "J'ai un parapluie."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "என்னிடம் குடை இருக்கிறது.",
+    "Eṉṉiḍam kuḍai irukkiṛadu."
+   ],
+   [
+    "f",
+    "Il n'y a pas de wifi."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "வைஃபை இல்லை.",
+    "Vaifai illai."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu as fini les vingt leçons du premier module. Tu sais te présenter, te déplacer, commander, acheter et parler du temps, en tamoul."
+   ],
+   [
+    "f",
+    "Pas besoin de tout réécouter : reviens de temps en temps sur une leçon, et pratique chaque jour."
+   ],
+   [
+    "w",
+    3000
+   ]
   ]
  },
  "vocab": {
@@ -32536,6 +38170,166 @@
     "fr": "épicé",
     "tgt": "காரமாக",
     "ro": "kāramāga"
+   }
+  ],
+  "0-0-15": [
+   {
+    "fr": "petit",
+    "tgt": "சின்னதாக",
+    "ro": "chiṉṉadāga"
+   },
+   {
+    "fr": "grand",
+    "tgt": "பெரியதாக",
+    "ro": "periyadāga"
+   },
+   {
+    "fr": "la foule",
+    "tgt": "கூட்டம்",
+    "ro": "kūṭṭam"
+   },
+   {
+    "fr": "le bruit",
+    "tgt": "சத்தம்",
+    "ro": "chattam"
+   },
+   {
+    "fr": "calme",
+    "tgt": "அமைதியாக",
+    "ro": "amaidiyāga"
+   },
+   {
+    "fr": "la rue",
+    "tgt": "தெரு",
+    "ro": "teru"
+   }
+  ],
+  "0-0-16": [
+   {
+    "fr": "rouge",
+    "tgt": "சிவப்பு",
+    "ro": "chivappu"
+   },
+   {
+    "fr": "bleu",
+    "tgt": "நீல",
+    "ro": "nīla"
+   },
+   {
+    "fr": "blanc",
+    "tgt": "வெள்ளை",
+    "ro": "veḷḷai"
+   },
+   {
+    "fr": "montrez",
+    "tgt": "காட்டுங்கள்",
+    "ro": "kāṭṭungaḷ"
+   },
+   {
+    "fr": "la couleur",
+    "tgt": "நிறம்",
+    "ro": "niṛam"
+   },
+   {
+    "fr": "petit",
+    "tgt": "சின்னதாக",
+    "ro": "chiṉṉadāga"
+   }
+  ],
+  "0-0-17": [
+   {
+    "fr": "la nuit",
+    "tgt": "இரவு",
+    "ro": "iravu"
+   },
+   {
+    "fr": "le petit-déjeuner",
+    "tgt": "காலை உணவு",
+    "ro": "kālai uṇavu"
+   },
+   {
+    "fr": "la clé",
+    "tgt": "சாவி",
+    "ro": "chāvi"
+   },
+   {
+    "fr": "le wifi",
+    "tgt": "வைஃபை",
+    "ro": "vaifai"
+   },
+   {
+    "fr": "je resterai",
+    "tgt": "தங்குவேன்",
+    "ro": "tanguvēṉ"
+   },
+   {
+    "fr": "à Pondichéry",
+    "tgt": "பாண்டிச்சேரிக்கு",
+    "ro": "Pāṇḍichchērikku"
+   }
+  ],
+  "0-0-18": [
+   {
+    "fr": "le temps",
+    "tgt": "வானிலை",
+    "ro": "vāṉilai"
+   },
+   {
+    "fr": "la pluie",
+    "tgt": "மழை",
+    "ro": "maḻai"
+   },
+   {
+    "fr": "tombe",
+    "tgt": "பெய்கிறது",
+    "ro": "peygiṛadu"
+   },
+   {
+    "fr": "le soleil",
+    "tgt": "வெயில்",
+    "ro": "veyil"
+   },
+   {
+    "fr": "froid",
+    "tgt": "குளிராக",
+    "ro": "kuḷirāga"
+   },
+   {
+    "fr": "le parapluie",
+    "tgt": "குடை",
+    "ro": "kuḍai"
+   }
+  ],
+  "0-0-19": [
+   {
+    "fr": "l'anglais",
+    "tgt": "ஆங்கிலம்",
+    "ro": "āngilam"
+   },
+   {
+    "fr": "parler",
+    "tgt": "பேசுகிறேன்",
+    "ro": "pēchugiṛēṉ"
+   },
+   {
+    "fr": "parler",
+    "tgt": "பேசுகிறீர்கள்",
+    "ro": "pēchugiṛīrgaḷ"
+   },
+   {
+    "fr": "je comprends",
+    "tgt": "புரிகிறது",
+    "ro": "purigiṛadu"
+   },
+   {
+    "fr": "je ne comprends pas",
+    "tgt": "புரியவில்லை",
+    "ro": "puriyavillai"
+   },
+   {
+    "fr": "lentement",
+    "tgt": "மெதுவாக",
+    "ro": "meduvāga"
    }
   ]
  }

@@ -943,5 +943,320 @@
   "tgt": "தயிர் குளிர்ச்சியாக இருக்கிறது.",
   "ro": "Tayir kuḷirchchiyāga irukkiṛadu.",
   "lit": "yaourt · froid · est"
+ },
+ "0-0-15": {
+  "title": "Trop de monde !"
+ },
+ "0-0-15#0": {
+  "fr": "C'est trop cher.",
+  "tgt": "விலை அதிகமாக இருக்கிறது.",
+  "ro": "Vilai adigamāga irukkiṛadu.",
+  "lit": "prix · trop · est"
+ },
+ "0-0-15#1": {
+  "fr": "La chambre est petite.",
+  "tgt": "அறை சின்னதாக இருக்கிறது.",
+  "ro": "Aṛai chiṉṉadāga irukkiṛadu.",
+  "lit": "chambre · petit · est"
+ },
+ "0-0-15#2": {
+  "fr": "La chemise est très grande.",
+  "tgt": "சட்டை மிகவும் பெரியதாக இருக்கிறது.",
+  "ro": "Chaṭṭai migavum periyadāga irukkiṛadu.",
+  "lit": "chemise · très · grand · est"
+ },
+ "0-0-15#3": {
+  "fr": "Il y a beaucoup de monde.",
+  "tgt": "கூட்டம் அதிகமாக இருக்கிறது.",
+  "ro": "Kūṭṭam adigamāga irukkiṛadu.",
+  "lit": "foule · beaucoup · est"
+ },
+ "0-0-15#4": {
+  "fr": "À Mylapore, il y a trop de monde.",
+  "tgt": "மயிலாப்பூரில் கூட்டம் மிகவும் அதிகமாக இருக்கிறது.",
+  "ro": "Mayilāppūril kūṭṭam migavum adigamāga irukkiṛadu.",
+  "lit": "à Mylapore · foule · très · trop · est"
+ },
+ "0-0-15#5": {
+  "fr": "C'est petit, mais c'est bien.",
+  "tgt": "சின்னதாக இருக்கிறது, ஆனால் நன்றாக இருக்கிறது.",
+  "ro": "Chiṉṉadāga irukkiṛadu, āṉāl naṉṛāga irukkiṛadu.",
+  "lit": "petit · est · mais · bien · est"
+ },
+ "0-0-15#6": {
+  "fr": "Il y a trop de bruit.",
+  "tgt": "சத்தம் அதிகமாக இருக்கிறது.",
+  "ro": "Chattam adigamāga irukkiṛadu.",
+  "lit": "bruit · trop · est"
+ },
+ "0-0-15#7": {
+  "fr": "La rue est calme.",
+  "tgt": "தெரு அமைதியாக இருக்கிறது.",
+  "ro": "Teru amaidiyāga irukkiṛadu.",
+  "lit": "rue · calme · est"
+ },
+ "0-0-15#8": {
+  "fr": "L'hôtel est grand, mais il est cher.",
+  "tgt": "ஹோட்டல் பெரியதாக இருக்கிறது, ஆனால் விலை அதிகம்.",
+  "ro": "Hōṭṭal periyadāga irukkiṛadu, āṉāl vilai adigam.",
+  "lit": "hôtel · grand · est · mais · prix · beaucoup"
+ },
+ "0-0-15#9": {
+  "fr": "Le parc est très calme.",
+  "tgt": "பூங்கா மிகவும் அமைதியாக இருக்கிறது.",
+  "ro": "Pūngā migavum amaidiyāga irukkiṛadu.",
+  "lit": "parc · très · calme · est"
+ },
+ "0-0-16": {
+  "title": "Celui-ci ou celui-là ?"
+ },
+ "0-0-16#0": {
+  "fr": "Je prends celui-ci.",
+  "tgt": "நான் இதை வாங்குகிறேன்.",
+  "ro": "Nāṉ idai vāngugiṛēṉ.",
+  "lit": "je · celui-ci · acheter"
+ },
+ "0-0-16#1": {
+  "fr": "Lequel voulez-vous ?",
+  "tgt": "உங்களுக்கு எது வேண்டும்?",
+  "ro": "Ungaḷukku edu vēṇḍum?",
+  "lit": "à vous · lequel · il faut"
+ },
+ "0-0-16#2": {
+  "fr": "Celui-là est rouge.",
+  "tgt": "அது சிவப்பு.",
+  "ro": "Adu chivappu.",
+  "lit": "cela · rouge"
+ },
+ "0-0-16#3": {
+  "fr": "Montrez celui-là, s'il vous plaît.",
+  "tgt": "அதைக் காட்டுங்கள்.",
+  "ro": "Adaik kāṭṭungaḷ.",
+  "lit": "celui-là · montrez"
+ },
+ "0-0-16#4": {
+  "fr": "Vous avez une chemise bleue ?",
+  "tgt": "உங்களிடம் நீலச் சட்டை இருக்கிறதா?",
+  "ro": "Ungaḷiḍam nīlach chaṭṭai irukkiṛadā?",
+  "lit": "chez vous · bleu · chemise · est ?"
+ },
+ "0-0-16#5": {
+  "fr": "Montrez une autre chemise, s'il vous plaît.",
+  "tgt": "வேறு சட்டை காட்டுங்கள்.",
+  "ro": "Vēṛu chaṭṭai kāṭṭungaḷ.",
+  "lit": "un autre · chemise · montrez"
+ },
+ "0-0-16#6": {
+  "fr": "La chemise blanche coûte combien ?",
+  "tgt": "வெள்ளைச் சட்டை எவ்வளவு?",
+  "ro": "Veḷḷaich chaṭṭai evvaḷavu?",
+  "lit": "blanc · chemise · combien"
+ },
+ "0-0-16#7": {
+  "fr": "Je veux la couleur rouge.",
+  "tgt": "எனக்குச் சிவப்பு நிறம் வேண்டும்.",
+  "ro": "Eṉakkuch chivappu niṛam vēṇḍum.",
+  "lit": "à moi · rouge · couleur · il faut"
+ },
+ "0-0-16#8": {
+  "fr": "Celui-là est trop cher.",
+  "tgt": "அது விலை அதிகமாக இருக்கிறது.",
+  "ro": "Adu vilai adigamāga irukkiṛadu.",
+  "lit": "cela · prix · trop · est"
+ },
+ "0-0-16#9": {
+  "fr": "Quelle couleur ?",
+  "tgt": "எந்த நிறம்?",
+  "ro": "Enda niṛam?",
+  "lit": "quel · couleur"
+ },
+ "0-0-17": {
+  "title": "À l'hôtel, avant Pondichéry"
+ },
+ "0-0-17#0": {
+  "fr": "Je reste deux nuits.",
+  "tgt": "நான் இரண்டு இரவு தங்குவேன்.",
+  "ro": "Nāṉ iraṇḍu iravu tanguvēṉ.",
+  "lit": "je · deux · nuit · rester"
+ },
+ "0-0-17#1": {
+  "fr": "Il y a le petit-déjeuner ?",
+  "tgt": "காலை உணவு இருக்கிறதா?",
+  "ro": "Kālai uṇavu irukkiṛadā?",
+  "lit": "petit-déjeuner · est ?"
+ },
+ "0-0-17#2": {
+  "fr": "La clé, s'il vous plaît.",
+  "tgt": "சாவி கொடுங்கள்.",
+  "ro": "Chāvi koḍungaḷ.",
+  "lit": "clé · donnez"
+ },
+ "0-0-17#3": {
+  "fr": "Il y a le wifi dans la chambre ?",
+  "tgt": "அறையில் வைஃபை இருக்கிறதா?",
+  "ro": "Aṛaiyil vaifai irukkiṛadā?",
+  "lit": "dans la chambre · wifi · est ?"
+ },
+ "0-0-17#4": {
+  "fr": "Il me faut une chambre.",
+  "tgt": "எனக்கு ஒரு அறை வேண்டும்.",
+  "ro": "Eṉakku oru aṛai vēṇḍum.",
+  "lit": "à moi · un · chambre · il faut"
+ },
+ "0-0-17#5": {
+  "fr": "Après, je vais à Pondichéry.",
+  "tgt": "பிறகு நான் பாண்டிச்சேரிக்குப் போகிறேன்.",
+  "ro": "Piṛagu nāṉ Pāṇḍichchērikkup pōgiṛēṉ.",
+  "lit": "après · je · à Pondichéry · aller"
+ },
+ "0-0-17#6": {
+  "fr": "Le petit-déjeuner est délicieux.",
+  "tgt": "காலை உணவு சுவையாக இருக்கிறது.",
+  "ro": "Kālai uṇavu chuvaiyāga irukkiṛadu.",
+  "lit": "petit-déjeuner · délicieux · est"
+ },
+ "0-0-17#7": {
+  "fr": "Il n'y a pas de wifi.",
+  "tgt": "வைஃபை இல்லை.",
+  "ro": "Vaifai illai.",
+  "lit": "wifi · non"
+ },
+ "0-0-17#8": {
+  "fr": "Nous restons trois nuits.",
+  "tgt": "நாங்கள் மூன்று இரவு தங்குவோம்.",
+  "ro": "Nāngaḷ mūṉṛu iravu tanguvōm.",
+  "lit": "nous · trois · nuit · rester"
+ },
+ "0-0-17#9": {
+  "fr": "Demain, nous allons à Pondichéry.",
+  "tgt": "நாளை நாங்கள் பாண்டிச்சேரிக்குப் போகிறோம்.",
+  "ro": "Nāḷai nāngaḷ Pāṇḍichchērikkup pōgiṛōm.",
+  "lit": "demain · nous · à Pondichéry · aller"
+ },
+ "0-0-18": {
+  "title": "La pluie et le soleil"
+ },
+ "0-0-18#0": {
+  "fr": "Quel temps fait-il ?",
+  "tgt": "வானிலை எப்படி இருக்கிறது?",
+  "ro": "Vāṉilai eppaḍi irukkiṛadu?",
+  "lit": "temps · comment · est"
+ },
+ "0-0-18#1": {
+  "fr": "Il fait très chaud.",
+  "tgt": "வெயில் மிகவும் அதிகமாக இருக்கிறது.",
+  "ro": "Veyil migavum adigamāga irukkiṛadu.",
+  "lit": "soleil · très · beaucoup · est"
+ },
+ "0-0-18#2": {
+  "fr": "Il pleut.",
+  "tgt": "மழை பெய்கிறது.",
+  "ro": "Maḻai peygiṛadu.",
+  "lit": "pluie · tomber"
+ },
+ "0-0-18#3": {
+  "fr": "Aujourd'hui, il fait froid.",
+  "tgt": "இன்று குளிராக இருக்கிறது.",
+  "ro": "Iṉṛu kuḷirāga irukkiṛadu.",
+  "lit": "aujourd'hui · froid · est"
+ },
+ "0-0-18#4": {
+  "fr": "Il y a du soleil.",
+  "tgt": "வெயில் இருக்கிறது.",
+  "ro": "Veyil irukkiṛadu.",
+  "lit": "soleil · est"
+ },
+ "0-0-18#5": {
+  "fr": "J'ai un parapluie.",
+  "tgt": "என்னிடம் குடை இருக்கிறது.",
+  "ro": "Eṉṉiḍam kuḍai irukkiṛadu.",
+  "lit": "chez moi · parapluie · est"
+ },
+ "0-0-18#6": {
+  "fr": "Aujourd'hui aussi, il pleut.",
+  "tgt": "இன்றும் மழை பெய்கிறது.",
+  "ro": "Iṉṛum maḻai peygiṛadu.",
+  "lit": "aujourd'hui aussi · pluie · tomber"
+ },
+ "0-0-18#7": {
+  "fr": "Aujourd'hui, il fait beau.",
+  "tgt": "இன்று வானிலை நன்றாக இருக்கிறது.",
+  "ro": "Iṉṛu vāṉilai naṉṛāga irukkiṛadu.",
+  "lit": "aujourd'hui · temps · bien · est"
+ },
+ "0-0-18#8": {
+  "fr": "La mer est calme aujourd'hui.",
+  "tgt": "இன்று கடல் அமைதியாக இருக்கிறது.",
+  "ro": "Iṉṛu kaḍal amaidiyāga irukkiṛadu.",
+  "lit": "aujourd'hui · mer · calme · est"
+ },
+ "0-0-18#9": {
+  "fr": "Il y a du soleil, mais il pleut.",
+  "tgt": "வெயில் இருக்கிறது, ஆனால் மழை பெய்கிறது.",
+  "ro": "Veyil irukkiṛadu, āṉāl maḻai peygiṛadu.",
+  "lit": "soleil · est · mais · pluie · tomber"
+ },
+ "0-0-19": {
+  "title": "Parler tamoul"
+ },
+ "0-0-19#0": {
+  "fr": "Je parle un peu tamoul.",
+  "tgt": "நான் கொஞ்சம் தமிழ் பேசுகிறேன்.",
+  "ro": "Nāṉ koñjam tamiḻ pēchugiṛēṉ.",
+  "lit": "je · un peu · tamoul · parler"
+ },
+ "0-0-19#1": {
+  "fr": "Vous parlez anglais ?",
+  "tgt": "நீங்கள் ஆங்கிலம் பேசுகிறீர்களா?",
+  "ro": "Nīngaḷ āngilam pēchugiṛīrgaḷā?",
+  "lit": "vous · anglais · parlez-vous"
+ },
+ "0-0-19#2": {
+  "fr": "Parlez lentement, s'il vous plaît.",
+  "tgt": "மெதுவாகப் பேசுங்கள்.",
+  "ro": "Meduvāgap pēchungaḷ.",
+  "lit": "lentement · parlez"
+ },
+ "0-0-19#3": {
+  "fr": "Encore une fois, s'il vous plaît.",
+  "tgt": "மீண்டும் சொல்லுங்கள்.",
+  "ro": "Mīṇḍum chollungaḷ.",
+  "lit": "encore une fois · dites"
+ },
+ "0-0-19#4": {
+  "fr": "Je comprends un peu.",
+  "tgt": "எனக்குக் கொஞ்சம் புரிகிறது.",
+  "ro": "Eṉakkuk koñjam purigiṛadu.",
+  "lit": "à moi · un peu · compris"
+ },
+ "0-0-19#5": {
+  "fr": "Ma femme parle anglais.",
+  "tgt": "என் மனைவி ஆங்கிலம் பேசுகிறார்.",
+  "ro": "Eṉ maṉaivi āngilam pēchugiṛār.",
+  "lit": "ma · épouse · anglais · parler"
+ },
+ "0-0-19#6": {
+  "fr": "Vous comprenez ?",
+  "tgt": "உங்களுக்குப் புரிகிறதா?",
+  "ro": "Ungaḷukkup purigiṛadā?",
+  "lit": "à vous · compris ?"
+ },
+ "0-0-19#7": {
+  "fr": "Je ne comprends pas.",
+  "tgt": "எனக்குப் புரியவில்லை.",
+  "ro": "Eṉakkup puriyavillai.",
+  "lit": "à moi · pas compris"
+ },
+ "0-0-19#8": {
+  "fr": "Merci beaucoup, à bientôt !",
+  "tgt": "மிக்க நன்றி, மீண்டும் சந்திப்போம்!",
+  "ro": "Mikka naṉṛi, mīṇḍum chandippōm!",
+  "lit": "grand · merci · à bientôt"
+ },
+ "0-0-19#9": {
+  "fr": "Je parle tamoul avec Meena.",
+  "tgt": "நான் மீனாவுடன் தமிழ் பேசுகிறேன்.",
+  "ro": "Nāṉ Mīṉāvuḍaṉ tamiḻ pēchugiṛēṉ.",
+  "lit": "je · avec Meena · tamoul · parler"
  }
 }
