@@ -740,6 +740,10 @@ const FR_VOICE = [
   [/(?<=(?<![\p{L}])(?:[Aa]vec|[Pp]our|sujet|pronom|[Ll]e)\s+)([Jj])e(?![\p{L}'’])/gu, '$1eu'],
 ];
 function frVoice(text){ text = frQuestions(text); for(const [re, rep] of FR_VOICE) text = text.replace(re, rep); return text; }
+// Mot français dit seul, pour les voix enregistrées : le mot tel qu'il est écrit, sans la
+// précision entre parenthèses « (=…) » (la voix enregistrée n'a pas besoin de « jeu » pour « je »).
+function frWordRec(word){ return String(word).replace(/\s*\(=[^)]*\)/g, '').trim(); }
+function recAs(seg, rec){ seg.rec = rec; return seg; }
 function frIsolated(word){
   return word.replace(/\s*\(=[^)]*\)/g, '').trim()
     .replace(/(^|[\s'-])ce$/i, '$1ceux')
@@ -756,16 +760,20 @@ function tgtIsolated(word){ const m = TGT_ISOLATED[currentLang]; return (m && m[
 // (demande d'Alexis, 29/11/2026). Vaut pour toutes les langues et toutes les leçons.
 const COLON_PAUSE = 600;
 function S(text, lang, rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra){
-  let colonParts = null;
+  let colonParts = null, recParts = null;
+  // rec : le texte tel qu'il est écrit, avant les corrections pour la voix de l'iPhone.
+  // C'est lui qu'on envoie aux voix enregistrées (voir www/js/voixrec.js).
+  const rec = text;
   if(lang === 'fr' && /\s:\s+(?=\S)/.test(text)){
-    colonParts = text.split(/\s+:\s+(?=\S)/).map((t, k, a)=> frVoice(k < a.length - 1 ? t.replace(/[,;]?\s*$/, '.') : t));
+    recParts = text.split(/\s+:\s+(?=\S)/).map((t, k, a)=> k < a.length - 1 ? t.replace(/[,;]?\s*$/, '.') : t);
+    colonParts = recParts.map(frVoice);
   }
   if(lang === 'fr') text = frVoice(text);
   // le texte complet reste dans text : un chemin qui ne découpe pas dit tout, comme avant
-  if(colonParts) return Object.assign(S(text, 'fr-raw', rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra), { lang: 'fr', colonParts });
+  if(colonParts) return Object.assign(S(text, 'fr-raw', rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra), { lang: 'fr', colonParts, recParts, rec });
   if(lang === 'fr-raw') lang = 'fr';
   return Object.assign({
-    type:'speak', text, lang, rate: rate||1, label,
+    type:'speak', text, rec, lang, rate: rate||1, label,
     ringColor, ringIcon, pulse: !!pulse,
     frDisplay: frDisplay||'', enDisplay: enDisplay||'',
     estMs: estimateSpeechMs(text, lang, rate||1)
@@ -775,10 +783,10 @@ function withColonPauses(segs){
   const out = [];
   (segs || []).forEach(seg=>{
     if(!seg || !seg.colonParts){ out.push(seg); return; }
-    const { colonParts, ...base } = seg;
+    const { colonParts, recParts, ...base } = seg;
     colonParts.forEach((t, k)=>{
-      if(k) out.push(Object.assign({}, base, { type:'wait', ms: COLON_PAUSE, text: undefined, estMs: undefined }));
-      out.push(Object.assign({}, base, { text: t, estMs: estimateSpeechMs(t, 'fr', base.rate || 1) }));
+      if(k) out.push(Object.assign({}, base, { type:'wait', ms: COLON_PAUSE, text: undefined, rec: undefined, estMs: undefined }));
+      out.push(Object.assign({}, base, { text: t, rec: recParts ? recParts[k] : t, estMs: estimateSpeechMs(t, 'fr', base.rate || 1) }));
     });
   });
   return out;
@@ -1174,7 +1182,7 @@ function buildScriptSegments(lesson){
       } else {
         const shown = st[1];
         lastFr = shown.length <= 60 ? shown : '';
-        out.push(S(kind === 'fw' ? frIsolated(shown) : shown, 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
+        out.push(kind === 'fw' ? recAs(S(frIsolated(shown), 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex), frWordRec(shown)) : S(shown, 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
         if(convPart && i === steps.findIndex(x=> x[0] === 'f')){
           out.push(W(350, part.title, CTX, 'headphones', false, shown, '', ex));
           out.push(S('Deux personnes parlent. La première a une voix plus aiguë, la seconde une voix plus grave.', 'fr', 1, part.title, CTX, 'headphones', false, shown, '', ex));
@@ -1262,7 +1270,7 @@ function buildLessonSegments(mi, li){
       // de l'iPhone : les temps ajoutés restent courts.
       words.forEach(w=>{
         const frw = frIsolated(w[0]); // voix française : mot dit seul (voir frIsolated)
-        segs.push(S(frw, 'fr', 1, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
+        segs.push(recAs(S(frw, 'fr', 1, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex), frWordRec(w[0])));
         segs.push(W(FR_TO_TGT, 'Mot à mot', CTX, 'headphones', false, p.fr, p.tgt, ex));
         segs.push(S(tgtIsolated(w[1]), 'tgt', 0.85, `Mot à mot ${L.inLang}`, TGT, 'speaker', false, p.fr, p.tgt, ex));
         segs.push(W(GAP, `Mot à mot ${L.inLang}`, TGT, 'speaker', false, p.fr, p.tgt, ex));
@@ -1292,7 +1300,7 @@ function buildLessonSegments(mi, li){
       segs.push(W(500, lab, CTX, 'headphones', false, title, ''));
       g.words.forEach(([fr, tg])=>{
         // mêmes temps que le mot à mot de l'apprentissage
-        segs.push(S(frIsolated(fr), 'fr', 1, lab, CTX, 'headphones', false, fr, tg));
+        segs.push(recAs(S(frIsolated(fr), 'fr', 1, lab, CTX, 'headphones', false, fr, tg), frWordRec(fr)));
         segs.push(W(100, lab, CTX, 'headphones', false, fr, tg));
         segs.push(S(tgtIsolated(tg), 'tgt', 0.85, lab, TGT, 'speaker', false, fr, tg));
         segs.push(W(300, lab, TGT, 'speaker', false, fr, tg));
@@ -1403,7 +1411,7 @@ function debutTestSegments(lesson){
     out.push(S(p.fr, 'fr', 1, `Traduction guidée — traduis ${L.inLang}`, CTX, 'headphones', false, p.fr, '···', ex));
     out.push(W(searchMs, 'Traduction guidée — cherche', SPK, 'repeat', true, p.fr, '···', ex));
     ((p.note && p.note.words) || []).forEach(w=>{
-      out.push(S(frIsolated(w[0]), 'fr', 1, 'Traduction guidée — ce mot ?', CTX, 'headphones', false, p.fr, '···', ex));
+      out.push(recAs(S(frIsolated(w[0]), 'fr', 1, 'Traduction guidée — ce mot ?', CTX, 'headphones', false, p.fr, '···', ex), frWordRec(w[0])));
       out.push(W(1600, 'Traduction guidée — ce mot ?', SPK, 'repeat', true, p.fr, '···', ex));
       out.push(S(tgtIsolated(w[1]), 'tgt', 0.85, 'Traduction guidée — réponse', TGT, 'speaker', false, p.fr, p.tgt, ex));
       out.push(W(300, 'Traduction guidée — réponse', TGT, 'speaker', false, p.fr, p.tgt, ex));
@@ -1615,11 +1623,76 @@ async function showAudioLog(){
   }catch(e){ box.textContent = 'Journal indisponible.'; }
 }
 if($('audioLogBtn')) $('audioLogBtn').onclick = showAudioLog;
+/* ---------- VOIX ENREGISTRÉES (ElevenLabs) ----------
+   Les phrases sont fabriquées à l'avance (tools/voix/voix.js) et publiées par langue.
+   L'élève les télécharge une fois (écran « Choisir les voix ») ; le natif joue alors le
+   fichier de chaque phrase, avec les mêmes silences qu'avant. Si un fichier manque, la
+   phrase est dite par la voix de l'iPhone. Noms de fichiers et voix : www/js/voixrec.js. */
+function recLoadState(){ try{ return JSON.parse(localStorage.getItem('montrajet_rec')||'{}'); }catch(e){ return {}; } }
+function recSaveState(r){ try{ localStorage.setItem('montrajet_rec', JSON.stringify(r)); }catch(e){} }
+let recState = recLoadState();   // { vi: { installed, files, version, off } }
+let recBusy = null;              // { lang, done, total } pendant un téléchargement
+function recAvailable(code){ return !!(window.VoixRec && VoixRec.REC.langs[code || currentLang]); }
+function recActive(){ const r = recState[currentLang]; return recAvailable() && !!(r && r.installed && !r.off); }
+function recFor(seg){ return recActive() ? VoixRec.info(seg, currentLang) : null; }
+function recSectionHtml(){
+  if(!recAvailable()) return '';
+  const r = recState[currentLang] || {}, code = currentLang;
+  let body;
+  if(!isNativeApp()) body = '<div class="voice-empty">Disponible dans l\'app sur iPhone.</div>';
+  else if(recBusy && recBusy.lang === code) body = `<div class="voice-empty">Téléchargement… ${recBusy.total ? Math.round(100 * recBusy.done / recBusy.total) + ' %' : ''}<br>Garde l'app ouverte, de préférence en Wi-Fi.</div>`;
+  else if(r.installed) body = `<div class="voice-empty">Voix enregistrées installées (${r.files || 0} phrases).${r.off ? ' <b>Désactivées</b> : la voix de l\'iPhone est utilisée.' : ' Les phrases qui manquent encore sont dites par la voix de l\'iPhone.'}</div>
+      <button class="voice-more" id="recToggleBtn">${r.off ? 'Utiliser les voix enregistrées' : 'Utiliser la voix de l\'iPhone à la place'}</button>
+      <button class="voice-more" id="recDownloadBtn">Rechercher une mise à jour</button>`;
+  else body = `<div class="voice-empty">Des voix humaines enregistrées remplacent la voix de l'iPhone, ${LANGS[code].inLang} et en français. Téléchargement unique, en Wi-Fi de préférence.</div>
+      <button class="voice-more" id="recDownloadBtn">Télécharger les voix enregistrées</button>`;
+  if(r.error && !(recBusy && recBusy.lang === code)) body += `<div class="voice-empty">Dernier essai : ${r.error}</div>`;
+  return `<div class="voice-section"><div class="voice-section-title">Voix enregistrées (${LANGS[code].name})</div>${body}</div>`;
+}
+function bindRecSection(){
+  const d = $('recDownloadBtn'); if(d) d.onclick = ()=> recDownload(currentLang);
+  const t = $('recToggleBtn'); if(t) t.onclick = ()=>{ const r = recState[currentLang] || {}; r.off = !r.off; recState[currentLang] = r; recSaveState(recState); renderVoicePicker(); };
+}
+let recListenerOn = false;
+async function recDownload(code){
+  const tts = getTTSPlugin();
+  if(!tts || typeof tts.audioDownload !== 'function'){ showToast('Mets l\'app à jour pour télécharger les voix.'); return; }
+  if(recBusy) return;
+  if(!recListenerOn && typeof tts.addListener === 'function'){
+    recListenerOn = true;
+    try{ tts.addListener('audioProgress', ev=>{ if(recBusy && ev && ev.lang === recBusy.lang){ recBusy.done = ev.done || 0; recBusy.total = ev.total || 0; if($('voicePicker').classList.contains('show')) renderVoicePicker(); } }); }catch(e){}
+  }
+  recBusy = { lang: code, done: 0, total: 0 };
+  renderVoicePicker();
+  const r = recState[code] || {};
+  try{
+    const res = await tts.audioDownload({ lang: code, packUrl: VoixRec.REC.packUrl(code), indexUrl: VoixRec.REC.indexUrl(code), known: r.version || '' });
+    Object.assign(r, { installed: true, files: res.files || 0, version: res.version || '', error: '' });
+    showToast(res.updated === false ? 'Les voix sont déjà à jour.' : 'Voix enregistrées installées.');
+  }catch(e){
+    r.error = (e && e.message) ? e.message : 'échec du téléchargement';
+    showToast('Le téléchargement a échoué. Réessaie en Wi-Fi.');
+  }
+  recState[code] = r; recSaveState(recState);
+  recBusy = null;
+  if($('voicePicker').classList.contains('show')) renderVoicePicker();
+}
+// Au lancement : vérifie que les fichiers d'une langue marquée « installée » sont toujours là.
+async function recCheckInstalled(){
+  const tts = getTTSPlugin();
+  if(!isNativeApp() || !tts || typeof tts.audioStatus !== 'function') return;
+  for(const code of Object.keys(recState)){
+    const r = recState[code];
+    if(!r || !r.installed) continue;
+    try{ const st = await tts.audioStatus({ lang: code }); if(!st || !st.files){ r.installed = false; r.files = 0; } else r.files = st.files; }catch(e){}
+  }
+  recSaveState(recState);
+}
 async function openVoicePicker(){
   $('voicePicker').classList.add('show');
   $('voiceLists').innerHTML = '<div class="voice-empty">Chargement des voix…</div>';
   if(!isNativeApp()){
-    $('voiceLists').innerHTML = '<div class="voice-empty">Le choix des voix est disponible dans l\'app sur iPhone.</div>';
+    $('voiceLists').innerHTML = recSectionHtml() + '<div class="voice-empty">Le choix des voix est disponible dans l\'app sur iPhone.</div>';
     return;
   }
   nativeVoicesLoaded = false;
@@ -1628,7 +1701,7 @@ async function openVoicePicker(){
 }
 function closeVoicePicker(){ $('voicePicker').classList.remove('show'); cancelSpeech(); }
 function renderVoicePicker(){
-  let html = '';
+  let html = recSectionHtml();
   for(const key of Object.keys(VOICE_LANGS)){
     const L = VOICE_LANGS[key];
     const cands = voicesFor(key);
@@ -1647,7 +1720,8 @@ function renderVoicePicker(){
     html += '</div>';
   }
   $('voiceLists').innerHTML = html;
-  document.querySelectorAll('.voice-more').forEach(b=>{
+  bindRecSection();
+  document.querySelectorAll('.voice-more[data-help]').forEach(b=>{
     b.onclick = ()=>{ const h = $('voiceHelp-' + b.dataset.help); h.classList.toggle('show'); };
   });
   document.querySelectorAll('.voice-item').forEach(el=>{
@@ -1846,6 +1920,10 @@ function lessonChainAfter(prog){
 function nativeItemFor(seg){
   if(seg.type !== 'speak') return { k:'w', ms: seg.ms };
   const it = { k:'s', text: seg.text, lang: seg.lang === 'fr' ? 'fr-FR' : L.tts, rate: seg.rate || 1 };
+  // Voix enregistrée : le natif joue ce fichier s'il est sur le téléphone (vitesse frate,
+  // sans changer la hauteur), sinon il dit text avec la voix de l'iPhone, comme avant.
+  const ri = recFor(seg);
+  if(ri){ it.file = ri.name; it.frate = ri.rate; }
   if(seg.pitch) it.pitch = seg.pitch;   // voix plus aiguë ou plus grave (personnages d'une conversation)
   const vi = nativeVoiceIdx[seg.lang === 'fr' ? 'fr' : 'tgt'];
   it.voice = (typeof vi === 'number' && vi >= 0) ? vi : -1;
@@ -2470,6 +2548,7 @@ if('speechSynthesis' in window){
    Langue mémorisée -> accueil directement ; sinon écran de choix de la langue. */
 (async function init(){
   initPurchases();
+  recCheckInstalled();
   let saved = null;
   try{ saved = localStorage.getItem('montrajet_lang'); }catch(e){}
   if(saved && LANGS[saved] && await setLanguage(saved)) return;

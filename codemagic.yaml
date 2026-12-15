@@ -106,3 +106,37 @@ workflows:
       app_store_connect:
         auth: integration
         submit_to_testflight: true
+
+  # Voix enregistrées (ElevenLabs) : fabrique les fichiers d'une liste et les publie.
+  # Lancé à la main. Secrets dans le groupe d'environnement « elevenlabs » de Codemagic :
+  #   ELEVENLABS_API_KEY (obligatoire), GITHUB_TOKEN (facultatif : publication automatique).
+  # Ne fabrique que ce qui manque (les fichiers déjà publiés sont récupérés d'abord).
+  # Mode d'emploi : tools/voix/LISEZMOI.md
+  voix-workflow:
+    name: Voix enregistrées (ElevenLabs)
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      groups:
+        - elevenlabs
+      vars:
+        LISTE: "tools/voix/listes/vi-n1m1-l1-2.json"   # la liste à fabriquer
+        MAX_CARACTERES: "20000"                         # plafond de dépense par lancement
+      node: latest
+    scripts:
+      - name: Fabriquer les fichiers audio (ElevenLabs)
+        script: |
+          test -n "$ELEVENLABS_API_KEY" || { echo "Clé ELEVENLABS_API_KEY absente du groupe « elevenlabs »"; exit 1; }
+          node tools/voix/voix.js fabrique "$LISTE" --depuis-publication --max-caracteres "$MAX_CARACTERES"
+      - name: Publier (release GitHub « audio-<langue> »)
+        script: |
+          LANGUE=$(node -e "console.log(require(require('path').resolve(process.argv[1])).langue)" "$LISTE")
+          if [ -n "$GITHUB_TOKEN" ]; then
+            node tools/voix/voix.js publie "$LANGUE"
+          else
+            echo "Pas de GITHUB_TOKEN : télécharger les fichiers ci-dessous (Artifacts) et les publier à la main (tools/voix/LISEZMOI.md)."
+          fi
+    artifacts:
+      - audio-out/*.pack
+      - audio-out/*.index.json
+      - audio-out/journal.tsv

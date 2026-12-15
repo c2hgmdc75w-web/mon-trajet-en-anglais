@@ -1,0 +1,13 @@
+{
+  "_lisezmoi": "Réglages de fabrication des voix enregistrées (tools/voix/voix.js). Aucun secret ici : la clé ElevenLabs n'est jamais dans ce fichier. « id » = identifiant ElevenLabs de la voix (voir tools/voix/LISEZMOI.md pour le trouver).",
+  "modele": "eleven_v4",
+  "format": "mp3_44100_64",
+  "langueFixee": true,
+  "reglages": { "stability": 0.65 },
+  "tarifPour1000": 0.08,
+  "voix": {
+    "fr-marishnou": { "nom": "Marishnou – Serene, Romantic Night Voice", "id": "" },
+    "vi-kien": { "nom": "Kien – Rich, Clear & Authoritative", "id": "" },
+    "vi-femme": { "nom": "(à choisir) voix vietnamienne féminine du Nord", "id": "" }
+  }
+}

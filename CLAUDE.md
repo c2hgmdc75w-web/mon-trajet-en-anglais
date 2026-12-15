@@ -29,7 +29,8 @@ l'oreille sur son iPhone, souvent en voiture.
 | `tools/extra/<code>.json` | Compléments : `vocab`, `series`, `notes`, `words`, `cats`, `debut`, `tips2`, `scripts`, `tipsReplace` |
 | `tools/extra/gen/` | Chaîne de production du contenu (consignes, plans, scripts, contrôles). Chinois module 1 : `zh_m1_plan.js` → `zh_m1_prompt.md` → `zh_script_0-0-N.md` → `zh_m1_check_script.js` → `zh_m1_apply.js`. Vietnamien module 1 (même méthode) : `vi_m1_plan.js` (+ `vi_m1_check_plan.js`) → `vi_script_0-0-N.md` → `vi_m1_check_script.js` → `vi_m1_apply.js`, qui n'installe que les leçons dont le script existe. Cantonais module 1 (même méthode, lignes `**粵語** — 字  *(jyutping)*`) : `yue_m1_plan.js` (+ `yue_m1_check_plan.js`) → `yue_script_0-0-N.md` → `yue_m1_check_script.js` → `yue_m1_apply.js`. Partie « Oreille » des langues à tons (zh, vi, yue) : `oreille_tons.js` réécrit la partie 3 des scripts (tous les tons présentés, puis 7 mots à deviner, ton déduit de l'écriture ou du chiffre du jyutping). Mot à mot dit (id, pl, tr, vi) : `lit_to_notes.js` (+ `lit_words_manual.json`). Points de grammaire regroupés : `syntheses_m1.json` (groupes C à F, 4 synthèses dans le module 1) et `grammaire_groupe_b.json` (indonésien, 5 par module) → `syntheses_m1_apply.js` |
 | `tools/audit/` | Contrôles avant chaque build (voir `tools/audit/README.md`) |
-| `ios-patch/*.swift` | Remplace le code iOS du plugin de synthèse vocale : lecture en séquence, écran verrouillé, CarPlay/Bluetooth, reprise après un appel (même avec un GPS au premier plan). Copié pendant le build. **Ne peut pas être compilé ici** : seul le build Codemagic le vérifie. |
+| `www/js/voixrec.js`, `tools/voix/` | Voix enregistrées (ElevenLabs) : voix et nom de fichier de chaque phrase (partagé app/programme), liste exacte des phrases d'une leçon, fabrication et publication par langue (release GitHub `audio-<code>`), workflow Codemagic `voix-workflow`. Voir `tools/voix/LISEZMOI.md`. **La clé ElevenLabs n'est jamais dans le dépôt.** |
+| `ios-patch/*.swift` | Remplace le code iOS du plugin de synthèse vocale : lecture en séquence, écran verrouillé, CarPlay/Bluetooth, reprise après un appel (même avec un GPS au premier plan), voix enregistrées (téléchargement par langue, lecture des fichiers, voix de l'iPhone en secours). Copié pendant le build. **Ne peut pas être compilé ici** : seul le build Codemagic le vérifie. |
 | `codemagic.yaml` | Le build iOS (le dossier `ios/` est regénéré à chaque build, il n'est pas dans le dépôt) |
 | `assets/icon.png` | L'icône source (1024 × 1024) |
 
@@ -52,6 +53,7 @@ node tools/audit/data_unquoted.js
 NODE_PATH=$(npm root -g) node tools/audit/app_all_programs.js
 NODE_PATH=$(npm root -g) node tools/audit/app_scenarios.js
 NODE_PATH=$(npm root -g) node tools/audit/app_layout.js
+NODE_PATH=$(npm root -g) node tools/audit/app_voix.js        # voix enregistrées
 
 # Mot à mot dit (id, pl, tr, vi) et synthèses du module 1 (groupes C à F)
 node tools/extra/gen/lit_to_notes.js && node tools/extra/gen/syntheses_m1_apply.js && node tools/build_data.js

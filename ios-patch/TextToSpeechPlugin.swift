@@ -25,6 +25,8 @@ public class TextToSpeechPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "pauseSequence", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "resumeSequence", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "getSequenceState", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "audioDownload", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "audioStatus", returnType: CAPPluginReturnPromise),
     ] 
     private static let errorUnsupportedLanguage = "This language is not supported."
 
@@ -69,6 +71,25 @@ public class TextToSpeechPlugin: CAPPlugin, CAPBridgedPlugin {
         DispatchQueue.main.async { [weak self] in
             guard let s = self else { return }
             call.resolve(s.implementation.sequenceState())
+        }
+    }
+
+    // Voix enregistrées : télécharge les fichiers d'une langue (progression : « audioProgress »).
+    @objc func audioDownload(_ call: CAPPluginCall) {
+        let lang = call.getString("lang") ?? ""
+        let packUrl = call.getString("packUrl") ?? ""
+        let indexUrl = call.getString("indexUrl") ?? ""
+        let known = call.getString("known") ?? ""
+        implementation.audioDownload(lang, packUrl, indexUrl, known) { err, res in
+            if let err = err { call.reject(err) } else { call.resolve(res) }
+        }
+    }
+
+    @objc func audioStatus(_ call: CAPPluginCall) {
+        let lang = call.getString("lang") ?? ""
+        DispatchQueue.global(qos: .utility).async { [weak self] in
+            guard let s = self else { return }
+            call.resolve(s.implementation.audioStatus(lang))
         }
     }
 

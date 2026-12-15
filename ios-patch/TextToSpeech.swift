@@ -22,6 +22,11 @@ import UIKit
 //    s'éteint ; avec la séquence native, la lecture continue écran noir /
 //    verrouillé, sans dépendre du JavaScript. La page est tenue au courant
 //    par des événements (seqProgress / seqEnd) qu'elle traite à son réveil.
+//  - VOIX ENREGISTRÉES (ElevenLabs) : un élément de la séquence peut nommer un
+//    fichier audio (« file », joué à la vitesse « frate » sans changer la hauteur).
+//    S'il est sur le téléphone (dossier MonTrajetAudio, rempli par audioDownload),
+//    il est joué à la place de la voix de l'iPhone ; sinon la phrase est dite par
+//    la voix de l'iPhone, comme avant. Même lecteur, mêmes pauses, même CarPlay.
 //  - INTERRUPTIONS (appel téléphonique, Siri, alarme…) : iOS coupe le son de
 //    l'app. On met alors la séquence en pause proprement (seqPaused) et on la
 //    reprend automatiquement quand iOS signale la fin de l'interruption
@@ -607,6 +612,17 @@ final class MTRenderJob {
             let rate = Float(TextToSpeech.num(it["rate"]) ?? 1.0)
             let voice = Int(TextToSpeech.num(it["voice"]) ?? -1)
             let pitch = Float(TextToSpeech.num(it["pitch"]) ?? 1.0)
+            // Voix enregistrée : on joue le fichier s'il est là (sinon, voix de l'iPhone).
+            if let name = it["file"] as? String, let url = TextToSpeech.recordedFileURL(name) {
+                let frate = Float(TextToSpeech.num(it["frate"]) ?? 1.0)
+                stopPlayback()
+                onDone = { [weak self] in self?.seqAdvance(id, idx) }
+                generation += 1
+                touchKeepAlive()
+                if playRecorded(url, frate) { return }
+                // fichier illisible : on retombe sur la voix de l'iPhone ci-dessous
+                onDone = nil
+            }
             if text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || (voice < 0 && !isLanguageSupported(lang)) {
                 seqAdvance(id, idx)
                 return
@@ -622,6 +638,155 @@ final class MTRenderJob {
             seqInWait = true
             scheduleWait(ms / 1000.0, id, idx)
         }
+    }
+
+    // Joue un fichier enregistré avec le lecteur habituel (pauses, reprise après un appel,
+    // CarPlay : tout est géré comme pour les phrases fabriquées par la voix de l'iPhone).
+    // rate < 1 : ralenti sans changer la hauteur de la voix (étirement du temps d'iOS).
+    private func playRecorded(_ url: URL, _ rate: Float) -> Bool {
+        do {
+            let p = try AVAudioPlayer(contentsOf: url)
+            p.delegate = self
+            let r = min(max(rate, 0.5), 2.0)
+            if abs(r - 1.0) > 0.001 {
+                p.enableRate = true
+                p.rate = r
+            }
+            p.prepareToPlay()
+            player = p
+            touchKeepAlive()
+            if seqActive && seqPaused { return true } // reprendra au resumeSequence()
+            if !p.play() { player = nil; return false }
+            return true
+        } catch {
+            print("TextToSpeech: recorded file error \(error)")
+            player = nil
+            return false
+        }
+    }
+
+    // MARK: - Voix enregistrées : dossier, téléchargement d'une langue, état
+
+    // Dossier des fichiers : Application Support/MonTrajetAudio (exclu de la sauvegarde
+    // iCloud : les fichiers se retéléchargent). Les phrases françaises sont partagées
+    // entre les langues (même nom = même fichier).
+    static func recordedDir() -> URL? {
+        guard let base = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first else { return nil }
+        var dir = base.appendingPathComponent("MonTrajetAudio", isDirectory: true)
+        if !FileManager.default.fileExists(atPath: dir.path) {
+            try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+            var values = URLResourceValues()
+            values.isExcludedFromBackup = true
+            try? dir.setResourceValues(values)
+        }
+        return dir
+    }
+
+    static func safeName(_ name: String) -> Bool {
+        if name.isEmpty || name.count > 120 || name.hasPrefix(".") { return false }
+        let allowed = CharacterSet(charactersIn: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789._-")
+        return name.unicodeScalars.allSatisfy { allowed.contains($0) }
+    }
+
+    static func recordedFileURL(_ name: String) -> URL? {
+        guard safeName(name), let dir = recordedDir() else { return nil }
+        let url = dir.appendingPathComponent(name)
+        return FileManager.default.fileExists(atPath: url.path) ? url : nil
+    }
+
+    private var downloadObservation: NSKeyValueObservation?
+    private var downloadBusy = false
+
+    // Index publié : { "version": "...", "files": { "nom.mp3": [début, longueur], ... } }
+    private static func readIndex(_ data: Data) -> (String, [String: [Int]])? {
+        guard let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+              let files = obj["files"] as? [String: Any] else { return nil }
+        var out: [String: [Int]] = [:]
+        for (name, v) in files {
+            guard safeName(name), let arr = v as? [Any], arr.count == 2,
+                  let off = num(arr[0]), let len = num(arr[1]), off >= 0, len > 0 else { continue }
+            out[name] = [Int(off), Int(len)]
+        }
+        let version = (obj["version"] as? String) ?? ""
+        return (version, out)
+    }
+
+    private static func countPresent(_ files: [String: [Int]]) -> Int {
+        guard let dir = recordedDir() else { return 0 }
+        var n = 0
+        for name in files.keys where FileManager.default.fileExists(atPath: dir.appendingPathComponent(name).path) { n += 1 }
+        return n
+    }
+
+    // Télécharge les voix d'une langue : l'index (petit), puis le paquet (tous les fichiers
+    // mis bout à bout), et range chaque fichier dans le dossier. done(nil, résultat) ou done(erreur, [:]).
+    public func audioDownload(_ lang: String, _ packUrl: String, _ indexUrl: String, _ known: String,
+                                    _ done: @escaping (String?, [String: Any]) -> Void) {
+        DispatchQueue.main.async { [weak self] in
+            guard let s = self else { return }
+            if s.downloadBusy { done("un téléchargement est déjà en cours", [:]); return }
+            guard TextToSpeech.safeName(lang), let iu = URL(string: indexUrl), let pu = URL(string: packUrl),
+                  let dir = TextToSpeech.recordedDir() else { done("adresse invalide", [:]); return }
+            s.downloadBusy = true
+            s.beginBackgroundTime()
+            let finish: (String?, [String: Any]) -> Void = { err, res in
+                DispatchQueue.main.async {
+                    s.downloadBusy = false
+                    s.downloadObservation = nil
+                    s.endBackgroundTime()
+                    done(err, res)
+                }
+            }
+            var req = URLRequest(url: iu)
+            req.cachePolicy = .reloadIgnoringLocalCacheData
+            URLSession.shared.dataTask(with: req) { data, resp, err in
+                guard err == nil, let data = data, (resp as? HTTPURLResponse)?.statusCode ?? 0 < 400,
+                      let parsed = TextToSpeech.readIndex(data), !parsed.1.isEmpty else {
+                    finish("voix pas encore publiées pour cette langue", [:]); return
+                }
+                let version = parsed.0
+                let files = parsed.1
+                let present = TextToSpeech.countPresent(files)
+                if !known.isEmpty && known == version && present == files.count {
+                    finish(nil, ["files": present, "version": version, "updated": false]); return
+                }
+                let task = URLSession.shared.downloadTask(with: pu) { tmp, resp2, err2 in
+                    guard err2 == nil, let tmp = tmp, (resp2 as? HTTPURLResponse)?.statusCode ?? 0 < 400 else {
+                        finish("téléchargement interrompu", [:]); return
+                    }
+                    // Le fichier temporaire disparaît à la fin de ce bloc : on le lit tout de suite.
+                    guard let fh = try? FileHandle(forReadingFrom: tmp) else { finish("paquet illisible", [:]); return }
+                    defer { try? fh.close() }
+                    var written = 0
+                    for (name, ol) in files {
+                        let url = dir.appendingPathComponent(name)
+                        if FileManager.default.fileExists(atPath: url.path) { written += 1; continue }
+                        fh.seek(toFileOffset: UInt64(ol[0]))
+                        let chunk = fh.readData(ofLength: ol[1])
+                        if chunk.count != ol[1] { continue }
+                        if (try? chunk.write(to: url, options: .atomic)) != nil { written += 1 }
+                    }
+                    try? data.write(to: dir.appendingPathComponent(lang + ".index.json"), options: .atomic)
+                    if written == 0 { finish("paquet vide ou abîmé", [:]); return }
+                    finish(nil, ["files": written, "version": version, "updated": true])
+                }
+                DispatchQueue.main.async {
+                    s.downloadObservation = task.progress.observe(\.fractionCompleted) { prog, _ in
+                        let f = prog.fractionCompleted
+                        DispatchQueue.main.async { s.notify?("audioProgress", ["lang": lang, "done": Int(f * 1000), "total": 1000]) }
+                    }
+                    task.resume()
+                }
+            }.resume()
+        }
+    }
+
+    // Nombre de fichiers d'une langue présents sur le téléphone (d'après son index).
+    public func audioStatus(_ lang: String) -> [String: Any] {
+        guard TextToSpeech.safeName(lang), let dir = TextToSpeech.recordedDir(),
+              let data = try? Data(contentsOf: dir.appendingPathComponent(lang + ".index.json")),
+              let parsed = TextToSpeech.readIndex(data) else { return ["files": 0, "total": 0] }
+        return ["files": TextToSpeech.countPresent(parsed.1), "total": parsed.1.count, "version": parsed.0]
     }
 
     private func scheduleWait(_ secs: Double, _ id: Int, _ idx: Int) {
