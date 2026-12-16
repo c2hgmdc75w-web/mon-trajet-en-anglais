@@ -435,6 +435,22 @@ final class MTRenderJob {
         }
     }
 
+    private func playRecorded(_ url: URL) -> Bool {
+        do {
+            let p = try AVAudioPlayer(contentsOf: url)
+            p.delegate = self
+            p.prepareToPlay()
+            player = p
+            if seqActive && seqPaused { return true } // reprendra au resumeSequence()
+            if p.play() { return true }
+            player = nil
+            return false
+        } catch {
+            print("TextToSpeech: recorded file error \(error)")
+            return false
+        }
+    }
+
     private func renderFinished(_ job: MTRenderJob, _ url: URL, _ gen: Int, _ utterance: AVSpeechUtterance) {
         guard gen == generation else { return } // phrase annulée entre-temps
         renderSynth = nil
@@ -610,6 +626,19 @@ final class MTRenderJob {
             if text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || (voice < 0 && !isLanguageSupported(lang)) {
                 seqAdvance(id, idx)
                 return
+            }
+            // Phrase enregistrée à l'avance (fichier audio livré avec l'app, ex. voix ElevenLabs) :
+            // on la joue telle quelle ; si le fichier manque ou ne se lit pas, voix de l'iPhone.
+            if let rel = it["file"] as? String, !rel.isEmpty {
+                let url = Bundle.main.bundleURL.appendingPathComponent("public").appendingPathComponent(rel)
+                if FileManager.default.fileExists(atPath: url.path) {
+                    stopPlayback()
+                    onDone = { [weak self] in self?.seqAdvance(id, idx) }
+                    generation += 1
+                    touchKeepAlive()
+                    if playRecorded(url) { return }
+                    onDone = nil
+                }
             }
             let u = makeUtterance(text, lang, rate, voice, pitch)
             stopPlayback()
