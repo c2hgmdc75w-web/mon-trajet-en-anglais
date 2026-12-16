@@ -18,7 +18,7 @@ module.exports = [
      ['Nous venons aussi.', 'Chúng tôi cũng đến.', 'nous|Chúng tôi · aussi|cũng · venir|đến'], ['Il vient aussi.', 'Anh ấy cũng đến.', 'il|Anh ấy · aussi|cũng · venir|đến'],
      ['Nous voilà à Hanoï !', 'Chúng tôi đến Hà Nội rồi!', `nous|Chúng tôi · arriver|đến · Hanoï|Hà Nội · ${A}|rồi`], ['Il est arrivé !', 'Anh ấy đến rồi!', `il|Anh ấy · arriver|đến · ${A}|rồi`]] },
 
- { n: 2, title: "D'où viens-tu ?",
+ { n: 2, title: "L'homme à la veste grise",
    ear: "Ton qui monte (đến, các) contre ton grave qui descend doucement (rồi, Hà) : lequel monte ?",
    elements: [['bonjour', 'xin chào', 'mot à mot : demander, saluer'], ['depuis', 'từ', 'après le verbe : venir depuis Paris'], ['Paris', 'Pa-ri'],
      ['aller', 'đi', 'le lieu vient juste après, sans petit mot'], ['où', 'đâu', 'à la fin, là où serait la réponse']],
@@ -28,7 +28,7 @@ module.exports = [
      ['Tu vas à Hanoï ?', 'Bạn có đi Hà Nội không?', 'tu|Bạn · est-ce que|có · aller|đi · Hanoï|Hà Nội · ou pas|không'], ['Elle y va aussi.', 'Cô ấy cũng đi.', 'elle|Cô ấy · aussi|cũng · aller|đi'],
      ['Nous allons aussi à Hanoï.', 'Chúng tôi cũng đi Hà Nội.', 'nous|Chúng tôi · aussi|cũng · aller|đi · Hanoï|Hà Nội'], ['Il est parti.', 'Anh ấy đi rồi.', `il|Anh ấy · aller|đi · ${A}|rồi`]] },
 
- { n: 3, title: 'Où habites-tu ?',
+ { n: 3, title: 'Ils arrivent !',
    ear: "Ton haut et plat (tôi, đi) contre ton lourd qui tombe net (bạn, Nội) : lequel tombe ?",
    elements: [['vivre, habiter', 'sống'], ['à, dans', 'ở', 'juste avant le lieu ; la voix descend puis remonte'], ['la France', 'Pháp'], ['le Vietnam', 'Việt Nam'], ['Saïgon', 'Sài Gòn'], ['ils', 'họ']],
    phrases: [['Il habite à Hanoï.', 'Anh ấy sống ở Hà Nội.', 'il|Anh ấy · vivre|sống · à|ở · Hanoï|Hà Nội'], ["J'habite à Saïgon.", 'Tôi sống ở Sài Gòn.', 'je|Tôi · vivre|sống · à|ở · Saïgon|Sài Gòn'],

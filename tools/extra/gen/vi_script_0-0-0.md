@@ -1,21 +1,34 @@
-# Script de la leçon 1 de vietnamien — « Arrivée à Hanoï »
+# Script de la leçon 1 de vietnamien — « Le secret de Hanoï », épisode 1 : « Arrivée à Hanoï »
 
-Même modèle que la leçon 1 de chinois (`zh_script_0-0-0.md`) : **FR** = voix française, **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
-Le français est écrit normalement : l'appli fait elle-même les corrections de prononciation.
+Version « histoire » (16/12/2026) : même progression que le module 1 validé (`vi_m1_plan.js`), racontée comme une aventure dont l'élève est le héros (« tu »).
+**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Les lignes `> Bruitage :` et `> Musique :` sont des indications pour plus tard (voix ElevenLabs, effets sonores) : l'appli ne les joue pas encore.
+Règles d'écriture propres à l'histoire : aucun accord au masculin ou au féminin pour « tu » (jamais « tu es arrivé ») ; le héros n'a jamais de voix dans les conversations ; un « À toi » ne vient jamais juste après la présentation d'un mot.
 
-**Contenu de la leçon :** 12 éléments nouveaux (đến, tôi, anh ấy, cô ấy, chúng tôi, bạn, các bạn, có… không, cũng, rồi, Hà Nội), une seule idée de grammaire (le verbe ne change jamais) et une question apprise comme un bloc (có… không).
-**Sons :** les tons sont décrits par des images (la voix monte, reste haute et droite, descend doucement, tombe net).
-**Production :** l'élève essaie de dire la réponse en vietnamien *avant* la voix, tout au long de la leçon.
+## 1. Titre et objectif — ≈ 1 min 20 s
 
-## 1. Titre et objectif — ≈ 0 min 30 s
+> Musique : générique court, quelques notes de monocorde vietnamien, cinq secondes.
 
-- **FR** — Leçon 1. Arrivée à Hanoï.
-- **FR** — Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases.
+- **FR** — Le secret de Hanoï. Épisode un : arrivée à Hanoï.
+- **FR** — Dans cette histoire, le héros, c'est toi. Et pour avancer, tu vas devoir parler vietnamien.
 - **FR** — Quand tu entends du vietnamien, répète à voix haute pendant le silence.
-- **FR** — Quand je te demande de traduire, essaie de répondre en vietnamien avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète.
+- **FR** — Quand je te demande de parler, essaie de répondre en vietnamien avant moi. Si tu ne sais pas, ce n'est pas grave : écoute, et répète.
 
-## 2. Venir, je — ≈ 1 min 40 s
+> Bruitage : pluie contre une fenêtre.
 
+- **FR** — Il y a trois semaines, ta grand-mère Hélène nous a quittés.
+- **FR** — Dans ses affaires, tu as trouvé une enveloppe. Dedans, une vieille photo, et une petite clé dorée.
+- **FR** — Sur la photo, Hélène a vingt ans. Elle rit, à côté d'une jeune femme vietnamienne, devant un café, au bord d'un lac.
+- **FR** — Au dos, une phrase en vietnamien, que tu ne comprends pas. Et un nom, Minh, avec une adresse à Hanoï.
+- **FR** — Tu as écrit à ce Minh. Sa réponse tient en une ligne : je viendrai vous chercher à l'aéroport.
+- **FR** — Alors ce matin, tu as pris l'avion.
+
+## 2. Dans l'avion : venir, je — ≈ 2 min
+
+> Bruitage : moteurs d'avion, en fond.
+
+- **FR** — À côté de toi, une femme regarde la photo posée sur tes genoux. Elle sourit.
+- **FR** — Elle s'appelle Mai. Elle rentre chez elle, à Hanoï. Et elle décide de t'apprendre tes premiers mots.
 - **FR** — Premier mot : venir.
 - **VI** — đến
 - *(silence 2,5 s)*
@@ -30,7 +43,15 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - **VI** — tôi
 - *(silence 2,5 s)*
 - **FR** — Ici, la voix reste haute et bien droite.
-- **FR** — Je viens.
+- **FR** — Mai te teste déjà. À toi. Venir.
+- *(silence 3,0 s)*
+- **VI** — đến
+- *(silence 2,0 s)*
+- **FR** — je
+- *(silence 3,0 s)*
+- **VI** — tôi
+- *(silence 2,0 s)*
+- **FR** — Maintenant, on assemble les deux. Je viens.
 - **VI** — Tôi đến.
 - *(silence 3,5 s)*
 - **VI** — Tôi đến.
@@ -40,22 +61,10 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - **VI** — tôi
 - **FR** — venir
 - **VI** — đến
-- **FR** — À toi. Venir.
-- *(silence 3,0 s)*
-- **VI** — đến
-- *(silence 2,0 s)*
-- **FR** — je
-- *(silence 3,0 s)*
-- **VI** — tôi
-- *(silence 2,0 s)*
-- **FR** — Je viens.
-- *(silence 4,0 s)*
-- **VI** — Tôi đến.
-- *(silence 3,5 s)*
 
-## 3. Il, elle — ≈ 1 min 40 s
+## 3. Il, elle — ≈ 1 min 50 s
 
-- **FR** — il
+- **FR** — Un steward passe dans l'allée. Pour parler de lui, Mai dit : il.
 - **VI** — anh ấy
 - *(silence 2,5 s)*
 - **VI** — anh ấy
@@ -66,7 +75,7 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - *(silence 3,5 s)*
 - **VI** — Anh ấy đến.
 - *(silence 3,5 s)*
-- **FR** — elle
+- **FR** — Et pour l'hôtesse qui le suit : elle.
 - **VI** — cô ấy
 - *(silence 2,5 s)*
 - **VI** — cô ấy
@@ -76,7 +85,11 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - *(silence 3,5 s)*
 - **FR** — Tu remarques ? Je viens, il vient, elle vient : le verbe ne change pas. C'est toujours
 - **VI** — đến
-- **FR** — À toi. Il vient.
+- **FR** — À toi. Je viens.
+- *(silence 4,0 s)*
+- **VI** — Tôi đến.
+- *(silence 3,5 s)*
+- **FR** — Il vient.
 - *(silence 4,0 s)*
 - **VI** — Anh ấy đến.
 - *(silence 3,5 s)*
@@ -84,14 +97,10 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - *(silence 4,0 s)*
 - **VI** — Cô ấy đến.
 - *(silence 3,5 s)*
-- **FR** — Je viens.
-- *(silence 4,0 s)*
-- **VI** — Tôi đến.
-- *(silence 3,5 s)*
 
 ## 4. Nous, tu, vous — ≈ 2 min 10 s
 
-- **FR** — Pour dire nous, on met un petit mot devant je.
+- **FR** — Mai parle d'elle et de sa sœur, qui l'attend à l'arrivée. Pour dire nous, on met un petit mot devant je.
 - **VI** — chúng tôi
 - *(silence 2,5 s)*
 - **VI** — chúng tôi
@@ -101,7 +110,7 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - *(silence 3,5 s)*
 - **VI** — Chúng tôi đến.
 - *(silence 3,5 s)*
-- **FR** — Maintenant, tu. Mot à mot, cela veut dire : ami.
+- **FR** — Puis elle se tourne vers toi. Pour dire tu, elle dit un mot qui veut dire : ami.
 - **VI** — bạn
 - *(silence 2,5 s)*
 - **VI** — bạn
@@ -117,8 +126,6 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - **FR** — Vous venez.
 - **VI** — Các bạn đến.
 - *(silence 3,5 s)*
-- **VI** — Các bạn đến.
-- *(silence 3,5 s)*
 - **FR** — Et le verbe ne change toujours pas.
 - **FR** — À toi. Nous.
 - *(silence 3,0 s)*
@@ -128,17 +135,18 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - *(silence 4,0 s)*
 - **VI** — Chúng tôi đến.
 - *(silence 3,5 s)*
-- **FR** — Elle vient.
-- *(silence 4,0 s)*
-- **VI** — Cô ấy đến.
-- *(silence 3,5 s)*
 - **FR** — Vous venez.
 - *(silence 4,0 s)*
 - **VI** — Các bạn đến.
 - *(silence 3,5 s)*
+- **FR** — Elle vient.
+- *(silence 4,0 s)*
+- **VI** — Cô ấy đến.
+- *(silence 3,5 s)*
 
-## 5. Poser une question — ≈ 2 min
+## 5. Quelqu'un vient te chercher ? — ≈ 2 min
 
+- **FR** — Mai voit le nom au dos de la photo. Elle veut savoir si quelqu'un vient te chercher.
 - **FR** — Pour poser une question, on met un petit mot juste devant le verbe.
 - **VI** — có
 - *(silence 2,5 s)*
@@ -149,28 +157,28 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - *(silence 2,5 s)*
 - **VI** — không
 - *(silence 2,5 s)*
-- **FR** — Vous venez ?
-- **VI** — Các bạn có đến không?
+- **FR** — Elle te demande, en parlant de Minh : il vient ?
+- **VI** — Anh ấy có đến không?
 - *(silence 4,5 s)*
-- **VI** — Các bạn có đến không?
+- **VI** — Anh ấy có đến không?
 - *(silence 4,5 s)*
 - **FR** — Traduction mot à mot.
-- **FR** — vous
-- **VI** — các bạn
+- **FR** — il
+- **VI** — anh ấy
 - **FR** — est-ce que
 - **VI** — có
 - **FR** — venir
 - **VI** — đến
 - **FR** — ou pas
 - **VI** — không
-- **FR** — C'est comme si on disait : vous venez, ou pas ?
-- **FR** — À toi. Tu viens ?
+- **FR** — C'est comme si on disait : il vient, ou pas ?
+- **FR** — Tu fais oui de la tête. Il doit venir. À toi, maintenant. Vous venez ?
+- *(silence 4,5 s)*
+- **VI** — Các bạn có đến không?
+- *(silence 4,0 s)*
+- **FR** — Tu viens ?
 - *(silence 4,5 s)*
 - **VI** — Bạn có đến không?
-- *(silence 4,0 s)*
-- **FR** — Il vient ?
-- *(silence 4,5 s)*
-- **VI** — Anh ấy có đến không?
 - *(silence 4,0 s)*
 - **FR** — Elle vient ?
 - *(silence 4,5 s)*
@@ -179,7 +187,7 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 
 ## 6. Aussi — ≈ 1 min 40 s
 
-- **FR** — aussi
+- **FR** — Mai rit. Sa sœur vient la chercher, elle aussi. Aussi se dit :
 - **VI** — cũng
 - *(silence 2,5 s)*
 - **VI** — cũng
@@ -187,40 +195,42 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - **FR** — Écoute : la voix monte en se cassant.
 - **VI** — cũng
 - *(silence 2,5 s)*
-- **FR** — Nous venons aussi.
-- **VI** — Chúng tôi cũng đến.
+- **FR** — Il vient aussi.
+- **VI** — Anh ấy cũng đến.
 - *(silence 4,0 s)*
-- **VI** — Chúng tôi cũng đến.
+- **VI** — Anh ấy cũng đến.
 - *(silence 4,0 s)*
 - **FR** — Traduction mot à mot.
-- **FR** — nous
-- **VI** — chúng tôi
+- **FR** — il
+- **VI** — anh ấy
 - **FR** — aussi
 - **VI** — cũng
 - **FR** — venir
 - **VI** — đến
 - **FR** — Aussi se place avant le verbe.
-- **FR** — À toi. Il vient aussi.
-- *(silence 4,5 s)*
-- **VI** — Anh ấy cũng đến.
-- *(silence 3,5 s)*
-- **FR** — Vous venez aussi ?
-- *(silence 5,0 s)*
-- **VI** — Các bạn cũng có đến không?
+- **FR** — Nous venons aussi.
+- **VI** — Chúng tôi cũng đến.
 - *(silence 4,0 s)*
-- **FR** — Je viens aussi.
+- **FR** — À toi. Je viens aussi.
 - *(silence 4,0 s)*
 - **VI** — Tôi cũng đến.
+- *(silence 3,5 s)*
+- **FR** — Nous venons aussi.
+- *(silence 4,5 s)*
+- **VI** — Chúng tôi cũng đến.
 - *(silence 3,5 s)*
 
 ## 7. Hanoï, nous voilà ! — ≈ 1 min 50 s
 
-- **FR** — Hanoï
+> Bruitage : l'avion touche la piste, petite sonnerie de cabine.
+
+- **FR** — L'avion se pose. Par le hublot, des rizières, puis la ville. Mai te serre le bras.
+- **FR** — Hanoï.
 - **VI** — Hà Nội
 - *(silence 2,5 s)*
 - **VI** — Hà Nội
 - *(silence 2,5 s)*
-- **FR** — Nous voilà à Hanoï !
+- **FR** — Et elle dit, toute contente : nous voilà à Hanoï !
 - **VI** — Chúng tôi đến Hà Nội rồi!
 - *(silence 4,5 s)*
 - **VI** — Chúng tôi đến Hà Nội rồi!
@@ -240,7 +250,11 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - **FR** — Il est arrivé !
 - **VI** — Anh ấy đến rồi!
 - *(silence 3,5 s)*
-- **FR** — À toi. Nous voilà à Hanoï !
+- **FR** — À toi. Vous venez aussi ?
+- *(silence 5,0 s)*
+- **VI** — Các bạn cũng có đến không?
+- *(silence 4,0 s)*
+- **FR** — Nous voilà à Hanoï !
 - *(silence 5,0 s)*
 - **VI** — Chúng tôi đến Hà Nội rồi!
 - *(silence 4,5 s)*
@@ -248,40 +262,62 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - *(silence 4,0 s)*
 - **VI** — Cô ấy đến rồi!
 - *(silence 3,5 s)*
-- **FR** — Il est arrivé !
-- *(silence 4,0 s)*
-- **VI** — Anh ấy đến rồi!
-- *(silence 3,5 s)*
 
-## 8. Petite conversation — ≈ 1 min 10 s
+## 8. On mélange : à toi de poser les questions — ≈ 1 min 40 s
 
-- **FR** — Écoute cette petite conversation. Tu connais déjà tous les mots.
+- **FR** — On inverse les rôles. Dans la file du contrôle des passeports, c'est toi qui fais parler Mai.
+- **FR** — Demande-lui : vous venez aussi ?
+- *(silence 5,0 s)*
 - **VI** — Các bạn cũng có đến không?
+- *(silence 3,0 s)*
+- **FR** — Elle répond : nous venons aussi.
+- *(silence 4,5 s)*
 - **VI** — Chúng tôi cũng đến.
+- *(silence 3,0 s)*
+- **FR** — Demande-lui si sa sœur vient. Elle vient ?
+- *(silence 4,5 s)*
+- **VI** — Cô ấy có đến không?
+- *(silence 3,0 s)*
+- **FR** — Et Mai te retourne la question, à propos de Minh : il vient ?
+- *(silence 4,5 s)*
+- **VI** — Anh ấy có đến không?
+- *(silence 3,0 s)*
+- **FR** — Réponds-lui : il vient.
+- *(silence 4,0 s)*
+- **VI** — Anh ấy đến.
+- *(silence 3,0 s)*
+- **FR** — Très bien. Tu fais déjà tes propres phrases.
+
+## 9. Petite conversation : dans le hall des arrivées — ≈ 1 min 40 s
+
+> Bruitage : hall d'aéroport, annonces, roulettes de valises.
+
+- **FR** — Dans le hall, des dizaines de chauffeurs tiennent des pancartes. Aucune ne porte ton nom.
+- **FR** — Mai interroge un chauffeur pour toi. Écoute bien, et cherche la réponse : Minh est-il arrivé ?
 - **VI** — Anh ấy có đến không?
 - **VI** — Anh ấy đến rồi.
-- **VI** — Chúng tôi đến Hà Nội rồi!
+- **VI** — Chúng tôi cũng đến rồi.
+- **VI** — Các bạn đến Hà Nội rồi!
 - *(silence 2,0 s)*
+- **FR** — Alors ? Oui : Minh est arrivé. Le chauffeur l'a vu. Mais où est-il ?
 - **FR** — Encore une fois, et dis le sens en français pendant le silence.
-- **VI** — Các bạn cũng có đến không?
-- *(silence 3,0 s)*
-- **FR** — Vous venez aussi ?
-- **VI** — Chúng tôi cũng đến.
-- *(silence 3,0 s)*
-- **FR** — Nous venons aussi.
 - **VI** — Anh ấy có đến không?
 - *(silence 3,0 s)*
 - **FR** — Il vient ?
 - **VI** — Anh ấy đến rồi.
 - *(silence 3,0 s)*
 - **FR** — Il est arrivé.
-- **VI** — Chúng tôi đến Hà Nội rồi!
+- **VI** — Chúng tôi cũng đến rồi.
 - *(silence 3,0 s)*
-- **FR** — Nous voilà à Hanoï !
+- **FR** — Nous aussi, nous sommes arrivées.
+- **VI** — Các bạn đến Hà Nội rồi!
+- *(silence 3,0 s)*
+- **FR** — Vous voilà à Hanoï !
 
-## 9. Test (dans l'appli : ordre mélangé) — ≈ 1 min 30 s
+## 10. Test : en attendant Minh — ≈ 1 min 40 s
 
-- **FR** — Le test. Je dis une phrase en français, tu la dis en vietnamien.
+- **FR** — Tu attends près de la sortie, dans la chaleur humide. Pour passer le temps, tu révises les phrases du jour.
+- **FR** — Je dis une phrase en français, tu la dis en vietnamien.
 - **FR** — Je viens.
 - *(silence 4,0 s)*
 - **VI** — Tôi đến.
@@ -304,8 +340,28 @@ Le français est écrit normalement : l'appli fait elle-même les corrections de
 - *(silence 5,0 s)*
 - **VI** — Chúng tôi đến Hà Nội rồi!
 
-## 10. Clôture — ≈ 0 min 25 s
+## 11. Petite conversation : la scène entière — ≈ 0 min 40 s
 
-- **FR** — Bravo. Tu sais maintenant dire une dizaine de phrases en vietnamien. Tu as fini la première leçon.
-- **FR** — Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour.
+- **FR** — Réécoute toute la scène du hall, en vietnamien seulement. Ce matin, tu n'aurais rien compris. Maintenant, tu comprends tout.
+- **VI** — Anh ấy có đến không?
+- **VI** — Anh ấy đến rồi.
+- **VI** — Chúng tôi cũng đến rồi.
+- **VI** — Các bạn đến Hà Nội rồi!
+
+## 12. Clôture — ≈ 1 min 10 s
+
+- **FR** — Bravo. Tu sais maintenant dire une dizaine de phrases en vietnamien.
+
+> Bruitage : foule, klaxons de scooters au loin. La musique monte doucement.
+
+- **FR** — Mai t'embrasse et disparaît dans la foule. Tu restes là, avec ta valise. Minh ne vient pas.
+- **FR** — Soudain, une voix d'homme, tout bas, juste derrière toi.
+- **VI** — Bạn đến rồi.
+- *(silence 2,0 s)*
+- **FR** — Tu te retournes. Un homme en veste grise. Il range une photo dans sa poche, et s'éloigne sans un mot.
+- **FR** — Tu as compris ce qu'il a dit ? Te voilà.
+- **FR** — Cet homme savait que tu arrivais. Ce n'est pas Minh. Alors, qui est-il ?
+- **FR** — La suite, dans l'épisode deux. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*
+
+> Musique : générique de fin.

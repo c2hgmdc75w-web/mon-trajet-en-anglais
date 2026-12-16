@@ -10619,11 +10619,11 @@
    ],
    [
     "f",
-    "Leçon 1. Arrivée à Hanoï."
+    "Le secret de Hanoï. Épisode un : arrivée à Hanoï."
    ],
    [
     "f",
-    "Aujourd'hui, tu vas apprendre une dizaine de petits mots. Avec eux, tu pourras déjà dire une dizaine de phrases."
+    "Dans cette histoire, le héros, c'est toi. Et pour avancer, tu vas devoir parler vietnamien."
    ],
    [
     "f",
@@ -10631,11 +10631,43 @@
    ],
    [
     "f",
-    "Quand je te demande de traduire, essaie de répondre en vietnamien avant moi. Si tu ne sais pas, ce n'est pas grave : écoute la réponse, et répète."
+    "Quand je te demande de parler, essaie de répondre en vietnamien avant moi. Si tu ne sais pas, ce n'est pas grave : écoute, et répète."
+   ],
+   [
+    "f",
+    "Il y a trois semaines, ta grand-mère Hélène nous a quittés."
+   ],
+   [
+    "f",
+    "Dans ses affaires, tu as trouvé une enveloppe. Dedans, une vieille photo, et une petite clé dorée."
+   ],
+   [
+    "f",
+    "Sur la photo, Hélène a vingt ans. Elle rit, à côté d'une jeune femme vietnamienne, devant un café, au bord d'un lac."
+   ],
+   [
+    "f",
+    "Au dos, une phrase en vietnamien, que tu ne comprends pas. Et un nom, Minh, avec une adresse à Hanoï."
+   ],
+   [
+    "f",
+    "Tu as écrit à ce Minh. Sa réponse tient en une ligne : je viendrai vous chercher à l'aéroport."
+   ],
+   [
+    "f",
+    "Alors ce matin, tu as pris l'avion."
    ],
    [
     "sec",
-    "Venir, je"
+    "Dans l'avion : venir, je"
+   ],
+   [
+    "f",
+    "À côté de toi, une femme regarde la photo posée sur tes genoux. Elle sourit."
+   ],
+   [
+    "f",
+    "Elle s'appelle Mai. Elle rentre chez elle, à Hanoï. Et elle décide de t'apprendre tes premiers mots."
    ],
    [
     "f",
@@ -10695,7 +10727,39 @@
    ],
    [
     "f",
-    "Je viens."
+    "Mai te teste déjà. À toi. Venir."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "đến"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "fw",
+    "je"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "tôi"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Maintenant, on assemble les deux. Je viens."
    ],
    [
     "z",
@@ -10734,60 +10798,12 @@
     "đến"
    ],
    [
-    "f",
-    "À toi. Venir."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "z",
-    "đến"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "fw",
-    "je"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "z",
-    "tôi"
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Je viens."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Tôi đến."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
     "sec",
     "Il, elle"
    ],
    [
-    "fw",
-    "il"
+    "f",
+    "Un steward passe dans l'allée. Pour parler de lui, Mai dit : il."
    ],
    [
     "z",
@@ -10830,8 +10846,8 @@
     3500
    ],
    [
-    "fw",
-    "elle"
+    "f",
+    "Et pour l'hôtesse qui le suit : elle."
    ],
    [
     "z",
@@ -10871,7 +10887,23 @@
    ],
    [
     "f",
-    "À toi. Il vient."
+    "À toi. Je viens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Tôi đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Il vient."
    ],
    [
     "w",
@@ -10902,28 +10934,12 @@
     3500
    ],
    [
-    "f",
-    "Je viens."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Tôi đến."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
     "sec",
     "Nous, tu, vous"
    ],
    [
     "f",
-    "Pour dire nous, on met un petit mot devant je."
+    "Mai parle d'elle et de sa sœur, qui l'attend à l'arrivée. Pour dire nous, on met un petit mot devant je."
    ],
    [
     "z",
@@ -10963,7 +10979,7 @@
    ],
    [
     "f",
-    "Maintenant, tu. Mot à mot, cela veut dire : ami."
+    "Puis elle se tourne vers toi. Pour dire tu, elle dit un mot qui veut dire : ami."
    ],
    [
     "z",
@@ -11026,14 +11042,6 @@
     3500
    ],
    [
-    "z",
-    "Các bạn đến."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
     "f",
     "Et le verbe ne change toujours pas."
    ],
@@ -11071,22 +11079,6 @@
    ],
    [
     "f",
-    "Elle vient."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Cô ấy đến."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
     "Vous venez."
    ],
    [
@@ -11102,8 +11094,28 @@
     3500
    ],
    [
+    "f",
+    "Elle vient."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Cô ấy đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
     "sec",
-    "Poser une question"
+    "Quelqu'un vient te chercher ?"
+   ],
+   [
+    "f",
+    "Mai voit le nom au dos de la photo. Elle veut savoir si quelqu'un vient te chercher."
    ],
    [
     "f",
@@ -11147,11 +11159,11 @@
    ],
    [
     "f",
-    "Vous venez ?"
+    "Elle te demande, en parlant de Minh : il vient ?"
    ],
    [
     "z",
-    "Các bạn có đến không?"
+    "Anh ấy có đến không?"
    ],
    [
     "w",
@@ -11159,7 +11171,7 @@
    ],
    [
     "z",
-    "Các bạn có đến không?"
+    "Anh ấy có đến không?"
    ],
    [
     "w",
@@ -11171,11 +11183,11 @@
    ],
    [
     "fw",
-    "vous"
+    "il"
    ],
    [
     "z",
-    "các bạn"
+    "anh ấy"
    ],
    [
     "fw",
@@ -11203,11 +11215,27 @@
    ],
    [
     "f",
-    "C'est comme si on disait : vous venez, ou pas ?"
+    "C'est comme si on disait : il vient, ou pas ?"
    ],
    [
     "f",
-    "À toi. Tu viens ?"
+    "Tu fais oui de la tête. Il doit venir. À toi, maintenant. Vous venez ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Các bạn có đến không?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Tu viens ?"
    ],
    [
     "w",
@@ -11216,22 +11244,6 @@
    [
     "z",
     "Bạn có đến không?"
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "f",
-    "Il vient ?"
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Anh ấy có đến không?"
    ],
    [
     "w",
@@ -11258,8 +11270,8 @@
     "Aussi"
    ],
    [
-    "fw",
-    "aussi"
+    "f",
+    "Mai rit. Sa sœur vient la chercher, elle aussi. Aussi se dit :"
    ],
    [
     "z",
@@ -11291,11 +11303,11 @@
    ],
    [
     "f",
-    "Nous venons aussi."
+    "Il vient aussi."
    ],
    [
     "z",
-    "Chúng tôi cũng đến."
+    "Anh ấy cũng đến."
    ],
    [
     "w",
@@ -11303,7 +11315,7 @@
    ],
    [
     "z",
-    "Chúng tôi cũng đến."
+    "Anh ấy cũng đến."
    ],
    [
     "w",
@@ -11315,11 +11327,11 @@
    ],
    [
     "fw",
-    "nous"
+    "il"
    ],
    [
     "z",
-    "chúng tôi"
+    "anh ấy"
    ],
    [
     "fw",
@@ -11343,31 +11355,11 @@
    ],
    [
     "f",
-    "À toi. Il vient aussi."
-   ],
-   [
-    "w",
-    4500
+    "Nous venons aussi."
    ],
    [
     "z",
-    "Anh ấy cũng đến."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "Vous venez aussi ?"
-   ],
-   [
-    "w",
-    5000
-   ],
-   [
-    "z",
-    "Các bạn cũng có đến không?"
+    "Chúng tôi cũng đến."
    ],
    [
     "w",
@@ -11375,7 +11367,7 @@
    ],
    [
     "f",
-    "Je viens aussi."
+    "À toi. Je viens aussi."
    ],
    [
     "w",
@@ -11390,12 +11382,32 @@
     3500
    ],
    [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Chúng tôi cũng đến."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
     "sec",
     "Hanoï, nous voilà !"
    ],
    [
-    "fw",
-    "Hanoï"
+    "f",
+    "L'avion se pose. Par le hublot, des rizières, puis la ville. Mai te serre le bras."
+   ],
+   [
+    "f",
+    "Hanoï."
    ],
    [
     "z",
@@ -11415,7 +11427,7 @@
    ],
    [
     "f",
-    "Nous voilà à Hanoï !"
+    "Et elle dit, toute contente : nous voilà à Hanoï !"
    ],
    [
     "z",
@@ -11495,7 +11507,23 @@
    ],
    [
     "f",
-    "À toi. Nous voilà à Hanoï !"
+    "À toi. Vous venez aussi ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Các bạn cũng có đến không?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "f",
+    "Nous voilà à Hanoï !"
    ],
    [
     "w",
@@ -11526,8 +11554,80 @@
     3500
    ],
    [
+    "sec",
+    "On mélange : à toi de poser les questions"
+   ],
+   [
     "f",
-    "Il est arrivé !"
+    "On inverse les rôles. Dans la file du contrôle des passeports, c'est toi qui fais parler Mai."
+   ],
+   [
+    "f",
+    "Demande-lui : vous venez aussi ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Các bạn cũng có đến không?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle répond : nous venons aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Chúng tôi cũng đến."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Demande-lui si sa sœur vient. Elle vient ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Cô ấy có đến không?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et Mai te retourne la question, à propos de Minh : il vient ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Anh ấy có đến không?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Réponds-lui : il vient."
    ],
    [
     "w",
@@ -11535,27 +11635,27 @@
    ],
    [
     "z",
-    "Anh ấy đến rồi!"
+    "Anh ấy đến."
    ],
    [
     "w",
-    3500
-   ],
-   [
-    "sec",
-    "Petite conversation"
+    3000
    ],
    [
     "f",
-    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+    "Très bien. Tu fais déjà tes propres phrases."
    ],
    [
-    "z",
-    "Các bạn cũng có đến không?"
+    "sec",
+    "Petite conversation : dans le hall des arrivées"
    ],
    [
-    "z",
-    "Chúng tôi cũng đến."
+    "f",
+    "Dans le hall, des dizaines de chauffeurs tiennent des pancartes. Aucune ne porte ton nom."
+   ],
+   [
+    "f",
+    "Mai interroge un chauffeur pour toi. Écoute bien, et cherche la réponse : Minh est-il arrivé ?"
    ],
    [
     "z",
@@ -11567,7 +11667,11 @@
    ],
    [
     "z",
-    "Chúng tôi đến Hà Nội rồi!"
+    "Chúng tôi cũng đến rồi."
+   ],
+   [
+    "z",
+    "Các bạn đến Hà Nội rồi!"
    ],
    [
     "w",
@@ -11575,31 +11679,11 @@
    ],
    [
     "f",
+    "Alors ? Oui : Minh est arrivé. Le chauffeur l'a vu. Mais où est-il ?"
+   ],
+   [
+    "f",
     "Encore une fois, et dis le sens en français pendant le silence."
-   ],
-   [
-    "z",
-    "Các bạn cũng có đến không?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Vous venez aussi ?"
-   ],
-   [
-    "z",
-    "Chúng tôi cũng đến."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Nous venons aussi."
    ],
    [
     "z",
@@ -11627,7 +11711,7 @@
    ],
    [
     "z",
-    "Chúng tôi đến Hà Nội rồi!"
+    "Chúng tôi cũng đến rồi."
    ],
    [
     "w",
@@ -11635,15 +11719,31 @@
    ],
    [
     "f",
-    "Nous voilà à Hanoï !"
+    "Nous aussi, nous sommes arrivées."
    ],
    [
-    "sec",
-    "Test"
+    "z",
+    "Các bạn đến Hà Nội rồi!"
+   ],
+   [
+    "w",
+    3000
    ],
    [
     "f",
-    "Le test. Je dis une phrase en français, tu la dis en vietnamien."
+    "Vous voilà à Hanoï !"
+   ],
+   [
+    "sec",
+    "Test : en attendant Minh"
+   ],
+   [
+    "f",
+    "Tu attends près de la sortie, dans la chaleur humide. Pour passer le temps, tu révises les phrases du jour."
+   ],
+   [
+    "f",
+    "Je dis une phrase en français, tu la dis en vietnamien."
    ],
    [
     "f",
@@ -11731,15 +11831,67 @@
    ],
    [
     "sec",
+    "Petite conversation : la scène entière"
+   ],
+   [
+    "f",
+    "Réécoute toute la scène du hall, en vietnamien seulement. Ce matin, tu n'aurais rien compris. Maintenant, tu comprends tout."
+   ],
+   [
+    "z",
+    "Anh ấy có đến không?"
+   ],
+   [
+    "z",
+    "Anh ấy đến rồi."
+   ],
+   [
+    "z",
+    "Chúng tôi cũng đến rồi."
+   ],
+   [
+    "z",
+    "Các bạn đến Hà Nội rồi!"
+   ],
+   [
+    "sec",
     "Clôture"
    ],
    [
     "f",
-    "Bravo. Tu sais maintenant dire une dizaine de phrases en vietnamien. Tu as fini la première leçon."
+    "Bravo. Tu sais maintenant dire une dizaine de phrases en vietnamien."
    ],
    [
     "f",
-    "Demain, la leçon deux commencera par ces phrases. Pas besoin de réécouter celle-ci : il suffit de pratiquer chaque jour."
+    "Mai t'embrasse et disparaît dans la foule. Tu restes là, avec ta valise. Minh ne vient pas."
+   ],
+   [
+    "f",
+    "Soudain, une voix d'homme, tout bas, juste derrière toi."
+   ],
+   [
+    "z",
+    "Bạn đến rồi."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Tu te retournes. Un homme en veste grise. Il range une photo dans sa poche, et s'éloigne sans un mot."
+   ],
+   [
+    "f",
+    "Tu as compris ce qu'il a dit ? Te voilà."
+   ],
+   [
+    "f",
+    "Cet homme savait que tu arrivais. Ce n'est pas Minh. Alors, qui est-il ?"
+   ],
+   [
+    "f",
+    "La suite, dans l'épisode deux. Il commencera par les phrases d'aujourd'hui."
    ],
    [
     "w",
@@ -11753,119 +11905,23 @@
    ],
    [
     "f",
-    "Leçon 2. D'où viens-tu ?"
+    "Le secret de Hanoï. Épisode deux : l'homme à la veste grise."
    ],
    [
     "f",
-    "Aujourd'hui, tu vas apprendre à dire bonjour, à dire d'où tu viens et où tu vas."
+    "Aujourd'hui, tu vas apprendre à dire bonjour, à dire d'où tu viens et où tu vas. Tu en auras besoin."
    ],
    [
     "sec",
-    "Rappel"
+    "Rappel : précédemment"
    ],
    [
     "f",
-    "On commence par quelques phrases que tu connais. Dis-les en vietnamien avant moi."
+    "Précédemment. Dans l'avion, Mai t'a appris tes premiers mots. Souviens-toi, et dis-les en vietnamien avant moi."
    ],
    [
     "f",
-    "Je viens."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Tôi đến."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Il vient aussi."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Anh ấy cũng đến."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Vous venez ?"
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Các bạn có đến không?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Nous venons aussi."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Chúng tôi cũng đến."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Elle vient."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Cô ấy đến."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Il est arrivé !"
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Anh ấy đến rồi!"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Nous voilà à Hanoï !"
+    "Quand l'avion s'est posé, elle a dit : nous voilà à Hanoï !"
    ],
    [
     "w",
@@ -11881,7 +11937,91 @@
    ],
    [
     "f",
+    "Dans le hall, elle a demandé au chauffeur, à propos de Minh : il vient ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Anh ấy có đến không?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et le chauffeur a répondu : il est arrivé !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Anh ấy đến rồi!"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Pour sa sœur aussi : elle vient."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Cô ấy đến."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et Mai a ajouté : nous venons aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Chúng tôi cũng đến."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mais Minh n'était pas là. À sa place, un homme en veste grise t'a murmuré trois mots. Lesquels ? Te voilà."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Bạn đến rồi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
     "Très bien. Tu n'as rien oublié."
+   ],
+   [
+    "f",
+    "Tu as pris un taxi jusqu'à l'adresse de Minh. Dans le taxi, la radio parle vietnamien. Profites-en pour entraîner ton oreille."
    ],
    [
     "sec",
@@ -12065,7 +12205,11 @@
    ],
    [
     "f",
-    "Premier mot nouveau : bonjour."
+    "Le taxi te dépose dans une ruelle du vieux quartier. Devant la porte de Minh, une vieille dame est assise sur un petit tabouret en plastique."
+   ],
+   [
+    "f",
+    "Avant tout, il faut la saluer. Bonjour se dit :"
    ],
    [
     "z",
@@ -12109,7 +12253,23 @@
    ],
    [
     "f",
-    "À toi. Bonjour."
+    "La vieille dame lève les yeux vers toi. Elle attend. Tu te souviens comment on dit je viens ? Je viens."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Tôi đến."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Mais d'abord, salue-la. À toi. Bonjour."
    ],
    [
     "w",
@@ -12121,31 +12281,11 @@
    ],
    [
     "w",
-    2000
+    2500
    ],
    [
     "f",
-    "Vous venez ?"
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Các bạn có đến không?"
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "Bonjour."
-   ],
-   [
-    "w",
-    3000
+    "Elle te répond, et pose son éventail."
    ],
    [
     "z",
@@ -12154,22 +12294,6 @@
    [
     "w",
     2000
-   ],
-   [
-    "f",
-    "Il vient aussi."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Anh ấy cũng đến."
-   ],
-   [
-    "w",
-    3500
    ],
    [
     "sec",
@@ -12177,7 +12301,11 @@
    ],
    [
     "f",
-    "Paris. En vietnamien, on le dit en deux syllabes."
+    "Elle te regarde de haut en bas. Tu n'es pas d'ici. Elle veut savoir d'où tu viens."
+   ],
+   [
+    "f",
+    "Pour lui répondre, il te faut deux mots. Paris, d'abord. En vietnamien, on le dit en deux syllabes."
    ],
    [
     "z",
@@ -12277,39 +12405,7 @@
    ],
    [
     "f",
-    "À toi. Il vient de Hanoï."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Anh ấy đến từ Hà Nội."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "Elle vient de Paris."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Cô ấy đến từ Pa-ri."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "Maintenant, la question. Où se dit :"
+    "Maintenant, la question qu'elle t'a posée. Où se dit :"
    ],
    [
     "z",
@@ -12353,23 +12449,7 @@
    ],
    [
     "f",
-    "À toi. D'où viens-tu ?"
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Bạn đến từ đâu?"
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "Et réponds : je viens de Paris."
+    "À toi. Réponds-lui : je viens de Paris."
    ],
    [
     "w",
@@ -12385,7 +12465,7 @@
    ],
    [
     "f",
-    "D'où vient-elle ?"
+    "Elle sourit. Elle dit que Minh vient de Hanoï. Il vient de Hanoï."
    ],
    [
     "w",
@@ -12393,7 +12473,39 @@
    ],
    [
     "z",
-    "Cô ấy đến từ đâu?"
+    "Anh ấy đến từ Hà Nội."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Et Mai, de l'avion ? Elle vient de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Cô ấy đến từ Pa-ri."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Pose-lui la question à ton tour. D'où viens-tu ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Bạn đến từ đâu?"
    ],
    [
     "w",
@@ -12401,7 +12513,11 @@
    ],
    [
     "sec",
-    "Aller"
+    "Il est parti"
+   ],
+   [
+    "f",
+    "Tu montres la porte, et tu prononces le nom de Minh. La vieille dame secoue la tête. Elle dit un mot que tu ne connais pas."
    ],
    [
     "f",
@@ -12425,19 +12541,27 @@
    ],
    [
     "f",
-    "Ici, la voix reste haute et droite. Et le lieu vient juste après, sans petit mot."
-   ],
-   [
-    "f",
-    "Nous allons à Hanoï."
+    "Ici, la voix reste haute et droite. Et avec le petit mot de l'action accomplie, aller veut dire partir. Il est parti."
    ],
    [
     "z",
-    "Chúng tôi đi Hà Nội."
+    "Anh ấy đi rồi."
    ],
    [
     "w",
-    4000
+    3500
+   ],
+   [
+    "z",
+    "Anh ấy đi rồi."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Parti ? Mais parti où ? Pour dire aller quelque part, le lieu vient juste après, sans petit mot. Nous allons à Hanoï."
    ],
    [
     "z",
@@ -12477,7 +12601,7 @@
    ],
    [
     "f",
-    "À toi. Je vais à Paris."
+    "À toi. Demande-lui : il va où ? Pense à la question de tout à l'heure, avec où à la fin."
    ],
    [
     "w",
@@ -12485,15 +12609,31 @@
    ],
    [
     "z",
-    "Tôi đi Pa-ri."
+    "Anh ấy đi đâu?"
    ],
    [
     "w",
-    3500
+    3000
    ],
    [
     "f",
-    "Tu vas à Hanoï ?"
+    "Elle hausse les épaules, et répète : il est parti."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Anh ấy đi rồi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le chauffeur de taxi t'attend encore. Il te demande : tu vas à Hanoï ? Il veut dire : dans le centre."
    ],
    [
     "w",
@@ -12509,95 +12649,71 @@
    ],
    [
     "f",
-    "Elle y va aussi."
+    "Et toi, un jour, tu rentreras chez toi. Dis : je vais à Paris."
    ],
    [
     "w",
-    4000
+    4500
    ],
    [
     "z",
-    "Cô ấy cũng đi."
+    "Tôi đi Pa-ri."
    ],
    [
     "w",
     3500
-   ],
-   [
-    "f",
-    "Nous allons aussi à Hanoï."
-   ],
-   [
-    "w",
-    5000
-   ],
-   [
-    "z",
-    "Chúng tôi cũng đi Hà Nội."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "Et avec le petit mot de l'action accomplie, aller veut dire partir. Il est parti."
-   ],
-   [
-    "z",
-    "Anh ấy đi rồi."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "z",
-    "Anh ấy đi rồi."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "À toi. Il est parti."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Anh ấy đi rồi."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Tu vas où ?"
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Bạn đi đâu?"
-   ],
-   [
-    "w",
-    3000
    ],
    [
     "sec",
-    "On mélange"
+    "On mélange : c'est toi la vieille dame"
    ],
    [
     "f",
-    "Maintenant, on mélange tout."
+    "On inverse les rôles. Cette fois, c'est toi la vieille dame, sur ton tabouret. Un visiteur arrive. Réponds-lui en vietnamien."
+   ],
+   [
+    "f",
+    "Il te salue."
+   ],
+   [
+    "z",
+    "Xin chào."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "Xin chào."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Il demande :"
+   ],
+   [
+    "z",
+    "Anh ấy đi đâu?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Anh ấy đi rồi."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Maintenant, redeviens toi-même. Je dis une phrase en français, tu la dis en vietnamien."
    ],
    [
     "f",
@@ -12617,55 +12733,7 @@
    ],
    [
     "f",
-    "Je viens aussi de Paris."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Tôi cũng đến từ Pa-ri."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Vous allez à Paris ?"
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Các bạn có đi Pa-ri không?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Elle vient de Hanoï."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Cô ấy đến từ Hà Nội."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Tu y vas ?"
+    "Elle y va aussi."
    ],
    [
     "w",
@@ -12673,151 +12741,7 @@
    ],
    [
     "z",
-    "Bạn có đi không?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "J'y vais aussi."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Tôi cũng đi."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "D'où viens-tu ?"
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Bạn đến từ đâu?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Nous allons à Paris."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Chúng tôi đi Pa-ri."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Très bien. Tu fais déjà tes propres phrases."
-   ],
-   [
-    "sec",
-    "Petite conversation"
-   ],
-   [
-    "f",
-    "Écoute cette petite conversation. Tu connais déjà tous les mots."
-   ],
-   [
-    "z",
-    "Xin chào."
-   ],
-   [
-    "z",
-    "Xin chào. Bạn đến từ đâu?"
-   ],
-   [
-    "z",
-    "Tôi đến từ Pa-ri. Bạn có đi Hà Nội không?"
-   ],
-   [
-    "z",
-    "Tôi đi Hà Nội. Anh ấy cũng đi."
-   ],
-   [
-    "z",
-    "Chúng tôi cũng đi Hà Nội."
-   ],
-   [
-    "w",
-    2000
-   ],
-   [
-    "f",
-    "Encore une fois, et dis le sens en français pendant le silence."
-   ],
-   [
-    "z",
-    "Xin chào."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Bonjour."
-   ],
-   [
-    "z",
-    "Xin chào. Bạn đến từ đâu?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Bonjour. D'où viens-tu ?"
-   ],
-   [
-    "z",
-    "Tôi đến từ Pa-ri. Bạn có đi Hà Nội không?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Je viens de Paris. Tu vas à Hanoï ?"
-   ],
-   [
-    "z",
-    "Tôi đi Hà Nội. Anh ấy cũng đi."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Je vais à Hanoï. Il y va aussi."
-   ],
-   [
-    "z",
-    "Chúng tôi cũng đi Hà Nội."
+    "Cô ấy cũng đi."
    ],
    [
     "w",
@@ -12828,170 +12752,12 @@
     "Nous allons aussi à Hanoï."
    ],
    [
-    "sec",
-    "Test"
-   ],
-   [
-    "f",
-    "Le test. Je dis une phrase en français, tu la dis en vietnamien."
-   ],
-   [
-    "f",
-    "Bonjour."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Xin chào."
-   ],
-   [
-    "f",
-    "Je viens de Paris."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Tôi đến từ Pa-ri."
-   ],
-   [
-    "f",
-    "Nous venons aussi."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Chúng tôi cũng đến."
-   ],
-   [
-    "f",
-    "Tu vas à Hanoï ?"
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Bạn có đi Hà Nội không?"
-   ],
-   [
-    "f",
-    "Il vient de Hanoï."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Anh ấy đến từ Hà Nội."
-   ],
-   [
-    "f",
-    "Il est arrivé !"
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Anh ấy đến rồi!"
-   ],
-   [
-    "f",
-    "Je vais à Paris."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Tôi đi Pa-ri."
-   ],
-   [
-    "f",
-    "D'où viens-tu ?"
-   ],
-   [
     "w",
     5000
    ],
    [
     "z",
-    "Bạn đến từ đâu?"
-   ],
-   [
-    "f",
-    "Il est parti."
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Anh ấy đi rồi."
-   ],
-   [
-    "sec",
-    "Clôture"
-   ],
-   [
-    "f",
-    "Bravo. Tu sais maintenant dire bonjour, dire d'où tu viens et dire où tu vas."
-   ],
-   [
-    "f",
-    "Demain, la leçon suivante commencera par ces phrases."
-   ],
-   [
-    "w",
-    3000
-   ]
-  ],
-  "0-0-2": [
-   [
-    "sec",
-    "Titre et objectif"
-   ],
-   [
-    "f",
-    "Leçon 3. Où habites-tu ?"
-   ],
-   [
-    "f",
-    "Aujourd'hui, tu vas apprendre à dire où tu habites, et à parler de la France et du Vietnam."
-   ],
-   [
-    "sec",
-    "Rappel"
-   ],
-   [
-    "f",
-    "On commence par quelques phrases que tu connais. Dis-les en vietnamien avant moi."
-   ],
-   [
-    "f",
-    "Bonjour."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "z",
-    "Xin chào."
+    "Chúng tôi cũng đi Hà Nội."
    ],
    [
     "w",
@@ -13008,54 +12774,6 @@
    [
     "z",
     "Bạn đến từ đâu?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Je viens de Paris."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Tôi đến từ Pa-ri."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Tu vas à Hanoï ?"
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Bạn có đi Hà Nội không?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Nous voilà à Hanoï !"
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Chúng tôi đến Hà Nội rồi!"
    ],
    [
     "w",
@@ -13080,6 +12798,436 @@
    [
     "f",
     "Très bien."
+   ],
+   [
+    "sec",
+    "Petite conversation : écoute seulement"
+   ],
+   [
+    "f",
+    "Tu t'éloignes de quelques pas pour appeler Minh. Pas de réponse. Derrière toi, quelqu'un parle à la vieille dame."
+   ],
+   [
+    "f",
+    "C'est l'homme à la veste grise. Ne te retourne pas. Écoute seulement, sans répéter. Ta mission : d'où dit-il qu'il vient ? Et qui cherche-t-il ?"
+   ],
+   [
+    "z",
+    "Xin chào. Bạn đến từ đâu?"
+   ],
+   [
+    "z",
+    "Tôi đến từ Hà Nội."
+   ],
+   [
+    "z",
+    "Bạn đi đâu?"
+   ],
+   [
+    "z",
+    "Anh ấy đi đâu?"
+   ],
+   [
+    "z",
+    "Anh ấy đi rồi."
+   ],
+   [
+    "z",
+    "Tôi cũng đi."
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Alors ? D'où dit-il qu'il vient ?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "De Hanoï. Et qui cherche-t-il ? Il a demandé : il va où ? Il cherche Minh, lui aussi."
+   ],
+   [
+    "f",
+    "Réécoute, et dis le sens en français pendant le silence."
+   ],
+   [
+    "z",
+    "Xin chào. Bạn đến từ đâu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Bonjour. D'où viens-tu ?"
+   ],
+   [
+    "z",
+    "Tôi đến từ Hà Nội."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Je viens de Hanoï."
+   ],
+   [
+    "z",
+    "Bạn đi đâu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "z",
+    "Anh ấy đi đâu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il va où ?"
+   ],
+   [
+    "z",
+    "Anh ấy đi rồi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Il est parti."
+   ],
+   [
+    "z",
+    "Tôi cũng đi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "J'y vais aussi."
+   ],
+   [
+    "sec",
+    "Test : le soir, à l'hôtel"
+   ],
+   [
+    "f",
+    "Le soir, dans ta petite chambre d'hôtel, tu revis ta journée. Je dis une phrase en français, tu la dis en vietnamien."
+   ],
+   [
+    "f",
+    "Bonjour."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Xin chào."
+   ],
+   [
+    "f",
+    "Je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Tôi đến từ Pa-ri."
+   ],
+   [
+    "f",
+    "Il vient de Hanoï."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Anh ấy đến từ Hà Nội."
+   ],
+   [
+    "f",
+    "Tu vas à Hanoï ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Bạn có đi Hà Nội không?"
+   ],
+   [
+    "f",
+    "Il est arrivé !"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Anh ấy đến rồi!"
+   ],
+   [
+    "f",
+    "Nous venons aussi."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Chúng tôi cũng đến."
+   ],
+   [
+    "f",
+    "D'où viens-tu ?"
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Bạn đến từ đâu?"
+   ],
+   [
+    "f",
+    "Il est parti."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Anh ấy đi rồi."
+   ],
+   [
+    "sec",
+    "Petite conversation : la scène entière"
+   ],
+   [
+    "f",
+    "Réécoute l'homme à la veste grise, en vietnamien seulement. Cette fois, tu comprends tout."
+   ],
+   [
+    "z",
+    "Xin chào. Bạn đến từ đâu?"
+   ],
+   [
+    "z",
+    "Tôi đến từ Hà Nội."
+   ],
+   [
+    "z",
+    "Bạn đi đâu?"
+   ],
+   [
+    "z",
+    "Anh ấy đi đâu?"
+   ],
+   [
+    "z",
+    "Anh ấy đi rồi."
+   ],
+   [
+    "z",
+    "Tôi cũng đi."
+   ],
+   [
+    "sec",
+    "Clôture"
+   ],
+   [
+    "f",
+    "Bravo. Tu sais maintenant dire bonjour, dire d'où tu viens et dire où tu vas."
+   ],
+   [
+    "f",
+    "Un détail te revient. Au moment où tu partais, la vieille dame t'a pris la manche. Elle a montré l'homme en gris, et elle a murmuré :"
+   ],
+   [
+    "z",
+    "Anh ấy đến từ Pa-ri."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Il a dit qu'il venait de Hanoï. Il a menti. Elle a reconnu son accent : il vient de Paris. Comme toi."
+   ],
+   [
+    "f",
+    "Il te suit depuis la France ?"
+   ],
+   [
+    "f",
+    "À cet instant, ton téléphone vibre. Un message de Minh : demain, huit heures, au café du lac. Ne parlez à personne."
+   ],
+   [
+    "f",
+    "La suite, dans l'épisode trois. Il commencera par les phrases d'aujourd'hui."
+   ],
+   [
+    "w",
+    3000
+   ]
+  ],
+  "0-0-2": [
+   [
+    "sec",
+    "Titre et objectif"
+   ],
+   [
+    "f",
+    "Le secret de Hanoï. Épisode trois : ils arrivent !"
+   ],
+   [
+    "f",
+    "Aujourd'hui, tu vas apprendre à dire où tu habites, et à parler de la France et du Vietnam."
+   ],
+   [
+    "sec",
+    "Rappel : précédemment"
+   ],
+   [
+    "f",
+    "Précédemment. À l'adresse de Minh, une vieille dame était assise devant la porte. Souviens-toi, et parle avant moi."
+   ],
+   [
+    "f",
+    "Tu l'as saluée. Bonjour."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Xin chào."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Elle t'a demandé : d'où viens-tu ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Bạn đến từ đâu?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu as répondu : je viens de Paris."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Tôi đến từ Pa-ri."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et pour Minh, elle a dit : il est parti."
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Anh ấy đi rồi."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Le chauffeur de taxi t'a demandé : tu vas à Hanoï ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Bạn có đi Hà Nội không?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Et l'homme à la veste grise a menti. Il a dit : je viens de Hanoï."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Tôi đến từ Hà Nội."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Très bien."
+   ],
+   [
+    "f",
+    "Ce matin, huit heures. Tu es au café du lac, comme Minh l'a demandé. La serveuse chantonne en essuyant les tables. Pendant que tu attends, entraîne ton oreille."
    ],
    [
     "sec",
@@ -13259,7 +13407,11 @@
    ],
    [
     "f",
-    "Nouveau mot : vivre, habiter. La voix monte."
+    "Un jeune homme s'assoit en face de toi, un casque de moto à la main. C'est Minh. Il jette un coup d'œil à la rue, puis il se penche vers toi."
+   ],
+   [
+    "f",
+    "Il commence par une question : où tu habites. Il te faut deux mots. Vivre, habiter. La voix monte."
    ],
    [
     "z",
@@ -13299,7 +13451,7 @@
    ],
    [
     "f",
-    "Il habite à Hanoï."
+    "La serveuse apporte deux cafés. Elle connaît Minh. Elle te dit, en le montrant : il habite à Hanoï."
    ],
    [
     "z",
@@ -13355,23 +13507,7 @@
    ],
    [
     "f",
-    "À toi. Il habite à Hanoï."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Anh ấy sống ở Hà Nội."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "Maintenant, une grande ville du sud : Saïgon."
+    "Elle, elle vient du sud, de la grande ville : Saïgon."
    ],
    [
     "z",
@@ -13394,40 +13530,32 @@
     "J'habite à Saïgon."
    ],
    [
-    "w",
-    4500
-   ],
-   [
     "z",
     "Tôi sống ở Sài Gòn."
    ],
    [
     "w",
-    3500
-   ],
-   [
-    "f",
-    "Et la question, avec où à la fin. Tu habites où ?"
-   ],
-   [
-    "z",
-    "Bạn sống ở đâu?"
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Bạn sống ở đâu?"
-   ],
-   [
-    "w",
     4000
    ],
    [
     "f",
-    "À toi. Tu habites où ?"
+    "À toi. Vivre, habiter."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "z",
+    "sống"
+   ],
+   [
+    "w",
+    2000
+   ],
+   [
+    "f",
+    "Il habite à Hanoï."
    ],
    [
     "w",
@@ -13435,7 +13563,7 @@
    ],
    [
     "z",
-    "Bạn sống ở đâu?"
+    "Anh ấy sống ở Hà Nội."
    ],
    [
     "w",
@@ -13443,19 +13571,23 @@
    ],
    [
     "f",
-    "Vous habitez à Paris ?"
-   ],
-   [
-    "w",
-    5000
+    "Et la question de Minh, avec où à la fin. Tu habites où ?"
    ],
    [
     "z",
-    "Các bạn có sống ở Pa-ri không?"
+    "Bạn sống ở đâu?"
    ],
    [
     "w",
-    3500
+    4000
+   ],
+   [
+    "z",
+    "Bạn sống ở đâu?"
+   ],
+   [
+    "w",
+    4000
    ],
    [
     "sec",
@@ -13463,7 +13595,7 @@
    ],
    [
     "f",
-    "La France."
+    "Pour lui répondre, il te faut un nom de pays. La France."
    ],
    [
     "z",
@@ -13500,6 +13632,46 @@
    [
     "w",
     4000
+   ],
+   [
+    "f",
+    "Et toi, pour de vrai ? Réponds pour toi. Tu habites où ?"
+   ],
+   [
+    "z",
+    "Bạn sống ở đâu?"
+   ],
+   [
+    "w",
+    5500
+   ],
+   [
+    "f",
+    "Par exemple, si tu habites en France :"
+   ],
+   [
+    "z",
+    "Tôi sống ở Pháp."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Ou à Paris :"
+   ],
+   [
+    "z",
+    "Tôi sống ở Pa-ri."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu poses la photo sur la table. Minh la regarde longtemps. La jeune femme à côté de ta grand-mère, c'est Lan. Sa grand-mère à lui."
    ],
    [
     "f",
@@ -13523,7 +13695,7 @@
    ],
    [
     "f",
-    "Elle habite au Vietnam."
+    "Tu demandes si elle vit toujours ici. Minh fait oui de la tête : elle habite au Vietnam."
    ],
    [
     "z",
@@ -13543,11 +13715,11 @@
    ],
    [
     "w",
-    4000
+    3500
    ],
    [
     "f",
-    "À toi. Il vient de France."
+    "Puis tu lui parles de l'homme en gris. À toi. Il vient de France."
    ],
    [
     "w",
@@ -13556,6 +13728,38 @@
    [
     "z",
     "Anh ấy đến từ Pháp."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Minh pâlit. Il demande : tu vas où, ensuite ? Tu vas où ?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Bạn đi đâu?"
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Elle habite au Vietnam."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Cô ấy sống ở Việt Nam."
    ],
    [
     "w",
@@ -13578,60 +13782,12 @@
     3500
    ],
    [
-    "f",
-    "Elle habite au Vietnam."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Cô ấy sống ở Việt Nam."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "Je vais au Vietnam."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Tôi đi Việt Nam."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "Tu vas où ?"
-   ],
-   [
-    "w",
-    4000
-   ],
-   [
-    "z",
-    "Bạn đi đâu?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
     "sec",
     "Ils"
    ],
    [
     "f",
-    "Dernier mot : ils, ou elles."
+    "Minh baisse la voix. Sa grand-mère n'est plus à Hanoï. Ni ses parents. Pour parler d'eux, il dit : ils."
    ],
    [
     "z",
@@ -13659,7 +13815,7 @@
    ],
    [
     "w",
-    4500
+    4000
    ],
    [
     "z",
@@ -13667,7 +13823,7 @@
    ],
    [
     "w",
-    4500
+    4000
    ],
    [
     "f",
@@ -13715,23 +13871,7 @@
    ],
    [
     "f",
-    "À toi. Ils viennent de France."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Họ đến từ Pháp."
-   ],
-   [
-    "w",
-    3500
-   ],
-   [
-    "f",
-    "Ils habitent où ?"
+    "Saïgon, à l'autre bout du pays. Tu notes. À toi. Ils habitent où ?"
    ],
    [
     "w",
@@ -13747,7 +13887,7 @@
    ],
    [
     "f",
-    "Ils vont au Vietnam."
+    "Ils viennent de Hanoï."
    ],
    [
     "w",
@@ -13755,7 +13895,23 @@
    ],
    [
     "z",
-    "Họ đi Việt Nam."
+    "Họ đến từ Hà Nội."
+   ],
+   [
+    "w",
+    3500
+   ],
+   [
+    "f",
+    "Ils habitent aussi à Saïgon."
+   ],
+   [
+    "w",
+    5000
+   ],
+   [
+    "z",
+    "Họ cũng sống ở Sài Gòn."
    ],
    [
     "w",
@@ -13763,31 +13919,19 @@
    ],
    [
     "sec",
-    "On mélange"
+    "On mélange : c'est toi Minh"
    ],
    [
     "f",
-    "Maintenant, on mélange tout."
+    "On inverse les rôles. Cette fois, c'est toi Minh. La serveuse te pose des questions : réponds pour lui, en vietnamien."
    ],
    [
     "f",
-    "Bonjour. Tu habites où ?"
-   ],
-   [
-    "w",
-    5000
+    "Elle demande :"
    ],
    [
     "z",
-    "Xin chào. Bạn sống ở đâu?"
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "J'habite à Paris."
+    "Bạn sống ở đâu?"
    ],
    [
     "w",
@@ -13795,15 +13939,39 @@
    ],
    [
     "z",
-    "Tôi sống ở Pa-ri."
+    "Tôi sống ở Hà Nội."
    ],
    [
     "w",
-    3000
+    2500
    ],
    [
     "f",
-    "Vous habitez au Vietnam ?"
+    "Elle demande encore :"
+   ],
+   [
+    "z",
+    "Họ sống ở đâu?"
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Họ sống ở Sài Gòn."
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Maintenant, redeviens toi-même. Je dis une phrase en français, tu la dis en vietnamien."
+   ],
+   [
+    "f",
+    "Vous habitez à Paris ?"
    ],
    [
     "w",
@@ -13811,7 +13979,23 @@
    ],
    [
     "z",
-    "Các bạn có sống ở Việt Nam không?"
+    "Các bạn có sống ở Pa-ri không?"
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Tu vas où ?"
+   ],
+   [
+    "w",
+    4000
+   ],
+   [
+    "z",
+    "Bạn đi đâu?"
    ],
    [
     "w",
@@ -13835,31 +14019,15 @@
    ],
    [
     "f",
-    "Ils habitent à Hanoï."
+    "Je vais au Vietnam."
    ],
    [
     "w",
-    4500
+    4000
    ],
    [
     "z",
-    "Họ sống ở Hà Nội."
-   ],
-   [
-    "w",
-    3000
-   ],
-   [
-    "f",
-    "Elle va aussi en France."
-   ],
-   [
-    "w",
-    4500
-   ],
-   [
-    "z",
-    "Cô ấy cũng đi Pháp."
+    "Tôi đi Việt Nam."
    ],
    [
     "w",
@@ -13883,35 +14051,39 @@
    ],
    [
     "f",
-    "Très bien. Tu fais déjà tes propres phrases."
+    "Très bien."
    ],
    [
     "sec",
-    "Petite conversation"
+    "Petite conversation : Minh et la serveuse"
    ],
    [
     "f",
-    "Écoute cette petite conversation. Tu connais déjà tous les mots."
+    "La serveuse revient. Elle regarde la photo, puis Minh. Écoute bien. Ta mission : où vit la femme de la photo ? Et que prévoit Minh ?"
    ],
    [
     "z",
-    "Xin chào. Bạn sống ở đâu?"
+    "Xin chào. Bạn có sống ở Hà Nội không?"
    ],
    [
     "z",
-    "Tôi sống ở Pa-ri. Bạn có sống ở Hà Nội không?"
+    "Tôi sống ở Hà Nội."
    ],
    [
     "z",
-    "Tôi sống ở Sài Gòn."
+    "Cô ấy sống ở đâu?"
    ],
    [
     "z",
-    "Họ cũng sống ở Sài Gòn."
+    "Cô ấy sống ở Sài Gòn."
    ],
    [
     "z",
-    "Chúng tôi đi Việt Nam rồi!"
+    "Bạn có đi Sài Gòn không?"
+   ],
+   [
+    "z",
+    "Chúng tôi đi Sài Gòn."
    ],
    [
     "w",
@@ -13919,11 +14091,15 @@
    ],
    [
     "f",
-    "Encore une fois, et dis le sens en français pendant le silence."
+    "Alors ? Lan vit à Saïgon. Et Minh a dit : nous allons à Saïgon. Nous ? Lui… et toi ?"
+   ],
+   [
+    "f",
+    "Réécoute, et dis le sens en français pendant le silence."
    ],
    [
     "z",
-    "Xin chào. Bạn sống ở đâu?"
+    "Xin chào. Bạn có sống ở Hà Nội không?"
    ],
    [
     "w",
@@ -13931,11 +14107,11 @@
    ],
    [
     "f",
-    "Bonjour. Tu habites où ?"
+    "Bonjour. Tu habites à Hanoï ?"
    ],
    [
     "z",
-    "Tôi sống ở Pa-ri. Bạn có sống ở Hà Nội không?"
+    "Tôi sống ở Hà Nội."
    ],
    [
     "w",
@@ -13943,11 +14119,11 @@
    ],
    [
     "f",
-    "J'habite à Paris. Tu habites à Hanoï ?"
+    "J'habite à Hanoï."
    ],
    [
     "z",
-    "Tôi sống ở Sài Gòn."
+    "Cô ấy sống ở đâu?"
    ],
    [
     "w",
@@ -13955,11 +14131,11 @@
    ],
    [
     "f",
-    "J'habite à Saïgon."
+    "Elle habite où ?"
    ],
    [
     "z",
-    "Họ cũng sống ở Sài Gòn."
+    "Cô ấy sống ở Sài Gòn."
    ],
    [
     "w",
@@ -13967,11 +14143,11 @@
    ],
    [
     "f",
-    "Ils habitent aussi à Saïgon."
+    "Elle habite à Saïgon."
    ],
    [
     "z",
-    "Chúng tôi đi Việt Nam rồi!"
+    "Bạn có đi Sài Gòn không?"
    ],
    [
     "w",
@@ -13979,15 +14155,27 @@
    ],
    [
     "f",
-    "Nous voilà partis au Vietnam !"
+    "Tu vas à Saïgon ?"
+   ],
+   [
+    "z",
+    "Chúng tôi đi Sài Gòn."
+   ],
+   [
+    "w",
+    3000
+   ],
+   [
+    "f",
+    "Nous allons à Saïgon."
    ],
    [
     "sec",
-    "Test"
+    "Test : pendant que Minh paie"
    ],
    [
     "f",
-    "Le test. Je dis une phrase en français, tu la dis en vietnamien."
+    "Minh se lève pour payer. Tu repasses dans ta tête tout ce que tu viens d'apprendre. Je dis une phrase en français, tu la dis en vietnamien."
    ],
    [
     "f",
@@ -14051,18 +14239,6 @@
    ],
    [
     "f",
-    "Vous habitez à Paris ?"
-   ],
-   [
-    "w",
-    5000
-   ],
-   [
-    "z",
-    "Các bạn có sống ở Pa-ri không?"
-   ],
-   [
-    "f",
     "Ils habitent aussi à Saïgon."
    ],
    [
@@ -14075,7 +14251,19 @@
    ],
    [
     "f",
-    "Il vient aussi."
+    "Il vient de France."
+   ],
+   [
+    "w",
+    4500
+   ],
+   [
+    "z",
+    "Anh ấy đến từ Pháp."
+   ],
+   [
+    "f",
+    "Il est parti."
    ],
    [
     "w",
@@ -14083,7 +14271,7 @@
    ],
    [
     "z",
-    "Anh ấy cũng đến."
+    "Anh ấy đi rồi."
    ],
    [
     "f",
@@ -14099,6 +14287,38 @@
    ],
    [
     "sec",
+    "Petite conversation : la scène entière"
+   ],
+   [
+    "f",
+    "Réécoute Minh et la serveuse, en vietnamien seulement. Hier, tu n'en aurais pas compris un mot."
+   ],
+   [
+    "z",
+    "Xin chào. Bạn có sống ở Hà Nội không?"
+   ],
+   [
+    "z",
+    "Tôi sống ở Hà Nội."
+   ],
+   [
+    "z",
+    "Cô ấy sống ở đâu?"
+   ],
+   [
+    "z",
+    "Cô ấy sống ở Sài Gòn."
+   ],
+   [
+    "z",
+    "Bạn có đi Sài Gòn không?"
+   ],
+   [
+    "z",
+    "Chúng tôi đi Sài Gòn."
+   ],
+   [
+    "sec",
     "Clôture"
    ],
    [
@@ -14107,7 +14327,31 @@
    ],
    [
     "f",
-    "Demain, la leçon suivante commencera par ces phrases."
+    "Minh revient. Ses yeux tombent sur la petite clé dorée, posée à côté de ta tasse. Il se fige."
+   ],
+   [
+    "f",
+    "Il regarde par-dessus ton épaule. À l'entrée du café, deux hommes en veste grise."
+   ],
+   [
+    "f",
+    "Minh attrape ton bras et murmure :"
+   ],
+   [
+    "z",
+    "Họ đến rồi!"
+   ],
+   [
+    "w",
+    2500
+   ],
+   [
+    "f",
+    "Ils sont là. Par la porte de derrière, vite. Sa moto est garée dans la ruelle."
+   ],
+   [
+    "f",
+    "La suite, dans l'épisode quatre. Il commencera par les phrases d'aujourd'hui."
    ],
    [
     "w",
