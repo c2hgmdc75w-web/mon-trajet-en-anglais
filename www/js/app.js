@@ -755,8 +755,15 @@ function tgtIsolated(word){ const m = TGT_ISOLATED[currentLang]; return (m && m[
 // parties (colonParts) et withColonPauses les dit séparément, avec 0,6 s entre elles
 // (demande d'Alexis, 29/11/2026). Vaut pour toutes les langues et toutes les leçons.
 const COLON_PAUSE = 600;
+function frAudioFor(src){
+  try{ const m = window.MT_FR_AUDIO && window.MT_FR_AUDIO[currentLang]; return (m && m[src]) || null; }catch(e){ return null; }
+}
 function S(text, lang, rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra){
   const src = text; // texte d'origine, avant les corrections de la voix (pour l'Atelier voix)
+  // Voix française enregistrée (essai ElevenLabs, www/audio/fr_audio.js) : la phrase entière
+  // est jouée depuis son fichier, sans corrections FR_VOICE ni découpage au deux-points.
+  const audio = (lang === 'fr') ? frAudioFor(src) : null;
+  if(audio) return Object.assign(S(text, 'fr-raw', rate, label, ringColor, ringIcon, pulse, frDisplay, enDisplay, extra), { lang: 'fr', src, audio });
   let colonParts = null;
   if(lang === 'fr' && /\s:\s+(?=\S)/.test(text)){
     colonParts = text.split(/\s+:\s+(?=\S)/).map((t, k, a)=> frVoice(k < a.length - 1 ? t.replace(/[,;]?\s*$/, '.') : t));
@@ -1849,6 +1856,7 @@ function lessonChainAfter(prog){
 function nativeItemFor(seg){
   if(seg.type !== 'speak') return { k:'w', ms: seg.ms };
   const it = { k:'s', text: seg.text, lang: seg.lang === 'fr' ? 'fr-FR' : L.tts, rate: seg.rate || 1 };
+  if(seg.audio) it.file = seg.audio; // fichier enregistré (le natif retombe sur la voix de l'iPhone s'il manque)
   if(seg.pitch) it.pitch = seg.pitch;   // voix plus aiguë ou plus grave (personnages d'une conversation)
   const vi = nativeVoiceIdx[seg.lang === 'fr' ? 'fr' : 'tgt'];
   it.voice = (typeof vi === 'number' && vi >= 0) ? vi : -1;
