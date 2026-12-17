@@ -46,10 +46,12 @@ for i in range(1,N+1):
                 tp=sum(1 for q in range(k,j) if top[q]<7)
                 c=dp[i-1,k]+((d-e)/(0.25+0.12*e))**2+8*tp
                 if c<dp[i,j]: dp[i,j]=c; bk[i,j]=k
+skipped=[]
 segs=[]; j=M
 for i in range(N,0,-1):
     k=bk[(i,j)]
     if toks[i-1]!='Top.': segs.append((toks[i-1],k,j))
+    elif k==j: skipped.append(i-1)
     j=k
 segs=segs[::-1]
 out=[]
@@ -60,3 +62,6 @@ json.dump(out,open('seg.json','w'),ensure_ascii=False)
 print('morceaux',M,'repères vus',sum(1 for s in top if s<7),'repères écrits',toks.count('Top.'),'coût',round(dp[N,M],1))
 for o in out:
     if o['sus']: print('SUSPECT',o['d'],o['exp'],o['t'][:60])
+for i in sorted(skipped):
+    prev=[t for t in toks[:i] if t!='Top.'][-1:] ; nxt=[t for t in toks[i+1:] if t!='Top.'][:1]
+    print('REPÈRE NON TROUVÉ entre', repr(prev[0][-35:] if prev else ''), 'et', repr(nxt[0][:35] if nxt else ''))
