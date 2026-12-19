@@ -151,7 +151,7 @@ La partie 3 (Oreille) est écrite par `oreille_tons.js` : ne pas la retoucher ic
 - *(silence 4,0 s)*
 - **VI** — Chúng tôi sống ở Pháp.
 - *(silence 4,0 s)*
-- **FR** — Et toi, pour de vrai ? Réponds pour toi. Tu habites où ?
+- **FR** — Maintenant, sors un instant de l'histoire. Cette question est pour toi, dans ta vraie vie. Tu habites où ? Réponds en vietnamien.
 - **VI** — Bạn sống ở đâu?
 - *(silence 5,5 s)*
 - **FR** — Par exemple, si tu habites en France :

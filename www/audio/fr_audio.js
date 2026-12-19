@@ -211,7 +211,6 @@ window.MT_FR_AUDIO = {
   "Et la question de Minh, avec où à la fin. Tu habites où ?": "audio/vi/fr_3_024.mp3",
   "Pour lui répondre, il te faut un nom de pays. La France.": "audio/vi/fr_3_025.mp3",
   "Nous habitons en France.": "audio/vi/fr_3_026.mp3",
-  "Et toi, pour de vrai ? Réponds pour toi. Tu habites où ?": "audio/vi/fr_3_027.mp3",
   "Par exemple, si tu habites en France :": "audio/vi/fr_3_028.mp3",
   "Ou à Paris :": "audio/vi/fr_3_029.mp3",
   "Tu poses la photo sur la table. Minh la regarde longtemps. La jeune femme à côté de ta grand-mère, c'est Lan. Sa grand-mère à lui.": "audio/vi/fr_3_030.mp3",
