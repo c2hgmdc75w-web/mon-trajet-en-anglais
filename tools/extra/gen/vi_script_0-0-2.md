@@ -43,7 +43,7 @@ La partie 3 (Oreille) est écrite par `oreille_tons.js` : ne pas la retoucher ic
 
 > Bruitage : terrasse de café au petit matin, cuillères contre les verres, le lac tout près.
 
-- **FR** — Ce matin, huit heures. Tu es au café du lac, comme Minh l'a demandé. La serveuse chantonne en essuyant les tables. Pendant que tu attends, entraîne ton oreille.
+- **FR** — Ce matin, huit heures. Tu es au café du lac, comme Minh l'a demandé. La serveuse chantonne en essuyant les tables.
 
 ## 3. Oreille — ≈ 1 min 20 s
 

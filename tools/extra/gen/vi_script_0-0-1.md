@@ -43,7 +43,7 @@ La partie 3 (Oreille) est écrite par `oreille_tons.js` : ne pas la retoucher ic
 
 > Bruitage : portière de taxi, moteur, radio vietnamienne en fond.
 
-- **FR** — Tu as pris un taxi jusqu'à l'adresse de Minh. Dans le taxi, la radio parle vietnamien. Profites-en pour entraîner ton oreille.
+- **FR** — Tu as pris un taxi jusqu'à l'adresse de Minh. Dans le taxi, la radio parle vietnamien.
 
 ## 3. Oreille — ≈ 1 min 40 s
 
