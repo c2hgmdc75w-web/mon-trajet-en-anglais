@@ -16,6 +16,7 @@ for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
   else if ((m = line.match(/^- \*\*FR\*\* — (.+)$/))) steps.push(['f', m[1].trim(), lineNo]);
   else if ((m = line.match(/^- \*\*VI\*\* — (.+?)\s*$/))) steps.push(['z', m[1].trim(), lineNo, '', curSec]);
   else if ((m = line.match(/^- \*\(silence ([\d,\.]+) s\)\*\s*$/))) steps.push(['w', Math.round(parseFloat(m[1].replace(',', '.')) * 1000), lineNo]);
+  else if (/^- \*\*SON\*\* — [a-z0-9_]+\s*$/.test(line)) { /* bruitage : rien à contrôler */ }
   else if (/^- /.test(line)) err.push(`ligne ${lineNo} : format non reconnu → ${line.slice(0, 70)}`);
   else if (/^## /.test(line)) err.push(`ligne ${lineNo} : titre de partie sans durée (« ## 3. Titre — ≈ 1 min 30 s »)`);
 }

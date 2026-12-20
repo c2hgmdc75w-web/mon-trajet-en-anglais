@@ -9,6 +9,7 @@ Règles d'écriture propres à l'histoire : aucun accord au masculin ou au fémi
 
 > Musique : générique court, quelques notes de monocorde vietnamien, cinq secondes.
 
+- **SON** — generique
 - **FR** — Le secret de Hanoï. Épisode un : arrivée à Hanoï.
 - **FR** — Dans cette histoire, le héros, c'est toi. Et pour avancer, tu vas devoir parler vietnamien.
 - **FR** — Quand tu entends du vietnamien, répète à voix haute pendant le silence.
@@ -16,17 +17,20 @@ Règles d'écriture propres à l'histoire : aucun accord au masculin ou au fémi
 
 > Bruitage : pluie contre une fenêtre.
 
+- **SON** — pluie
 - **FR** — Il y a trois semaines, ta grand-mère Hélène nous a quittés.
 - **FR** — Dans ses affaires, tu as trouvé une enveloppe. Dedans, une vieille photo, et une petite clé dorée.
 - **FR** — Sur la photo, Hélène a vingt ans. Elle rit, à côté d'une jeune femme vietnamienne, devant un café, au bord d'un lac.
 - **FR** — Au dos, une phrase en vietnamien, que tu ne comprends pas. Et un nom, Minh, avec une adresse à Hanoï.
 - **FR** — Tu as écrit à ce Minh. Sa réponse tient en une ligne : je viendrai vous chercher à l'aéroport.
 - **FR** — Alors ce matin, tu as pris l'avion.
+- **SON** — avion_decollage
 
 ## 2. Dans l'avion : venir, je — ≈ 2 min
 
 > Bruitage : moteurs d'avion, en fond.
 
+- **SON** — avion_cabine
 - **FR** — À côté de toi, une femme regarde la photo posée sur tes genoux. Elle sourit.
 - **FR** — Elle s'appelle Mai. Elle rentre chez elle, à Hanoï. Et elle décide de t'apprendre tes premiers mots.
 - **FR** — Premier mot : venir.
@@ -64,6 +68,7 @@ Règles d'écriture propres à l'histoire : aucun accord au masculin ou au fémi
 
 ## 3. Il, elle — ≈ 1 min 50 s
 
+- **SON** — chariot
 - **FR** — Un steward passe dans l'allée. Pour parler de lui, Mai dit : il.
 - **VI** — anh ấy
 - *(silence 2,5 s)*
@@ -224,6 +229,7 @@ Règles d'écriture propres à l'histoire : aucun accord au masculin ou au fémi
 
 > Bruitage : l'avion touche la piste, petite sonnerie de cabine.
 
+- **SON** — atterrissage
 - **FR** — L'avion se pose. Par le hublot, des rizières, puis la ville. Mai te serre le bras.
 - **FR** — Hanoï.
 - **VI** — Hà Nội
@@ -292,6 +298,7 @@ Règles d'écriture propres à l'histoire : aucun accord au masculin ou au fémi
 
 > Bruitage : hall d'aéroport, annonces, roulettes de valises.
 
+- **SON** — hall_aeroport
 - **FR** — Dans le hall, des dizaines de chauffeurs tiennent des pancartes. Aucune ne porte ton nom.
 - **FR** — Mai interroge un chauffeur pour toi. Écoute bien, et cherche la réponse : Minh est-il arrivé ?
 - **VI** — Anh ấy có đến không?
@@ -354,6 +361,7 @@ Règles d'écriture propres à l'histoire : aucun accord au masculin ou au fémi
 
 > Bruitage : foule, klaxons de scooters au loin. La musique monte doucement.
 
+- **SON** — rue_hanoi
 - **FR** — Mai t'embrasse et disparaît dans la foule. Tu restes là, avec ta valise. Minh ne vient pas.
 - **FR** — Soudain, une voix d'homme, tout bas, juste derrière toi.
 - **VI** — Bạn đến rồi.

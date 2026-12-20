@@ -1170,6 +1170,12 @@ function buildScriptSegments(lesson){
         if(!next || next[0] !== 'w') out.push(W(repMs(st[1]), `${part.title} — à toi`, SPK, 'repeat', true, lastFr, st[1], ex));
         return;
       }
+      if(kind === 'x'){
+        // Bruitage (www/audio/sfx.js) : joué entre deux phrases par le lecteur de fichiers ; ignoré si le fichier n'est pas livré.
+        const fx = window.MT_SFX && window.MT_SFX[st[1]];
+        if(fx) out.push(Object.assign(S('.', 'fr-raw', 1, part.title, CTX, 'headphones', false, lastFr, '', ex), { lang:'fr', src:null, audio: fx.file, estMs: fx.ms, sfx: st[1] }));
+        return;
+      }
       if(kind === 'w'){
         const mine = st[1] >= 2000;
         out.push(W(st[1], mine ? `${part.title} — à toi` : part.title, mine ? SPK : CTX, mine ? 'repeat' : 'headphones', mine, lastFr, '', ex));

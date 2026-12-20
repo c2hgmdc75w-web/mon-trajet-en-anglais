@@ -10618,6 +10618,10 @@
     "Titre et objectif"
    ],
    [
+    "x",
+    "generique"
+   ],
+   [
     "f",
     "Le secret de Hanoï. Épisode un : arrivée à Hanoï."
    ],
@@ -10632,6 +10636,10 @@
    [
     "f",
     "Quand je te demande de parler, essaie de répondre en vietnamien avant moi. Si tu ne sais pas, ce n'est pas grave : écoute, et répète."
+   ],
+   [
+    "x",
+    "pluie"
    ],
    [
     "f",
@@ -10658,8 +10666,16 @@
     "Alors ce matin, tu as pris l'avion."
    ],
    [
+    "x",
+    "avion_decollage"
+   ],
+   [
     "sec",
     "Dans l'avion : venir, je"
+   ],
+   [
+    "x",
+    "avion_cabine"
    ],
    [
     "f",
@@ -10800,6 +10816,10 @@
    [
     "sec",
     "Il, elle"
+   ],
+   [
+    "x",
+    "chariot"
    ],
    [
     "f",
@@ -11402,6 +11422,10 @@
     "Hanoï, nous voilà !"
    ],
    [
+    "x",
+    "atterrissage"
+   ],
+   [
     "f",
     "L'avion se pose. Par le hublot, des rizières, puis la ville. Mai te serre le bras."
    ],
@@ -11650,6 +11674,10 @@
     "Petite conversation : dans le hall des arrivées"
    ],
    [
+    "x",
+    "hall_aeroport"
+   ],
+   [
     "f",
     "Dans le hall, des dizaines de chauffeurs tiennent des pancartes. Aucune ne porte ton nom."
    ],
@@ -11860,6 +11888,10 @@
    [
     "f",
     "Bravo. Tu sais maintenant dire une dizaine de phrases en vietnamien."
+   ],
+   [
+    "x",
+    "rue_hanoi"
    ],
    [
     "f",
