@@ -33,7 +33,7 @@ const installMock = require('./mock.js');
               if (/<[a-z\/][^>]*>/i.test(s.text)) P(`${w} balise lue : ${s.text.slice(0, 80)}`);
               if (s.lang === 'fr' && ANY.test(s.text)) P(`${w} écriture étrangère lue par la voix française : ${s.text.slice(0, 80)}`);
               if (s.lang === 'tgt' && NONLATIN[code] && !NONLATIN[code].test(s.text)) P(`${w} voix native sans écriture native : ${s.text.slice(0, 80)}`);
-              if (s.lang === 'fr' && !/[A-Za-zÀ-ÿ0-9]/.test(s.text)) P(`${w} texte français sans lettre : ${JSON.stringify(s.text)}`);
+              if (s.lang === 'fr' && !s.sfx && !/[A-Za-zÀ-ÿ0-9]/.test(s.text)) P(`${w} texte français sans lettre : ${JSON.stringify(s.text)}`);
             }
             if (s.lang !== 'fr' && s.lang !== 'tgt') P(`${w} lang = ${s.lang}`);
             if (!(s.rate > 0 && s.rate <= 1.5)) P(`${w} rate = ${s.rate}`);
