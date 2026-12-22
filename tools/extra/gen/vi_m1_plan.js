@@ -4,6 +4,9 @@
 // référence (servent aux évaluations et aux rappels), toutes faites de mots déjà connus.
 // Élément : [français, vietnamien, remarque possible (facultative)].
 // Phrase  : [français, vietnamien, mot à mot « fr|vi · fr|vi · … »].
+// 22/12/2026 (version « histoire ») : les nombres, ancienne leçon 9, passent en leçon 5 ; les anciennes
+// leçons 5 à 8 deviennent 6 à 9. NE PAS LANCER vi_m1_apply.js ni syntheses_m1_apply.js tant que les
+// scripts vi_script_0-0-3 à 0-0-19 ne sont pas réécrits en épisodes (les anciens suivent l'ancien ordre).
 // Tons décrits par des images : haut et plat (ngang), monte (sắc), descend doucement, grave
 // (huyền), descend puis remonte (hỏi), monte en se cassant (ngã), lourd, tombe net (nặng).
 const A = "petit mot de l'action accomplie";
@@ -47,7 +50,17 @@ module.exports = [
      ['Tu prends une moto-taxi ?', 'Bạn có đi xe ôm không?', 'tu|Bạn · est-ce que|có · aller|đi · moto-taxi|xe ôm · ou pas|không'], ["Nous n'allons pas à Paris.", 'Chúng tôi không đi Pa-ri.', 'nous|Chúng tôi · ne pas|không · aller|đi · Paris|Pa-ri'],
      ["Je vais à l'hôtel en taxi.", 'Tôi đi tắc xi đến khách sạn.', 'je|Tôi · aller|đi · taxi|tắc xi · arriver|đến · hôtel|khách sạn'], ["Ils sont à l'hôtel.", 'Họ ở khách sạn.', 'ils|Họ · être à|ở · hôtel|khách sạn']] },
 
- { n: 5, title: 'Ma femme, mon ami',
+ { n: 5, title: 'Le numéro vingt-trois',
+   ear: "Les chiffres : ba, trois, haut et plat, contre bốn, quatre, qui monte ; hai, deux, contre năm, cinq.",
+   // Dans tout le module, ne jamais dire 15, 21, 25, 31, 35… : un et cinq y changent de forme (mốt, lăm).
+   elements: [['un', 'một'], ['deux', 'hai'], ['trois', 'ba'], ['quatre', 'bốn'], ['cinq', 'năm'], ['le numéro', 'số', 'avant le nombre, comme en français'], ['dizaine', 'mươi', 'vingt se dit deux dizaines']],
+   phrases: [['Je prends le bus numéro cinq.', 'Tôi đi xe buýt số năm.', 'je|Tôi · aller|đi · bus|xe buýt · numéro|số · cinq|năm'], ['Vingt-trois.', 'Hai mươi ba.', 'deux|Hai · dizaine|mươi · trois|ba'],
+     ['Où est le numéro vingt-trois ?', 'Số hai mươi ba ở đâu?', 'numéro|Số · deux|hai · dizaine|mươi · trois|ba · à|ở · où|đâu'], ['Elle habite au numéro quatre.', 'Cô ấy sống ở số bốn.', 'elle|Cô ấy · vivre|sống · à|ở · numéro|số · quatre|bốn'],
+     ['Le bus numéro un est arrivé !', 'Xe buýt số một đến rồi!', `bus|Xe buýt · numéro|số · un|một · arriver|đến · ${A}|rồi`], ['Trente.', 'Ba mươi.', 'trois|Ba · dizaine|mươi'],
+     ['Tu prends le bus numéro trois ?', 'Bạn có đi xe buýt số ba không?', 'tu|Bạn · est-ce que|có · aller|đi · bus|xe buýt · numéro|số · trois|ba · ou pas|không'], ["Ils sont à l'hôtel numéro deux.", 'Họ ở khách sạn số hai.', 'ils|Họ · être à|ở · hôtel|khách sạn · numéro|số · deux|hai'],
+     ["Le bus numéro cinq ne va pas à l'hôtel.", 'Xe buýt số năm không đến khách sạn.', 'bus|Xe buýt · numéro|số · cinq|năm · ne pas|không · arriver|đến · hôtel|khách sạn'], ['Quarante-deux.', 'Bốn mươi hai.', 'quatre|Bốn · dizaine|mươi · deux|hai']] },
+
+ { n: 6, title: 'Ma femme, mon ami',
    ear: "Ton lourd qui tombe net (vợ, đợi) contre ton grave qui descend doucement (chồng, rồi).",
    elements: [['épouse', 'vợ', 'ma femme se dit : femme, je'], ['mari', 'chồng'], ['ami', 'bạn', 'le même mot que tu'], ['attendre', 'đợi'], ['avec', 'với'], ['ensemble', 'cùng nhau']],
    phrases: [['Ma femme vient avec moi.', 'Vợ tôi đi với tôi.', 'épouse|Vợ · je|tôi · aller|đi · avec|với · moi|tôi'], ['Mon ami nous attend.', 'Bạn tôi đợi chúng tôi.', 'ami|Bạn · je|tôi · attendre|đợi · nous|chúng tôi'],
@@ -56,16 +69,16 @@ module.exports = [
      ['Nous y allons ensemble.', 'Chúng tôi đi cùng nhau.', 'nous|Chúng tôi · aller|đi · ensemble|cùng nhau'], ['Je vais à Hanoï avec mon mari.', 'Tôi đi Hà Nội với chồng tôi.', 'je|Tôi · aller|đi · Hanoï|Hà Nội · avec|với · mari|chồng · je|tôi'],
      ['Vous attendez un taxi ?', 'Các bạn có đợi tắc xi không?', 'vous|Các bạn · est-ce que|có · attendre|đợi · taxi|tắc xi · ou pas|không'], ['Mon ami prend aussi le bus.', 'Bạn tôi cũng đi xe buýt.', 'ami|Bạn · je|tôi · aussi|cũng · aller|đi · bus|xe buýt']] },
 
- { n: 6, title: 'Du thé ou du café ?',
+ { n: 7, title: 'Du thé ou du café ?',
    ear: "Ton grave qui descend doucement (trà) contre ton qui monte (muốn) : lequel monte ?",
-   elements: [['vouloir', 'muốn'], ['le thé', 'trà'], ['boire', 'uống'], ["l'eau", 'nước'], ['merci', 'cảm ơn'], ['le café', 'cà phê', 'un mot venu du français']],
+   elements: [['vouloir', 'muốn'], ['le thé', 'trà'], ['boire', 'uống'], ["l'eau", 'nước'], ['merci', 'cảm ơn'], ['le café', 'cà phê', 'un mot venu du français'], ['verre, tasse', 'cốc', 'entre le nombre et la boisson, on dit le verre']],
    phrases: [['Je veux du thé.', 'Tôi muốn uống trà.', 'je|Tôi · vouloir|muốn · boire|uống · thé|trà'], ["Tu veux de l'eau ?", 'Bạn có muốn uống nước không?', 'tu|Bạn · est-ce que|có · vouloir|muốn · boire|uống · eau|nước · ou pas|không'],
-     ['Oui, merci.', 'Có, cảm ơn.', 'oui|Có · merci|cảm ơn'], ['Je bois du thé.', 'Tôi uống trà.', 'je|Tôi · boire|uống · thé|trà'], ['Elle ne boit pas de café.', 'Cô ấy không uống cà phê.', 'elle|Cô ấy · ne pas|không · boire|uống · café|cà phê'],
+     ['Oui, merci.', 'Có, cảm ơn.', 'oui|Có · merci|cảm ơn'], ['Je voudrais un verre de thé.', 'Tôi muốn một cốc trà.', 'je|Tôi · vouloir|muốn · un|một · verre|cốc · thé|trà'], ['Elle ne boit pas de café.', 'Cô ấy không uống cà phê.', 'elle|Cô ấy · ne pas|không · boire|uống · café|cà phê'],
      ['Vous buvez du thé ?', 'Các bạn có uống trà không?', 'vous|Các bạn · est-ce que|có · boire|uống · thé|trà · ou pas|không'], ["Je ne veux pas d'eau, merci.", 'Tôi không muốn uống nước, cảm ơn.', 'je|Tôi · ne pas|không · vouloir|muốn · boire|uống · eau|nước · merci|cảm ơn'],
-     ['Mon ami veut un café.', 'Bạn tôi muốn uống cà phê.', 'ami|Bạn · je|tôi · vouloir|muốn · boire|uống · café|cà phê'], ['Nous buvons aussi du café.', 'Chúng tôi cũng uống cà phê.', 'nous|Chúng tôi · aussi|cũng · boire|uống · café|cà phê'],
-     ['Ma femme veut du thé.', 'Vợ tôi muốn uống trà.', 'épouse|Vợ · je|tôi · vouloir|muốn · boire|uống · thé|trà']] },
+     ['Deux cafés.', 'Hai cốc cà phê.', 'deux|Hai · verre|cốc · café|cà phê'], ['Nous buvons aussi du café.', 'Chúng tôi cũng uống cà phê.', 'nous|Chúng tôi · aussi|cũng · boire|uống · café|cà phê'],
+     ["Trois verres d'eau.", 'Ba cốc nước.', 'trois|Ba · verre|cốc · eau|nước']] },
 
- { n: 7, title: "C'est bon, c'est cher",
+ { n: 8, title: "C'est bon, c'est cher",
    ear: "Ton qui monte (rất, đắt) contre ton haut et plat (ngon) : lequel reste plat ?",
    elements: [['très', 'rất', 'devant le mot ; pas de verbe être'], ['bon, délicieux', 'ngon'], ['cher', 'đắt'], ['bien, bon', 'tốt'], ['grand', 'lớn'], ['fatigué', 'mệt']],
    phrases: [['Le thé est très bon.', 'Trà rất ngon.', 'thé|Trà · très|rất · bon|ngon'], ['Le café est cher.', 'Cà phê rất đắt.', 'café|Cà phê · très|rất · cher|đắt'], ["L'hôtel est très bien.", 'Khách sạn rất tốt.', 'hôtel|Khách sạn · très|rất · bien|tốt'],
@@ -73,23 +86,15 @@ module.exports = [
      ["Le taxi n'est pas cher.", 'Tắc xi không đắt.', 'taxi|Tắc xi · ne pas|không · cher|đắt'], ['Je ne suis pas fatigué.', 'Tôi không mệt.', 'je|Tôi · ne pas|không · fatigué|mệt'],
      ['Le bus, c\'est bien ?', 'Xe buýt có tốt không?', 'bus|Xe buýt · est-ce que|có · bien|tốt · ou pas|không'], ["L'hôtel n'est pas grand.", 'Khách sạn không lớn.', 'hôtel|Khách sạn · ne pas|không · grand|lớn']] },
 
- { n: 8, title: 'Acheter du thé',
+ { n: 9, title: 'Acheter du thé',
    ear: "Acheter (mua, haut et plat) contre vendre (bán, qui monte) : seul le ton change.",
    elements: [['acheter', 'mua'], ['vendre', 'bán'], ['madame, grande sœur', 'chị', 'pour parler à une femme un peu plus âgée, par exemple la marchande'],
      ["combien d'argent", 'bao nhiêu tiền'], ['dix', 'mười'], ['mille', 'nghìn', 'les prix se comptent en milliers']],
    phrases: [['Vous vendez du thé ?', 'Chị có bán trà không?', 'madame|Chị · est-ce que|có · vendre|bán · thé|trà · ou pas|không'], ['Je veux acheter du thé.', 'Tôi muốn mua trà.', 'je|Tôi · vouloir|muốn · acheter|mua · thé|trà'],
      ["C'est combien ?", 'Bao nhiêu tiền?', "combien d'argent|Bao nhiêu tiền"], ['Dix mille.', 'Mười nghìn.', 'dix|Mười · mille|nghìn'], ["Le thé, c'est combien ?", 'Trà bao nhiêu tiền?', "thé|Trà · combien d'argent|bao nhiêu tiền"],
-     ['Je veux acheter du café.', 'Tôi muốn mua cà phê.', 'je|Tôi · vouloir|muốn · acheter|mua · café|cà phê'], ["Il ne vend pas d'eau.", 'Anh ấy không bán nước.', 'il|Anh ấy · ne pas|không · vendre|bán · eau|nước'],
-     ['Je veux aller à Hanoï.', 'Tôi muốn đi Hà Nội.', 'je|Tôi · vouloir|muốn · aller|đi · Hanoï|Hà Nội'], ['Tu veux boire du thé ?', 'Bạn có muốn uống trà không?', 'tu|Bạn · est-ce que|có · vouloir|muốn · boire|uống · thé|trà · ou pas|không'],
+     ["Un verre de thé, c'est combien ?", 'Một cốc trà bao nhiêu tiền?', "un|Một · verre|cốc · thé|trà · combien d'argent|bao nhiêu tiền"], ["Il ne vend pas d'eau.", 'Anh ấy không bán nước.', 'il|Anh ấy · ne pas|không · vendre|bán · eau|nước'],
+     ['Vingt-trois mille.', 'Hai mươi ba nghìn.', 'deux|Hai · dizaine|mươi · trois|ba · mille|nghìn'], ["Quarante mille, c'est très cher.", 'Bốn mươi nghìn rất đắt.', 'quatre|Bốn · dizaine|mươi · mille|nghìn · très|rất · cher|đắt'],
      ["Dix mille, ce n'est pas cher.", 'Mười nghìn không đắt.', 'dix|Mười · mille|nghìn · ne pas|không · cher|đắt']] },
-
- { n: 9, title: 'Compter les verres',
-   ear: "Les chiffres : ba, trois, haut et plat, contre bốn, quatre, qui monte ; hai, deux, contre năm, cinq.",
-   elements: [['un', 'một'], ['deux', 'hai'], ['trois', 'ba'], ['quatre', 'bốn'], ['cinq', 'năm'], ['verre, tasse', 'cốc', 'entre le nombre et la boisson, on dit le verre'], ['dizaine', 'mươi', 'trente se dit trois dizaines']],
-   phrases: [['Je voudrais un verre de thé.', 'Tôi muốn một cốc trà.', 'je|Tôi · vouloir|muốn · un|một · verre|cốc · thé|trà'], ['Deux cafés.', 'Hai cốc cà phê.', 'deux|Hai · verre|cốc · café|cà phê'], ["Trois verres d'eau.", 'Ba cốc nước.', 'trois|Ba · verre|cốc · eau|nước'],
-     ['Trente mille.', 'Ba mươi nghìn.', 'trois|Ba · dizaine|mươi · mille|nghìn'], ['Cinq mille.', 'Năm nghìn.', 'cinq|Năm · mille|nghìn'], ["Un thé, c'est combien ?", 'Một cốc trà bao nhiêu tiền?', "un|Một · verre|cốc · thé|trà · combien d'argent|bao nhiêu tiền"],
-     ['Je veux deux verres de thé.', 'Tôi muốn hai cốc trà.', 'je|Tôi · vouloir|muốn · deux|hai · verre|cốc · thé|trà'], ["Quarante mille, c'est très cher.", 'Bốn mươi nghìn rất đắt.', 'quatre|Bốn · dizaine|mươi · mille|nghìn · très|rất · cher|đắt'],
-     ['Nous voulons trois cafés.', 'Chúng tôi muốn ba cốc cà phê.', 'nous|Chúng tôi · vouloir|muốn · trois|ba · verre|cốc · café|cà phê'], ['Vingt mille.', 'Hai mươi nghìn.', 'deux|Hai · dizaine|mươi · mille|nghìn']] },
 
  { n: 10, title: 'Chez la marchande de thé',
    ear: "Révision des tons avec des mots connus : trà, ngon, đắt, mệt.",
