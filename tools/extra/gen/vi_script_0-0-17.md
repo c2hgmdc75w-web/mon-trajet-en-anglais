@@ -1,37 +1,38 @@
-# Script de la leçon 18 de vietnamien — « Chercher un appartement »
+# Script de la leçon 18 de vietnamien — « Le secret de Hanoï », épisode 18 : « Chercher un appartement »
 
-Même modèle que la leçon 18 de chinois : **FR** = voix française, **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par vi_m1_expand.js depuis vi_src_18.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
 
+## 1. Titre et objectif — ≈ 0 min 10 s
 
-## 1. Titre et objectif — ≈ 0 min 20 s
+- **FR** — Le secret de Hanoï. Épisode dix-huit : chercher un appartement.
+- **FR** — Aujourd'hui, tu vas visiter une maison, et dire si elle te plaît. Compte bien les portes.
 
-- **FR** — Leçon 18. Chercher un appartement.
-- **FR** — Aujourd'hui, tu vas chercher un logement, dire ce qui te plaît, et dire à qui c'est : ma chambre, notre maison.
+## 2. Rappel : précédemment — ≈ 1 min 30 s
 
-## 2. Rappel — ≈ 2 min
-
-- **FR** — On commence par quelques phrases que tu connais. Dis-les en vietnamien avant moi.
-- **FR** — C'est combien, ça ?
+- **FR** — Précédemment. Chez l'antiquaire, il fallait choisir la bonne boîte. Parle avant moi.
+- **FR** — Tu avais montré les deux : et celui-là ?
 - *(silence 4,0 s)*
-- **VI** — Cái này bao nhiêu tiền?
-- *(silence 3,0 s)*
-- **FR** — Et celui-là ?
-- *(silence 3,0 s)*
 - **VI** — Còn cái kia?
-- *(silence 3,0 s)*
-- **FR** — Qu'est-ce que c'est ?
-- *(silence 3,5 s)*
-- **VI** — Đây là cái gì?
-- *(silence 3,0 s)*
-- **FR** — Tu manges une soupe ?
+- *(silence 2,5 s)*
+- **FR** — Sur la bonne boîte, un fruit : c'est une mangue.
 - *(silence 4,0 s)*
+- **VI** — Đây là xoài.
+- *(silence 2,5 s)*
+- **FR** — L'homme en gris, lui, s'est trompé : non, pas celui-là.
+- *(silence 4,0 s)*
+- **VI** — Không phải cái kia.
+- *(silence 3,0 s)*
+- **FR** — La marchande de soupe avait demandé : tu manges une soupe ?
+- *(silence 4,5 s)*
 - **VI** — Bạn có ăn phở không?
-- *(silence 3,0 s)*
-- **FR** — C'est mon ami.
-- *(silence 4,0 s)*
-- **VI** — Đây là bạn tôi.
-- *(silence 3,0 s)*
-- **FR** — Très bien.
+- *(silence 3,5 s)*
+- **FR** — Et devant les touristes, Paul s'agaçait : je ne suis pas étudiant.
+- *(silence 5,0 s)*
+- **VI** — Tôi không phải là sinh viên.
+- *(silence 3,5 s)*
+- **FR** — Tu y es. Le vingt-trois. Une maison étroite, jaune, avec des volets clos. Sur la grille, une pancarte : à louer.
+- **FR** — Depuis trois semaines, plus personne ne paie pour la garder fermée. Le cousin de Minh n'a pas perdu de temps. Une cloche sonne au bout de la rue.
 
 ## 3. Oreille — ≈ 1 min 20 s
 
@@ -78,236 +79,245 @@ Même modèle que la leçon 18 de chinois : **FR** = voix française, **VI** = v
 - **FR** — Elle monte.
 - **FR** — Très bien.
 
-## 4. Chercher un logement — ≈ 2 min 20 s
+## 4. Nous cherchons — ≈ 2 min
 
-- **FR** — Chercher. La voix descend doucement.
+- **FR** — Sous la pancarte, une femme en tailleur consulte son téléphone. L'agente. Minh te glisse le plan à l'oreille : vous voulez louer, pour habiter à deux. Chercher. La voix descend.
 - **VI** — tìm
 - *(silence 2,5 s)*
 - **VI** — tìm
 - *(silence 2,5 s)*
-- **FR** — La maison, le logement. Tu connais ce mot : c'est le même que dans les toilettes.
+- **FR** — Et la maison, le logement :
 - **VI** — nhà
 - *(silence 2,5 s)*
 - **VI** — nhà
 - *(silence 2,5 s)*
 - **FR** — Nous cherchons un logement.
 - **VI** — Chúng tôi tìm nhà.
-- *(silence 3,5 s)*
+- *(silence 3,0 s)*
+- **FR** — L'agente range son téléphone. Tu cherches quoi ?
+- **VI** — Bạn tìm gì?
+- *(silence 2,5 s)*
+- **FR** — À toi. Nous cherchons un logement.
+- *(silence 4,0 s)*
 - **VI** — Chúng tôi tìm nhà.
+- *(silence 3,0 s)*
+- **FR** — Pour dire à qui est une chose, on peut ajouter un petit mot : de.
+- **VI** — của
+- *(silence 2,5 s)*
+- **VI** — của
+- *(silence 2,5 s)*
+- **FR** — Minh invente une raison. Notre maison n'est pas grande.
+- **VI** — Nhà của chúng tôi không lớn.
 - *(silence 3,5 s)*
+- **FR** — Traduction mot à mot.
+- **FR** — maison
+- **VI** — nhà
+- **FR** — de
+- **VI** — của
+- **FR** — nous
+- **VI** — chúng tôi
+- **FR** — ne pas
+- **VI** — không
+- **FR** — grand
+- **VI** — lớn
 - **FR** — Tu cherches quoi ?
-- **VI** — Bạn tìm gì?
-- *(silence 3,0 s)*
-- **VI** — Bạn tìm gì?
-- *(silence 3,0 s)*
-- **FR** — À toi. Je cherche un hôtel.
 - *(silence 4,0 s)*
-- **VI** — Tôi tìm khách sạn.
-- *(silence 3,0 s)*
-- **FR** — Ils cherchent la gare.
+- **VI** — Bạn tìm gì?
+- *(silence 2,5 s)*
+- **FR** — Appuie Minh. Notre maison n'est pas grande.
+- *(silence 5,0 s)*
+- **VI** — Nhà của chúng tôi không lớn.
+- *(silence 3,5 s)*
+
+## 5. La visite — ≈ 2 min 20 s
+
+- **FR** — Elle ouvre. Ça sent le bois, et le thé froid. Sous les draps blancs, des meubles attendent. La chambre, la pièce. La voix descend.
+- **VI** — phòng
+- *(silence 2,5 s)*
+- **VI** — phòng
+- *(silence 2,5 s)*
+- **FR** — Dans la première, on touche les deux murs en tendant les bras. Petit. La voix descend, puis remonte.
+- **VI** — nhỏ
+- *(silence 2,5 s)*
+- **VI** — nhỏ
+- *(silence 2,5 s)*
+- **FR** — La chambre est petite.
+- **VI** — Phòng rất nhỏ.
+- *(silence 2,5 s)*
+- **FR** — L'agente préfère un autre mot. Confortable.
+- **VI** — thoải mái
+- *(silence 2,5 s)*
+- **VI** — thoải mái
+- *(silence 2,5 s)*
+- **FR** — Cette chambre est confortable.
+- **VI** — Phòng này rất thoải mái.
+- *(silence 3,5 s)*
+- **FR** — À toi. La chambre est petite.
 - *(silence 4,0 s)*
-- **VI** — Họ tìm ga.
-- *(silence 3,0 s)*
-- **FR** — Ma femme cherche un plan.
+- **VI** — Phòng rất nhỏ.
+- *(silence 2,5 s)*
+- **FR** — Fais plaisir à l'agente. Cette chambre est confortable.
 - *(silence 4,5 s)*
-- **VI** — Vợ tôi tìm bản đồ.
-- *(silence 3,0 s)*
-
-## 5. Aimer, plaire — ≈ 2 min 20 s
-
+- **VI** — Phòng này rất thoải mái.
+- *(silence 3,5 s)*
 - **FR** — Aimer, plaire. La voix monte.
 - **VI** — thích
 - *(silence 2,5 s)*
 - **VI** — thích
 - *(silence 2,5 s)*
-- **FR** — J'aime beaucoup Hanoï. Mot à mot : je, très, aimer, Hanoï.
-- **VI** — Tôi rất thích Hà Nội.
-- *(silence 3,5 s)*
-- **VI** — Tôi rất thích Hà Nội.
-- *(silence 3,5 s)*
 - **FR** — Ça te plaît, cette maison ?
 - **VI** — Bạn có thích cái nhà này không?
-- *(silence 4,5 s)*
-- **VI** — Bạn có thích cái nhà này không?
-- *(silence 4,5 s)*
-- **FR** — Traduction mot à mot.
-- **FR** — tu
-- **VI** — bạn
-- **FR** — est-ce que
-- **VI** — có
-- **FR** — aimer
-- **VI** — thích
-- **FR** — chose
-- **VI** — cái
-- **FR** — maison
-- **VI** — nhà
-- **FR** — ce
-- **VI** — này
-- **FR** — ou pas
-- **VI** — không
+- *(silence 4,0 s)*
 - **FR** — Oui, elle me plaît beaucoup.
 - **VI** — Tôi rất thích.
-- *(silence 3,0 s)*
-- **FR** — À toi. Elle n'aime pas le café.
-- *(silence 4,5 s)*
-- **VI** — Cô ấy không thích cà phê.
-- *(silence 3,0 s)*
-- **FR** — J'aime les mangues.
-- *(silence 4,0 s)*
-- **VI** — Tôi thích xoài.
-- *(silence 3,0 s)*
-- **FR** — Tu aimes la bière ?
-- *(silence 4,0 s)*
-- **VI** — Bạn có thích bia không?
-- *(silence 3,0 s)*
-
-## 6. La chambre, petite, grande — ≈ 2 min 40 s
-
-- **FR** — La chambre, la pièce. La voix descend doucement.
-- **VI** — phòng
 - *(silence 2,5 s)*
-- **VI** — phòng
-- *(silence 2,5 s)*
-- **FR** — Petit. La voix descend bas, puis remonte à peine.
-- **VI** — nhỏ
-- *(silence 2,5 s)*
-- **VI** — nhỏ
-- *(silence 2,5 s)*
-- **FR** — Grand. La voix monte.
-- **VI** — lớn
-- *(silence 2,5 s)*
-- **VI** — lớn
-- *(silence 2,5 s)*
-- **FR** — La chambre est petite.
-- **VI** — Phòng rất nhỏ.
-- *(silence 3,0 s)*
-- **VI** — Phòng rất nhỏ.
-- *(silence 3,0 s)*
-- **FR** — Confortable.
-- **VI** — thoải mái
-- *(silence 2,5 s)*
-- **VI** — thoải mái
-- *(silence 2,5 s)*
-- **FR** — Cette chambre est confortable. Mot à mot : chambre, ce, très, confortable.
-- **VI** — Phòng này rất thoải mái.
+- **FR** — Sortons un instant de l'histoire. Parlons de toi. Le Vietnam, ça te plaît ?
+- **VI** — Bạn có thích Việt Nam không?
 - *(silence 3,5 s)*
-- **VI** — Phòng này rất thoải mái.
-- *(silence 3,5 s)*
-- **FR** — Pour dire à qui c'est, on ajoute : de. Ma chambre, c'est : chambre, de, moi.
-- **VI** — của
+- *(silence 3,0 s)*
+- **FR** — Par exemple : oui, beaucoup.
+- **VI** — Tôi rất thích.
 - *(silence 2,5 s)*
-- **VI** — của
-- *(silence 2,5 s)*
-- **FR** — Voici ma chambre.
-- **VI** — Đây là phòng của tôi.
-- *(silence 3,5 s)*
-- **VI** — Đây là phòng của tôi.
-- *(silence 3,5 s)*
-- **FR** — À toi. Notre maison n'est pas grande.
-- *(silence 5,0 s)*
-- **VI** — Nhà của chúng tôi không lớn.
-- *(silence 3,0 s)*
-- **FR** — L'hôtel est très grand.
-- *(silence 4,0 s)*
-- **VI** — Khách sạn rất lớn.
-- *(silence 3,0 s)*
-- **FR** — Le parc est trop grand !
-- *(silence 4,0 s)*
-- **VI** — Công viên lớn quá!
-- *(silence 3,0 s)*
-- **FR** — La chambre n'est pas trop petite.
-- *(silence 4,5 s)*
-- **VI** — Phòng không nhỏ lắm.
-- *(silence 3,0 s)*
-
-## 7. On mélange — ≈ 2 min
-
-- **FR** — Maintenant, on mélange tout.
-- **FR** — Nous cherchons un logement près d'ici.
-- *(silence 5,0 s)*
-- **VI** — Chúng tôi tìm nhà gần đây.
-- *(silence 3,0 s)*
-- **FR** — Cette maison est très belle.
-- *(silence 4,0 s)*
-- **VI** — Nhà này rất đẹp.
-- *(silence 3,0 s)*
-- **FR** — Et celle-là ?
-- *(silence 3,0 s)*
-- **VI** — Còn cái kia?
-- *(silence 3,0 s)*
-- **FR** — La chambre est trop petite !
-- *(silence 4,0 s)*
-- **VI** — Phòng nhỏ quá!
-- *(silence 3,0 s)*
-- **FR** — Voici ma chambre. Elle est confortable.
-- *(silence 5,0 s)*
-- **VI** — Đây là phòng của tôi. Rất thoải mái.
-- *(silence 3,0 s)*
-- **FR** — J'aime beaucoup Hanoï.
-- *(silence 4,0 s)*
+- **FR** — Ou bien : j'aime beaucoup Hanoï.
 - **VI** — Tôi rất thích Hà Nội.
-- *(silence 3,0 s)*
-- **FR** — Très bien. Tu fais déjà tes propres phrases.
+- *(silence 3,5 s)*
 
-## 8. Petite conversation — ≈ 1 min 20 s
+## 6. Trois ou quatre ? — ≈ 1 min 10 s
 
-- **FR** — Écoute cette petite conversation pendant une visite. Tu connais déjà tous les mots.
-- **VI** — Bạn có thích cái nhà này không?
-- **VI** — Tôi rất thích. Đây là phòng gì?
-- **VI** — Đây là phòng của tôi. Phòng hơi nhỏ.
-- **VI** — Không nhỏ lắm. Rất thoải mái.
-- **VI** — Cảm ơn bạn.
+- **FR** — Retour dans la maison jaune. L'agente récite sa fiche.
+- **VI** — Nhà này có ba phòng.
 - *(silence 2,0 s)*
-- **FR** — Encore une fois, et dis le sens en français pendant le silence.
-- **VI** — Bạn có thích cái nhà này không?
+- *(silence 2,0 s)*
+- **FR** — Tu as compris ? Cette maison a trois pièces. Trois. Mais toi, dans le couloir, tu as compté les portes.
+- **FR** — Combien ? Compte-les à voix haute, jusqu'à quatre.
+- *(silence 4,0 s)*
+- **VI** — một, hai, ba, bốn
 - *(silence 3,0 s)*
+- **FR** — La quatrième est au fond, derrière un rideau. Peinte de la même couleur que le mur. L'agente ne l'a jamais vue. Aucune de ses clés ne l'ouvre.
+- **FR** — Minh la supplie d'aller chercher un café. Elle fait la grimace. Il insiste, elle cède, et sort.
+- **FR** — Minh ricane. Dis-le comme lui : elle n'aime pas le café.
+- *(silence 5,0 s)*
+- **VI** — Cô ấy không thích cà phê.
+- *(silence 3,5 s)*
+- **FR** — Tu sors la petite clé dorée. Elle entre dans la serrure. Elle tourne.
+
+## 7. On mélange : c'est toi l'agente — ≈ 1 min 50 s
+
+- **FR** — On inverse les rôles. Tailleur, dossier sous le bras. Tu dois louer cette maison avant midi : réponds en vietnamien.
+- **FR** — Le premier visiteur a six enfants. Avoue-le : pas trop.
+- **VI** — Nhà này có lớn không?
+- *(silence 4,5 s)*
+- **VI** — Nhà này không lớn lắm.
+- *(silence 3,5 s)*
+- **FR** — La deuxième se cogne aux murs. Trouve un mot plus flatteur : confortable.
+- **VI** — Phòng này có nhỏ không?
+- *(silence 4,5 s)*
+- **VI** — Phòng này rất thoải mái.
+- *(silence 3,5 s)*
+- **FR** — Redeviens toi. Je dis une phrase en français, tu la dis en vietnamien.
 - **FR** — Ça te plaît, cette maison ?
-- **VI** — Tôi rất thích. Đây là phòng gì?
-- *(silence 3,0 s)*
-- **FR** — Elle me plaît beaucoup. C'est quelle pièce ?
-- **VI** — Đây là phòng của tôi. Phòng hơi nhỏ.
-- *(silence 3,0 s)*
-- **FR** — C'est ma chambre. La chambre est un peu petite.
-- **VI** — Không nhỏ lắm. Rất thoải mái.
-- *(silence 3,0 s)*
-- **FR** — Elle n'est pas trop petite. Elle est très confortable.
-- **VI** — Cảm ơn bạn.
-- *(silence 3,0 s)*
-- **FR** — Merci.
-
-## 9. Test — ≈ 1 min 40 s
-
-- **FR** — Le test. Je dis une phrase en français, tu la dis en vietnamien.
+- *(silence 5,5 s)*
+- **VI** — Bạn có thích cái nhà này không?
+- *(silence 4,0 s)*
+- **FR** — Oui, elle me plaît beaucoup.
+- *(silence 4,0 s)*
+- **VI** — Tôi rất thích.
+- *(silence 2,5 s)*
 - **FR** — Nous cherchons un logement.
 - *(silence 4,0 s)*
 - **VI** — Chúng tôi tìm nhà.
-- **FR** — Ça te plaît, cette maison ?
-- *(silence 5,0 s)*
-- **VI** — Bạn có thích cái nhà này không?
-- **FR** — Oui, elle me plaît beaucoup.
-- *(silence 3,5 s)*
-- **VI** — Tôi rất thích.
+- *(silence 3,0 s)*
 - **FR** — Voici ma chambre.
-- *(silence 4,0 s)*
+- *(silence 4,5 s)*
 - **VI** — Đây là phòng của tôi.
-- **FR** — La chambre est petite.
 - *(silence 3,5 s)*
+- **FR** — J'aime beaucoup Hanoï.
+- *(silence 4,5 s)*
+- **VI** — Tôi rất thích Hà Nội.
+- *(silence 3,5 s)*
+- **FR** — Très bien.
+
+## 8. Petite conversation : l'agente et Minh — ≈ 1 min 40 s
+
+- **FR** — Avant d'ouvrir cette porte, revenons quelques minutes en arrière, dans le couloir. L'agente et Minh discutent. Ta mission : sont-ils d'accord sur la taille des pièces ?
+- **VI** — Xin chào. Các bạn tìm gì?
+- **VI** — Chúng tôi tìm nhà.
+- **VI** — Nhà này có ba phòng. Phòng rất lớn.
+- **VI** — Phòng này rất nhỏ!
+- **VI** — Phòng nhỏ rất thoải mái. Bạn có thích không?
+- **VI** — Tôi rất thích.
+- *(silence 2,0 s)*
+- **FR** — Alors ? Pour elle, c'est immense. Pour Minh, c'est minuscule. Et pour finir, il fait semblant d'adorer.
+- **FR** — Réécoute, et dis le sens en français pendant le silence.
+- **VI** — Xin chào. Các bạn tìm gì?
+- *(silence 3,0 s)*
+- **FR** — Bonjour. Vous cherchez quoi ?
+- **VI** — Chúng tôi tìm nhà.
+- *(silence 3,0 s)*
+- **FR** — Nous cherchons un logement.
+- **VI** — Nhà này có ba phòng. Phòng rất lớn.
+- *(silence 3,0 s)*
+- **FR** — Cette maison a trois pièces. Les pièces sont très grandes.
+- **VI** — Phòng này rất nhỏ!
+- *(silence 3,0 s)*
+- **FR** — Cette pièce est toute petite !
+- **VI** — Phòng nhỏ rất thoải mái. Bạn có thích không?
+- *(silence 3,0 s)*
+- **FR** — Une petite pièce, c'est très confortable. Ça te plaît ?
+- **VI** — Tôi rất thích.
+- *(silence 3,0 s)*
+- **FR** — Oui, ça me plaît beaucoup.
+
+## 9. Test : la main sur la poignée — ≈ 1 min 30 s
+
+- **FR** — Tu hésites. Derrière cette porte, personne n'est entré depuis des années. Prends une minute. Je dis le français, tu dis le vietnamien.
+- **FR** — Nous cherchons un logement.
+- *(silence 4,0 s)*
+- **VI** — Chúng tôi tìm nhà.
+- **FR** — Tu cherches quoi ?
+- *(silence 4,0 s)*
+- **VI** — Bạn tìm gì?
+- **FR** — Ça te plaît, cette maison ?
+- *(silence 5,5 s)*
+- **VI** — Bạn có thích cái nhà này không?
+- **FR** — La chambre est petite.
+- *(silence 4,0 s)*
 - **VI** — Phòng rất nhỏ.
 - **FR** — Cette chambre est confortable.
 - *(silence 4,5 s)*
 - **VI** — Phòng này rất thoải mái.
-- **FR** — Tu cherches quoi ?
-- *(silence 3,5 s)*
-- **VI** — Bạn tìm gì?
-- **FR** — C'est trop épicé !
-- *(silence 3,5 s)*
-- **VI** — Cay quá!
-- **FR** — Je veux acheter des mangues.
+- **FR** — Voici ma chambre.
 - *(silence 4,5 s)*
-- **VI** — Tôi muốn mua xoài.
+- **VI** — Đây là phòng của tôi.
+- **FR** — Notre maison n'est pas grande.
+- *(silence 5,0 s)*
+- **VI** — Nhà của chúng tôi không lớn.
+- **FR** — C'est combien, ça ?
+- *(silence 4,5 s)*
+- **VI** — Cái này bao nhiêu tiền?
+- **FR** — Je veux manger un pain.
+- *(silence 4,5 s)*
+- **VI** — Tôi muốn ăn bánh mì.
 
-## 10. Clôture — ≈ 0 min 20 s
+## 10. Petite conversation : la scène entière — ≈ 0 min 20 s
 
-- **FR** — Bravo. Tu sais maintenant chercher un logement, dire ce qui te plaît, et dire à qui c'est.
-- **FR** — Demain, la leçon suivante commencera par ces phrases.
+- **FR** — Réécoute l'agente et Minh, en vietnamien seulement.
+- **VI** — Xin chào. Các bạn tìm gì?
+- **VI** — Chúng tôi tìm nhà.
+- **VI** — Nhà này có ba phòng. Phòng rất lớn.
+- **VI** — Phòng này rất nhỏ!
+- **VI** — Phòng nhỏ rất thoải mái. Bạn có thích không?
+- **VI** — Tôi rất thích.
+
+## 11. Clôture — ≈ 0 min 50 s
+
+- **FR** — Bravo. Tu sais maintenant chercher un logement, et dire ce qui te plaît.
+- **FR** — Tu pousses la porte. Une chambre de jeune fille. Un lit étroit, une étagère vide. Un carré plus clair, dans la poussière : une boîte était posée là. Elle n'y est plus.
+- **FR** — Mais sur le bureau, il reste deux choses. Une lettre cachetée. Et un vieux magnétophone, avec sa bande.
+- **FR** — Tu appuies sur le bouton. Un souffle. Un craquement. Puis une voix de jeune femme, toute proche.
+- **VI** — Đây là phòng của tôi.
+- *(silence 2,0 s)*
+- *(silence 2,0 s)*
+- **FR** — Minh porte la main à sa bouche. C'est Lan. C'est sa grand-mère, à vingt ans.
+- **FR** — La suite, dans l'épisode dix-neuf. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*

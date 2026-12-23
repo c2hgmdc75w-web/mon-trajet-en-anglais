@@ -599,6 +599,9 @@ function frqCap(t){ return t.charAt(0).toUpperCase() + t.slice(1); }
 function frQuestionSentence(q){
   // q : une phrase finissant par « ? » (sans le ?), déjà nettoyée
   let lead = '';
+  // « Madame, s'il vous plaît, la soupe est épicée ? » : l'appel reste devant la question
+  const mCall = q.match(/^(?:madame|monsieur|mademoiselle)(?:,\s+s'il (?:vous|te) plaît)?,\s+/i);
+  if(mCall){ const r = frQuestionSentence(q.slice(mCall[0].length)); return r ? mCall[0] + r.charAt(0).toLowerCase() + r.slice(1) : null; }
   const mLead = q.match(/^((?:et|alors|dis|dites|pardon|excusez-moi|excuse-moi|sinon|mais|donc|bon)(?:\s+(?:toi|vous|lui|elle))?,?\s+|[^,]{1,22},\s+)(?=(?:tu|vous|il|elle|on|ils|elles|nous|c'est|ce n'est)\b)/i);
   if(mLead){ lead = mLead[1]; q = q.slice(lead.length); }
   const fin = t => lead ? lead + t.charAt(0).toLowerCase() + t.slice(1) : frqCap(t);
@@ -629,6 +632,8 @@ function frQuestionSentence(q){
   m = q.match(/^c'est\s+(quoi|qui|où|combien|comment|quand),\s+(.+)$/i);
   if(m){ const w = m[1].toLowerCase();
     // « C'est combien, ce fruit ? » → « Combien coûte ce fruit ? »
+    if(w === 'combien' && /^(madame|monsieur|mademoiselle|s'il (vous|te) plaît)\b/i.test(m[2])) return fin('ça coûte combien, ' + m[2]);
+    if(w === 'combien' && /^(ça|cela)$/i.test(m[2])) return fin('ça coûte combien, ' + m[2]);
     if(w === 'combien') return fin('combien coûte ' + m[2]);
     return fin(whC(w) + ', ' + m[2]); }
   m = q.match(/^(.+?)\s+(est|sont)\s+où$/i);
@@ -642,6 +647,7 @@ function frQuestionSentence(q){
   m = q.match(new RegExp(subjRe + "(.*)$", 'i'));
   // « on » : l'inversion change le ton (« Dîne-t-on ? ») ; « Est-ce qu'on dîne ? » reste naturel
   if(m && /^on$/i.test(m[1])) return fin("est-ce qu'" + q.charAt(0).toLowerCase() + q.slice(1));
+  if(m && /,$/.test(m[4])) return null; // « il vient, ou pas ? » : laissé tel quel
   if(m && !/^(pas|plus|rien|jamais)$/i.test(m[4])) return fin(frqInvert(m[1], m[2], m[3], m[4], m[5]));
   // 4. sujet nom + verbe reconnu : « Est-ce que… »
   const words = q.split(/\s+/);
@@ -655,7 +661,12 @@ function frQuestionSentence(q){
 function frQuestions(text){
   if(text.indexOf('?') < 0) return text;
   return text.replace(/([^.!?…]+?)(\s*\?)/g, (all, body, mark)=>{
-    const m = body.match(/^(\s*)([\s\S]*?)$/); const q = m[2].replace(/\s+/g, ' ').trim();
+    // « Minh t'a demandé : tu habites où ? » : seule la question, après le dernier deux-points, est
+    // transformée ; ce qui l'annonce reste tel quel (23/12/2026 ; avant : « Avais-tu demandé. c'est loin ? »).
+    // Un mot à mot (« Mot à mot : tu viens depuis où ? ») garde son ordre.
+    const c = body.match(/^([\s\S]*\s:\s+)([^:]+)$/);
+    if(c && /mots? à mots?|comme si on disait/i.test(c[1])) return all;
+    const m = c ? [body, c[1], c[2]] : body.match(/^(\s*)([\s\S]*?)$/); const q = m[2].replace(/\s+/g, ' ').trim();
     if(!q || q.split(' ').length > 14 || /[«»]/.test(q)) return all;
     let r = null; try{ r = frQuestionSentence(q); }catch(e){ r = null; }
     return r ? m[1] + r + mark : all;

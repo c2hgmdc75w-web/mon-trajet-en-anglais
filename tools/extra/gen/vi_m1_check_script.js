@@ -39,6 +39,7 @@ if (n >= 2) {
 }
 for (const z of zs) {
   if (/^Oreille/i.test(z[4])) continue;
+  if (n === 4 && z[1] === 'Hai mươi ba.' && /^Clôture/i.test(z[4])) continue;   // la voix de minuit : mystère voulu, résolu à l'épisode 5
   const bad = sylOf(z[1]).filter(c => !known.has(c));
   if (bad.length) err.push(`ligne ${z[2]} : « ${z[1]} » contient des mots pas encore appris (${[...new Set(bad)].join(' ')})`);
   if (!hanOf(z[1])) err.push(`ligne ${z[2]} : ligne VI vide`);

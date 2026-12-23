@@ -1,37 +1,37 @@
-# Script de la leçon 20 de vietnamien — « Je parle un peu vietnamien »
+# Script de la leçon 20 de vietnamien — « Le secret de Hanoï », épisode 20 : « Je parle un peu vietnamien »
 
-Même modèle que la leçon 20 de chinois : **FR** = voix française, **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par vi_m1_expand.js depuis vi_src_20.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
 
+## 1. Titre et objectif — ≈ 0 min 10 s
 
-## 1. Titre et objectif — ≈ 0 min 20 s
+- **FR** — Le secret de Hanoï. Épisode vingt : je parle un peu vietnamien.
+- **FR** — Aujourd'hui, tu vas dire que tu parles vietnamien. Et ce sera vrai.
 
-- **FR** — Leçon 20. Je parle un peu vietnamien.
-- **FR** — C'est la dernière leçon du module. Aujourd'hui, tu vas dire que tu apprends le vietnamien, et que tu le parles un peu. Puis on reprend tout.
+## 2. Rappel : précédemment — ≈ 1 min 30 s
 
-## 2. Rappel — ≈ 2 min
-
-- **FR** — On commence par quelques phrases que tu connais. Dis-les en vietnamien avant moi.
-- **FR** — Aujourd'hui, il fait très chaud.
+- **FR** — Précédemment. Une nuit d'orage, deux voix sur une bande. Parle avant moi.
+- **FR** — Lan disait à Hélène : il fait très beau aujourd'hui.
 - *(silence 4,5 s)*
-- **VI** — Hôm nay trời rất nóng.
-- *(silence 3,0 s)*
-- **FR** — Demain, il fera froid.
-- *(silence 4,0 s)*
-- **VI** — Ngày mai trời lạnh.
-- *(silence 3,0 s)*
-- **FR** — Mon ami vient ce soir.
-- *(silence 4,0 s)*
-- **VI** — Tối nay bạn tôi đến.
-- *(silence 3,0 s)*
-- **FR** — Tu veux manger quoi ?
-- *(silence 4,0 s)*
-- **VI** — Bạn muốn ăn gì?
-- *(silence 3,0 s)*
-- **FR** — Où est la gare ?
+- **VI** — Hôm nay trời rất đẹp.
 - *(silence 3,5 s)*
-- **VI** — Ga ở đâu?
+- **FR** — Minh t'avait fait une promesse : demain, nous allons au lac de l'Épée.
+- *(silence 6,0 s)*
+- **VI** — Ngày mai chúng tôi đi hồ Hoàn Kiếm.
+- *(silence 4,5 s)*
+- **FR** — Tu avais demandé au cousin : tu viens demain ?
+- *(silence 5,0 s)*
+- **VI** — Ngày mai bạn có đến không?
+- *(silence 3,5 s)*
+- **FR** — Chez l'antiquaire, tu avais demandé : qu'est-ce que c'est ?
+- *(silence 4,0 s)*
+- **VI** — Đây là cái gì?
 - *(silence 3,0 s)*
-- **FR** — Très bien.
+- **FR** — Et à la gare : où sont les toilettes ?
+- *(silence 4,5 s)*
+- **VI** — Nhà vệ sinh ở đâu?
+- *(silence 3,5 s)*
+- **FR** — Dans l'escalier, les pas se rapprochent. Trois hommes. Et, en arrière-plan, une radio de voiture restée allumée.
 
 ## 3. Oreille — ≈ 1 min 20 s
 
@@ -78,58 +78,39 @@ Même modèle que la leçon 20 de chinois : **FR** = voix française, **VI** = v
 - **FR** — Elle monte.
 - **FR** — Très bien.
 
-## 4. La langue, apprendre — ≈ 2 min 20 s
+## 4. La langue — ≈ 2 min 20 s
 
-- **FR** — La langue qu'on parle. La voix monte.
-- **VI** — tiếng
-- *(silence 2,5 s)*
-- **VI** — tiếng
-- *(silence 2,5 s)*
-- **FR** — Le vietnamien, mot à mot : langue, Viêt.
-- **VI** — tiếng Việt
-- *(silence 2,5 s)*
-- **VI** — tiếng Việt
-- *(silence 2,5 s)*
-- **FR** — Apprendre, étudier. La voix tombe net.
-- **VI** — học
-- *(silence 2,5 s)*
-- **VI** — học
-- *(silence 2,5 s)*
-- **FR** — J'apprends le vietnamien.
-- **VI** — Tôi học tiếng Việt.
-- *(silence 3,5 s)*
-- **VI** — Tôi học tiếng Việt.
-- *(silence 3,5 s)*
-- **FR** — À toi. Ma femme apprend aussi le vietnamien.
-- *(silence 5,0 s)*
-- **VI** — Vợ tôi cũng học tiếng Việt.
-- *(silence 3,0 s)*
-- **FR** — Nous apprenons le vietnamien ensemble.
-- *(silence 5,0 s)*
-- **VI** — Chúng tôi học tiếng Việt cùng nhau.
-- *(silence 3,0 s)*
-- **FR** — J'aime beaucoup le vietnamien.
-- *(silence 4,5 s)*
-- **VI** — Tôi rất thích tiếng Việt.
-- *(silence 3,0 s)*
-
-## 5. Savoir parler — ≈ 2 min 40 s
-
-- **FR** — Parler. La voix monte.
+- **FR** — La porte s'ouvre. Thierry, l'air gêné. Un grand blond que tu n'as jamais vu, avec un parapluie retourné. Et un homme trempé, furieux, qui a les yeux de Minh. Le cousin.
+- **FR** — Il te montre du doigt et parle à toute vitesse. Tu ne saisis qu'un mot sur trois. Parler. La voix monte.
 - **VI** — nói
 - *(silence 2,5 s)*
 - **VI** — nói
 - *(silence 2,5 s)*
-- **FR** — Savoir. La voix monte aussi. Comme en français, on sait parler une langue.
+- **FR** — La langue, celle qu'on parle. La voix monte aussi.
+- **VI** — tiếng
+- *(silence 2,5 s)*
+- **VI** — tiếng
+- *(silence 2,5 s)*
+- **FR** — Le vietnamien : la langue, puis le pays.
+- **VI** — tiếng Việt
+- *(silence 2,5 s)*
+- **FR** — Et savoir :
 - **VI** — biết
 - *(silence 2,5 s)*
 - **VI** — biết
 - *(silence 2,5 s)*
-- **FR** — Je parle un peu vietnamien.
+- **FR** — Le cousin ricane, en te regardant, et prend Thierry à témoin.
+- **VI** — Bạn có biết nói tiếng Việt không?
+- *(silence 2,0 s)*
+- *(silence 2,0 s)*
+- **FR** — Tu as compris ? Thierry se penche pour te traduire. Tu lèves la main : inutile.
+- **FR** — À toi. Répète la question du cousin, sans ricaner. Tu parles vietnamien ?
+- *(silence 5,5 s)*
+- **VI** — Bạn có biết nói tiếng Việt không?
+- *(silence 4,0 s)*
+- **FR** — Il est temps de répondre. Je parle un peu vietnamien.
 - **VI** — Tôi biết nói một chút tiếng Việt.
-- *(silence 4,5 s)*
-- **VI** — Tôi biết nói một chút tiếng Việt.
-- *(silence 4,5 s)*
+- *(silence 4,0 s)*
 - **FR** — Traduction mot à mot.
 - **FR** — je
 - **VI** — tôi
@@ -141,142 +122,203 @@ Même modèle que la leçon 20 de chinois : **FR** = voix française, **VI** = v
 - **VI** — một chút
 - **FR** — vietnamien
 - **VI** — tiếng Việt
-- **FR** — Tu parles vietnamien ?
-- **VI** — Bạn có biết nói tiếng Việt không?
+- **FR** — Regarde-le bien en face, et dis-le. Je parle un peu vietnamien.
+- *(silence 5,5 s)*
+- **VI** — Tôi biết nói một chút tiếng Việt.
+- *(silence 4,0 s)*
+- **FR** — Le cousin en reste muet. Thierry étouffe un rire.
+
+## 5. Apprendre — ≈ 2 min 10 s
+
+- **FR** — Le cousin cherche du soutien du côté du grand blond. Mauvaise idée : il ne parle pas vietnamien.
+- *(silence 5,5 s)*
+- **VI** — Anh ấy không biết nói tiếng Việt.
+- *(silence 4,0 s)*
+- **FR** — Toi, tu as fait ce que lui n'a jamais fait. Apprendre. La voix tombe net.
+- **VI** — học
+- *(silence 2,5 s)*
+- **VI** — học
+- *(silence 2,5 s)*
+- **FR** — J'apprends le vietnamien.
+- **VI** — Tôi học tiếng Việt.
+- *(silence 3,0 s)*
+- **FR** — Thierry lève un doigt timide. Ma femme apprend aussi le vietnamien.
+- **VI** — Vợ tôi cũng học tiếng Việt.
+- *(silence 3,5 s)*
+- **FR** — À toi. J'apprends le vietnamien.
+- *(silence 4,0 s)*
+- **VI** — Tôi học tiếng Việt.
+- *(silence 3,0 s)*
+- **FR** — Ajoute, parce que c'est vrai : j'aime beaucoup le vietnamien.
 - *(silence 4,5 s)*
-- **VI** — Bạn có biết nói tiếng Việt không?
+- **VI** — Tôi rất thích tiếng Việt.
+- *(silence 3,5 s)*
+- **FR** — Personne ne sait plus quoi dire. Alors Minh appuie sur le bouton du magnétophone.
+- **VI** — Đây là phòng của tôi.
+- *(silence 2,0 s)*
+- **FR** — Le cousin s'assoit sur le lit, d'un coup. C'est la voix de sa grand-mère. La même que celle qui le berçait. Mais jeune, et heureuse.
+- **FR** — Tu lui tends la lettre. Tu ne veux pas de la maison. Tu n'as jamais voulu de la maison.
+- **FR** — Tu ne sais pas dire tout ça. Alors dis ce que tu sais dire : j'aime beaucoup Hanoï.
+- *(silence 4,5 s)*
+- **VI** — Tôi rất thích Hà Nội.
+- *(silence 3,5 s)*
+- **FR** — Il rit. Il s'essuie les yeux. Et il sort son téléphone. Il a un numéro, à Saïgon.
+
+## 6. On mélange : c'est toi le cousin — ≈ 2 min 10 s
+
+- **FR** — On inverse les rôles. Tu es le cousin, trempé, un peu honteux. On t'interroge : réponds en vietnamien.
+- **FR** — Minh te montre le grand blond, qui sourit sans comprendre. Sois gentil avec lui : un petit peu.
+- **VI** — Anh ấy có biết nói tiếng Việt không?
+- *(silence 3,5 s)*
+- **VI** — Một chút.
+- *(silence 2,5 s)*
+- **FR** — Thierry te voit poser ton manteau. Tu as toute la nuit.
+- **VI** — Bạn có vội không?
+- *(silence 4,0 s)*
+- **VI** — Tôi không vội.
+- *(silence 2,5 s)*
+- **FR** — Redeviens toi. Je dis une phrase en français, tu la dis en vietnamien.
+- **FR** — Vous parlez vietnamien ?
+- *(silence 6,0 s)*
+- **VI** — Các bạn có biết nói tiếng Việt không?
 - *(silence 4,5 s)*
 - **FR** — Un petit peu.
+- *(silence 3,5 s)*
 - **VI** — Một chút.
-- *(silence 3,0 s)*
-- **VI** — Một chút.
-- *(silence 3,0 s)*
-- **FR** — À toi. Il ne parle pas vietnamien.
-- *(silence 5,0 s)*
-- **VI** — Anh ấy không biết nói tiếng Việt.
-- *(silence 3,0 s)*
-- **FR** — Vous parlez vietnamien ?
-- *(silence 5,0 s)*
-- **VI** — Các bạn có biết nói tiếng Việt không?
-- *(silence 3,0 s)*
-- **FR** — Oui, je parle un peu vietnamien.
-- *(silence 5,0 s)*
-- **VI** — Vâng, tôi biết nói một chút tiếng Việt.
-- *(silence 3,0 s)*
-
-## 6. On reprend tout le module — ≈ 2 min 30 s
-
-- **FR** — Pour finir le module, on reprend des phrases de toutes les leçons.
-- **FR** — Je suis français. Je viens de Paris.
-- *(silence 5,0 s)*
-- **VI** — Tôi là người Pháp. Tôi đến từ Pa-ri.
-- *(silence 3,0 s)*
-- **FR** — Demain, je vais au Vietnam.
-- *(silence 4,5 s)*
-- **VI** — Ngày mai tôi đi Việt Nam.
-- *(silence 3,0 s)*
-- **FR** — Un thé glacé, s'il vous plaît.
-- *(silence 4,5 s)*
-- **VI** — Cho tôi trà đá.
-- *(silence 3,0 s)*
-- **FR** — Il y a des toilettes ici ?
-- *(silence 5,0 s)*
-- **VI** — Ở đây có nhà vệ sinh không?
-- *(silence 3,0 s)*
-- **FR** — C'est combien, ça ? C'est trop cher !
+- *(silence 2,5 s)*
+- **FR** — Nous apprenons le vietnamien ensemble.
 - *(silence 5,5 s)*
-- **VI** — Cái này bao nhiêu tiền? Đắt quá!
-- *(silence 3,0 s)*
-- **FR** — Je ne mange pas épicé.
+- **VI** — Chúng tôi học tiếng Việt cùng nhau.
 - *(silence 4,0 s)*
-- **VI** — Tôi không ăn cay.
-- *(silence 3,0 s)*
-
-## 7. On mélange — ≈ 2 min
-
-- **FR** — Maintenant, on mélange tout.
-- **FR** — Bonjour. Tu parles vietnamien ?
-- *(silence 5,0 s)*
-- **VI** — Xin chào. Bạn có biết nói tiếng Việt không?
-- *(silence 3,0 s)*
-- **FR** — Un petit peu. J'apprends le vietnamien.
-- *(silence 5,0 s)*
-- **VI** — Một chút. Tôi học tiếng Việt.
-- *(silence 3,0 s)*
-- **FR** — Ma femme ne parle pas vietnamien.
-- *(silence 5,0 s)*
-- **VI** — Vợ tôi không biết nói tiếng Việt.
-- *(silence 3,0 s)*
-- **FR** — Nous aimons beaucoup Hanoï.
+- **FR** — J'aime beaucoup le vietnamien.
 - *(silence 4,5 s)*
-- **VI** — Chúng tôi rất thích Hà Nội.
-- *(silence 3,0 s)*
-- **FR** — Ce soir, nous apprenons ensemble.
+- **VI** — Tôi rất thích tiếng Việt.
+- *(silence 3,5 s)*
+- **FR** — Ma femme apprend aussi le vietnamien.
 - *(silence 5,0 s)*
-- **VI** — Tối nay chúng tôi học cùng nhau.
-- *(silence 3,0 s)*
-- **FR** — Très bien. Tu fais déjà tes propres phrases.
+- **VI** — Vợ tôi cũng học tiếng Việt.
+- *(silence 3,5 s)*
+- **FR** — Il ne parle pas vietnamien.
+- *(silence 5,5 s)*
+- **VI** — Anh ấy không biết nói tiếng Việt.
+- *(silence 4,0 s)*
+- **FR** — Très bien.
 
-## 8. Petite conversation — ≈ 1 min 30 s
+## 7. Petite conversation : un appel à Saïgon — ≈ 1 min 30 s
 
-- **FR** — Écoute cette petite conversation dans un café. Tu connais déjà tous les mots.
-- **VI** — Xin chào. Bạn là khách du lịch phải không?
-- **VI** — Vâng, tôi là người Pháp. Tôi học tiếng Việt.
-- **VI** — Bạn biết nói tiếng Việt rất tốt!
-- **VI** — Một chút. Tôi rất thích Hà Nội.
-- **VI** — Cảm ơn bạn. Mời bạn uống trà.
+- **FR** — Le téléphone sonne longtemps. Une inconnue décroche. C'est Minh qui parle. Ta mission : où est Lan ?
+- **VI** — Xin chào. Bạn tìm gì?
+- **VI** — Xin chào chị. Cô ấy có ở nhà không?
+- **VI** — Cô ấy đi rồi.
+- **VI** — Cô ấy đi đâu?
+- **VI** — Tôi không biết.
+- **VI** — Tôi muốn đợi.
 - *(silence 2,0 s)*
-- **FR** — Encore une fois, et dis le sens en français pendant le silence.
-- **VI** — Xin chào. Bạn là khách du lịch phải không?
+- *(silence 2,0 s)*
+- **FR** — Elle est partie. Ces mots, tu les connais depuis l'épisode deux. Ils ne t'avaient jamais serré la gorge.
+- **FR** — Partie comment ? Minh n'ose pas demander. Personne ne raccroche.
+- **FR** — Réécoute, et dis le sens en français pendant le silence.
+- **VI** — Xin chào. Bạn tìm gì?
 - *(silence 3,0 s)*
-- **FR** — Bonjour. Tu es touriste, n'est-ce pas ?
-- **VI** — Vâng, tôi là người Pháp. Tôi học tiếng Việt.
+- **FR** — Bonjour. Tu cherches quoi ?
+- **VI** — Xin chào chị. Cô ấy có ở nhà không?
 - *(silence 3,0 s)*
-- **FR** — Oui, je suis français. J'apprends le vietnamien.
-- **VI** — Bạn biết nói tiếng Việt rất tốt!
+- **FR** — Bonjour, madame. Elle est à la maison ?
+- **VI** — Cô ấy đi rồi.
 - *(silence 3,0 s)*
-- **FR** — Tu parles très bien vietnamien !
-- **VI** — Một chút. Tôi rất thích Hà Nội.
+- **FR** — Elle est partie.
+- **VI** — Cô ấy đi đâu?
 - *(silence 3,0 s)*
-- **FR** — Un petit peu. J'aime beaucoup Hanoï.
-- **VI** — Cảm ơn bạn. Mời bạn uống trà.
+- **FR** — Elle est allée où ?
+- **VI** — Tôi không biết.
 - *(silence 3,0 s)*
-- **FR** — Merci. Prends du thé, je t'en prie.
+- **FR** — Je ne sais pas.
+- **VI** — Tôi muốn đợi.
+- *(silence 3,0 s)*
+- **FR** — Je veux attendre.
 
-## 9. Test — ≈ 1 min 40 s
+## 8. Test : au bout du fil — ≈ 1 min 40 s
 
-- **FR** — Le dernier test du module. Je dis une phrase en français, tu la dis en vietnamien.
+- **FR** — On entend la ville, là-bas, et une horloge. L'attente est longue. Fais-la passer. Je dis le français, tu dis le vietnamien.
 - **FR** — Je parle un peu vietnamien.
-- *(silence 5,0 s)*
+- *(silence 5,5 s)*
 - **VI** — Tôi biết nói một chút tiếng Việt.
 - **FR** — Tu parles vietnamien ?
-- *(silence 5,0 s)*
+- *(silence 5,5 s)*
 - **VI** — Bạn có biết nói tiếng Việt không?
 - **FR** — J'apprends le vietnamien.
 - *(silence 4,0 s)*
 - **VI** — Tôi học tiếng Việt.
 - **FR** — Il ne parle pas vietnamien.
-- *(silence 5,0 s)*
+- *(silence 5,5 s)*
 - **VI** — Anh ấy không biết nói tiếng Việt.
+- **FR** — Nous apprenons le vietnamien ensemble.
+- *(silence 5,5 s)*
+- **VI** — Chúng tôi học tiếng Việt cùng nhau.
 - **FR** — J'aime beaucoup le vietnamien.
 - *(silence 4,5 s)*
 - **VI** — Tôi rất thích tiếng Việt.
-- **FR** — Un petit peu.
-- *(silence 3,0 s)*
-- **VI** — Một chút.
-- **FR** — Demain, je vais au Vietnam.
+- **FR** — Aujourd'hui, il fait très chaud.
 - *(silence 4,5 s)*
-- **VI** — Ngày mai tôi đi Việt Nam.
-- **FR** — Il fait beau ?
+- **VI** — Hôm nay trời rất nóng.
+- **FR** — Nous cherchons un logement.
+- *(silence 4,0 s)*
+- **VI** — Chúng tôi tìm nhà.
+- **FR** — Je t'attends.
+- *(silence 4,0 s)*
+- **VI** — Tôi đợi bạn.
+
+## 9. Petite conversation : la scène entière — ≈ 0 min 20 s
+
+- **FR** — Réécoute ce coup de fil, en vietnamien seulement. Et cette fois, ne raccroche pas trop tôt.
+- **VI** — Xin chào. Bạn tìm gì?
+- **VI** — Xin chào chị. Cô ấy có ở nhà không?
+- **VI** — Cô ấy đi rồi.
+- **VI** — Cô ấy đi đâu?
+- **VI** — Tôi không biết.
+- **VI** — Tôi muốn đợi.
+
+## 10. Lan — ≈ 1 min 30 s
+
+- **FR** — Une porte s'ouvre, là-bas. Un panier qu'on pose. Et la voix de l'inconnue, loin du téléphone :
+- **VI** — Cô ấy đến rồi!
+- *(silence 2,0 s)*
+- *(silence 2,0 s)*
+- **FR** — Elle est arrivée. Elle était au marché.
+- **FR** — Un souffle, tout près. Une vieille dame. Minh lui parle, très vite, puis il te tend le téléphone. Cette fois, personne ne répondra à ta place.
+- **FR** — Une voix douce, un peu cassée. Réponds-lui.
+- **VI** — Xin chào.
 - *(silence 3,5 s)*
-- **VI** — Trời có đẹp không?
-- **FR** — Et celui-là ?
+- **VI** — Xin chào.
+- *(silence 2,5 s)*
+- **FR** — Une question. La toute première qu'on t'a posée ici. Tu viens de Paris.
+- **VI** — Bạn đến từ đâu?
+- *(silence 4,5 s)*
+- **VI** — Tôi đến từ Pa-ri.
+- *(silence 3,5 s)*
+- **FR** — Elle hésite. Une autre question. Sois modeste : un petit peu.
+- **VI** — Bạn có biết nói tiếng Việt không?
+- *(silence 3,5 s)*
+- **VI** — Một chút.
+- *(silence 2,5 s)*
+- **FR** — Tu l'entends sourire. Une dernière question. Dis-lui : beaucoup.
+- **VI** — Bạn có thích Hà Nội không?
+- *(silence 4,0 s)*
+- **VI** — Tôi rất thích.
+- *(silence 2,5 s)*
+
+## 11. Clôture — ≈ 1 min
+
+- **FR** — Bravo. Il y a vingt épisodes, tu ne savais pas dire je viens. Tu viens de parler à Lan.
+- **FR** — Elle veut te faire écouter quelque chose. Un message, reçu il y a un mois. Elle ne l'a jamais effacé. C'est la voix d'Hélène.
+- **VI** — Ngày mai tôi đi Việt Nam.
+- *(silence 2,0 s)*
+- *(silence 2,0 s)*
+- **FR** — Demain, je vais au Vietnam. Elle avait pris son billet. Elle n'a pas eu le temps. Alors, sans le savoir, tu as fait le voyage à sa place.
+- **FR** — Au bout du fil, un long silence. Puis Lan te dit trois mots. Ceux qu'elle a écrits au dos d'une photo, il y a toute une vie.
+- **VI** — Tôi đợi bạn.
+- *(silence 2,0 s)*
 - *(silence 3,0 s)*
-- **VI** — Còn cái kia?
-
-## 10. Clôture — ≈ 0 min 30 s
-
-- **FR** — Bravo ! Tu as fini le premier module de vietnamien.
-- **FR** — Tu sais te présenter, commander, demander ton chemin, faire tes courses et parler du temps.
-- **FR** — Après cette leçon, une dernière synthèse de ce que tu sais déjà. À bientôt !
+- **FR** — La boîte de lettres n'est pas à Hanoï. Elle l'a laissée sur sa route, vers le sud. À Hué.
+- **FR** — Fin du premier tome.
 - *(silence 3,0 s)*

@@ -1,41 +1,40 @@
-# Script de la leçon 5 de vietnamien — « Ma femme, mon ami »
+# Script de la leçon 5 de vietnamien — « Le secret de Hanoï », épisode 5 : « Le numéro vingt-trois »
 
-Même modèle que la leçon 5 de chinois : **FR** = voix française, **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par vi_m1_expand.js depuis vi_src_5.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
 
+## 1. Titre et objectif — ≈ 0 min 10 s
 
-## 1. Titre et objectif — ≈ 0 min 20 s
+- **FR** — Le secret de Hanoï. Épisode cinq : le numéro vingt-trois.
+- **FR** — Aujourd'hui, tu vas apprendre à compter. Et ces nombres vont ouvrir la première porte du secret.
 
-- **FR** — Leçon 5. Ma femme, mon ami.
-- **FR** — Aujourd'hui, tu vas apprendre à parler de ta famille et de tes amis, et à dire avec qui tu vas.
+## 2. Rappel : précédemment — ≈ 1 min 40 s
 
-## 2. Rappel — ≈ 2 min
-
-- **FR** — On commence par quelques phrases que tu connais. Dis-les en vietnamien avant moi.
-- **FR** — Je prends un taxi.
-- *(silence 4,5 s)*
-- **VI** — Tôi đi tắc xi.
-- *(silence 3,0 s)*
-- **FR** — Il ne vient pas.
+- **FR** — Précédemment. La moto, le marché, l'hôtel : tu as échappé, de justesse, aux hommes en gris. Parle avant moi.
+- **FR** — Au carrefour, tu as dit : nous n'allons pas à Paris.
+- *(silence 5,0 s)*
+- **VI** — Chúng tôi không đi Pa-ri.
+- *(silence 3,5 s)*
+- **FR** — Au marché, Minh t'a demandé : tu prends une moto-taxi ?
+- *(silence 5,0 s)*
+- **VI** — Bạn có đi xe ôm không?
+- *(silence 3,5 s)*
+- **FR** — L'employé de l'hôtel a menti à propos de Minh : il ne vient pas.
 - *(silence 4,0 s)*
 - **VI** — Anh ấy không đến.
 - *(silence 3,0 s)*
-- **FR** — Tu prends une moto-taxi ?
-- *(silence 5,0 s)*
-- **VI** — Bạn có đi xe ôm không?
-- *(silence 3,0 s)*
-- **FR** — Ils sont à l'hôtel.
+- **FR** — Et il parlait des hommes en gris : ils sont à l'hôtel.
 - *(silence 4,0 s)*
 - **VI** — Họ ở khách sạn.
 - *(silence 3,0 s)*
-- **FR** — Je viens de Paris.
+- **FR** — Pour semer tout le monde, vous avez pris la direction du centre : nous allons à Hanoï.
 - *(silence 4,5 s)*
-- **VI** — Tôi đến từ Pa-ri.
-- *(silence 3,0 s)*
-- **FR** — Elle habite au Vietnam.
-- *(silence 4,5 s)*
-- **VI** — Cô ấy sống ở Việt Nam.
-- *(silence 3,0 s)*
-- **FR** — Très bien.
+- **VI** — Chúng tôi đi Hà Nội.
+- *(silence 3,5 s)*
+- **FR** — Puis le téléphone a sonné, à minuit. Une femme a dit trois mots. Les voici encore.
+- **VI** — Hai mươi ba.
+- *(silence 2,0 s)*
+- **FR** — Au petit-déjeuner, tu les répètes à Minh. Il repose son bol. Ce ne sont pas des mots, dit-il. C'est un nombre.
 
 ## 3. Oreille — ≈ 1 min 20 s
 
@@ -82,252 +81,264 @@ Même modèle que la leçon 5 de chinois : **FR** = voix française, **VI** = vo
 - **FR** — Elle descend doucement.
 - **FR** — Très bien.
 
-## 4. Ma femme, mon mari — ≈ 2 min
+## 4. Un, deux, trois — ≈ 1 min 40 s
 
-- **FR** — L'épouse. La voix tombe net.
-- **VI** — vợ
+- **FR** — Minh aligne des grains de café sur la nappe. Un.
+- **VI** — một
 - *(silence 2,5 s)*
-- **VI** — vợ
+- **VI** — một
 - *(silence 2,5 s)*
-- **FR** — Pour dire ma femme, on dit simplement : femme, je.
-- **VI** — vợ tôi
+- **FR** — Deux.
+- **VI** — hai
 - *(silence 2,5 s)*
-- **VI** — vợ tôi
+- **VI** — hai
 - *(silence 2,5 s)*
-- **FR** — Le mari. La voix descend doucement.
-- **VI** — chồng
+- **FR** — Trois.
+- **VI** — ba
 - *(silence 2,5 s)*
-- **VI** — chồng
+- **VI** — ba
 - *(silence 2,5 s)*
-- **FR** — Mon mari.
-- **VI** — chồng tôi
+- **FR** — Il efface tout de la main, et recommence, plus vite.
+- **VI** — một, hai, ba
 - *(silence 2,5 s)*
-- **FR** — Ma femme ne vient pas.
-- **VI** — Vợ tôi không đi.
+- **VI** — một, hai, ba
+- *(silence 2,5 s)*
+- **FR** — Dans la rue, un bus freine sous la fenêtre. Pour dire le numéro, un petit mot se place avant le nombre, comme en français.
+- **FR** — Numéro.
+- **VI** — số
+- *(silence 2,5 s)*
+- **VI** — số
+- *(silence 2,5 s)*
+- **FR** — Le bus numéro un est arrivé !
+- **VI** — Xe buýt số một đến rồi!
+- *(silence 3,5 s)*
+- **FR** — À toi. Compte jusqu'à trois.
 - *(silence 4,0 s)*
-- **VI** — Vợ tôi không đi.
+- **VI** — một, hai, ba
+- *(silence 2,5 s)*
+- **FR** — Le bus numéro trois.
 - *(silence 4,0 s)*
-- **FR** — Traduction mot à mot.
-- **FR** — épouse
-- **VI** — vợ
-- **FR** — je
-- **VI** — tôi
-- **FR** — ne pas
-- **VI** — không
-- **FR** — aller
-- **VI** — đi
-- **FR** — À toi. Mon mari vient aussi.
-- *(silence 4,5 s)*
-- **VI** — Chồng tôi cũng đi.
-- *(silence 3,5 s)*
-- **FR** — Ma femme habite à Paris.
-- *(silence 4,5 s)*
-- **VI** — Vợ tôi sống ở Pa-ri.
-- *(silence 3,5 s)*
-
-## 5. Mon ami — ≈ 1 min 50 s
-
-- **FR** — Tu connais déjà ce mot. Il veut dire tu, et aussi ami.
-- **VI** — bạn
-- *(silence 2,5 s)*
-- **FR** — Mon ami : ami, je.
-- **VI** — bạn tôi
-- *(silence 2,5 s)*
-- **VI** — bạn tôi
-- *(silence 2,5 s)*
-- **FR** — Mon ami prend aussi le bus.
-- **VI** — Bạn tôi cũng đi xe buýt.
-- *(silence 4,5 s)*
-- **VI** — Bạn tôi cũng đi xe buýt.
-- *(silence 4,5 s)*
-- **FR** — Et son ami, ami de lui : son ami habite à Hanoï.
-- **VI** — Bạn anh ấy sống ở Hà Nội.
-- *(silence 4,5 s)*
-- **VI** — Bạn anh ấy sống ở Hà Nội.
-- *(silence 4,5 s)*
-- **FR** — À toi. Mon ami vient de Paris.
-- *(silence 4,5 s)*
-- **VI** — Bạn tôi đến từ Pa-ri.
-- *(silence 3,5 s)*
-- **FR** — Son ami habite à Hanoï.
-- *(silence 5,0 s)*
-- **VI** — Bạn anh ấy sống ở Hà Nội.
-- *(silence 3,5 s)*
-
-## 6. Attendre — ≈ 1 min 50 s
-
-- **FR** — Attendre. La voix tombe net, comme pour épouse.
-- **VI** — đợi
-- *(silence 2,5 s)*
-- **VI** — đợi
-- *(silence 2,5 s)*
-- **FR** — Je t'attends.
-- **VI** — Tôi đợi bạn.
-- *(silence 3,5 s)*
-- **VI** — Tôi đợi bạn.
-- *(silence 3,5 s)*
-- **FR** — Traduction mot à mot.
-- **FR** — je
-- **VI** — tôi
-- **FR** — attendre
-- **VI** — đợi
-- **FR** — toi
-- **VI** — bạn
-- **FR** — À toi. Mon ami nous attend.
-- *(silence 4,5 s)*
-- **VI** — Bạn tôi đợi chúng tôi.
-- *(silence 3,5 s)*
-- **FR** — Vous attendez un taxi ?
-- *(silence 5,0 s)*
-- **VI** — Các bạn có đợi tắc xi không?
-- *(silence 3,5 s)*
-- **FR** — Ma femme m'attend.
-- *(silence 4,5 s)*
-- **VI** — Vợ tôi đợi tôi.
-- *(silence 3,5 s)*
-
-## 7. Avec, ensemble — ≈ 2 min 40 s
-
-- **FR** — Avec. La voix monte.
-- **VI** — với
-- *(silence 2,5 s)*
-- **VI** — với
-- *(silence 2,5 s)*
-- **FR** — Ma femme vient avec moi.
-- **VI** — Vợ tôi đi với tôi.
-- *(silence 4,0 s)*
-- **VI** — Vợ tôi đi với tôi.
-- *(silence 4,0 s)*
-- **FR** — Traduction mot à mot.
-- **FR** — épouse
-- **VI** — vợ
-- **FR** — je
-- **VI** — tôi
-- **FR** — aller
-- **VI** — đi
-- **FR** — avec
-- **VI** — với
-- **FR** — moi
-- **VI** — tôi
-- **FR** — À toi. Tu viens avec nous ?
-- *(silence 5,0 s)*
-- **VI** — Bạn có đi với chúng tôi không?
-- *(silence 3,5 s)*
-- **FR** — Je vais à Hanoï avec mon mari.
-- *(silence 5,0 s)*
-- **VI** — Tôi đi Hà Nội với chồng tôi.
-- *(silence 3,5 s)*
-- **FR** — Et pour dire ensemble, deux mots.
-- **VI** — cùng nhau
-- *(silence 2,5 s)*
-- **VI** — cùng nhau
-- *(silence 2,5 s)*
-- **FR** — Ensemble se place à la fin. Nous y allons ensemble.
-- **VI** — Chúng tôi đi cùng nhau.
-- *(silence 4,0 s)*
-- **VI** — Chúng tôi đi cùng nhau.
-- *(silence 4,0 s)*
-- **FR** — À toi. Nous y allons ensemble.
-- *(silence 4,5 s)*
-- **VI** — Chúng tôi đi cùng nhau.
-- *(silence 3,5 s)*
-- **FR** — Ils habitent ensemble.
-- *(silence 4,5 s)*
-- **VI** — Họ sống cùng nhau.
-- *(silence 3,5 s)*
-
-## 8. On mélange — ≈ 2 min
-
-- **FR** — Maintenant, on mélange tout.
-- **FR** — Tu viens avec nous ?
-- *(silence 5,0 s)*
-- **VI** — Bạn có đi với chúng tôi không?
+- **VI** — xe buýt số ba
 - *(silence 3,0 s)*
-- **FR** — Je t'attends.
-- *(silence 4,0 s)*
-- **VI** — Tôi đợi bạn.
-- *(silence 3,0 s)*
-- **FR** — Ma femme n'y va pas.
+- **FR** — Minh te montre l'arrêt. Tu prends le bus numéro trois ?
+- **VI** — Bạn có đi xe buýt số ba không?
 - *(silence 4,5 s)*
-- **VI** — Vợ tôi không đi.
-- *(silence 3,0 s)*
-- **FR** — Mon ami prend aussi le bus.
-- *(silence 5,0 s)*
-- **VI** — Bạn tôi cũng đi xe buýt.
-- *(silence 3,0 s)*
-- **FR** — Nous allons à l'hôtel ensemble.
-- *(silence 5,0 s)*
-- **VI** — Chúng tôi đến khách sạn cùng nhau.
-- *(silence 3,0 s)*
-- **FR** — Mon mari habite en France.
-- *(silence 4,5 s)*
-- **VI** — Chồng tôi sống ở Pháp.
-- *(silence 3,0 s)*
-- **FR** — Vous attendez un taxi ?
-- *(silence 5,0 s)*
-- **VI** — Các bạn có đợi tắc xi không?
-- *(silence 3,0 s)*
-- **FR** — Très bien. Tu fais déjà tes propres phrases.
 
-## 9. Petite conversation — ≈ 1 min 15 s
+## 5. Quatre, cinq — ≈ 2 min 20 s
 
-- **FR** — Écoute cette petite conversation. Tu connais déjà tous les mots.
-- **VI** — Bạn đi đâu?
-- **VI** — Tôi đi Hà Nội với vợ tôi. Bạn có đi với chúng tôi không?
-- **VI** — Có. Tôi đi với các bạn.
-- **VI** — Bạn tôi đợi chúng tôi ở khách sạn.
-- **VI** — Chúng tôi đi cùng nhau.
+- **FR** — Il ajoute un grain. Quatre. La voix monte.
+- **VI** — bốn
+- *(silence 2,5 s)*
+- **VI** — bốn
+- *(silence 2,5 s)*
+- **FR** — Et un dernier. Cinq. La voix reste droite.
+- **VI** — năm
+- *(silence 2,5 s)*
+- **VI** — năm
+- *(silence 2,5 s)*
+- **FR** — Une vendeuse de rue passe sous la fenêtre. Elle compte ses pains à voix haute. Écoute bien : elle en oublie un.
+- **VI** — một, hai, bốn, năm
 - *(silence 2,0 s)*
-- **FR** — Encore une fois, et dis le sens en français pendant le silence.
+- **FR** — Tu as entendu ? Lequel manque ?
+- *(silence 3,0 s)*
+- **FR** — Trois. Le client, lui, n'a rien remarqué. Toi, si.
+- **FR** — Compte correctement, de un à cinq.
+- *(silence 4,5 s)*
+- **VI** — một, hai, ba, bốn, năm
+- *(silence 3,5 s)*
+- **FR** — Je prends le bus numéro cinq.
+- **VI** — Tôi đi xe buýt số năm.
+- *(silence 3,5 s)*
+- **FR** — Traduction mot à mot.
+- **FR** — je
+- **VI** — tôi
+- **FR** — aller
+- **VI** — đi
+- **FR** — bus
+- **VI** — xe buýt
+- **FR** — numéro
+- **VI** — số
+- **FR** — cinq
+- **VI** — năm
+- **FR** — Pour une adresse, c'est pareil. Elle habite au numéro quatre.
+- **VI** — Cô ấy sống ở số bốn.
+- *(silence 3,5 s)*
+- **FR** — À toi. Je prends le bus numéro cinq.
+- *(silence 5,0 s)*
+- **VI** — Tôi đi xe buýt số năm.
+- *(silence 3,5 s)*
+- **FR** — Elle habite au numéro quatre.
+- *(silence 5,0 s)*
+- **VI** — Cô ấy sống ở số bốn.
+- *(silence 3,5 s)*
+- **FR** — Sortons un instant de l'histoire. Dis à quel numéro tu habites dans ta vraie vie, ou choisis un chiffre entre un et cinq. Commence par j'habite au numéro.
+- *(silence 6,0 s)*
+- **FR** — Par exemple : j'habite au numéro cinq.
+- **VI** — Tôi sống ở số năm.
+- *(silence 3,5 s)*
+
+## 6. La voix de minuit — ≈ 2 min 10 s
+
+- **FR** — Retour à Hanoï. Il te manque un seul mot pour comprendre la voix de minuit : la dizaine.
+- **VI** — mươi
+- *(silence 2,5 s)*
+- **VI** — mươi
+- *(silence 2,5 s)*
+- **FR** — Vingt se dit deux dizaines.
+- **FR** — Vingt.
+- **VI** — hai mươi
+- *(silence 2,5 s)*
+- **FR** — Trente se dit trois dizaines.
+- **VI** — ba mươi
+- *(silence 2,5 s)*
+- **FR** — Alors, à ton avis, comment dit-on quarante ?
+- *(silence 3,5 s)*
+- **VI** — bốn mươi
+- *(silence 2,5 s)*
+- **FR** — Trente.
+- *(silence 3,5 s)*
+- **VI** — ba mươi
+- *(silence 2,5 s)*
+- **FR** — Et pour quarante-deux, on ajoute simplement deux à la fin.
+- **VI** — bốn mươi hai
+- *(silence 2,5 s)*
+- **FR** — Maintenant, repense à cette nuit. Écoute la voix, une dernière fois.
+- **VI** — Hai mươi ba.
+- *(silence 2,0 s)*
+- **FR** — Tu as compris ?
+- *(silence 3,0 s)*
+- **FR** — Vingt-trois. Deux dizaines, et trois.
+- **FR** — Minh pâlit. Il te demande la petite clé dorée. Il la tourne vers la fenêtre. Sur la tranche, un numéro est gravé, si fin que tu ne l'avais jamais vu.
+- **FR** — Lis-le à voix haute. Vingt-trois.
+- *(silence 4,0 s)*
+- **VI** — hai mươi ba
+- *(silence 2,5 s)*
+- **FR** — La voix de minuit et la clé disent le même numéro. Quelqu'un sait que tu as la clé.
+- **FR** — Minh murmure la seule question qui compte. Où est le numéro vingt-trois ?
+- **VI** — Số hai mươi ba ở đâu?
+- *(silence 3,5 s)*
+- **FR** — À toi. Redis la question de Minh. Où est le numéro vingt-trois ?
+- *(silence 5,0 s)*
+- **VI** — Số hai mươi ba ở đâu?
+- *(silence 3,5 s)*
+
+## 7. On mélange : c'est toi à la réception — ≈ 2 min 10 s
+
+- **FR** — On inverse les rôles. Tu tiens la réception de l'hôtel. Les clients t'interrogent : réponds en vietnamien.
+- **FR** — Une cliente cherche ses amis. Tu le sais : hôtel numéro deux.
+- **VI** — Họ ở đâu?
+- *(silence 5,0 s)*
+- **VI** — Họ ở khách sạn số hai.
+- *(silence 3,5 s)*
+- **FR** — Un homme en veste grise te montre la photo de Lan. Envoie-le au numéro cinq : c'est faux, mais il l'a mérité.
+- **VI** — Cô ấy sống ở đâu?
+- *(silence 5,0 s)*
+- **VI** — Cô ấy sống ở số năm.
+- *(silence 3,5 s)*
+- **FR** — Redeviens toi. Je dis une phrase en français, tu la dis en vietnamien.
+- **FR** — Le bus numéro un est arrivé !
+- *(silence 5,0 s)*
+- **VI** — Xe buýt số một đến rồi!
+- *(silence 3,5 s)*
+- **FR** — Le bus numéro cinq ne va pas à l'hôtel.
+- *(silence 6,0 s)*
+- **VI** — Xe buýt số năm không đến khách sạn.
+- *(silence 4,5 s)*
+- **FR** — Quarante-deux.
+- *(silence 4,0 s)*
+- **VI** — Bốn mươi hai.
+- *(silence 2,5 s)*
+- **FR** — Nous prenons le bus numéro quatre.
+- *(silence 5,5 s)*
+- **VI** — Chúng tôi đi xe buýt số bốn.
+- *(silence 4,0 s)*
+- **FR** — Ils sont à l'hôtel numéro deux.
+- *(silence 5,0 s)*
+- **VI** — Họ ở khách sạn số hai.
+- *(silence 3,5 s)*
+- **FR** — Très bien.
+
+## 8. Petite conversation : à l'arrêt de bus — ≈ 1 min 30 s
+
+- **FR** — Minh a reconnu la voix de minuit : une marchande du grand marché. À l'arrêt, il se renseigne auprès d'une passante. Ta mission : quel bus faut-il prendre ? Et lequel éviter ?
+- **VI** — Bạn đi đâu?
+- **VI** — Số hai mươi ba ở đâu?
+- **VI** — Bạn có đi xe buýt không?
+- **VI** — Tôi đi xe buýt số năm.
+- **VI** — Xe buýt số năm không đến. Bạn đi xe buýt số ba.
+- **VI** — Xe buýt số ba đến rồi!
+- *(silence 2,0 s)*
+- **FR** — Alors ? Pas le cinq. Le trois. Et il arrive déjà.
+- **FR** — Réécoute, et dis le sens en français pendant le silence.
 - **VI** — Bạn đi đâu?
 - *(silence 3,0 s)*
 - **FR** — Tu vas où ?
-- **VI** — Tôi đi Hà Nội với vợ tôi. Bạn có đi với chúng tôi không?
+- **VI** — Số hai mươi ba ở đâu?
 - *(silence 3,0 s)*
-- **FR** — Je vais à Hanoï avec ma femme. Tu viens avec nous ?
-- **VI** — Có. Tôi đi với các bạn.
+- **FR** — Où est le numéro vingt-trois ?
+- **VI** — Bạn có đi xe buýt không?
 - *(silence 3,0 s)*
-- **FR** — Oui. Je viens avec vous.
-- **VI** — Bạn tôi đợi chúng tôi ở khách sạn.
+- **FR** — Tu prends le bus ?
+- **VI** — Tôi đi xe buýt số năm.
 - *(silence 3,0 s)*
-- **FR** — Mon ami nous attend à l'hôtel.
-- **VI** — Chúng tôi đi cùng nhau.
+- **FR** — Je prends le bus numéro cinq.
+- **VI** — Xe buýt số năm không đến. Bạn đi xe buýt số ba.
 - *(silence 3,0 s)*
-- **FR** — Nous y allons ensemble.
+- **FR** — Le numéro cinq n'y va pas. Prends le bus numéro trois.
+- **VI** — Xe buýt số ba đến rồi!
+- *(silence 3,0 s)*
+- **FR** — Le bus numéro trois est arrivé !
 
-## 10. Test — ≈ 1 min 30 s
+## 9. Test : dans le bus numéro trois — ≈ 1 min 30 s
 
-- **FR** — Le test. Je dis une phrase en français, tu la dis en vietnamien.
-- **FR** — Ma femme vient avec moi.
-- *(silence 4,5 s)*
-- **VI** — Vợ tôi đi với tôi.
-- **FR** — Mon ami nous attend.
-- *(silence 4,5 s)*
-- **VI** — Bạn tôi đợi chúng tôi.
-- **FR** — Je prends un taxi.
+- **FR** — Vous sautez dans le bus. Minh surveille la vitre arrière. Toi, tu repasses tes nombres. Je dis le français, tu dis le vietnamien.
+- **FR** — Vingt-trois.
 - *(silence 4,0 s)*
-- **VI** — Tôi đi tắc xi.
-- **FR** — Tu viens avec nous ?
+- **VI** — Hai mươi ba.
+- **FR** — Trente.
+- *(silence 3,5 s)*
+- **VI** — Ba mươi.
+- **FR** — Quarante-deux.
+- *(silence 4,0 s)*
+- **VI** — Bốn mươi hai.
+- **FR** — Je prends le bus numéro cinq.
 - *(silence 5,0 s)*
-- **VI** — Bạn có đi với chúng tôi không?
-- **FR** — Son ami habite à Hanoï.
+- **VI** — Tôi đi xe buýt số năm.
+- **FR** — Elle habite au numéro quatre.
 - *(silence 5,0 s)*
-- **VI** — Bạn anh ấy sống ở Hà Nội.
-- **FR** — Ma femme n'y va pas.
-- *(silence 4,5 s)*
-- **VI** — Vợ tôi không đi.
-- **FR** — Je vais à Hanoï avec mon mari.
+- **VI** — Cô ấy sống ở số bốn.
+- **FR** — Le bus numéro un est arrivé !
 - *(silence 5,0 s)*
-- **VI** — Tôi đi Hà Nội với chồng tôi.
-- **FR** — D'où viens-tu ?
+- **VI** — Xe buýt số một đến rồi!
+- **FR** — Où est le numéro vingt-trois ?
+- *(silence 5,0 s)*
+- **VI** — Số hai mươi ba ở đâu?
+- **FR** — Je ne prends pas le bus.
 - *(silence 4,5 s)*
-- **VI** — Bạn đến từ đâu?
-- **FR** — Nous y allons ensemble.
+- **VI** — Tôi không đi xe buýt.
+- **FR** — J'habite à Saïgon.
 - *(silence 4,5 s)*
-- **VI** — Chúng tôi đi cùng nhau.
+- **VI** — Tôi sống ở Sài Gòn.
 
-## 11. Clôture — ≈ 0 min 20 s
+## 10. Petite conversation : la scène entière — ≈ 0 min 30 s
 
-- **FR** — Bravo. Tu sais maintenant parler de ta famille, de tes amis, et dire avec qui tu vas.
-- **FR** — Après cette leçon, une petite synthèse de ce que tu sais déjà. Puis, demain, la leçon suivante commencera par ces phrases.
+- **FR** — Réécoute la passante et Minh, en vietnamien seulement. Hier soir encore, ces nombres étaient un mystère.
+- **VI** — Bạn đi đâu?
+- **VI** — Số hai mươi ba ở đâu?
+- **VI** — Bạn có đi xe buýt không?
+- **VI** — Tôi đi xe buýt số năm.
+- **VI** — Xe buýt số năm không đến. Bạn đi xe buýt số ba.
+- **VI** — Xe buýt số ba đến rồi!
+
+## 11. Clôture — ≈ 0 min 40 s
+
+- **FR** — Bravo. Tu sais maintenant compter jusqu'à cinq, et même jusqu'aux dizaines.
+- **FR** — Le bus s'arrête. Devant vous, le grand marché de Hanoï : des centaines d'étals, une foule immense. Et quelque part là-dedans, le numéro vingt-trois.
+- **FR** — Minh fait un pas, puis te retient par la manche. À l'entrée, un homme en veste grise compte les passants, un par un.
+- **VI** — một, hai, ba, bốn
+- *(silence 2,0 s)*
+- **FR** — Son doigt se tourne vers toi.
+- **VI** — năm!
+- *(silence 2,0 s)*
+- **FR** — La suite, dans l'épisode six. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*

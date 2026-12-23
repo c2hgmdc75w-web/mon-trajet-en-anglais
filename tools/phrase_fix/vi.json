@@ -212,269 +212,269 @@
   "lit": "ils · être à · hôtel"
  },
  "0-0-4": {
-  "title": "Ma femme, mon ami"
+  "title": "Le numéro vingt-trois"
  },
  "0-0-4#0": {
+  "fr": "Je prends le bus numéro cinq.",
+  "tgt": "Tôi đi xe buýt số năm.",
+  "lit": "je · aller · bus · numéro · cinq"
+ },
+ "0-0-4#1": {
+  "fr": "Vingt-trois.",
+  "tgt": "Hai mươi ba.",
+  "lit": "deux · dizaine · trois"
+ },
+ "0-0-4#2": {
+  "fr": "Où est le numéro vingt-trois ?",
+  "tgt": "Số hai mươi ba ở đâu?",
+  "lit": "numéro · deux · dizaine · trois · à · où"
+ },
+ "0-0-4#3": {
+  "fr": "Elle habite au numéro quatre.",
+  "tgt": "Cô ấy sống ở số bốn.",
+  "lit": "elle · vivre · à · numéro · quatre"
+ },
+ "0-0-4#4": {
+  "fr": "Le bus numéro un est arrivé !",
+  "tgt": "Xe buýt số một đến rồi!",
+  "lit": "bus · numéro · un · arriver · petit mot de l'action accomplie"
+ },
+ "0-0-4#5": {
+  "fr": "Trente.",
+  "tgt": "Ba mươi.",
+  "lit": "trois · dizaine"
+ },
+ "0-0-4#6": {
+  "fr": "Tu prends le bus numéro trois ?",
+  "tgt": "Bạn có đi xe buýt số ba không?",
+  "lit": "tu · est-ce que · aller · bus · numéro · trois · ou pas"
+ },
+ "0-0-4#7": {
+  "fr": "Ils sont à l'hôtel numéro deux.",
+  "tgt": "Họ ở khách sạn số hai.",
+  "lit": "ils · être à · hôtel · numéro · deux"
+ },
+ "0-0-4#8": {
+  "fr": "Le bus numéro cinq ne va pas à l'hôtel.",
+  "tgt": "Xe buýt số năm không đến khách sạn.",
+  "lit": "bus · numéro · cinq · ne pas · arriver · hôtel"
+ },
+ "0-0-4#9": {
+  "fr": "Quarante-deux.",
+  "tgt": "Bốn mươi hai.",
+  "lit": "quatre · dizaine · deux"
+ },
+ "0-0-5": {
+  "title": "Ma femme, mon ami"
+ },
+ "0-0-5#0": {
   "fr": "Ma femme vient avec moi.",
   "tgt": "Vợ tôi đi với tôi.",
   "lit": "épouse · je · aller · avec · moi"
  },
- "0-0-4#1": {
+ "0-0-5#1": {
   "fr": "Mon ami nous attend.",
   "tgt": "Bạn tôi đợi chúng tôi.",
   "lit": "ami · je · attendre · nous"
  },
- "0-0-4#2": {
+ "0-0-5#2": {
   "fr": "Je t'attends.",
   "tgt": "Tôi đợi bạn.",
   "lit": "je · attendre · toi"
  },
- "0-0-4#3": {
+ "0-0-5#3": {
   "fr": "Tu viens avec nous ?",
   "tgt": "Bạn có đi với chúng tôi không?",
   "lit": "tu · est-ce que · aller · avec · nous · ou pas"
  },
- "0-0-4#4": {
+ "0-0-5#4": {
   "fr": "Son ami habite à Hanoï.",
   "tgt": "Bạn anh ấy sống ở Hà Nội.",
   "lit": "ami · il · vivre · à · Hanoï"
  },
- "0-0-4#5": {
+ "0-0-5#5": {
   "fr": "Ma femme n'y va pas.",
   "tgt": "Vợ tôi không đi.",
   "lit": "épouse · je · ne pas · aller"
  },
- "0-0-4#6": {
+ "0-0-5#6": {
   "fr": "Nous y allons ensemble.",
   "tgt": "Chúng tôi đi cùng nhau.",
   "lit": "nous · aller · ensemble"
  },
- "0-0-4#7": {
+ "0-0-5#7": {
   "fr": "Je vais à Hanoï avec mon mari.",
   "tgt": "Tôi đi Hà Nội với chồng tôi.",
   "lit": "je · aller · Hanoï · avec · mari · je"
  },
- "0-0-4#8": {
+ "0-0-5#8": {
   "fr": "Vous attendez un taxi ?",
   "tgt": "Các bạn có đợi tắc xi không?",
   "lit": "vous · est-ce que · attendre · taxi · ou pas"
  },
- "0-0-4#9": {
+ "0-0-5#9": {
   "fr": "Mon ami prend aussi le bus.",
   "tgt": "Bạn tôi cũng đi xe buýt.",
   "lit": "ami · je · aussi · aller · bus"
  },
- "0-0-5": {
+ "0-0-6": {
   "title": "Du thé ou du café ?"
  },
- "0-0-5#0": {
+ "0-0-6#0": {
   "fr": "Je veux du thé.",
   "tgt": "Tôi muốn uống trà.",
   "lit": "je · vouloir · boire · thé"
  },
- "0-0-5#1": {
+ "0-0-6#1": {
   "fr": "Tu veux de l'eau ?",
   "tgt": "Bạn có muốn uống nước không?",
   "lit": "tu · est-ce que · vouloir · boire · eau · ou pas"
  },
- "0-0-5#2": {
+ "0-0-6#2": {
   "fr": "Oui, merci.",
   "tgt": "Có, cảm ơn.",
   "lit": "oui · merci"
  },
- "0-0-5#3": {
-  "fr": "Je bois du thé.",
-  "tgt": "Tôi uống trà.",
-  "lit": "je · boire · thé"
- },
- "0-0-5#4": {
-  "fr": "Elle ne boit pas de café.",
-  "tgt": "Cô ấy không uống cà phê.",
-  "lit": "elle · ne pas · boire · café"
- },
- "0-0-5#5": {
-  "fr": "Vous buvez du thé ?",
-  "tgt": "Các bạn có uống trà không?",
-  "lit": "vous · est-ce que · boire · thé · ou pas"
- },
- "0-0-5#6": {
-  "fr": "Je ne veux pas d'eau, merci.",
-  "tgt": "Tôi không muốn uống nước, cảm ơn.",
-  "lit": "je · ne pas · vouloir · boire · eau · merci"
- },
- "0-0-5#7": {
-  "fr": "Mon ami veut un café.",
-  "tgt": "Bạn tôi muốn uống cà phê.",
-  "lit": "ami · je · vouloir · boire · café"
- },
- "0-0-5#8": {
-  "fr": "Nous buvons aussi du café.",
-  "tgt": "Chúng tôi cũng uống cà phê.",
-  "lit": "nous · aussi · boire · café"
- },
- "0-0-5#9": {
-  "fr": "Ma femme veut du thé.",
-  "tgt": "Vợ tôi muốn uống trà.",
-  "lit": "épouse · je · vouloir · boire · thé"
- },
- "0-0-6": {
-  "title": "C'est bon, c'est cher"
- },
- "0-0-6#0": {
-  "fr": "Le thé est très bon.",
-  "tgt": "Trà rất ngon.",
-  "lit": "thé · très · bon"
- },
- "0-0-6#1": {
-  "fr": "Le café est cher.",
-  "tgt": "Cà phê rất đắt.",
-  "lit": "café · très · cher"
- },
- "0-0-6#2": {
-  "fr": "L'hôtel est très bien.",
-  "tgt": "Khách sạn rất tốt.",
-  "lit": "hôtel · très · bien"
- },
  "0-0-6#3": {
-  "fr": "Hanoï est très grand.",
-  "tgt": "Hà Nội rất lớn.",
-  "lit": "Hanoï · très · grand"
- },
- "0-0-6#4": {
-  "fr": "Je suis fatigué.",
-  "tgt": "Tôi rất mệt.",
-  "lit": "je · très · fatigué"
- },
- "0-0-6#5": {
-  "fr": "Tu es fatigué ?",
-  "tgt": "Bạn có mệt không?",
-  "lit": "tu · est-ce que · fatigué · ou pas"
- },
- "0-0-6#6": {
-  "fr": "Le taxi n'est pas cher.",
-  "tgt": "Tắc xi không đắt.",
-  "lit": "taxi · ne pas · cher"
- },
- "0-0-6#7": {
-  "fr": "Je ne suis pas fatigué.",
-  "tgt": "Tôi không mệt.",
-  "lit": "je · ne pas · fatigué"
- },
- "0-0-6#8": {
-  "fr": "Le bus, c'est bien ?",
-  "tgt": "Xe buýt có tốt không?",
-  "lit": "bus · est-ce que · bien · ou pas"
- },
- "0-0-6#9": {
-  "fr": "L'hôtel n'est pas grand.",
-  "tgt": "Khách sạn không lớn.",
-  "lit": "hôtel · ne pas · grand"
- },
- "0-0-7": {
-  "title": "Acheter du thé"
- },
- "0-0-7#0": {
-  "fr": "Vous vendez du thé ?",
-  "tgt": "Chị có bán trà không?",
-  "lit": "madame · est-ce que · vendre · thé · ou pas"
- },
- "0-0-7#1": {
-  "fr": "Je veux acheter du thé.",
-  "tgt": "Tôi muốn mua trà.",
-  "lit": "je · vouloir · acheter · thé"
- },
- "0-0-7#2": {
-  "fr": "C'est combien ?",
-  "tgt": "Bao nhiêu tiền?",
-  "lit": "combien d'argent"
- },
- "0-0-7#3": {
-  "fr": "Dix mille.",
-  "tgt": "Mười nghìn.",
-  "lit": "dix · mille"
- },
- "0-0-7#4": {
-  "fr": "Le thé, c'est combien ?",
-  "tgt": "Trà bao nhiêu tiền?",
-  "lit": "thé · combien d'argent"
- },
- "0-0-7#5": {
-  "fr": "Je veux acheter du café.",
-  "tgt": "Tôi muốn mua cà phê.",
-  "lit": "je · vouloir · acheter · café"
- },
- "0-0-7#6": {
-  "fr": "Il ne vend pas d'eau.",
-  "tgt": "Anh ấy không bán nước.",
-  "lit": "il · ne pas · vendre · eau"
- },
- "0-0-7#7": {
-  "fr": "Je veux aller à Hanoï.",
-  "tgt": "Tôi muốn đi Hà Nội.",
-  "lit": "je · vouloir · aller · Hanoï"
- },
- "0-0-7#8": {
-  "fr": "Tu veux boire du thé ?",
-  "tgt": "Bạn có muốn uống trà không?",
-  "lit": "tu · est-ce que · vouloir · boire · thé · ou pas"
- },
- "0-0-7#9": {
-  "fr": "Dix mille, ce n'est pas cher.",
-  "tgt": "Mười nghìn không đắt.",
-  "lit": "dix · mille · ne pas · cher"
- },
- "0-0-8": {
-  "title": "Compter les verres"
- },
- "0-0-8#0": {
   "fr": "Je voudrais un verre de thé.",
   "tgt": "Tôi muốn một cốc trà.",
   "lit": "je · vouloir · un · verre · thé"
  },
- "0-0-8#1": {
+ "0-0-6#4": {
+  "fr": "Elle ne boit pas de café.",
+  "tgt": "Cô ấy không uống cà phê.",
+  "lit": "elle · ne pas · boire · café"
+ },
+ "0-0-6#5": {
+  "fr": "Vous buvez du thé ?",
+  "tgt": "Các bạn có uống trà không?",
+  "lit": "vous · est-ce que · boire · thé · ou pas"
+ },
+ "0-0-6#6": {
+  "fr": "Je ne veux pas d'eau, merci.",
+  "tgt": "Tôi không muốn uống nước, cảm ơn.",
+  "lit": "je · ne pas · vouloir · boire · eau · merci"
+ },
+ "0-0-6#7": {
   "fr": "Deux cafés.",
   "tgt": "Hai cốc cà phê.",
   "lit": "deux · verre · café"
  },
- "0-0-8#2": {
+ "0-0-6#8": {
+  "fr": "Nous buvons aussi du café.",
+  "tgt": "Chúng tôi cũng uống cà phê.",
+  "lit": "nous · aussi · boire · café"
+ },
+ "0-0-6#9": {
   "fr": "Trois verres d'eau.",
   "tgt": "Ba cốc nước.",
   "lit": "trois · verre · eau"
  },
+ "0-0-7": {
+  "title": "C'est bon, c'est cher"
+ },
+ "0-0-7#0": {
+  "fr": "Le thé est très bon.",
+  "tgt": "Trà rất ngon.",
+  "lit": "thé · très · bon"
+ },
+ "0-0-7#1": {
+  "fr": "Le café est cher.",
+  "tgt": "Cà phê rất đắt.",
+  "lit": "café · très · cher"
+ },
+ "0-0-7#2": {
+  "fr": "L'hôtel est très bien.",
+  "tgt": "Khách sạn rất tốt.",
+  "lit": "hôtel · très · bien"
+ },
+ "0-0-7#3": {
+  "fr": "Hanoï est très grand.",
+  "tgt": "Hà Nội rất lớn.",
+  "lit": "Hanoï · très · grand"
+ },
+ "0-0-7#4": {
+  "fr": "Je suis fatigué.",
+  "tgt": "Tôi rất mệt.",
+  "lit": "je · très · fatigué"
+ },
+ "0-0-7#5": {
+  "fr": "Tu es fatigué ?",
+  "tgt": "Bạn có mệt không?",
+  "lit": "tu · est-ce que · fatigué · ou pas"
+ },
+ "0-0-7#6": {
+  "fr": "Le taxi n'est pas cher.",
+  "tgt": "Tắc xi không đắt.",
+  "lit": "taxi · ne pas · cher"
+ },
+ "0-0-7#7": {
+  "fr": "Je ne suis pas fatigué.",
+  "tgt": "Tôi không mệt.",
+  "lit": "je · ne pas · fatigué"
+ },
+ "0-0-7#8": {
+  "fr": "Le bus, c'est bien ?",
+  "tgt": "Xe buýt có tốt không?",
+  "lit": "bus · est-ce que · bien · ou pas"
+ },
+ "0-0-7#9": {
+  "fr": "L'hôtel n'est pas grand.",
+  "tgt": "Khách sạn không lớn.",
+  "lit": "hôtel · ne pas · grand"
+ },
+ "0-0-8": {
+  "title": "Acheter du thé"
+ },
+ "0-0-8#0": {
+  "fr": "Vous vendez du thé ?",
+  "tgt": "Chị có bán trà không?",
+  "lit": "madame · est-ce que · vendre · thé · ou pas"
+ },
+ "0-0-8#1": {
+  "fr": "Je veux acheter du thé.",
+  "tgt": "Tôi muốn mua trà.",
+  "lit": "je · vouloir · acheter · thé"
+ },
+ "0-0-8#2": {
+  "fr": "C'est combien ?",
+  "tgt": "Bao nhiêu tiền?",
+  "lit": "combien d'argent"
+ },
  "0-0-8#3": {
-  "fr": "Trente mille.",
-  "tgt": "Ba mươi nghìn.",
-  "lit": "trois · dizaine · mille"
+  "fr": "Dix mille.",
+  "tgt": "Mười nghìn.",
+  "lit": "dix · mille"
  },
  "0-0-8#4": {
-  "fr": "Cinq mille.",
-  "tgt": "Năm nghìn.",
-  "lit": "cinq · mille"
+  "fr": "Le thé, c'est combien ?",
+  "tgt": "Trà bao nhiêu tiền?",
+  "lit": "thé · combien d'argent"
  },
  "0-0-8#5": {
-  "fr": "Un thé, c'est combien ?",
+  "fr": "Un verre de thé, c'est combien ?",
   "tgt": "Một cốc trà bao nhiêu tiền?",
   "lit": "un · verre · thé · combien d'argent"
  },
  "0-0-8#6": {
-  "fr": "Je veux deux verres de thé.",
-  "tgt": "Tôi muốn hai cốc trà.",
-  "lit": "je · vouloir · deux · verre · thé"
+  "fr": "Il ne vend pas d'eau.",
+  "tgt": "Anh ấy không bán nước.",
+  "lit": "il · ne pas · vendre · eau"
  },
  "0-0-8#7": {
+  "fr": "Vingt-trois mille.",
+  "tgt": "Hai mươi ba nghìn.",
+  "lit": "deux · dizaine · trois · mille"
+ },
+ "0-0-8#8": {
   "fr": "Quarante mille, c'est très cher.",
   "tgt": "Bốn mươi nghìn rất đắt.",
   "lit": "quatre · dizaine · mille · très · cher"
  },
- "0-0-8#8": {
-  "fr": "Nous voulons trois cafés.",
-  "tgt": "Chúng tôi muốn ba cốc cà phê.",
-  "lit": "nous · vouloir · trois · verre · café"
- },
  "0-0-8#9": {
-  "fr": "Vingt mille.",
-  "tgt": "Hai mươi nghìn.",
-  "lit": "deux · dizaine · mille"
+  "fr": "Dix mille, ce n'est pas cher.",
+  "tgt": "Mười nghìn không đắt.",
+  "lit": "dix · mille · ne pas · cher"
  },
  "0-0-9": {
   "title": "Chez la marchande de thé"

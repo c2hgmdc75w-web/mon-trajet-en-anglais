@@ -1,37 +1,38 @@
-# Script de la leçon 11 de vietnamien — « Je suis touriste »
+# Script de la leçon 11 de vietnamien — « Le secret de Hanoï », épisode 11 : « Je suis touriste »
 
-Même modèle que la leçon 11 de chinois : **FR** = voix française, **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par vi_m1_expand.js depuis vi_src_11.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
 
+## 1. Titre et objectif — ≈ 0 min 10 s
 
-## 1. Titre et objectif — ≈ 0 min 20 s
+- **FR** — Le secret de Hanoï. Épisode onze : je suis touriste.
+- **FR** — Aujourd'hui, tu vas apprendre à dire qui tu es. Ou plutôt, à faire croire que tu es quelqu'un d'autre.
 
-- **FR** — Leçon 11. Je suis touriste.
-- **FR** — Aujourd'hui, tu vas dire qui tu es : touriste, étudiant, français. Et tu vas présenter quelqu'un : voici mon ami.
+## 2. Rappel : précédemment — ≈ 1 min 30 s
 
-## 2. Rappel — ≈ 2 min
-
-- **FR** — On commence par quelques phrases que tu connais. Dis-les en vietnamien avant moi.
-- **FR** — Un thé glacé, s'il vous plaît.
-- *(silence 4,5 s)*
-- **VI** — Cho tôi trà đá.
-- *(silence 3,0 s)*
-- **FR** — C'est un peu cher.
+- **FR** — Précédemment. Derrière un rideau de fer, une marchande t'a servi à boire. Parle avant moi.
+- **FR** — Tu lui avais demandé, pour Minh et toi : deux thés glacés, s'il vous plaît.
+- *(silence 5,0 s)*
+- **VI** — Cho tôi hai cốc trà đá.
 - *(silence 3,5 s)*
-- **VI** — Hơi đắt.
-- *(silence 3,0 s)*
-- **FR** — Merci, madame.
-- *(silence 3,5 s)*
+- **FR** — Tu l'avais remerciée : merci, madame.
+- *(silence 4,0 s)*
 - **VI** — Cảm ơn chị ạ.
 - *(silence 3,0 s)*
-- **FR** — Le thé, c'est combien ?
+- **FR** — Et elle a dit, avant de baisser son rideau : au revoir.
+- *(silence 3,5 s)*
+- **VI** — Tạm biệt.
+- *(silence 2,5 s)*
+- **FR** — Dans la cuisine du café, Minh jurait : je ne suis pas fatigué.
 - *(silence 4,0 s)*
-- **VI** — Trà bao nhiêu tiền?
-- *(silence 3,0 s)*
-- **FR** — Je prends un taxi.
-- *(silence 4,0 s)*
-- **VI** — Tôi đi tắc xi.
-- *(silence 3,0 s)*
-- **FR** — Très bien.
+- **VI** — Tôi không mệt.
+- *(silence 2,5 s)*
+- **FR** — Tu te souviens de sa question, sur la moto ? Tu prends une moto-taxi ?
+- *(silence 5,0 s)*
+- **VI** — Bạn có đi xe ôm không?
+- *(silence 3,5 s)*
+- **FR** — Maintenant, Minh a disparu. Tu ramasses son casque. Au bout de l'allée, une veste grise se retourne. Tu marches, vite, sans courir.
+- **FR** — Sur la place, un groupe de touristes suit un parapluie jaune. Tu te glisses au milieu.
 
 ## 3. Oreille — ≈ 1 min 20 s
 
@@ -78,21 +79,20 @@ Même modèle que la leçon 11 de chinois : **FR** = voix française, **VI** = v
 - **FR** — Elle reste droite.
 - **FR** — Très bien.
 
-## 4. Être, touriste — ≈ 2 min 30 s
+## 4. Je suis touriste — ≈ 2 min 20 s
 
-- **FR** — Devant un nom, être se dit :
+- **FR** — Le parapluie jaune appartient à la guide. Elle compte ses clients, et s'arrête sur toi. Tu n'étais pas là tout à l'heure. Il te faut une réponse, et vite.
+- **FR** — Pour dire je suis quelque chose, on a enfin un vrai verbe être. Il sert seulement devant un nom.
 - **VI** — là
 - *(silence 2,5 s)*
 - **VI** — là
 - *(silence 2,5 s)*
-- **FR** — Touriste. Mot à mot : invité qui voyage.
+- **FR** — Et touriste, en trois syllabes :
 - **VI** — khách du lịch
 - *(silence 2,5 s)*
 - **VI** — khách du lịch
 - *(silence 2,5 s)*
 - **FR** — Je suis touriste.
-- **VI** — Tôi là khách du lịch.
-- *(silence 3,5 s)*
 - **VI** — Tôi là khách du lịch.
 - *(silence 3,5 s)*
 - **FR** — Traduction mot à mot.
@@ -102,7 +102,17 @@ Même modèle que la leçon 11 de chinois : **FR** = voix française, **VI** = v
 - **VI** — là
 - **FR** — touriste
 - **VI** — khách du lịch
-- **FR** — Étudiant.
+- **FR** — Elle regarde le casque de moto, dans tes mains. Puis elle sourit, et te visse sur la tête une casquette jaune, comme à tous les autres.
+- **FR** — À toi. Le mot touriste, seul.
+- *(silence 4,0 s)*
+- **VI** — khách du lịch
+- *(silence 2,5 s)*
+- **FR** — Je suis touriste.
+- *(silence 4,5 s)*
+- **VI** — Tôi là khách du lịch.
+- *(silence 3,5 s)*
+- **FR** — Elle, elle n'est pas guide toute l'année. Elle paie ses études.
+- **FR** — Étudiant, ou étudiante.
 - **VI** — sinh viên
 - *(silence 2,5 s)*
 - **VI** — sinh viên
@@ -110,98 +120,36 @@ Même modèle que la leçon 11 de chinois : **FR** = voix française, **VI** = v
 - **FR** — Elle est étudiante.
 - **VI** — Cô ấy là sinh viên.
 - *(silence 3,5 s)*
+- **FR** — Nous sommes touristes.
+- *(silence 5,0 s)*
+- **VI** — Chúng tôi là khách du lịch.
+- *(silence 3,5 s)*
+- **FR** — Elle est étudiante.
+- *(silence 4,5 s)*
 - **VI** — Cô ấy là sinh viên.
 - *(silence 3,5 s)*
-- **FR** — Attention : on ne le dit que devant un nom. Pour je suis fatigué, on dit seulement : je, très, fatigué.
-- **FR** — À toi. Je suis touriste.
-- *(silence 4,0 s)*
-- **VI** — Tôi là khách du lịch.
-- *(silence 3,0 s)*
-- **FR** — Il est étudiant.
-- *(silence 4,0 s)*
-- **VI** — Anh ấy là sinh viên.
-- *(silence 3,0 s)*
-- **FR** — Vous êtes touristes.
-- *(silence 4,0 s)*
-- **VI** — Các bạn là khách du lịch.
-- *(silence 3,0 s)*
 
-## 5. Français, de Hanoï — ≈ 2 min
+## 5. Qui est français ? — ≈ 2 min 40 s
 
-- **FR** — Une personne, un habitant :
+- **FR** — Une veste grise a rejoint la place. Ce n'est pas l'homme de l'aéroport, mais l'un des deux autres : il ne connaît ton visage qu'en photo.
+- **FR** — Il aborde les touristes un par un. Il commence par Paul, un grand Breton au nez brûlé par le soleil.
+- **FR** — Pour les gens d'un pays, on dit : personne, puis le pays.
 - **VI** — người
 - *(silence 2,5 s)*
 - **VI** — người
 - *(silence 2,5 s)*
-- **FR** — Un Français, c'est une personne de France.
+- **FR** — Une personne de France, donc : français, ou française.
 - **VI** — người Pháp
 - *(silence 2,5 s)*
-- **VI** — người Pháp
-- *(silence 2,5 s)*
-- **FR** — Un habitant de Hanoï.
-- **VI** — người Hà Nội
-- *(silence 2,5 s)*
-- **FR** — Il est de Hanoï.
-- **VI** — Anh ấy là người Hà Nội.
-- *(silence 3,5 s)*
-- **VI** — Anh ấy là người Hà Nội.
-- *(silence 3,5 s)*
-- **FR** — À toi. Je suis français.
-- *(silence 4,0 s)*
-- **VI** — Tôi là người Pháp.
-- *(silence 3,0 s)*
-- **FR** — Elle est vietnamienne.
-- *(silence 4,0 s)*
-- **VI** — Cô ấy là người Việt Nam.
-- *(silence 3,0 s)*
-- **FR** — Ils sont de Saïgon.
-- *(silence 4,5 s)*
-- **VI** — Họ là người Sài Gòn.
-- *(silence 3,0 s)*
-
-## 6. Voici — ≈ 2 min
-
-- **FR** — Pour montrer quelque chose ou quelqu'un : voici, ceci.
-- **VI** — đây
-- *(silence 2,5 s)*
-- **VI** — đây
-- *(silence 2,5 s)*
-- **FR** — C'est du thé glacé. Mot à mot : ceci, être, thé, glace.
-- **VI** — Đây là trà đá.
-- *(silence 3,5 s)*
-- **VI** — Đây là trà đá.
-- *(silence 3,5 s)*
-- **FR** — Pour présenter quelqu'un : voici mon ami.
-- **VI** — Đây là bạn tôi.
-- *(silence 3,5 s)*
-- **VI** — Đây là bạn tôi.
-- *(silence 3,5 s)*
-- **FR** — À toi. C'est ma femme.
-- *(silence 4,0 s)*
-- **VI** — Đây là vợ tôi.
-- *(silence 3,0 s)*
-- **FR** — C'est mon mari.
-- *(silence 4,0 s)*
-- **VI** — Đây là chồng tôi.
-- *(silence 3,0 s)*
-- **FR** — C'est du café.
-- *(silence 4,0 s)*
-- **VI** — Đây là cà phê.
-- *(silence 3,0 s)*
-
-## 7. Oui, n'est-ce pas — ≈ 2 min 40 s
-
-- **FR** — Pour vérifier, on ajoute à la fin : juste, ou pas. C'est notre n'est-ce pas.
+- **FR** — Et pour vérifier ce qu'on croit savoir, deux petits mots à la fin, comme notre n'est-ce pas.
 - **VI** — phải không
 - *(silence 2,5 s)*
 - **VI** — phải không
 - *(silence 2,5 s)*
-- **FR** — Tu es français, n'est-ce pas ?
+- **FR** — L'homme en gris demande à Paul : tu es français, n'est-ce pas ?
 - **VI** — Bạn là người Pháp phải không?
-- *(silence 4,0 s)*
-- **VI** — Bạn là người Pháp phải không?
-- *(silence 4,0 s)*
-- **FR** — Pour répondre oui, poliment :
+- *(silence 3,5 s)*
+- **FR** — Paul, très poli, a appris un oui spécial, plus respectueux.
 - **VI** — vâng
 - *(silence 2,5 s)*
 - **VI** — vâng
@@ -209,123 +157,174 @@ Même modèle que la leçon 11 de chinois : **FR** = voix française, **VI** = v
 - **FR** — Oui, je suis français.
 - **VI** — Vâng, tôi là người Pháp.
 - *(silence 3,5 s)*
+- **FR** — À toi. Répète la question de l'homme en gris. Tu es français, n'est-ce pas ?
+- *(silence 5,0 s)*
+- **VI** — Bạn là người Pháp phải không?
+- *(silence 3,5 s)*
+- **FR** — Et la réponse de Paul. Oui, je suis français.
+- *(silence 4,5 s)*
 - **VI** — Vâng, tôi là người Pháp.
 - *(silence 3,5 s)*
-- **FR** — Et pour je ne suis pas, on dit : ne pas, juste, être.
-- **FR** — Je ne suis pas étudiant.
-- **VI** — Tôi không phải là sinh viên.
-- *(silence 4,0 s)*
-- **VI** — Tôi không phải là sinh viên.
-- *(silence 4,0 s)*
-- **FR** — Traduction mot à mot.
-- **FR** — je
-- **VI** — tôi
-- **FR** — ne pas
-- **VI** — không
-- **FR** — juste
-- **VI** — phải
-- **FR** — être
-- **VI** — là
-- **FR** — étudiant
-- **VI** — sinh viên
-- **FR** — À toi. Vous êtes touristes, n'est-ce pas ?
+- **FR** — L'homme se tourne vers le chauffeur du groupe.
+- **FR** — Dis qui est ce chauffeur : il est de Hanoï.
 - *(silence 5,0 s)*
-- **VI** — Các bạn là khách du lịch phải không?
+- **VI** — Anh ấy là người Hà Nội.
 - *(silence 3,5 s)*
-- **FR** — Oui, nous sommes touristes.
-- *(silence 4,5 s)*
-- **VI** — Vâng, chúng tôi là khách du lịch.
-- *(silence 3,0 s)*
-- **FR** — Elle n'est pas française.
-- *(silence 4,5 s)*
-- **VI** — Cô ấy không phải là người Pháp.
-- *(silence 3,0 s)*
-
-## 8. On mélange — ≈ 2 min
-
-- **FR** — Maintenant, on mélange tout.
-- **FR** — Bonjour. Je suis touriste.
-- *(silence 4,5 s)*
-- **VI** — Xin chào. Tôi là khách du lịch.
-- *(silence 3,0 s)*
-- **FR** — Je viens de France.
+- **FR** — Sortons un instant de l'histoire. Pour toi, dans ta vraie vie : tu es touriste, n'est-ce pas ?
+- **VI** — Bạn là khách du lịch phải không?
 - *(silence 4,0 s)*
-- **VI** — Tôi đến từ Pháp.
 - *(silence 3,0 s)*
-- **FR** — C'est mon ami. Il est de Hanoï.
-- *(silence 5,5 s)*
-- **VI** — Đây là bạn tôi. Anh ấy là người Hà Nội.
+- **FR** — Par exemple : oui, je suis touriste.
+- **VI** — Vâng, tôi là khách du lịch.
+- *(silence 3,5 s)*
+
+## 6. Voici — ≈ 1 min 50 s
+
+- **FR** — Retour sur la place. L'homme en gris n'est plus qu'à deux personnes de toi. Paul lui présente sa femme. Voici, ou ceci, c'est :
+- **VI** — đây
+- *(silence 2,5 s)*
+- **VI** — đây
+- *(silence 2,5 s)*
+- **FR** — C'est ma femme.
+- **VI** — Đây là vợ tôi.
 - *(silence 3,0 s)*
-- **FR** — Tu es étudiant, n'est-ce pas ?
-- *(silence 4,5 s)*
-- **VI** — Bạn là sinh viên phải không?
+- **FR** — Un vendeur te tend un gobelet. Dis ce que c'est : c'est du thé glacé.
+- *(silence 4,0 s)*
+- **VI** — Đây là trà đá.
+- *(silence 3,0 s)*
+- **FR** — Paul, qu'on interroge encore, s'agace. Pour dire je ne suis pas, on ajoute un mot : ne pas, juste, être. Je ne suis pas étudiant.
+- **VI** — Tôi không phải là sinh viên.
+- *(silence 3,5 s)*
+- **FR** — Paul montre son voisin. C'est mon ami.
+- *(silence 4,0 s)*
+- **VI** — Đây là bạn tôi.
 - *(silence 3,0 s)*
 - **FR** — Je ne suis pas étudiant.
-- *(silence 4,5 s)*
-- **VI** — Tôi không phải là sinh viên.
-- *(silence 3,0 s)*
-- **FR** — C'est ma femme. Elle est fatiguée.
 - *(silence 5,0 s)*
-- **VI** — Đây là vợ tôi. Cô ấy rất mệt.
+- **VI** — Tôi không phải là sinh viên.
+- *(silence 3,5 s)*
+- **FR** — Et voilà. La veste grise est devant toi. Il regarde ta casquette, puis ton visage. Il fronce les sourcils.
+- **FR** — Alors, un bras se glisse sous le tien, et une voix de femme lui dit, toute joyeuse :
+- **VI** — Đây là bạn tôi.
+- *(silence 2,0 s)*
+- **FR** — Tu as compris ? Elle te présente comme si vous étiez amis. Tu tournes la tête. C'est Mai.
+- **FR** — L'homme en gris hésite. Puis il s'excuse, et recule.
+
+## 7. On mélange : c'est toi la guide — ≈ 2 min
+
+- **FR** — On inverse les rôles. À toi le parapluie jaune. Tu réponds aux passants, en vietnamien.
+- **FR** — Un gardien de musée regarde toutes ces casquettes jaunes. Réponds-lui poliment.
+- **VI** — Các bạn là khách du lịch phải không?
+- *(silence 5,5 s)*
+- **VI** — Vâng, chúng tôi là khách du lịch.
+- *(silence 4,0 s)*
+- **FR** — Un vendeur a vu tes livres. Il a deviné.
+- **VI** — Bạn là sinh viên phải không?
+- *(silence 4,5 s)*
+- **VI** — Vâng, tôi là sinh viên.
+- *(silence 3,5 s)*
+- **FR** — Redeviens toi. Je dis une phrase en français, tu la dis en vietnamien.
+- **FR** — Vous êtes touristes, n'est-ce pas ?
+- *(silence 6,0 s)*
+- **VI** — Các bạn là khách du lịch phải không?
+- *(silence 4,5 s)*
+- **FR** — C'est ma femme.
+- *(silence 4,0 s)*
+- **VI** — Đây là vợ tôi.
 - *(silence 3,0 s)*
-- **FR** — Très bien. Tu fais déjà tes propres phrases.
+- **FR** — Il est de Hanoï.
+- *(silence 5,0 s)*
+- **VI** — Anh ấy là người Hà Nội.
+- *(silence 3,5 s)*
+- **FR** — Il n'est pas étudiant.
+- *(silence 5,5 s)*
+- **VI** — Anh ấy không phải là sinh viên.
+- *(silence 4,0 s)*
+- **FR** — C'est du thé glacé.
+- *(silence 4,0 s)*
+- **VI** — Đây là trà đá.
+- *(silence 3,0 s)*
+- **FR** — Très bien.
 
-## 9. Petite conversation — ≈ 1 min 20 s
+## 8. Petite conversation : la guide et la veste grise — ≈ 1 min 40 s
 
-- **FR** — Écoute cette petite conversation au bord du lac. Tu connais déjà tous les mots.
-- **VI** — Xin chào. Bạn là khách du lịch phải không?
+- **FR** — L'homme en gris ne lâche pas l'affaire. Il interroge la guide. Mais c'est elle qui pose les questions. Ta mission : compte ses mensonges.
+- **VI** — Bạn là khách du lịch phải không?
 - **VI** — Vâng, tôi là khách du lịch.
 - **VI** — Bạn là người Pháp phải không?
-- **VI** — Vâng, tôi là người Pháp. Đây là vợ tôi.
-- **VI** — Xin chào chị.
+- **VI** — Không phải. Tôi là người Hà Nội.
+- **VI** — Người Hà Nội không phải là khách du lịch!
+- **VI** — Tôi là sinh viên.
 - *(silence 2,0 s)*
-- **FR** — Encore une fois, et dis le sens en français pendant le silence.
-- **VI** — Xin chào. Bạn là khách du lịch phải không?
+- **FR** — Alors ? Touriste, puis habitant de Hanoï, puis étudiant. À cinquante ans, avec des tempes grises. Trois mensonges, au moins. La guide lève les yeux au ciel.
+- **FR** — Réécoute, et dis le sens en français pendant le silence.
+- **VI** — Bạn là khách du lịch phải không?
 - *(silence 3,0 s)*
-- **FR** — Bonjour. Tu es touriste, n'est-ce pas ?
+- **FR** — Tu es touriste, n'est-ce pas ?
 - **VI** — Vâng, tôi là khách du lịch.
 - *(silence 3,0 s)*
 - **FR** — Oui, je suis touriste.
 - **VI** — Bạn là người Pháp phải không?
 - *(silence 3,0 s)*
 - **FR** — Tu es français, n'est-ce pas ?
-- **VI** — Vâng, tôi là người Pháp. Đây là vợ tôi.
+- **VI** — Không phải. Tôi là người Hà Nội.
 - *(silence 3,0 s)*
-- **FR** — Oui, je suis français. C'est ma femme.
-- **VI** — Xin chào chị.
+- **FR** — Non. Je suis de Hanoï.
+- **VI** — Người Hà Nội không phải là khách du lịch!
 - *(silence 3,0 s)*
-- **FR** — Bonjour, madame.
+- **FR** — Quelqu'un de Hanoï n'est pas un touriste !
+- **VI** — Tôi là sinh viên.
+- *(silence 3,0 s)*
+- **FR** — Je suis étudiant.
 
-## 10. Test — ≈ 1 min 40 s
+## 9. Test : au bras de Mai — ≈ 1 min 30 s
 
-- **FR** — Le test. Je dis une phrase en français, tu la dis en vietnamien.
+- **FR** — Mai t'entraîne dans une rue calme, sans lâcher ton bras. En marchant, tu révises. Je dis le français, tu dis le vietnamien.
 - **FR** — Je suis touriste.
-- *(silence 4,0 s)*
+- *(silence 4,5 s)*
 - **VI** — Tôi là khách du lịch.
 - **FR** — Elle est étudiante.
-- *(silence 4,0 s)*
+- *(silence 4,5 s)*
 - **VI** — Cô ấy là sinh viên.
 - **FR** — Tu es français, n'est-ce pas ?
 - *(silence 5,0 s)*
 - **VI** — Bạn là người Pháp phải không?
+- **FR** — Oui, je suis français.
+- *(silence 4,5 s)*
+- **VI** — Vâng, tôi là người Pháp.
+- **FR** — Il est de Hanoï.
+- *(silence 5,0 s)*
+- **VI** — Anh ấy là người Hà Nội.
+- **FR** — Je ne suis pas étudiant.
+- *(silence 5,0 s)*
+- **VI** — Tôi không phải là sinh viên.
 - **FR** — C'est mon ami.
 - *(silence 4,0 s)*
 - **VI** — Đây là bạn tôi.
-- **FR** — Il est de Hanoï.
-- *(silence 4,0 s)*
-- **VI** — Anh ấy là người Hà Nội.
-- **FR** — Je ne suis pas étudiant.
-- *(silence 4,5 s)*
-- **VI** — Tôi không phải là sinh viên.
 - **FR** — Un thé glacé, s'il vous plaît.
-- *(silence 4,5 s)*
-- **VI** — Cho tôi trà đá.
-- **FR** — Je viens de Paris.
 - *(silence 4,0 s)*
-- **VI** — Tôi đến từ Pa-ri.
+- **VI** — Cho tôi trà đá.
+- **FR** — Tu veux de l'eau ?
+- *(silence 5,0 s)*
+- **VI** — Bạn có muốn uống nước không?
 
-## 11. Clôture — ≈ 0 min 20 s
+## 10. Petite conversation : la scène entière — ≈ 0 min 30 s
+
+- **FR** — Réécoute la guide et l'homme en gris, en vietnamien seulement. Compte les mensonges sur tes doigts.
+- **VI** — Bạn là khách du lịch phải không?
+- **VI** — Vâng, tôi là khách du lịch.
+- **VI** — Bạn là người Pháp phải không?
+- **VI** — Không phải. Tôi là người Hà Nội.
+- **VI** — Người Hà Nội không phải là khách du lịch!
+- **VI** — Tôi là sinh viên.
+
+## 11. Clôture — ≈ 0 min 50 s
 
 - **FR** — Bravo. Tu sais maintenant dire qui tu es, et présenter quelqu'un.
-- **FR** — Demain, la leçon suivante commencera par ces phrases.
+- **FR** — Mai te lâche enfin. L'inconnue de la réception, à l'hôtel, c'était elle.
+- **FR** — Elle te cherchait pour te prévenir : des hommes montrent ta photo partout. Elle les a envoyés dans la mauvaise direction.
+- **FR** — Tu as envie de la croire. Elle regarde l'heure, s'excuse, et disparaît. Comme à l'aéroport.
+- **FR** — Il te reste le casque de Minh. Tu le retournes. Dans la doublure, quelque chose craque sous tes doigts. Deux billets.
+- **FR** — Un théâtre, au bord du lac de l'Épée. Ce soir.
+- **FR** — La suite, dans l'épisode douze. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*

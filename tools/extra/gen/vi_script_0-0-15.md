@@ -1,37 +1,37 @@
-# Script de la leçon 16 de vietnamien — « Trop épicé ! »
+# Script de la leçon 16 de vietnamien — « Le secret de Hanoï », épisode 16 : « Trop épicé ! »
 
-Même modèle que la leçon 16 de chinois : **FR** = voix française, **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par vi_m1_expand.js depuis vi_src_16.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
 
+## 1. Titre et objectif — ≈ 0 min 10 s
 
-## 1. Titre et objectif — ≈ 0 min 20 s
+- **FR** — Le secret de Hanoï. Épisode seize : trop épicé !
+- **FR** — Aujourd'hui, tu vas apprendre à dire trop, et pas trop. Et partager une table avec l'homme que tu fuis depuis Paris.
 
-- **FR** — Leçon 16. Trop épicé !
-- **FR** — Aujourd'hui, tu vas dire que c'est trop, ou pas trop : trop cher, trop épicé, pas trop sucré. Et tu vas commander une bière.
+## 2. Rappel : précédemment — ≈ 1 min 20 s
 
-## 2. Rappel — ≈ 2 min
-
-- **FR** — On commence par quelques phrases que tu connais. Dis-les en vietnamien avant moi.
-- **FR** — La soupe est délicieuse.
-- *(silence 3,5 s)*
-- **VI** — Phở rất ngon.
-- *(silence 3,0 s)*
-- **FR** — Je ne mange pas épicé.
+- **FR** — Précédemment. Sur un trottoir, une marchande t'a servi un bol redoutable. Parle avant moi.
+- **FR** — Tu l'avais pourtant prévenue : je ne mange pas épicé.
 - *(silence 4,0 s)*
 - **VI** — Tôi không ăn cay.
 - *(silence 3,0 s)*
-- **FR** — Je veux manger un pain.
+- **FR** — Elle t'avait répondu : ce n'est pas épicé.
+- *(silence 3,5 s)*
+- **VI** — Không cay.
+- *(silence 2,5 s)*
+- **FR** — Minh l'avait félicitée : la soupe est délicieuse.
 - *(silence 4,0 s)*
-- **VI** — Tôi muốn ăn bánh mì.
-- *(silence 3,0 s)*
-- **FR** — Où sont les toilettes ?
+- **VI** — Phở rất ngon.
+- *(silence 2,5 s)*
+- **FR** — Près de la gare, tu avais demandé : c'est loin ?
 - *(silence 4,0 s)*
-- **VI** — Nhà vệ sinh ở đâu?
-- *(silence 3,0 s)*
-- **FR** — Trois verres d'eau.
-- *(silence 4,0 s)*
-- **VI** — Ba cốc nước.
-- *(silence 3,0 s)*
-- **FR** — Très bien.
+- **VI** — Có xa không?
+- *(silence 2,5 s)*
+- **FR** — Et au marché, la première fois : dix mille.
+- *(silence 3,5 s)*
+- **VI** — Mười nghìn.
+- *(silence 2,5 s)*
+- **FR** — L'homme à la veste grise est assis en face de toi. De près, il a l'air d'un comptable fatigué. Il lève les deux mains, vides. La marchande monte le son de sa radio, pour ne rien entendre.
 
 ## 3. Oreille — ≈ 1 min 20 s
 
@@ -78,225 +78,232 @@ Même modèle que la leçon 16 de chinois : **FR** = voix française, **VI** = v
 - **FR** — Elle descend doucement.
 - **FR** — Très bien.
 
-## 4. Trop — ≈ 2 min 30 s
+## 4. Une bière — ≈ 1 min 40 s
 
-- **FR** — Trop. La voix monte. Il se met après le mot.
+- **FR** — Il commande sans te quitter des yeux. Un mot que tu connais, à peine déguisé.
+- **FR** — La bière.
+- **VI** — bia
+- *(silence 2,5 s)*
+- **VI** — bia
+- *(silence 2,5 s)*
+- **FR** — Une bière, s'il vous plaît.
+- **VI** — Cho tôi một cốc bia.
+- *(silence 3,5 s)*
+- **FR** — Il t'en propose une, puis montre une bouteille sans étiquette, où flotte une racine. L'alcool fort. La voix tombe net.
+- **VI** — rượu
+- *(silence 2,5 s)*
+- **VI** — rượu
+- *(silence 2,5 s)*
+- **FR** — Tu bois de l'alcool ?
+- **VI** — Bạn có uống rượu không?
+- *(silence 3,5 s)*
+- **FR** — À toi. Tu veux garder la tête claire. Merci, je ne bois pas d'alcool.
+- *(silence 5,0 s)*
+- **VI** — Cảm ơn, tôi không uống rượu.
+- *(silence 3,5 s)*
+- **FR** — Minh, lui, hausse les épaules. Pour lui, dis : une bière, s'il vous plaît.
+- *(silence 4,5 s)*
+- **VI** — Cho tôi một cốc bia.
+- *(silence 3,5 s)*
+- **FR** — Finalement, la marchande en sert deux. Nous voulons deux bières.
+- *(silence 5,0 s)*
+- **VI** — Chúng tôi muốn hai cốc bia.
+- *(silence 3,5 s)*
+
+## 5. Trop ! — ≈ 1 min 30 s
+
+- **FR** — Il goûte ta soupe, par politesse. Il devient rouge. Puis violet. Trop, c'est un mot qui se place après.
 - **VI** — quá
 - *(silence 2,5 s)*
 - **VI** — quá
 - *(silence 2,5 s)*
-- **FR** — C'est trop cher ! Mot à mot : cher, trop.
-- **VI** — Đắt quá!
-- *(silence 3,0 s)*
-- **VI** — Đắt quá!
-- *(silence 3,0 s)*
 - **FR** — C'est trop épicé !
 - **VI** — Cay quá!
-- *(silence 3,0 s)*
+- *(silence 2,5 s)*
+- **FR** — Traduction mot à mot.
+- **FR** — épicé
+- **VI** — cay
+- **FR** — trop
+- **VI** — quá
+- **FR** — Voilà l'homme qui te poursuit depuis Paris : il pleure, le nez dans une serviette en papier. La marchande de soupe est ravie.
+- **FR** — À toi. C'est trop épicé !
+- *(silence 3,5 s)*
 - **VI** — Cay quá!
-- *(silence 3,0 s)*
-- **FR** — Sucré.
+- *(silence 2,5 s)*
+- **FR** — Il regarde l'addition. C'est trop cher !
+- *(silence 3,5 s)*
+- **VI** — Đắt quá!
+- *(silence 2,5 s)*
+- **FR** — On lui apporte un café, pour éteindre l'incendie. Sucré. La voix tombe net.
 - **VI** — ngọt
 - *(silence 2,5 s)*
 - **VI** — ngọt
 - *(silence 2,5 s)*
 - **FR** — Le café est très sucré.
 - **VI** — Cà phê rất ngọt.
-- *(silence 3,5 s)*
-- **VI** — Cà phê rất ngọt.
-- *(silence 3,5 s)*
-- **FR** — À toi. C'est trop sucré !
+- *(silence 3,0 s)*
+- **FR** — C'est trop sucré !
 - *(silence 3,5 s)*
 - **VI** — Ngọt quá!
-- *(silence 3,0 s)*
-- **FR** — C'est trop loin !
-- *(silence 3,5 s)*
-- **VI** — Xa quá!
-- *(silence 3,0 s)*
-- **FR** — C'est trop beau !
-- *(silence 3,5 s)*
-- **VI** — Đẹp quá!
-- *(silence 3,0 s)*
-- **FR** — Je suis trop fatigué !
-- *(silence 4,0 s)*
-- **VI** — Tôi mệt quá!
-- *(silence 3,0 s)*
+- *(silence 2,5 s)*
 
-## 5. Pas trop — ≈ 2 min 20 s
+## 6. Pas trop — ≈ 2 min
 
-- **FR** — Pour pas trop, on dit : ne pas, puis le mot, puis à la fin, beaucoup.
+- **FR** — Il s'éponge le front, et il se met à parler. En français, avec l'accent de Paris. Il s'appelle Thierry.
+- **FR** — Le cousin de Minh le paie. Ce cousin est persuadé que tu viens réclamer la maison de famille. Ce n'est pas un gangster. C'est quelqu'un qui a peur de perdre sa maison.
+- **FR** — Et la marchande de thé ? C'est sa tante. Enfant, il l'entendait répéter : un jour, quelqu'un viendra avec une clé, et il faudra lui dire trois mots.
+- **VI** — Bạn đến rồi.
+- *(silence 2,0 s)*
+- **FR** — Il te les a dits, à l'aéroport. Il avait promis. Puis il a fait son travail.
+- **FR** — Tu respires un peu. Pour dire pas trop, on met ne pas devant, et un petit mot à la fin.
 - **VI** — lắm
 - *(silence 2,5 s)*
 - **VI** — lắm
 - *(silence 2,5 s)*
 - **FR** — Le thé n'est pas trop sucré.
 - **VI** — Trà không ngọt lắm.
-- *(silence 3,5 s)*
-- **VI** — Trà không ngọt lắm.
-- *(silence 3,5 s)*
-- **FR** — Traduction mot à mot.
-- **FR** — thé
-- **VI** — trà
-- **FR** — ne pas
-- **VI** — không
-- **FR** — sucré
-- **VI** — ngọt
-- **FR** — beaucoup
-- **VI** — lắm
-- **FR** — Pressé.
+- *(silence 3,0 s)*
+- **FR** — À toi. La bière n'est pas trop chère.
+- *(silence 4,0 s)*
+- **VI** — Bia không đắt lắm.
+- *(silence 3,0 s)*
+- **FR** — La soupe n'est pas trop épicée.
+- *(silence 4,0 s)*
+- **VI** — Phở không cay lắm.
+- *(silence 3,0 s)*
+- **FR** — Enfin, pressé. La voix tombe net.
 - **VI** — vội
 - *(silence 2,5 s)*
 - **VI** — vội
 - *(silence 2,5 s)*
-- **FR** — Je ne suis pas pressé.
+- **FR** — Thierry commande une deuxième bière, et t'assure : je ne suis pas pressé.
 - **VI** — Tôi không vội.
-- *(silence 3,0 s)*
-- **VI** — Tôi không vội.
-- *(silence 3,0 s)*
-- **FR** — À toi. Ce n'est pas trop cher.
-- *(silence 4,0 s)*
-- **VI** — Không đắt lắm.
-- *(silence 3,0 s)*
-- **FR** — Ce n'est pas trop épicé.
-- *(silence 4,0 s)*
-- **VI** — Không cay lắm.
-- *(silence 3,0 s)*
-- **FR** — Tu es pressé ?
+- *(silence 2,5 s)*
+- **FR** — Demande-lui si c'est bien vrai. Tu es pressé ?
 - *(silence 4,0 s)*
 - **VI** — Bạn có vội không?
 - *(silence 3,0 s)*
-- **FR** — Ma femme n'est pas pressée.
-- *(silence 4,5 s)*
-- **VI** — Vợ tôi không vội.
-- *(silence 3,0 s)*
 
-## 6. La bière, l'alcool — ≈ 2 min 20 s
+## 7. On mélange : c'est toi Thierry — ≈ 2 min
 
-- **FR** — La bière. Un mot venu du français, dit à la vietnamienne.
-- **VI** — bia
-- *(silence 2,5 s)*
-- **VI** — bia
-- *(silence 2,5 s)*
-- **FR** — Une bière, s'il vous plaît. Comme pour le thé : un verre de bière.
-- **VI** — Cho tôi một cốc bia.
+- **FR** — On inverse les rôles. Tu portes une veste grise beaucoup trop chaude. La marchande t'interroge : réponds en vietnamien.
+- **FR** — Elle te regarde souffler. Ta langue brûle encore : trop !
+- **VI** — Phở có cay không?
 - *(silence 3,5 s)*
-- **VI** — Cho tôi một cốc bia.
-- *(silence 3,5 s)*
-- **FR** — L'alcool. La voix tombe net.
-- **VI** — rượu
+- **VI** — Cay quá!
 - *(silence 2,5 s)*
-- **VI** — rượu
-- *(silence 2,5 s)*
-- **FR** — Merci, je ne bois pas d'alcool.
-- **VI** — Cảm ơn, tôi không uống rượu.
-- *(silence 4,0 s)*
-- **VI** — Cảm ơn, tôi không uống rượu.
-- *(silence 4,0 s)*
-- **FR** — À toi. Tu bois de l'alcool ?
-- *(silence 4,5 s)*
-- **VI** — Bạn có uống rượu không?
-- *(silence 3,0 s)*
-- **FR** — Nous voulons deux bières.
-- *(silence 4,5 s)*
-- **VI** — Chúng tôi muốn hai cốc bia.
-- *(silence 3,0 s)*
-- **FR** — La bière n'est pas trop chère.
-- *(silence 4,5 s)*
-- **VI** — Bia không đắt lắm.
-- *(silence 3,0 s)*
-- **FR** — La bière est très bonne.
-- *(silence 4,0 s)*
-- **VI** — Bia rất ngon.
-- *(silence 3,0 s)*
-
-## 7. On mélange — ≈ 2 min
-
-- **FR** — Maintenant, on mélange tout.
-- **FR** — Une bière, s'il vous plaît.
-- *(silence 4,0 s)*
-- **VI** — Cho tôi một cốc bia.
-- *(silence 3,0 s)*
-- **FR** — La soupe est trop épicée !
-- *(silence 4,0 s)*
-- **VI** — Phở cay quá!
-- *(silence 3,0 s)*
-- **FR** — Le café n'est pas trop sucré.
+- **FR** — Elle a eu la main légère. Pas trop.
+- **VI** — Cà phê có ngọt không?
 - *(silence 4,5 s)*
 - **VI** — Cà phê không ngọt lắm.
-- *(silence 3,0 s)*
-- **FR** — Ce n'est pas loin. Je ne suis pas pressé.
+- *(silence 3,5 s)*
+- **FR** — Elle te voit regarder ta montre. Mens.
+- **VI** — Bạn có vội không?
+- *(silence 4,0 s)*
+- **VI** — Tôi không vội.
+- *(silence 2,5 s)*
+- **FR** — Redeviens toi. Je dis une phrase en français, tu la dis en vietnamien.
+- **FR** — Merci, je ne bois pas d'alcool.
 - *(silence 5,0 s)*
-- **VI** — Không xa. Tôi không vội.
-- *(silence 3,0 s)*
-- **FR** — Mon ami ne boit pas d'alcool.
-- *(silence 4,5 s)*
-- **VI** — Bạn tôi không uống rượu.
-- *(silence 3,0 s)*
-- **FR** — Cinquante mille ? C'est trop cher !
+- **VI** — Cảm ơn, tôi không uống rượu.
+- *(silence 3,5 s)*
+- **FR** — Nous voulons deux bières.
 - *(silence 5,0 s)*
-- **VI** — Năm mươi nghìn? Đắt quá!
+- **VI** — Chúng tôi muốn hai cốc bia.
+- *(silence 3,5 s)*
+- **FR** — C'est trop cher !
+- *(silence 3,5 s)*
+- **VI** — Đắt quá!
+- *(silence 2,5 s)*
+- **FR** — Le thé n'est pas trop sucré.
+- *(silence 4,0 s)*
+- **VI** — Trà không ngọt lắm.
 - *(silence 3,0 s)*
-- **FR** — Très bien. Tu fais déjà tes propres phrases.
+- **FR** — Le café est très sucré.
+- *(silence 4,0 s)*
+- **VI** — Cà phê rất ngọt.
+- *(silence 3,0 s)*
+- **FR** — Très bien.
 
-## 8. Petite conversation — ≈ 1 min 20 s
+## 8. Petite conversation : la marchande et Thierry — ≈ 1 min 40 s
 
-- **FR** — Écoute cette petite conversation au restaurant. Tu connais déjà tous les mots.
-- **VI** — Các bạn có uống bia không?
-- **VI** — Cảm ơn, tôi không uống rượu. Cho tôi trà đá.
-- **VI** — Anh có uống bia không?
-- **VI** — Cho tôi một cốc bia. Phở cay quá!
-- **VI** — Bia rất ngon. Không đắt lắm.
+- **FR** — La marchande le resservirait bien. Écoute-la le cuisiner, au propre comme au figuré. Ta mission : a-t-il du temps devant lui ? Surveille aussi ses mains.
+- **VI** — Bạn có uống rượu không?
+- **VI** — Không. Cho tôi một cốc bia.
+- **VI** — Bạn có muốn ăn phở không?
+- **VI** — Không, cảm ơn. Phở cay quá!
+- **VI** — Bạn có vội không?
+- **VI** — Tôi không vội.
 - *(silence 2,0 s)*
-- **FR** — Encore une fois, et dis le sens en français pendant le silence.
-- **VI** — Các bạn có uống bia không?
+- **FR** — Alors ? Il dit qu'il n'est pas pressé. Pourtant, il vient de regarder sa montre pour la troisième fois.
+- **FR** — Tu comprends d'un coup. Il ne prend pas son temps. Il prend le tien. Où sont les deux autres ?
+- **FR** — Réécoute, et dis le sens en français pendant le silence.
+- **VI** — Bạn có uống rượu không?
 - *(silence 3,0 s)*
-- **FR** — Vous buvez de la bière ?
-- **VI** — Cảm ơn, tôi không uống rượu. Cho tôi trà đá.
+- **FR** — Tu bois de l'alcool ?
+- **VI** — Không. Cho tôi một cốc bia.
 - *(silence 3,0 s)*
-- **FR** — Merci, je ne bois pas d'alcool. Un thé glacé, s'il vous plaît.
-- **VI** — Anh có uống bia không?
+- **FR** — Non. Une bière, s'il vous plaît.
+- **VI** — Bạn có muốn ăn phở không?
 - *(silence 3,0 s)*
-- **FR** — Et vous, monsieur, vous buvez de la bière ?
-- **VI** — Cho tôi một cốc bia. Phở cay quá!
+- **FR** — Tu veux manger une soupe ?
+- **VI** — Không, cảm ơn. Phở cay quá!
 - *(silence 3,0 s)*
-- **FR** — Une bière, s'il vous plaît. La soupe est trop épicée !
-- **VI** — Bia rất ngon. Không đắt lắm.
+- **FR** — Non, merci. La soupe est trop épicée !
+- **VI** — Bạn có vội không?
 - *(silence 3,0 s)*
-- **FR** — La bière est très bonne. Ce n'est pas trop cher.
+- **FR** — Tu es pressé ?
+- **VI** — Tôi không vội.
+- *(silence 3,0 s)*
+- **FR** — Je ne suis pas pressé.
 
-## 9. Test — ≈ 1 min 40 s
+## 9. Test : sur la moto — ≈ 1 min 30 s
 
-- **FR** — Le test. Je dis une phrase en français, tu la dis en vietnamien.
+- **FR** — Tu renverses ton tabouret, Minh a déjà démarré. Hanoï défile. Je dis le français, tu dis le vietnamien, contre le vent.
 - **FR** — C'est trop cher !
 - *(silence 3,5 s)*
 - **VI** — Đắt quá!
 - **FR** — C'est trop épicé !
 - *(silence 3,5 s)*
 - **VI** — Cay quá!
-- **FR** — Le thé n'est pas trop sucré.
-- *(silence 4,5 s)*
-- **VI** — Trà không ngọt lắm.
 - **FR** — Je ne suis pas pressé.
 - *(silence 4,0 s)*
 - **VI** — Tôi không vội.
 - **FR** — Une bière, s'il vous plaît.
-- *(silence 4,0 s)*
+- *(silence 4,5 s)*
 - **VI** — Cho tôi một cốc bia.
 - **FR** — Merci, je ne bois pas d'alcool.
 - *(silence 5,0 s)*
 - **VI** — Cảm ơn, tôi không uống rượu.
-- **FR** — Le café est très sucré.
+- **FR** — Le thé n'est pas trop sucré.
 - *(silence 4,0 s)*
-- **VI** — Cà phê rất ngọt.
-- **FR** — Il y a un hôtel près d'ici ?
-- *(silence 5,0 s)*
-- **VI** — Gần đây có khách sạn không?
-- **FR** — Nous mangeons ensemble.
+- **VI** — Trà không ngọt lắm.
+- **FR** — Tu bois de l'alcool ?
 - *(silence 4,5 s)*
-- **VI** — Chúng tôi ăn cơm cùng nhau.
+- **VI** — Bạn có uống rượu không?
+- **FR** — Je veux manger un pain.
+- *(silence 4,5 s)*
+- **VI** — Tôi muốn ăn bánh mì.
+- **FR** — Nous allons à l'hôtel.
+- *(silence 4,5 s)*
+- **VI** — Chúng tôi đến khách sạn.
 
-## 10. Clôture — ≈ 0 min 20 s
+## 10. Petite conversation : la scène entière — ≈ 0 min 20 s
 
-- **FR** — Bravo. Tu sais maintenant dire trop, et pas trop.
-- **FR** — Demain, la leçon suivante commencera par ces phrases.
+- **FR** — Réécoute la marchande et Thierry, en vietnamien seulement. Et cette fois, pense à la montre.
+- **VI** — Bạn có uống rượu không?
+- **VI** — Không. Cho tôi một cốc bia.
+- **VI** — Bạn có muốn ăn phở không?
+- **VI** — Không, cảm ơn. Phở cay quá!
+- **VI** — Bạn có vội không?
+- **VI** — Tôi không vội.
+
+## 11. Clôture — ≈ 0 min 40 s
+
+- **FR** — Bravo. Tu sais maintenant dire trop, et pas trop. C'est la moitié de l'art de vivre.
+- **FR** — À l'hôtel, ta porte est entrouverte. Le matelas est retourné, la valise vidée, les tiroirs par terre.
+- **FR** — La boîte de fer, celle avec la mangue peinte, a disparu.
+- **FR** — Tu plonges la main dans ta poche. La clé est là, toute tiède. Ils n'ont pas trouvé la clé.
+- **FR** — Sur l'oreiller, un reçu, tombé d'une veste. Le nom d'une boutique d'antiquités.
+- **FR** — La suite, dans l'épisode dix-sept. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*

@@ -4,9 +4,8 @@
 // référence (servent aux évaluations et aux rappels), toutes faites de mots déjà connus.
 // Élément : [français, vietnamien, remarque possible (facultative)].
 // Phrase  : [français, vietnamien, mot à mot « fr|vi · fr|vi · … »].
-// 22/12/2026 (version « histoire ») : les nombres, ancienne leçon 9, passent en leçon 5 ; les anciennes
-// leçons 5 à 8 deviennent 6 à 9. NE PAS LANCER vi_m1_apply.js ni syntheses_m1_apply.js tant que les
-// scripts vi_script_0-0-3 à 0-0-19 ne sont pas réécrits en épisodes (les anciens suivent l'ancien ordre).
+// 22/12/2026 (version « histoire ») : les nombres, ancienne leçon 9, sont en leçon 5 ; les anciennes
+// leçons 5 à 8 sont devenues 6 à 9. Épisodes 4 à 20 : sources vi_src_<n>.txt, générées par vi_m1_expand.js.
 // Tons décrits par des images : haut et plat (ngang), monte (sắc), descend doucement, grave
 // (huyền), descend puis remonte (hỏi), monte en se cassant (ngã), lourd, tombe net (nặng).
 const A = "petit mot de l'action accomplie";

@@ -56,7 +56,9 @@ NODE_PATH=$(npm root -g) node tools/audit/app_layout.js
 # Mot à mot dit (id, pl, tr, vi) et synthèses du module 1 (groupes C à F)
 node tools/extra/gen/lit_to_notes.js && node tools/extra/gen/syntheses_m1_apply.js && node tools/build_data.js
 
-# Vietnamien, module 1 (nouvelle méthode)
+# Vietnamien, module 1 (version « histoire ») : épisodes 4 à 20, on corrige dans vi_src_<n>.txt, puis
+# vi_m1_expand.js écrit les .md et relance l'Oreille ; épisodes 1 à 3 : .md corrigés à la main
+node tools/extra/gen/vi_m1_expand.js
 node tools/extra/gen/vi_m1_check_script.js <n>
 node tools/extra/gen/vi_m1_apply.js && node tools/build_data.js vi && node tools/extra/gen/lit_to_notes.js vi && node tools/build_data.js vi
 
@@ -183,9 +185,10 @@ Contenu et pédagogie
 - Dans un texte dit par la voix française, un mot de la langue apprise s'écrit entre « » :
   il est alors lu par la voix native.
 - Le bilan à l'arrêt est **écrit seulement, jamais dit**. Pas de défis ni de compte à rebours pour l'instant.
-- **Version « histoire »** (essai sur le vietnamien, leçons 1 à 3, branche `histoire-vi`) : chaque leçon devient un épisode d'une aventure (« Le secret de Hanoï ») dont l'élève est le héros, avec la même progression (`vi_m1_plan.js`). Règles : aucun accord au masculin ou au féminin pour « tu » (jamais « tu es arrivé », « il t'a suivi ») ; le héros n'a jamais de voix dans les conversations ; pas de « À toi » juste après la présentation d'un mot ; inversion des rôles et réponse « pour toi » dans les leçons ; une conversation à écouter avec une mission ; la scène réécoutée en entier avant la clôture ; une suite à la fin. Bruitages : une ligne `- **SON** — <nom>` dans un script joue `www/audio/sfx/<nom>.mp3` entre deux phrases (liste `www/audio/sfx.js`, refaite par `node tools/voix/sfx.js` ; un son sans fichier est ignoré ; pas de son dans une partie Test ni entre une phrase et son silence). Les lignes `> Bruitage :` et `> Musique :` restent de simples indications. Bible de l'histoire : document du projet Claude.
+- **Version « histoire »** (vietnamien, module 1 complet, épisodes 1 à 20, branche `histoire-vi`) : chaque leçon devient un épisode d'une aventure (« Le secret de Hanoï ») dont l'élève est le héros, avec la même progression (`vi_m1_plan.js`). Règles : aucun accord au masculin ou au féminin pour « tu » (jamais « tu es arrivé », « il t'a suivi ») ; le héros n'a jamais de voix dans les conversations ; pas de « À toi » juste après la présentation d'un mot ; inversion des rôles et réponse « pour toi » dans les leçons ; une conversation à écouter avec une mission ; la scène réécoutée en entier avant la clôture ; une suite à la fin. Bruitages : une ligne `- **SON** — <nom>` dans un script joue `www/audio/sfx/<nom>.mp3` entre deux phrases (liste `www/audio/sfx.js`, refaite par `node tools/voix/sfx.js` ; un son sans fichier est ignoré ; pas de son dans une partie Test ni entre une phrase et son silence). Les lignes `> Bruitage :` et `> Musique :` restent de simples indications. Bible de l'histoire : document du projet Claude.
+- **Écrire un épisode « histoire »** : source courte `vi_src_<n>.txt` (format en tête de `vi_m1_expand.js`). Avant une réplique `q` (inversion des rôles), le narrateur donne la situation et la réponse attendue, jamais la question. Répliques d'une conversation toutes différentes et strictement alternées (la première voix est aiguë : une femme de préférence). « Nous » (chúng tôi) exclut la personne à qui l'on parle : ne pas l'employer pour inviter quelqu'un.
 - **Voix enregistrées (Marishnou)** : **un fichier par phrase, fabriqué par l'API ElevenLabs** (branche `voix-enregistrees`, `tools/voix/voix.js`), jamais un long mp3 à découper. Le découpage des épisodes 1 à 3 a produit des phrases décalées, et aucun contrôle essayé (durée, syllabes, nombre de pauses, repère « Top. ») ne les détecte toutes. Seulement quand le contenu est validé à l'écoute avec la voix de l'iPhone.
-- **Première version « histoire » = voix de l'iPhone seulement** : au rassemblement, vider `www/audio/fr_audio.js` et `www/audio/sfx.js`, et retirer les mp3 de `www/audio/vi/` et `www/audio/sfx/`.
+- **Première version « histoire » = voix de l'iPhone seulement** : `www/audio/fr_audio.js` est déjà vide (23/12/2026) ; au rassemblement, vider `www/audio/sfx.js`, et retirer les mp3 de `www/audio/vi/` et `www/audio/sfx/`.
 - Pas deux points de grammaire à la suite. Points de grammaire dits phrase par phrase, lentement.
 - Nouvelle méthode (chinois module 1) : une seule difficulté nouvelle à la fois, l'élève
   produit, rappels espacés, pas de cours de grammaire dans la leçon, une synthèse toutes les 5 leçons.

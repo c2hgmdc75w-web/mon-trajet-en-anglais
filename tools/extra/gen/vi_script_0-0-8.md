@@ -1,41 +1,41 @@
-# Script de la leçon 9 de vietnamien — « Compter les verres »
+# Script de la leçon 9 de vietnamien — « Le secret de Hanoï », épisode 9 : « Acheter du thé »
 
-Même modèle que la leçon 9 de chinois : **FR** = voix française, **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par vi_m1_expand.js depuis vi_src_9.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
 
+## 1. Titre et objectif — ≈ 0 min 10 s
 
-## 1. Titre et objectif — ≈ 0 min 20 s
+- **FR** — Le secret de Hanoï. Épisode neuf : acheter du thé.
+- **FR** — Aujourd'hui, tu vas acheter, vendre, et surtout écouter les prix. L'un d'eux est un mot de passe.
 
-- **FR** — Leçon 9. Compter les verres.
-- **FR** — Aujourd'hui, tu vas apprendre à compter jusqu'à cinq, à commander plusieurs boissons, et à comprendre les prix.
+## 2. Rappel : précédemment — ≈ 1 min 40 s
 
-## 2. Rappel — ≈ 2 min
-
-- **FR** — On commence par quelques phrases que tu connais. Dis-les en vietnamien avant moi.
-- **FR** — Vous vendez du thé ?
-- *(silence 5,0 s)*
-- **VI** — Chị có bán trà không?
-- *(silence 3,0 s)*
-- **FR** — C'est combien ?
+- **FR** — Précédemment. Caché avec toi dans une cuisine, Minh reprenait des forces. Parle avant moi.
+- **FR** — Il a fini par l'avouer : je suis fatigué.
 - *(silence 4,0 s)*
-- **VI** — Bao nhiêu tiền?
+- **VI** — Tôi rất mệt.
+- *(silence 2,5 s)*
+- **FR** — Le vieux serveur disait, pour gagner du temps : l'hôtel est très bien.
+- *(silence 4,0 s)*
+- **VI** — Khách sạn rất tốt.
 - *(silence 3,0 s)*
-- **FR** — Dix mille.
+- **FR** — Et toi, devant ton bol fumant : le thé est très bon.
+- *(silence 4,0 s)*
+- **VI** — Trà rất ngon.
+- *(silence 2,5 s)*
+- **FR** — Au marché, tu cherches toujours la même chose : où est le numéro vingt-trois ?
+- *(silence 5,0 s)*
+- **VI** — Số hai mươi ba ở đâu?
 - *(silence 3,5 s)*
-- **VI** — Mười nghìn.
-- *(silence 3,0 s)*
-- **FR** — Je veux acheter du thé.
+- **FR** — La jeune femme en robe jaune vous avait dit : nous y allons ensemble.
 - *(silence 4,5 s)*
-- **VI** — Tôi muốn mua trà.
-- *(silence 3,0 s)*
-- **FR** — Oui, merci.
+- **VI** — Chúng tôi đi cùng nhau.
 - *(silence 3,5 s)*
-- **VI** — Có, cảm ơn.
-- *(silence 3,0 s)*
-- **FR** — D'où viens-tu ?
-- *(silence 4,5 s)*
+- **FR** — Et la vieille dame du premier jour t'avait demandé : d'où viens-tu ?
+- *(silence 4,0 s)*
 - **VI** — Bạn đến từ đâu?
 - *(silence 3,0 s)*
-- **FR** — Très bien.
+- **FR** — Tu penses à Mai. Mai, qui parlait à l'homme en gris. Minh te secoue : plus tard. Le marché est encore ouvert. Une théière, vingt-trois, c'est là qu'il faut aller.
 
 ## 3. Oreille — ≈ 1 min 20 s
 
@@ -82,238 +82,244 @@ Même modèle que la leçon 9 de chinois : **FR** = voix française, **VI** = vo
 - **FR** — Elle monte en se cassant.
 - **FR** — Très bien.
 
-## 4. Un, deux, trois — ≈ 2 min
+## 4. Le numéro vingt-trois — ≈ 2 min 10 s
 
-- **FR** — Un.
-- **VI** — một
+- **FR** — Vous remontez l'allée. Vingt et un, vingt-deux. Et enfin, le numéro vingt-trois : un rideau levé, des boîtes de fer jusqu'au plafond, et une femme aux cheveux gris qui trie des feuilles.
+- **FR** — À une femme un peu plus âgée, on ne dit pas tu. On dit : grande sœur. C'est aussi notre madame.
+- **VI** — chị
 - *(silence 2,5 s)*
-- **VI** — một
+- **VI** — chị
 - *(silence 2,5 s)*
-- **FR** — Deux.
-- **VI** — hai
+- **FR** — Vendre. La voix monte.
+- **VI** — bán
 - *(silence 2,5 s)*
-- **VI** — hai
+- **VI** — bán
 - *(silence 2,5 s)*
-- **FR** — Trois.
-- **VI** — ba
-- *(silence 2,5 s)*
-- **VI** — ba
-- *(silence 2,5 s)*
-- **FR** — Les trois, l'un après l'autre.
-- **VI** — một, hai, ba
-- *(silence 4,0 s)*
-- **VI** — một, hai, ba
-- *(silence 4,0 s)*
-- **FR** — À toi. Un.
-- *(silence 2,5 s)*
-- **VI** — một
-- *(silence 2,0 s)*
-- **FR** — Trois.
-- *(silence 2,5 s)*
-- **VI** — ba
-- *(silence 2,0 s)*
-- **FR** — Deux.
-- *(silence 2,5 s)*
-- **VI** — hai
-- *(silence 2,0 s)*
-
-## 5. Quatre, cinq — ≈ 1 min 40 s
-
-- **FR** — Quatre.
-- **VI** — bốn
-- *(silence 2,5 s)*
-- **VI** — bốn
-- *(silence 2,5 s)*
-- **FR** — Cinq.
-- **VI** — năm
-- *(silence 2,5 s)*
-- **VI** — năm
-- *(silence 2,5 s)*
-- **FR** — De un à cinq.
-- **VI** — một, hai, ba, bốn, năm
-- *(silence 5,0 s)*
-- **VI** — một, hai, ba, bốn, năm
-- *(silence 5,0 s)*
-- **FR** — À toi. Compte de un à cinq.
-- *(silence 6,0 s)*
-- **VI** — một, hai, ba, bốn, năm
-- *(silence 3,0 s)*
-- **FR** — Quatre.
-- *(silence 2,5 s)*
-- **VI** — bốn
-- *(silence 2,0 s)*
-- **FR** — Cinq.
-- *(silence 2,5 s)*
-- **VI** — năm
-- *(silence 2,0 s)*
-
-## 6. Les verres — ≈ 2 min
-
-- **FR** — Pour commander, on dit le nombre, puis le verre, puis la boisson. Le verre :
-- **VI** — cốc
-- *(silence 2,5 s)*
-- **VI** — cốc
-- *(silence 2,5 s)*
-- **FR** — Je voudrais un verre de thé.
-- **VI** — Tôi muốn một cốc trà.
-- *(silence 4,0 s)*
-- **VI** — Tôi muốn một cốc trà.
-- *(silence 4,0 s)*
+- **FR** — Vous vendez du thé ?
+- **VI** — Chị có bán trà không?
+- *(silence 3,5 s)*
 - **FR** — Traduction mot à mot.
-- **FR** — je
-- **VI** — tôi
-- **FR** — vouloir
-- **VI** — muốn
-- **FR** — un
-- **VI** — một
-- **FR** — verre
-- **VI** — cốc
+- **FR** — madame
+- **VI** — chị
+- **FR** — est-ce que
+- **VI** — có
+- **FR** — vendre
+- **VI** — bán
 - **FR** — thé
 - **VI** — trà
-- **FR** — À toi. Deux cafés.
-- *(silence 4,0 s)*
-- **VI** — Hai cốc cà phê.
-- *(silence 3,5 s)*
-- **FR** — Trois verres d'eau.
-- *(silence 4,0 s)*
-- **VI** — Ba cốc nước.
-- *(silence 3,5 s)*
-- **FR** — Je veux deux verres de thé.
+- **FR** — ou pas
+- **VI** — không
+- **FR** — Elle hoche la tête sans te regarder. Et acheter ? Cette fois, la voix reste haute et droite.
+- **VI** — mua
+- *(silence 2,5 s)*
+- **VI** — mua
+- *(silence 2,5 s)*
+- **FR** — Je veux acheter du thé.
+- **VI** — Tôi muốn mua trà.
+- *(silence 3,0 s)*
+- **FR** — À toi. Vous vendez du thé ?
 - *(silence 4,5 s)*
-- **VI** — Tôi muốn hai cốc trà.
+- **VI** — Chị có bán trà không?
 - *(silence 3,5 s)*
-- **FR** — Nous voulons trois cafés.
-- *(silence 5,0 s)*
-- **VI** — Chúng tôi muốn ba cốc cà phê.
+- **FR** — Je veux acheter du thé.
+- *(silence 4,0 s)*
+- **VI** — Tôi muốn mua trà.
+- *(silence 3,0 s)*
+- **FR** — Un jeune homme passe avec un panier de bouteilles. Tu lui fais signe, tu meurs de soif. Minh retient ton bras : les bouteilles sont vides.
+- **FR** — Dis-le comme lui : il ne vend pas d'eau.
+- *(silence 4,5 s)*
+- **VI** — Anh ấy không bán nước.
 - *(silence 3,5 s)*
 
-## 7. Les prix — ≈ 2 min 10 s
+## 5. C'est combien ? — ≈ 1 min 50 s
 
-- **FR** — Pour les dizaines, un petit mot. Vingt, c'est deux dizaines.
-- **VI** — mươi
+- **FR** — Elle ne dit toujours rien. Pour demander un prix, trois petits mots à dire d'un trait.
+- **FR** — C'est combien ?
+- **VI** — Bao nhiêu tiền?
 - *(silence 2,5 s)*
-- **VI** — mươi
+- **VI** — Bao nhiêu tiền?
 - *(silence 2,5 s)*
-- **FR** — Écoute : il ressemble à dix, mais la voix reste droite.
-- **FR** — Vingt mille.
-- **VI** — Hai mươi nghìn.
+- **FR** — Avec la chose devant. Le thé, c'est combien ?
+- **VI** — Trà bao nhiêu tiền?
+- *(silence 3,0 s)*
+- **FR** — Au Vietnam, les prix se comptent en milliers. Mille :
+- **VI** — nghìn
+- *(silence 2,5 s)*
+- **VI** — nghìn
+- *(silence 2,5 s)*
+- **FR** — Et dix :
+- **VI** — mười
+- *(silence 2,5 s)*
+- **VI** — mười
+- *(silence 2,5 s)*
+- **FR** — Dix mille.
+- **VI** — Mười nghìn.
+- *(silence 2,5 s)*
+- **FR** — À toi. C'est combien ?
 - *(silence 4,0 s)*
-- **VI** — Hai mươi nghìn.
-- *(silence 4,0 s)*
-- **FR** — Trente mille.
-- **VI** — Ba mươi nghìn.
-- *(silence 4,0 s)*
-- **FR** — Et pour cinq mille, simplement cinq, mille.
-- **VI** — Năm nghìn.
+- **VI** — Bao nhiêu tiền?
+- *(silence 2,5 s)*
+- **FR** — Dix mille.
 - *(silence 3,5 s)*
-- **FR** — À toi. Un thé, c'est combien ?
+- **VI** — Mười nghìn.
+- *(silence 2,5 s)*
+- **FR** — Un verre de thé, c'est combien ?
 - *(silence 5,0 s)*
 - **VI** — Một cốc trà bao nhiêu tiền?
 - *(silence 3,5 s)*
-- **FR** — Trente mille.
-- *(silence 4,0 s)*
-- **VI** — Ba mươi nghìn.
+- **FR** — Pour toi, dix mille, c'est moins d'un demi-euro. Dix mille, ce n'est pas cher.
+- **VI** — Mười nghìn không đắt.
 - *(silence 3,0 s)*
+- **FR** — Et vingt mille ? Rappelle-toi : deux, dizaine.
+- *(silence 4,0 s)*
+- **VI** — hai mươi nghìn
+- *(silence 2,5 s)*
+
+## 6. Le mot de passe — ≈ 1 min 20 s
+
+- **FR** — Tu montres une petite boîte, au hasard. La marchande lève enfin les yeux. Des yeux très clairs. Elle annonce un prix.
+- **VI** — Bốn mươi nghìn.
+- *(silence 2,0 s)*
+- *(silence 2,0 s)*
+- **FR** — Tu as compris ? Quarante mille, pour trois feuilles de thé. Minh en reste bouche ouverte.
 - **FR** — Quarante mille, c'est très cher.
-- *(silence 5,0 s)*
 - **VI** — Bốn mươi nghìn rất đắt.
 - *(silence 3,5 s)*
-- **FR** — Vingt mille.
+- **FR** — Elle attend. Elle ne marchande pas. Elle te regarde comme le vieux serveur t'a regardé, avec sa photo.
+- **FR** — Tu comprends d'un coup. Encore un test. Elle veut entendre un autre prix. Un seul. Lequel, à ton avis ?
 - *(silence 4,0 s)*
-- **VI** — Hai mươi nghìn.
+- **FR** — Dis-le-lui. Vingt-trois mille.
+- *(silence 4,0 s)*
+- **VI** — Hai mươi ba nghìn.
+- *(silence 3,0 s)*
+- **FR** — La marchande cesse de trier. Elle essuie ses mains. Puis elle baisse son rideau, à moitié.
+- **FR** — Répète, pour qu'elle en soit sûre. Vingt-trois mille.
+- *(silence 4,0 s)*
+- **VI** — Hai mươi ba nghìn.
 - *(silence 3,0 s)*
 
-## 8. On mélange — ≈ 2 min
+## 7. On mélange : c'est toi la marchande — ≈ 2 min 10 s
 
-- **FR** — Maintenant, on mélange tout.
-- **FR** — Je voudrais un verre de thé.
+- **FR** — On inverse les rôles. Tu es la marchande de thé, derrière tes boîtes. Des clients défilent : réponds en vietnamien.
+- **FR** — Le premier n'a pas vu tes boîtes. Réponds par une phrase entière.
+- **VI** — Chị có bán trà không?
+- *(silence 4,0 s)*
+- **VI** — Có, tôi bán trà.
+- *(silence 3,0 s)*
+- **FR** — La deuxième a déjà choisi. Dix mille.
+- **VI** — Trà bao nhiêu tiền?
+- *(silence 3,5 s)*
+- **VI** — Mười nghìn.
+- *(silence 2,5 s)*
+- **FR** — Le troisième porte une veste grise. Quoi qu'il demande, c'est non.
+- **VI** — Chị có bán cà phê không?
 - *(silence 4,5 s)*
-- **VI** — Tôi muốn một cốc trà.
-- *(silence 3,0 s)*
-- **FR** — Deux cafés, c'est combien ?
+- **VI** — Tôi không bán cà phê.
+- *(silence 3,5 s)*
+- **FR** — Redeviens toi. Je dis une phrase en français, tu la dis en vietnamien.
+- **FR** — Un verre de thé, c'est combien ?
 - *(silence 5,0 s)*
-- **VI** — Hai cốc cà phê bao nhiêu tiền?
-- *(silence 3,0 s)*
-- **FR** — Cinquante mille.
+- **VI** — Một cốc trà bao nhiêu tiền?
+- *(silence 3,5 s)*
+- **FR** — Je veux acheter du café.
+- *(silence 4,5 s)*
+- **VI** — Tôi muốn mua cà phê.
+- *(silence 3,5 s)*
+- **FR** — Dix mille, ce n'est pas cher.
 - *(silence 4,0 s)*
-- **VI** — Năm mươi nghìn.
+- **VI** — Mười nghìn không đắt.
 - *(silence 3,0 s)*
-- **FR** — C'est très cher.
+- **FR** — Quarante mille, c'est très cher.
+- *(silence 4,5 s)*
+- **VI** — Bốn mươi nghìn rất đắt.
 - *(silence 3,5 s)*
-- **VI** — Rất đắt.
-- *(silence 3,0 s)*
-- **FR** — Ils veulent quatre verres d'eau.
-- *(silence 5,0 s)*
-- **VI** — Họ muốn bốn cốc nước.
-- *(silence 3,0 s)*
-- **FR** — Cinq mille.
+- **FR** — Il ne vend pas d'eau.
+- *(silence 4,5 s)*
+- **VI** — Anh ấy không bán nước.
 - *(silence 3,5 s)*
-- **VI** — Năm nghìn.
-- *(silence 3,0 s)*
-- **FR** — Très bien. Tu fais déjà tes propres phrases.
+- **FR** — Très bien.
 
-## 9. Petite conversation — ≈ 1 min 15 s
+## 8. Petite conversation : l'étal d'en face — ≈ 1 min 40 s
 
-- **FR** — Écoute cette petite conversation. Tu connais déjà tous les mots.
-- **VI** — Tôi muốn hai cốc trà.
-- **VI** — Hai cốc trà, ba mươi nghìn. Bạn có muốn một cốc nước không?
-- **VI** — Có, cảm ơn chị.
-- **VI** — Một cốc nước, năm nghìn.
-- **VI** — Không đắt!
+- **FR** — Pendant que la marchande fouille derrière ses étagères, un client discute avec la vendeuse d'en face. Ta mission : achète-t-il vraiment du thé ? Que cherche-t-il ?
+- **VI** — Xin chào. Bạn có muốn mua trà không?
+- **VI** — Có. Trà bao nhiêu tiền, chị?
+- **VI** — Mười nghìn. Trà rất ngon.
+- **VI** — Số hai mươi ba ở đâu, chị?
+- **VI** — Bạn không mua trà?
+- **VI** — Tôi không mua. Tôi đợi họ.
 - *(silence 2,0 s)*
-- **FR** — Encore une fois, et dis le sens en français pendant le silence.
-- **VI** — Tôi muốn hai cốc trà.
+- **FR** — Alors ? Il n'achète rien. Il cherche le numéro vingt-trois, lui aussi. Et il les attend. Eux, c'est vous.
+- **FR** — Réécoute, et dis le sens en français pendant le silence.
+- **VI** — Xin chào. Bạn có muốn mua trà không?
 - *(silence 3,0 s)*
-- **FR** — Je voudrais deux thés.
-- **VI** — Hai cốc trà, ba mươi nghìn. Bạn có muốn một cốc nước không?
+- **FR** — Bonjour. Tu veux acheter du thé ?
+- **VI** — Có. Trà bao nhiêu tiền, chị?
 - *(silence 3,0 s)*
-- **FR** — Deux thés, trente mille. Tu veux un verre d'eau ?
-- **VI** — Có, cảm ơn chị.
+- **FR** — Oui. Le thé, c'est combien, madame ?
+- **VI** — Mười nghìn. Trà rất ngon.
 - *(silence 3,0 s)*
-- **FR** — Oui, merci madame.
-- **VI** — Một cốc nước, năm nghìn.
+- **FR** — Dix mille. Le thé est très bon.
+- **VI** — Số hai mươi ba ở đâu, chị?
 - *(silence 3,0 s)*
-- **FR** — Un verre d'eau, cinq mille.
-- **VI** — Không đắt!
+- **FR** — Où est le numéro vingt-trois, madame ?
+- **VI** — Bạn không mua trà?
 - *(silence 3,0 s)*
-- **FR** — Ce n'est pas cher !
+- **FR** — Tu n'achètes pas de thé ?
+- **VI** — Tôi không mua. Tôi đợi họ.
+- *(silence 3,0 s)*
+- **FR** — Je n'achète pas. Je les attends.
 
-## 10. Test — ≈ 1 min 30 s
+## 9. Test : derrière le rideau — ≈ 1 min 30 s
 
-- **FR** — Le test. Je dis une phrase en français, tu la dis en vietnamien.
-- **FR** — Je voudrais un verre de thé.
+- **FR** — Accroupis derrière le comptoir, vous ne bougez plus. Le temps que le client s'éloigne, révise. Je dis le français, tu dis le vietnamien.
+- **FR** — Vous vendez du thé ?
 - *(silence 4,5 s)*
-- **VI** — Tôi muốn một cốc trà.
+- **VI** — Chị có bán trà không?
+- **FR** — Je veux acheter du thé.
+- *(silence 4,0 s)*
+- **VI** — Tôi muốn mua trà.
+- **FR** — C'est combien ?
+- *(silence 4,0 s)*
+- **VI** — Bao nhiêu tiền?
+- **FR** — Dix mille.
+- *(silence 3,5 s)*
+- **VI** — Mười nghìn.
+- **FR** — Vingt-trois mille.
+- *(silence 4,0 s)*
+- **VI** — Hai mươi ba nghìn.
+- **FR** — Quarante mille, c'est très cher.
+- *(silence 4,5 s)*
+- **VI** — Bốn mươi nghìn rất đắt.
+- **FR** — Un verre de thé, c'est combien ?
+- *(silence 5,0 s)*
+- **VI** — Một cốc trà bao nhiêu tiền?
+- **FR** — Hanoï est très grand.
+- *(silence 4,0 s)*
+- **VI** — Hà Nội rất lớn.
 - **FR** — Deux cafés.
 - *(silence 4,0 s)*
 - **VI** — Hai cốc cà phê.
-- **FR** — Trois verres d'eau.
-- *(silence 4,0 s)*
-- **VI** — Ba cốc nước.
-- **FR** — Trente mille.
-- *(silence 4,0 s)*
-- **VI** — Ba mươi nghìn.
-- **FR** — Le thé, c'est combien ?
-- *(silence 4,5 s)*
-- **VI** — Trà bao nhiêu tiền?
-- **FR** — Cinq mille.
-- *(silence 3,5 s)*
-- **VI** — Năm nghìn.
-- **FR** — Je veux acheter du thé.
-- *(silence 4,5 s)*
-- **VI** — Tôi muốn mua trà.
-- **FR** — Quarante mille, c'est très cher.
-- *(silence 5,0 s)*
-- **VI** — Bốn mươi nghìn rất đắt.
-- **FR** — Nous voulons trois cafés.
-- *(silence 5,0 s)*
-- **VI** — Chúng tôi muốn ba cốc cà phê.
-- **FR** — Vingt mille.
-- *(silence 4,0 s)*
-- **VI** — Hai mươi nghìn.
 
-## 11. Clôture — ≈ 0 min 20 s
+## 10. Petite conversation : la scène entière — ≈ 0 min 20 s
 
-- **FR** — Bravo. Tu sais maintenant compter jusqu'à cinq, commander plusieurs boissons, et comprendre les prix.
-- **FR** — Demain, la leçon suivante commencera par ces phrases.
+- **FR** — Réécoute la vendeuse et l'étrange client, en vietnamien seulement.
+- **VI** — Xin chào. Bạn có muốn mua trà không?
+- **VI** — Có. Trà bao nhiêu tiền, chị?
+- **VI** — Mười nghìn. Trà rất ngon.
+- **VI** — Số hai mươi ba ở đâu, chị?
+- **VI** — Bạn không mua trà?
+- **VI** — Tôi không mua. Tôi đợi họ.
+
+## 11. Clôture — ≈ 0 min 50 s
+
+- **FR** — Bravo. Tu sais maintenant acheter, vendre, et comprendre un prix.
+- **FR** — La marchande revient. Elle tient une boîte de fer, vieille, cabossée, avec une mangue peinte sur le couvercle. Elle la pose dans tes mains, et les garde un instant dans les siennes.
+- **FR** — Cette voix calme, tu la reconnais. C'est elle, l'appel de minuit. Elle murmure :
+- **VI** — Bạn đến rồi.
+- *(silence 2,0 s)*
+- *(silence 2,0 s)*
+- **FR** — Te voilà. Un frisson te traverse. Ces trois mots, quelqu'un d'autre te les a dits. À l'aéroport. L'homme en gris.
+- **FR** — Les mêmes mots, exactement. Ils se connaissent.
+- **FR** — La suite, dans l'épisode dix. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*
