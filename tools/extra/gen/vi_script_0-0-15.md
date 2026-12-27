@@ -1,7 +1,7 @@
-# Script de la leçon 16 de vietnamien — « Le secret de Hanoï », épisode 16 : « Trop épicé ! »
+# Script de la leçon 16 (vi), version « histoire », épisode 16 : « Trop épicé ! »
 
-Fichier généré par vi_m1_expand.js depuis vi_src_16.txt : ne pas le corriger ici.
-**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par histoire_expand.js depuis vi_src_16.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), les autres lignes = voix native, *(silence)* = temps laissé à l'élève.
 
 ## 1. Titre et objectif — ≈ 0 min 10 s
 
@@ -298,12 +298,15 @@ Fichier généré par vi_m1_expand.js depuis vi_src_16.txt : ne pas le corriger 
 - **VI** — Bạn có vội không?
 - **VI** — Tôi không vội.
 
-## 11. Clôture — ≈ 0 min 40 s
+## 11. Clôture — ≈ 0 min 50 s
 
 - **FR** — Bravo. Tu sais maintenant dire trop, et pas trop. C'est la moitié de l'art de vivre.
 - **FR** — À l'hôtel, ta porte est entrouverte. Le matelas est retourné, la valise vidée, les tiroirs par terre.
 - **FR** — La boîte de fer, celle avec la mangue peinte, a disparu.
 - **FR** — Tu plonges la main dans ta poche. La clé est là, toute tiède. Ils n'ont pas trouvé la clé.
+- **FR** — Minh revient du couloir, essoufflé.
+- **VI** — Họ đi rồi.
+- *(silence 2,0 s)*
 - **FR** — Sur l'oreiller, un reçu, tombé d'une veste. Le nom d'une boutique d'antiquités.
 - **FR** — La suite, dans l'épisode dix-sept. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*

@@ -1,7 +1,7 @@
-# Script de la leçon 5 de vietnamien — « Le secret de Hanoï », épisode 5 : « Le numéro vingt-trois »
+# Script de la leçon 5 (vi), version « histoire », épisode 5 : « Le numéro vingt-trois »
 
-Fichier généré par vi_m1_expand.js depuis vi_src_5.txt : ne pas le corriger ici.
-**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par histoire_expand.js depuis vi_src_5.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), les autres lignes = voix native, *(silence)* = temps laissé à l'élève.
 
 ## 1. Titre et objectif — ≈ 0 min 10 s
 

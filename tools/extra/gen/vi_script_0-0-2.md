@@ -176,7 +176,7 @@ La partie 3 (Oreille) est écrite par `oreille_tons.js` : ne pas la retoucher ic
 - *(silence 4,5 s)*
 - **VI** — Anh ấy đến từ Pháp.
 - *(silence 3,5 s)*
-- **FR** — Minh pâlit. Il demande : tu vas où, ensuite ? Tu vas où ?
+- **FR** — Minh pâlit. Il veut connaître la suite de ton voyage. Tu vas où ?
 - *(silence 4,5 s)*
 - **VI** — Bạn đi đâu?
 - *(silence 3,5 s)*

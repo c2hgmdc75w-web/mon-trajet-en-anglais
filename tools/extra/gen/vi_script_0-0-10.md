@@ -1,7 +1,7 @@
-# Script de la leçon 11 de vietnamien — « Le secret de Hanoï », épisode 11 : « Je suis touriste »
+# Script de la leçon 11 (vi), version « histoire », épisode 11 : « Je suis touriste »
 
-Fichier généré par vi_m1_expand.js depuis vi_src_11.txt : ne pas le corriger ici.
-**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par histoire_expand.js depuis vi_src_11.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), les autres lignes = voix native, *(silence)* = temps laissé à l'élève.
 
 ## 1. Titre et objectif — ≈ 0 min 10 s
 
@@ -325,6 +325,8 @@ Fichier généré par vi_m1_expand.js depuis vi_src_11.txt : ne pas le corriger 
 - **FR** — Elle te cherchait pour te prévenir : des hommes montrent ta photo partout. Elle les a envoyés dans la mauvaise direction.
 - **FR** — Tu as envie de la croire. Elle regarde l'heure, s'excuse, et disparaît. Comme à l'aéroport.
 - **FR** — Il te reste le casque de Minh. Tu le retournes. Dans la doublure, quelque chose craque sous tes doigts. Deux billets.
-- **FR** — Un théâtre, au bord du lac de l'Épée. Ce soir.
+- **FR** — Un théâtre, au bord du lac de l'Épée. Ce soir. Et au dos, l'écriture de Minh.
+- **VI** — Tôi đợi bạn.
+- *(silence 2,0 s)*
 - **FR** — La suite, dans l'épisode douze. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*

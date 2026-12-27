@@ -66,7 +66,7 @@ const test = inSec(/^Test/i); const groups = test.filter((s, i) => s[0] === 'f' 
 if (groups < 6) err.push(`Test : au moins 6 groupes « FR / silence / עברית » (trouvé ${groups})`);
 if (n >= 2) { const tz = test.filter(s => s[0] === 'z').map(s => bare(s[1])); const old = tz.filter(t => plan.some(x => x.n < n && x.phrases.some(p => bare(build(p[0], p[1], dict(x.n)).he) === t))).length; if (old < 2) err.push(`Test : au moins 2 phrases de leçons précédentes (trouvé ${old})`); }
 const conv = inSec(/^Petite conversation/i).filter(s => s[0] === 'z'); if (conv.length < 8) err.push(`Petite conversation : 4 à 6 répliques, dites deux fois (trouvé ${conv.length} lignes hébraïques)`);
-{ const half = conv.slice(0, conv.length / 2).map(s => s[1]); if (new Set(half).size !== half.length) err.push('Petite conversation : deux répliques identiques (les deux voix se mélangeraient)'); }
+{ const half = conv.slice(0, conv.length / (secs.filter(t => /^Petite conversation/i.test(t)).length > 1 ? 3 : 2) /* la scène réécoutée en entier compte pour un tiers */).map(s => s[1]); if (new Set(half).size !== half.length) err.push('Petite conversation : deux répliques identiques (les deux voix se mélangeraient)'); }
 // français : aucun mot hébreu transcrit (la voix française le lirait mal)
 const RO_WORDS = /\b(ani|ata|hu|hi|ken|lo|shalom|toda|bevakasha|sheli|ze|zot|yesh|ein|gar|gara|holekh|holekhet|eifo|me'eifo|tsarfati|anakhnu|rotse|rotsa|kafe|mayim|me'od|kama|slikha|lehitra'ot|ivrit|ha-\w+|la-\w+|be-\w+|mi-\w+|ve-\w+)\b/i;
 const OK_FR = /\b(Tel Aviv|Haïfa|Eilat|Jaffa|shékels?|houmous|falafels?|pitas?|chakchouka)\b/gi;

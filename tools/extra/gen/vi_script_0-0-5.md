@@ -1,7 +1,7 @@
-# Script de la leçon 6 de vietnamien — « Le secret de Hanoï », épisode 6 : « Ma femme, mon ami »
+# Script de la leçon 6 (vi), version « histoire », épisode 6 : « Ma femme, mon ami »
 
-Fichier généré par vi_m1_expand.js depuis vi_src_6.txt : ne pas le corriger ici.
-**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par histoire_expand.js depuis vi_src_6.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), les autres lignes = voix native, *(silence)* = temps laissé à l'élève.
 
 ## 1. Titre et objectif — ≈ 0 min 10 s
 

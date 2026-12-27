@@ -1,7 +1,7 @@
-# Script de la leçon 12 de vietnamien — « Le secret de Hanoï », épisode 12 : « Le lac de l'Épée »
+# Script de la leçon 12 (vi), version « histoire », épisode 12 : « Le lac de l'Épée »
 
-Fichier généré par vi_m1_expand.js depuis vi_src_12.txt : ne pas le corriger ici.
-**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par histoire_expand.js depuis vi_src_12.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), les autres lignes = voix native, *(silence)* = temps laissé à l'élève.
 
 ## 1. Titre et objectif — ≈ 0 min 10 s
 
@@ -302,6 +302,9 @@ Fichier généré par vi_m1_expand.js depuis vi_src_12.txt : ne pas le corriger 
 - **FR** — Bravo. Tu sais maintenant dire ce que tu as, et ce que tu n'as pas.
 - **FR** — Les applaudissements éclatent. Vous vous faufilez dehors. Sous un lampion, Minh étale la photo.
 - **FR** — Le lac est là, en rond. Une rue. Une autre. Une grande croix. Et à côté de la croix, un dessin d'enfant : une locomotive, avec sa fumée.
+- **FR** — Minh repose la question du premier jour, à voix basse.
+- **VI** — Số hai mươi ba ở đâu?
+- *(silence 2,0 s)*
 - **FR** — Au même moment, dans la nuit, très loin, un train siffle.
 - **FR** — La suite, dans l'épisode treize. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*

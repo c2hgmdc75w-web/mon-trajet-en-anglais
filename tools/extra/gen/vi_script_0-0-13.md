@@ -1,7 +1,7 @@
-# Script de la leçon 14 de vietnamien — « Le secret de Hanoï », épisode 14 : « Pause au parc »
+# Script de la leçon 14 (vi), version « histoire », épisode 14 : « Pause au parc »
 
-Fichier généré par vi_m1_expand.js depuis vi_src_14.txt : ne pas le corriger ici.
-**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par histoire_expand.js depuis vi_src_14.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), les autres lignes = voix native, *(silence)* = temps laissé à l'élève.
 
 ## 1. Titre et objectif — ≈ 0 min 10 s
 
@@ -295,6 +295,8 @@ Fichier généré par vi_m1_expand.js depuis vi_src_14.txt : ne pas le corriger 
 - **FR** — Bravo. Tu sais maintenant inviter quelqu'un à s'asseoir, et demander une pause.
 - **FR** — Vous sortez par l'autre grille. La rue est étroite. Trente-huit. Quarante. Quarante-deux.
 - **FR** — Pas de porte, pas de sonnette. Un trottoir, des tabourets bleus, et une énorme marmite qui fume.
-- **FR** — La marchande lève les yeux vers toi. Son visage se fige. La louche lui tombe des mains.
+- **FR** — La marchande lève les yeux vers toi. Son visage se fige. La louche lui tombe des mains. Elle murmure :
+- **VI** — Bạn là người Pháp phải không?
+- *(silence 2,0 s)*
 - **FR** — La suite, dans l'épisode quinze. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*

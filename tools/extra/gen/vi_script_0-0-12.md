@@ -1,7 +1,7 @@
-# Script de la leçon 13 de vietnamien — « Le secret de Hanoï », épisode 13 : « Il y a des toilettes ? »
+# Script de la leçon 13 (vi), version « histoire », épisode 13 : « Il y a des toilettes ? »
 
-Fichier généré par vi_m1_expand.js depuis vi_src_13.txt : ne pas le corriger ici.
-**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par histoire_expand.js depuis vi_src_13.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), les autres lignes = voix native, *(silence)* = temps laissé à l'élève.
 
 ## 1. Titre et objectif — ≈ 0 min 10 s
 
@@ -312,5 +312,8 @@ Fichier généré par vi_m1_expand.js depuis vi_src_13.txt : ne pas le corriger 
 - **FR** — La gardienne tape à la porte. La voie est libre. Elle a envoyé les vestes grises au bout du quai numéro cinq. Elle te rend même tes cinq mille.
 - **FR** — Minh t'attend dehors, tout pâle. Il te tend la seconde photo, puis il te montre l'autre côté de la rue.
 - **FR** — Une grille. Des lanternes. Et un arbre immense, penché comme un vieil homme. Le même arbre, exactement, que derrière Lan et son bébé.
+- **FR** — Minh retrouve son sourire.
+- **VI** — Không xa!
+- *(silence 2,0 s)*
 - **FR** — La suite, dans l'épisode quatorze. Il commencera par les phrases d'aujourd'hui.
 - *(silence 3,0 s)*

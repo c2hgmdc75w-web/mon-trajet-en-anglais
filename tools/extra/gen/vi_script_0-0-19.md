@@ -1,7 +1,7 @@
-# Script de la leçon 20 de vietnamien — « Le secret de Hanoï », épisode 20 : « Je parle un peu vietnamien »
+# Script de la leçon 20 (vi), version « histoire », épisode 20 : « Je parle un peu vietnamien »
 
-Fichier généré par vi_m1_expand.js depuis vi_src_20.txt : ne pas le corriger ici.
-**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par histoire_expand.js depuis vi_src_20.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), les autres lignes = voix native, *(silence)* = temps laissé à l'élève.
 
 ## 1. Titre et objectif — ≈ 0 min 10 s
 

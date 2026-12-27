@@ -68,7 +68,7 @@ const test = inSec(/^Test/i); const groups = test.filter((s, i) => s[0] === 'f' 
 if (groups < 6) err.push(`Test : au moins 6 groupes « FR / silence / العربية » (trouvé ${groups})`);
 if (n >= 2) { const tz = test.filter(s => s[0] === 'z').map(s => bare(s[1])); const old = tz.filter(t => plan.some(x => x.n < n && x.phrases.some(p => bare(build(p[0], p[1], dict(x.n)).ar) === t))).length; if (old < 2) err.push(`Test : au moins 2 phrases de leçons précédentes (trouvé ${old})`); }
 const conv = inSec(/^Petite conversation/i).filter(s => s[0] === 'z'); if (conv.length < 8) err.push(`Petite conversation : 4 à 6 répliques, dites deux fois (trouvé ${conv.length} lignes arabes)`);
-{ const half = conv.slice(0, conv.length / 2).map(s => s[1]); if (new Set(half).size !== half.length) err.push('Petite conversation : deux répliques identiques (les deux voix se mélangeraient)'); }
+{ const half = conv.slice(0, conv.length / (secs.filter(t => /^Petite conversation/i.test(t)).length > 1 ? 3 : 2) /* la scène réécoutée en entier compte pour un tiers */).map(s => s[1]); if (new Set(half).size !== half.length) err.push('Petite conversation : deux répliques identiques (les deux voix se mélangeraient)'); }
 // français
 const RO_WORDS = /\b(anā|ana|anta|anti|huwa|hiya|hal|naʿam|naam|min|mina|marḥaban|marhaban|ayna|wa|lā|askun|taskun|adhhab|al|ash|shukran|ilā|fī|naḥnu|hādhā|hadha|jiddan|ʿindī|indi)\b/i;
 for (const f of steps.filter(s => s[0] === 'f')) {

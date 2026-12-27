@@ -1,7 +1,7 @@
-# Script de la leçon 8 de vietnamien — « Le secret de Hanoï », épisode 8 : « C'est bon, c'est cher »
+# Script de la leçon 8 (vi), version « histoire », épisode 8 : « C'est bon, c'est cher »
 
-Fichier généré par vi_m1_expand.js depuis vi_src_8.txt : ne pas le corriger ici.
-**FR** = voix française (narrateur), **VI** = voix vietnamienne, *(silence)* = temps laissé à l'élève.
+Fichier généré par histoire_expand.js depuis vi_src_8.txt : ne pas le corriger ici.
+**FR** = voix française (narrateur), les autres lignes = voix native, *(silence)* = temps laissé à l'élève.
 
 ## 1. Titre et objectif — ≈ 0 min 10 s
 
