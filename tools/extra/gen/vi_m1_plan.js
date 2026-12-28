@@ -49,7 +49,7 @@ module.exports = [
      ['Tu prends une moto-taxi ?', 'Bạn có đi xe ôm không?', 'tu|Bạn · est-ce que|có · aller|đi · moto-taxi|xe ôm · ou pas|không'], ["Nous n'allons pas à Paris.", 'Chúng tôi không đi Pa-ri.', 'nous|Chúng tôi · ne pas|không · aller|đi · Paris|Pa-ri'],
      ["Je vais à l'hôtel en taxi.", 'Tôi đi tắc xi đến khách sạn.', 'je|Tôi · aller|đi · taxi|tắc xi · arriver|đến · hôtel|khách sạn'], ["Ils sont à l'hôtel.", 'Họ ở khách sạn.', 'ils|Họ · être à|ở · hôtel|khách sạn']] },
 
- { n: 5, title: 'Le numéro vingt-trois',
+ { n: 5, title: 'La voix de minuit',
    ear: "Les chiffres : ba, trois, haut et plat, contre bốn, quatre, qui monte ; hai, deux, contre năm, cinq.",
    // Dans tout le module, ne jamais dire 15, 21, 25, 31, 35… : un et cinq y changent de forme (mốt, lăm).
    elements: [['un', 'một'], ['deux', 'hai'], ['trois', 'ba'], ['quatre', 'bốn'], ['cinq', 'năm'], ['le numéro', 'số', 'avant le nombre, comme en français'], ['dizaine', 'mươi', 'vingt se dit deux dizaines']],

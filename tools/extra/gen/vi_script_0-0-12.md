@@ -80,7 +80,7 @@ Fichier généré par histoire_expand.js depuis vi_src_13.txt : ne pas le corrig
 
 ## 4. Où est la gare ? — ≈ 1 min 40 s
 
-- **FR** — La gare. Un mot que les Français ont laissé derrière eux, avec les rails.
+- **FR** — La gare. Un mot venu du français.
 - **VI** — ga
 - *(silence 2,5 s)*
 - **VI** — ga
@@ -245,6 +245,7 @@ Fichier généré par histoire_expand.js depuis vi_src_13.txt : ne pas le corrig
 - **VI** — Không có. Tôi muốn đợi ở đây.
 - *(silence 2,0 s)*
 - **FR** — Alors ? Ce qu'ils cherchent n'est pas dans la gare. C'est tout près. La locomotive n'était qu'un point de repère.
+- **FR** — Et eux aussi cherchent un vingt-trois. Mais pas l'étal du marché : celui-là est loin d'ici.
 - **FR** — Réécoute, et dis le sens en français pendant le silence.
 - **VI** — Họ ở đâu?
 - *(silence 3,0 s)*

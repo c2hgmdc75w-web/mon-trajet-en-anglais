@@ -110,7 +110,7 @@ Fichier généré par histoire_expand.js depuis vi_src_16.txt : ne pas le corrig
 - **VI** — Chúng tôi muốn hai cốc bia.
 - *(silence 3,5 s)*
 
-## 5. Trop ! — ≈ 1 min 30 s
+## 5. Trop ! — ≈ 1 min 20 s
 
 - **FR** — Il goûte ta soupe, par politesse. Il devient rouge. Puis violet. Trop, c'est un mot qui se place après.
 - **VI** — quá
@@ -125,7 +125,7 @@ Fichier généré par histoire_expand.js depuis vi_src_16.txt : ne pas le corrig
 - **VI** — cay
 - **FR** — trop
 - **VI** — quá
-- **FR** — Voilà l'homme qui te poursuit depuis Paris : il pleure, le nez dans une serviette en papier. La marchande de soupe est ravie.
+- **FR** — Voilà l'homme qui te poursuit depuis Paris : il pleure, le nez dans une serviette en papier.
 - **FR** — À toi. C'est trop épicé !
 - *(silence 3,5 s)*
 - **VI** — Cay quá!
@@ -147,15 +147,15 @@ Fichier généré par histoire_expand.js depuis vi_src_16.txt : ne pas le corrig
 - **VI** — Ngọt quá!
 - *(silence 2,5 s)*
 
-## 6. Pas trop — ≈ 2 min
+## 6. Pas trop — ≈ 1 min 50 s
 
 - **FR** — Il s'éponge le front, et il se met à parler. En français, avec l'accent de Paris. Il s'appelle Thierry.
-- **FR** — Le cousin de Minh le paie. Ce cousin est persuadé que tu viens réclamer la maison de famille. Ce n'est pas un gangster. C'est quelqu'un qui a peur de perdre sa maison.
+- **FR** — Le cousin de Minh le paie. Ce cousin est persuadé que tu viens réclamer la maison de famille. Il a peur de la perdre, c'est tout.
 - **FR** — Et la marchande de thé ? C'est sa tante. Enfant, il l'entendait répéter : un jour, quelqu'un viendra avec une clé, et il faudra lui dire trois mots.
 - **VI** — Bạn đến rồi.
 - *(silence 2,0 s)*
 - **FR** — Il te les a dits, à l'aéroport. Il avait promis. Puis il a fait son travail.
-- **FR** — Tu respires un peu. Pour dire pas trop, on met ne pas devant, et un petit mot à la fin.
+- **FR** — Tu respires un peu. Pour pas trop : ne pas, et un petit mot à la fin.
 - **VI** — lắm
 - *(silence 2,5 s)*
 - **VI** — lắm

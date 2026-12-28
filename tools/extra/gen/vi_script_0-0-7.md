@@ -84,7 +84,7 @@ Fichier généré par histoire_expand.js depuis vi_src_8.txt : ne pas le corrige
 
 ## 4. Très bon, très cher — ≈ 1 min 50 s
 
-- **FR** — Dans la cuisine, un thé fume. Le serveur t'en tend un bol. C'est parfumé, un peu amer, magnifique. Bon, délicieux, se dit :
+- **FR** — Dans la cuisine, le serveur te tend un bol de thé. Bon, délicieux, se dit :
 - **VI** — ngon
 - *(silence 2,5 s)*
 - **VI** — ngon
@@ -128,7 +128,7 @@ Fichier généré par histoire_expand.js depuis vi_src_8.txt : ne pas le corrige
 - *(silence 3,0 s)*
 - **FR** — Il montre le papier avec la théière. La chose la plus chère du marché, murmure-t-il, n'a pas de prix. Demandez-la quand même.
 
-## 5. Bien, grand — ≈ 2 min
+## 5. Bien, grand — ≈ 1 min 50 s
 
 - **FR** — De l'autre côté du rideau, des chaises raclent le sol. Minh regarde par la fente. Deux hommes rejoignent le troisième.
 - **FR** — Qu'est-ce qu'il murmure ? Ils sont là !
@@ -166,7 +166,7 @@ Fichier généré par histoire_expand.js depuis vi_src_8.txt : ne pas le corrige
 - *(silence 4,0 s)*
 - **VI** — Khách sạn không lớn.
 - *(silence 3,0 s)*
-- **FR** — Il ne reste plus un seul gâteau sur le comptoir. Le serveur les a tous fait goûter. Les hommes en gris n'osent plus se lever.
+- **FR** — Le serveur fait goûter tous ses gâteaux. Les hommes en gris n'osent plus se lever.
 
 ## 6. Fatigué — ≈ 1 min 30 s
 
@@ -311,12 +311,12 @@ Fichier généré par histoire_expand.js depuis vi_src_8.txt : ne pas le corrige
 - **VI** — Bạn có muốn uống trà không? Trà rất tốt.
 - **VI** — Tôi không muốn uống trà. Tôi muốn đi.
 
-## 11. Clôture — ≈ 1 min
+## 11. Clôture — ≈ 0 min 50 s
 
 - **FR** — Bravo. Tu sais maintenant dire comment sont les choses, sans le moindre verbe être.
 - **FR** — Vous sortez par la cuisine. Minh démarre la moto. Tu te retournes une dernière fois vers la terrasse.
 - **FR** — L'homme à la veste grise est là, debout. Il tient ta photo. Il la montre à une femme, assise au soleil. Elle hoche la tête, et lui répond quelque chose.
-- **FR** — Cette femme, tu la connais. L'avion. Le hublot. Tes premiers mots de vietnamien. C'est Mai.
+- **FR** — C'est Mai, ta voisine de l'avion.
 - **FR** — Le vent porte jusqu'à toi trois mots de sa réponse.
 - **VI** — Họ đi rồi.
 - *(silence 2,0 s)*

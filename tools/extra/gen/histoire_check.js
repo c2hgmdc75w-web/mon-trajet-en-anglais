@@ -7,6 +7,9 @@ const { langue, LABEL } = require('./histoire_langue.js');
 const code = process.argv[2]; if (!LABEL[code]) { console.log('langue inconnue'); process.exit(1); }
 const L = langue(code), nums = process.argv.slice(3).length ? process.argv.slice(3).map(Number) : L.plan.map(l => l.n);
 const mots = t => t.toLowerCase().replace(/[^a-zà-ÿœæ' ]/g, ' ').replace(/\s+/g, ' ').trim();
+// Part du français (en % de la durée estimée), décidée par Alexis le 28/12/2026 : le vietnamien est le
+// maximum ; plus une langue est proche du français, moins il y a de français.
+const FR_MAX = { zh: 45, yue: 45, vi: 45, th: 45, ko: 41, ja: 41, ar: 41, he: 41, tr: 41, fa: 41, hi: 41, bn: 41, ta: 41, ru: 38, pl: 38, id: 35, de: 32, en: 30, es: 27, it: 27, ptbr: 27, ptpt: 27 }[code];
 let total = 0;
 for (const n of nums) {
   const f = path.join(__dirname, `${code}_script_0-0-${n - 1}.md`); if (!fs.existsSync(f)) continue;
@@ -15,7 +18,7 @@ for (const n of nums) {
     if ((m = l.match(/^## (?:\d+\. )?(.+?) — /))) parts.push({ t: m[1], s: [] });
     else if (!parts.length) continue;
     else if ((m = l.match(/^- \*\*FR\*\* — (.+)$/))) parts[parts.length - 1].s.push(['f', m[1], k]);
-    else if ((m = l.match(L.re))) parts[parts.length - 1].s.push(['z', m[1], k]);
+    else if ((m = l.match(L.re))) parts[parts.length - 1].s.push(['z', m[1], k, m[2] || '']);
     else if (/silence/.test(l)) parts[parts.length - 1].s.push(['w', l, k]); }
   const get = re => parts.filter(p => re.test(p.t)), all = parts.filter(p => !/^Oreille/.test(p.t)).flatMap(p => p.s), fr = all.filter(s => s[0] === 'f');
 
@@ -50,7 +53,10 @@ for (const n of nums) {
   let run = 0, from = 0; for (const s of all) { if (s[0] === 'f') { if (!run) from = s[2]; run += s[1].length / 15 + 0.7; } else { if (run > 38) voir.push(`${from} : ${Math.round(run)} s de récit d'affilée`); run = 0; } }
   // 8. sujets écartés, dates
   for (const s of fr) { if (/\b(guerre|militaire|soldat|armée|politique|gouvernement|président|religion|prière|église|mosquée|temple|bouddha|synagogue|attentat|otage|caste)s?\b/i.test(s[1])) voir.push(`${s[2]} : sujet écarté ? → ${s[1]}`); if (/\b(années|siècle|mille neuf cent)\b/i.test(s[1])) voir.push(`${s[2]} : date ? → ${s[1]}`); if (/\b(vois|regarde) le mot|lettres? de l'alphabet|s'écrit\b/i.test(s[1])) err.push(`${s[2]} : on parle de l'oral, pas de l'écrit → ${s[1]}`); }
+  // 9. dosage du français
+  let tf = 0, tt = 0; for (const s of parts.flatMap(p => p.s)) { const d = s[0] === 'f' ? 0.7 + s[1].length / 15 : s[0] === 'z' ? 0.65 + L.syl(s[1], s[3]) * 0.388 : parseFloat((s[1].match(/silence ([\d,]+)/) || [0, '0'])[1].replace(',', '.')); tt += d; if (s[0] === 'f') tf += d; }
+  const part = Math.round(tf / tt * 100); if (part > FR_MAX) (n === 1 ? voir : err).push(`trop de français : ${part} % de l'épisode (maximum ${FR_MAX} % pour cette langue)`);
   total += err.length;
-  console.log(`${err.length ? 'ERREURS' : 'OK'} épisode ${n}${err.length ? '\n   ERREUR ' + err.join('\n   ERREUR ') : ''}${voir.length ? '\n   À RELIRE ' + voir.join('\n   À RELIRE ') : ''}`);
+  console.log(`${err.length ? 'ERREURS' : 'OK'} épisode ${n} (français : ${part} %)${err.length ? '\n   ERREUR ' + err.join('\n   ERREUR ') : ''}${voir.length ? '\n   À RELIRE ' + voir.join('\n   À RELIRE ') : ''}`);
 }
 process.exit(total ? 1 : 0);

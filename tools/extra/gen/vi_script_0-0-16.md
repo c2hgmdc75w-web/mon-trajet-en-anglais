@@ -8,7 +8,7 @@ Fichier généré par histoire_expand.js depuis vi_src_17.txt : ne pas le corrig
 - **FR** — Le secret de Hanoï. Épisode dix-sept : celui-ci ou celui-là ?
 - **FR** — Aujourd'hui, tu vas apprendre à choisir. Tu n'auras qu'un seul essai.
 
-## 2. Rappel : précédemment — ≈ 1 min 30 s
+## 2. Rappel : précédemment — ≈ 1 min 20 s
 
 - **FR** — Précédemment. Pendant que tu mangeais, on fouillait ta chambre. Parle avant moi.
 - **FR** — En face de toi, Thierry pleurait : c'est trop épicé !
@@ -31,7 +31,7 @@ Fichier généré par histoire_expand.js depuis vi_src_17.txt : ne pas le corrig
 - *(silence 4,0 s)*
 - **VI** — Tôi hơi mệt.
 - *(silence 2,5 s)*
-- **FR** — Une clochette tinte. La boutique sent la cire et la poussière. Des horloges, des éventails, des chevaux de bois, cent boîtes de fer. Et un perroquet, qui répète tout.
+- **FR** — Une clochette tinte. La boutique sent la cire et la poussière. Partout, des horloges, des éventails. Et un perroquet, qui répète tout.
 
 ## 3. Oreille — ≈ 1 min 20 s
 
@@ -80,7 +80,7 @@ Fichier généré par histoire_expand.js depuis vi_src_17.txt : ne pas le corrig
 
 ## 4. Qu'est-ce que c'est ? — ≈ 2 min
 
-- **FR** — L'antiquaire est une petite dame à lunettes. Elle suit ton regard, sans rien dire. Pour montrer un objet dont on ignore le nom, on dit : la chose.
+- **FR** — L'antiquaire est une petite dame à lunettes. Pour montrer un objet dont on ignore le nom, on dit : la chose.
 - **VI** — cái
 - *(silence 2,5 s)*
 - **VI** — cái
@@ -253,7 +253,7 @@ Fichier généré par histoire_expand.js depuis vi_src_17.txt : ne pas le corrig
 - **VI** — Đắt quá!
 - *(silence 2,0 s)*
 - **FR** — Alors ? Il a râlé, mais il a payé. Et il est reparti avec la boîte au fruit sans feuille. La mauvaise.
-- **FR** — L'antiquaire se tourne vers l'armoire, et vous fait un clin d'œil. Elle avait tout compris depuis le début.
+- **FR** — L'antiquaire fait un clin d'œil à l'armoire. Elle avait tout compris.
 - **FR** — Réécoute, et dis le sens en français pendant le silence.
 - **VI** — Xin chào. Bạn muốn mua gì?
 - *(silence 3,0 s)*

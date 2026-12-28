@@ -285,7 +285,8 @@ Fichier généré par histoire_expand.js depuis vi_src_20.txt : ne pas le corrig
 - *(silence 2,0 s)*
 - *(silence 2,0 s)*
 - **FR** — Elle est arrivée. Elle était au marché.
-- **FR** — Un souffle, tout près. Une vieille dame. Minh lui parle, très vite, puis il te tend le téléphone. Cette fois, personne ne répondra à ta place.
+- **FR** — Un souffle, tout près. Une vieille dame. Minh lui parle, très vite. Puis il lui lit le début de la lettre : à mes deux filles. Un long silence.
+- **FR** — Il te tend le téléphone. Cette fois, personne ne répondra à ta place.
 - **FR** — Une voix douce, un peu cassée. Réponds-lui.
 - **VI** — Xin chào.
 - *(silence 3,5 s)*
@@ -315,7 +316,7 @@ Fichier généré par histoire_expand.js depuis vi_src_20.txt : ne pas le corrig
 - *(silence 2,0 s)*
 - *(silence 2,0 s)*
 - **FR** — Demain, je vais au Vietnam. Elle avait pris son billet. Elle n'a pas eu le temps. Alors, sans le savoir, tu as fait le voyage à sa place.
-- **FR** — Au bout du fil, un long silence. Puis Lan te dit trois mots. Ceux qu'elle a écrits au dos d'une photo, il y a toute une vie.
+- **FR** — Au bout du fil, tu n'entends plus que sa respiration. Puis Lan te dit trois mots. Ceux qu'elle a écrits au dos d'une photo, il y a toute une vie.
 - **VI** — Tôi đợi bạn.
 - *(silence 2,0 s)*
 - *(silence 3,0 s)*

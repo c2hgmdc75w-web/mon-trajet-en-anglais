@@ -1,11 +1,11 @@
-# Script de la leçon 5 (vi), version « histoire », épisode 5 : « Le numéro vingt-trois »
+# Script de la leçon 5 (vi), version « histoire », épisode 5 : « La voix de minuit »
 
 Fichier généré par histoire_expand.js depuis vi_src_5.txt : ne pas le corriger ici.
 **FR** = voix française (narrateur), les autres lignes = voix native, *(silence)* = temps laissé à l'élève.
 
 ## 1. Titre et objectif — ≈ 0 min 10 s
 
-- **FR** — Le secret de Hanoï. Épisode cinq : le numéro vingt-trois.
+- **FR** — Le secret de Hanoï. Épisode cinq : la voix de minuit.
 - **FR** — Aujourd'hui, tu vas apprendre à compter. Et ces nombres vont ouvrir la première porte du secret.
 
 ## 2. Rappel : précédemment — ≈ 1 min 40 s
@@ -34,7 +34,7 @@ Fichier généré par histoire_expand.js depuis vi_src_5.txt : ne pas le corrige
 - **FR** — Puis le téléphone a sonné, à minuit. Une femme a dit trois mots. Les voici encore.
 - **VI** — Hai mươi ba.
 - *(silence 2,0 s)*
-- **FR** — Au petit-déjeuner, tu les répètes à Minh. Il repose son bol. Ce ne sont pas des mots, dit-il. C'est un nombre.
+- **FR** — Au petit-déjeuner, tu les répètes à Minh. Il repose son bol. Ce ne sont pas des mots, dit-il. C'est un nombre. Lequel ? Il sourit. À toi de trouver.
 
 ## 3. Oreille — ≈ 1 min 20 s
 
@@ -177,7 +177,7 @@ Fichier généré par histoire_expand.js depuis vi_src_5.txt : ne pas le corrige
 - **VI** — Tôi sống ở số năm.
 - *(silence 3,5 s)*
 
-## 6. La voix de minuit — ≈ 2 min 10 s
+## 6. Les dizaines — ≈ 2 min 10 s
 
 - **FR** — Retour à Hanoï. Il te manque un seul mot pour comprendre la voix de minuit : la dizaine.
 - **VI** — mươi
